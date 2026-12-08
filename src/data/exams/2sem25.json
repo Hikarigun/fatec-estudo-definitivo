@@ -1,0 +1,1727 @@
+{
+  "id": "2sem25",
+  "title": "Vestibular FATEC 2º Sem/2025",
+  "shortTitle": "2SEM25",
+  "date": "29/06/2025",
+  "durationMinutes": 300,
+  "totalQuestions": 64,
+  "formatNote": "Formato expandido de transição com 64 questões (10 Português, 10 Matemática, 5 por demais disciplinas + 9 Multidisciplinares) + Redação.",
+  "questions": [
+    {
+      "id": "2sem25-q01",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 1,
+      "subject": "Português",
+      "topic": "Interpretação de Texto",
+      "subtopic": "Comparação e relação intertextual",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-01",
+        "instruction": "Leia os textos para responder às questões de 01 a 03.",
+        "body": "### Texto I\n\nO Programa das Nações Unidas para o Meio Ambiente (PNUMA) define uma economia verde como “aquela que resulta na melhoria do bem-estar humano e da equidade social, reduzindo **significativamente** os riscos ambientais e a escassez ecológica”.\n\nO PNUMA resume que uma economia pode ser considerada verde quando emite pouco carbono; é eficiente em termos de uso de recursos; além de ser socialmente inclusiva.\n\nA economia verde segue alguns **princípios-chave**, entre eles o bem-estar, para que todas as pessoas possam criar e desfrutar de prosperidade; a equidade dentro e entre gerações, garantindo que as próximas gerações possam também ter a **mesma** qualidade de vida que as anteriores; e o respeito aos limites do planeta, pois a economia deve salvaguardar a natureza, restaurá-la e investir nela, reconhecendo e valorizando sua importância.\n\n*<https://tinyurl.com/3n5wa883> Acesso em: 04.10.2024. Adaptado.*\n\n---\n\n### Texto II\n\nAs quebradeiras de coco babaçu têm uma grande importância histórica, econômica, social, política, ambiental e cultural na preservação da “região dos babaçuais”, que se estende pelos estados do Maranhão, Piauí e Pará. Elas representam um grupo de mais de 300 mil mulheres **que** exercem a atividade de extrativismo do coco babaçu e dependem dela como sua principal fonte de renda.\n\nO extrativismo do coco babaçu é, **portanto**, elemento fundamental para fortalecer tanto a identidade coletiva dessas mulheres, como povo tradicional, quanto a luta pelo seu direito à terra, ao território e ao acesso a recursos naturais.\n\n*<https://tinyurl.com/hyvhsxza> Acesso em: 04.10.2024. Adaptado.*"
+      },
+      "statement": "Ao se compararem os textos, pode-se concluir corretamente que",
+      "options": {
+        "A": "o conceito expresso no texto I não se encaixa no exemplo expresso no texto II, pois este ilustra a exploração de bens não renováveis.",
+        "B": "o conceito expresso no texto II não se encaixa no texto I, uma vez que a economia verde visa ao lucro sem se preocupar com aspectos sociais.",
+        "C": "o conceito expresso no texto I vai ao encontro do exemplo dado no texto II, já que este enquadra-se nos princípios de respeito ao meio ambiente.",
+        "D": "os exemplos apresentados nos textos I e II se opõem ao ilustrarem, respectivamente, o controle dos meios de produção e a equidade de gênero.",
+        "E": "o exemplo dado no texto II ilustra uma atividade extrativista que, apesar de recente e igualitária, contrapõe-se aos princípios expostos no texto I."
+      },
+      "correctAnswer": "C",
+      "explanation": "O Texto I conceitua economia verde como um modelo que promove bem-estar humano, inclusão social, uso eficiente de recursos e respeito aos limites da natureza. O Texto II exemplifica esses exatos princípios ao descrever o extrativismo sustentável do coco babaçu por mais de 300 mil mulheres, que preservam os babaçuais e obtêm renda e fortalecimento social. Logo, o Texto I **vai ao encontro** (converge/alinha-se) do exemplo do Texto II, confirmando a alternativa **(C)**. As demais falham: (A) o coco babaçu é um recurso vegetal renovável; (B) o Texto I destaca expressamente a equidade e a inclusão social; (D) não há oposição entre os textos; (E) a atividade é tradicional (não recente) e harmoniza-se com o Texto I.",
+      "tip": "Não confunda \"ir ao encontro de\" (concordar, convergir) com \"ir de encontro a\" (opor-se, chocar-se) — pegadinha clássica de interpretação!"
+    },
+    {
+      "id": "2sem25-q02",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 2,
+      "subject": "Português",
+      "topic": "Morfossintaxe e Coesão",
+      "subtopic": "Classes de palavras e valores semânticos das conjunções",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-01",
+        "instruction": "Leia os textos para responder às questões de 01 a 03.",
+        "body": "### Texto I\n\nO Programa das Nações Unidas para o Meio Ambiente (PNUMA) define uma economia verde como “aquela que resulta na melhoria do bem-estar humano e da equidade social, reduzindo **significativamente** os riscos ambientais e a escassez ecológica”.\n\nO PNUMA resume que uma economia pode ser considerada verde quando emite pouco carbono; é eficiente em termos de uso de recursos; além de ser socialmente inclusiva.\n\nA economia verde segue alguns **princípios-chave**, entre eles o bem-estar, para que todas as pessoas possam criar e desfrutar de prosperidade; a equidade dentro e entre gerações, garantindo que as próximas gerações possam também ter a **mesma** qualidade de vida que as anteriores; e o respeito aos limites do planeta, pois a economia deve salvaguardar a natureza, restaurá-la e investir nela, reconhecendo e valorizando sua importância.\n\n*<https://tinyurl.com/3n5wa883> Acesso em: 04.10.2024. Adaptado.*\n\n---\n\n### Texto II\n\nAs quebradeiras de coco babaçu têm uma grande importância histórica, econômica, social, política, ambiental e cultural na preservação da “região dos babaçuais”, que se estende pelos estados do Maranhão, Piauí e Pará. Elas representam um grupo de mais de 300 mil mulheres **que** exercem a atividade de extrativismo do coco babaçu e dependem dela como sua principal fonte de renda.\n\nO extrativismo do coco babaçu é, **portanto**, elemento fundamental para fortalecer tanto a identidade coletiva dessas mulheres, como povo tradicional, quanto a luta pelo seu direito à terra, ao território e ao acesso a recursos naturais.\n\n*<https://tinyurl.com/hyvhsxza> Acesso em: 04.10.2024. Adaptado.*"
+      },
+      "statement": "Assinale a alternativa que analisa corretamente os termos em negrito nos textos.",
+      "options": {
+        "A": "Em **significativamente**, ocorre um substantivo com função adverbial responsável por intensificar o sentido do verbo.",
+        "B": "Em **princípios-chave**, o plural do adjetivo composto está incorreto, pois, nesses casos, deve-se flexionar apenas o último elemento.",
+        "C": "A retomada do termo “equidade” por **mesma**, embora rara, é aceita pela gramática normativa.",
+        "D": "O termo **que** classifica-se como pronome relativo, e tem como antecedente o substantivo “grupo”.",
+        "E": "A palavra **portanto** é uma conjunção que expressa sentido de conclusão, correspondendo a “então” ou “logo”."
+      },
+      "correctAnswer": "E",
+      "explanation": "Analisando cada alternativa com rigor gramatical:\n- **(E) Correta:** No Texto II (“O extrativismo do coco babaçu é, **portanto**, elemento fundamental...”), *portanto* é uma conjunção coordenativa conclusiva, equivalente a *logo*, *então* ou *por conseguinte*.\n- **(A) Incorreta:** *Significativamente* é um advérbio (formado pelo adjetivo *significativa* + sufixo *-mente*), e não um substantivo.\n- **(B) Incorreta:** *Princípios-chave* é um substantivo composto (não adjetivo composto), e sua flexão está correta: quando o segundo substantivo determina/limita o primeiro, flexiona-se apenas o primeiro elemento (*princípios-chave*) ou ambos (*princípios-chaves*).\n- **(C) Incorreta:** Em “ter a **mesma** qualidade de vida que as anteriores”, *mesma* é pronome demonstrativo adjetivo que acompanha *qualidade*, não retomando *equidade*.\n- **(D) Incorreta:** Em “mais de 300 mil mulheres **que** exercem”, o verbo *exercem* (plural) confirma que o antecedente do pronome relativo *que* é o substantivo *mulheres*, e não *grupo*.",
+      "tip": "Em questões de análise gramatical da FATEC, valide primeiro a classe de palavras e o valor da conjunção — geralmente a alternativa correta é direta e inequívoca."
+    },
+    {
+      "id": "2sem25-q03",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 3,
+      "subject": "Português",
+      "topic": "Coesão Referencial",
+      "subtopic": "Referenciação pronominal (pronome oblíquo átono)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-01",
+        "instruction": "Leia os textos para responder às questões de 01 a 03.",
+        "body": "### Texto I\n\nO Programa das Nações Unidas para o Meio Ambiente (PNUMA) define uma economia verde como “aquela que resulta na melhoria do bem-estar humano e da equidade social, reduzindo **significativamente** os riscos ambientais e a escassez ecológica”.\n\nO PNUMA resume que uma economia pode ser considerada verde quando emite pouco carbono; é eficiente em termos de uso de recursos; além de ser socialmente inclusiva.\n\nA economia verde segue alguns **princípios-chave**, entre eles o bem-estar, para que todas as pessoas possam criar e desfrutar de prosperidade; a equidade dentro e entre gerações, garantindo que as próximas gerações possam também ter a **mesma** qualidade de vida que as anteriores; e o respeito aos limites do planeta, pois a economia deve salvaguardar a natureza, restaurá-la e investir nela, reconhecendo e valorizando sua importância.\n\n*<https://tinyurl.com/3n5wa883> Acesso em: 04.10.2024. Adaptado.*\n\n---\n\n### Texto II\n\nAs quebradeiras de coco babaçu têm uma grande importância histórica, econômica, social, política, ambiental e cultural na preservação da “região dos babaçuais”, que se estende pelos estados do Maranhão, Piauí e Pará. Elas representam um grupo de mais de 300 mil mulheres **que** exercem a atividade de extrativismo do coco babaçu e dependem dela como sua principal fonte de renda.\n\nO extrativismo do coco babaçu é, **portanto**, elemento fundamental para fortalecer tanto a identidade coletiva dessas mulheres, como povo tradicional, quanto a luta pelo seu direito à terra, ao território e ao acesso a recursos naturais.\n\n*<https://tinyurl.com/hyvhsxza> Acesso em: 04.10.2024. Adaptado.*"
+      },
+      "statement": "O pronome presente em “restaurá-la” (texto I) retoma",
+      "options": {
+        "A": "“do bem-estar”.",
+        "B": "“as pessoas”.",
+        "C": "“a equidade”.",
+        "D": "“a mesma qualidade”.",
+        "E": "“a natureza”."
+      },
+      "correctAnswer": "E",
+      "explanation": "Releia o trecho final do Texto I: “pois a economia deve salvaguardar **a natureza**, restaurá-**la** e investir nela, reconhecendo e valorizando sua importância.” O pronome oblíquo átono feminino singular **-la** (variante de *a* após verbo terminado em *-r*, que é suprimido) exerce função de objeto direto de *restaurar* e retoma anaforicamente o referente imediatamente anterior: **“a natureza”** (E). As alternativas (A) e (B) não concordam em gênero/número, e (C) e (D) pertencem a orações anteriores sem relação semântica com *restaurar*.",
+      "tip": "Sempre releia a frase inteira substituindo o pronome oblíquo pelo candidato: \"salvaguardar a natureza, restaurar [a natureza] e investir [na natureza]\"."
+    },
+    {
+      "id": "2sem25-q04",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 4,
+      "subject": "Multidisciplinar",
+      "topic": "Meio Ambiente e História",
+      "subtopic": "Degradação ambiental antrópica e agricultura sustentável",
+      "difficulty": "media",
+      "statement": "> “Houve outrora uma cidade, [...] onde todos os seres vivos estavam em harmonia com o ambiente circunstante [...] composto de fazendas prósperas, com campos de trigo e encostas de pomares, nos quais, na primavera, nuvens brancas de flores oscilavam por cima das campinas verdejantes.\n>\n> Depois, uma doença estranha das plantas se espalhou por toda a região, e tudo começou a mudar. [...] Registraram-se várias mortes, súbitas e inexplicadas, não somente entre os adultos, mas também entre as crianças. […] Nas calhas, por baixo dos beirais, e por entre as telhas dos telhados, um pó branco, granulado, ainda formava umas poucas faixas; algumas semanas antes, esse pó caíra como neve, por cima dos telhados e gramados, dos campos e rios.\n>\n> Nenhuma obra de feitiçaria, nenhuma ação de inimigo, havia silenciado o renascer de uma nova vida naquele mundo golpeado pela morte. Fora o povo, ele próprio, que fizera aquilo.”\n>\n> *CARSON, R. Primavera Silenciosa. São Paulo: Edições Melhoramentos, 1969, p. 11-13. Adaptado.*\n\nMuito utilizado em lógica e matemática, o contraexemplo é um exemplo que vem refutar uma afirmação ou teoria.\n\nAssinale a alternativa na qual se apresenta uma situação histórica que é um contraexemplo do trecho do livro.",
+      "options": {
+        "A": "A Alemanha nazista, durante a Segunda Guerra Mundial, cuja campanha militar resultou em devastação ambiental e humana em várias regiões da Europa, levando à destruição de ecossistemas e infraestruturas, além da perda de vidas humanas.",
+        "B": "O Império Romano cujo colapso de sua sociedade foi decorrente de uma combinação de crises econômicas, militares, políticas e sociais, dentre elas epidemias que reduziram significativamente a população, o que afetou, por exemplo, a produção agrícola.",
+        "C": "A União Soviética, durante a corrida armamentista e a industrialização pesada no século XX, priorizou o desenvolvimento econômico e militar, o que levou à degradação ambiental severa, como o desastre de Chernobyl e a destruição do Mar de Aral.",
+        "D": "Os Incas criaram um império nos Andes, onde construíram sistemas de terraços agrícolas que permitiam a produção eficiente de alimentos sem degradar o ambiente, garantindo a sobrevivência de sua civilização até a chegada dos europeus.",
+        "E": "A Inglaterra, durante a Revolução Industrial, promoveu avanços tecnológicos e econômicos, tornando-se a principal potência global da época, embora tenha causado degradação ambiental, como a poluição dos rios e do ar."
+      },
+      "correctAnswer": "D",
+      "explanation": "No clássico *Primavera Silenciosa*, Rachel Carson alerta que a própria ação humana (em especial o uso indiscriminado de pesticidas químicos) é capaz de destruir o equilíbrio ecológico e ameaçar a vida. Um **contraexemplo** deve apresentar uma sociedade que produziu e prosperou em harmonia com a natureza, sem degradá-la. Isso corresponde exatamente à alternativa **(D)**: os Incas desenvolveram terraços agrícolas (*andenes*) nos Andes que viabilizaram produção eficiente de alimentos preservando o solo e o ecossistema. As alternativas (A), (C) e (E) são exemplos que **confirmam** a tese de devastação ambiental causada pelo ser humano, e (B) trata de crises político-econômicas e epidemias, sem constituir contraexemplo de sustentabilidade agrícola.",
+      "tip": "Quando a questão pede um \"contraexemplo\", busque a alternativa que contradiz a ideia central do texto — aqui, convivência sustentável em vez de destruição ambiental."
+    },
+    {
+      "id": "2sem25-q05",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 5,
+      "subject": "História",
+      "topic": "História Contemporânea",
+      "subtopic": "Revolução Verde e modernização agrícola",
+      "difficulty": "facil",
+      "statement": "A chamada Revolução Verde ocorreu entre as décadas de 1960 e 1970 e representou uma mudança profunda na forma de produção agropecuária. Com o objetivo de aumentar a produção de alimentos para garantir a segurança alimentar, a Revolução Verde se baseou em extensas pesquisas científicas que visavam otimizar os processos desde as etapas iniciais de preparo do solo e seleção de sementes até o processo de colheita.\n\nEssa revolução teve como principal característica a adoção de tecnologias modernas, como",
+      "options": {
+        "A": "a utilização de mão de obra rudimentar e pouco qualificada, devido ao baixo investimento de capitais, que garante uma produção de pequeno volume e voltada para o mercado interno.",
+        "B": "o manejo dinâmico, baseado na experiência acumulada e no repertório de conhecimentos que remontam a tradições ancestrais, transmitidas por meio da oralidade e de vivências práticas.",
+        "C": "o cultivo de vários produtos no mesmo local, em pequenas propriedades rurais, mediante o uso de técnicas artesanais e instrumentos de trabalho como enxadas, arados e animais de tração.",
+        "D": "o melhoramento genético de espécies vegetais, o desenvolvimento de maquinário e a adoção de adubos, fertilizantes e agrotóxicos, muitas vezes prejudiciais ao meio ambiente e à saúde humana.",
+        "E": "o uso racional das fontes de água, o emprego de adubos orgânicos e a técnica da rotação de culturas, práticas baseadas no conceito de responsabilidade ambiental, que provoca poucas alterações no meio natural."
+      },
+      "correctAnswer": "D",
+      "explanation": "A **Revolução Verde** (1960–1970) consistiu na difusão de um pacote tecnológico agroindustrial voltado à elevação drástica da produtividade agrícola, baseado em sementes geneticamente selecionadas/melhoradas, mecanização pesada, irrigação intensiva e uso massivo de fertilizantes sintéticos e agrotóxicos — práticas associadas a impactos ambientais e riscos à saúde humana, como descreve **(D)**. As opções (A), (B) e (C) descrevem a agricultura tradicional/familiar de subsistência, e (E) descreve a agricultura orgânica/agroecológica, oposta ao modelo químico-mecânico da Revolução Verde.",
+      "tip": "Não se deixe enganar pelo nome \"Verde\": a Revolução Verde dos anos 1960-70 refere-se à intensificação químico-mecânica da agricultura, e não à agricultura ecológica."
+    },
+    {
+      "id": "2sem25-q06",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 6,
+      "subject": "Biologia",
+      "topic": "Ecologia",
+      "subtopic": "Ciclo do nitrogênio e adubação verde",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-02",
+        "instruction": "Leia o texto para responder às questões 06 e 07.",
+        "body": "A adubação verde pode ser feita por meio da aplicação de procedimentos agrobiológicos, tais como: o uso de inoculantes agrícolas (produtos biológicos compostos por micro-organismos, como alguns tipos de bactérias) e o plantio de determinadas espécies de plantas, preferencialmente, leguminosas e gramíneas.\n\nEsses procedimentos têm por objetivo aumentar a eficiência da Fixação Biológica do Nitrogênio (FBN), visando recuperar solos degradados, tornando-os mais férteis, além de conservar os que já são altamente produtivos.\n\nA cultura de leguminosas (feijão, soja, lentilhas etc), por exemplo, é importante devido à presença de bactérias do gênero *Rhizobium*, que vivem em simbiose nos nódulos das raízes dessas plantas, promovendo a fixação biológica do nitrogênio ($\\text{N}_2$) presente na atmosfera.\n\nA adubação verde tem impactos ambientais e socioeconômicos altamente positivos, pois o produtor poderá reduzir ou até mesmo eliminar a aplicação de pesticidas e fertilizantes nitrogenados, diminuindo os riscos de poluição do solo e dos mananciais hídricos."
+      },
+      "statement": "Com base no texto, é correto afirmar que",
+      "options": {
+        "A": "a adubação verde consiste em utilizar restos em decomposição de leguminosas e gramíneas, os quais aumentam a fixação do nitrogênio realizada pelas raízes.",
+        "B": "a adubação verde é pouco favorável ao meio ambiente, pois diminui a FBN, causando danos irreversíveis ao meio ambiente.",
+        "C": "o cultivo de plantas híbridas, assim como o uso de inoculantes sintéticos e fertilizantes, aumenta a eficiência da FBN.",
+        "D": "a adubação verde permite o aumento da concentração de nitrogênio no solo e a redução dos riscos de poluição do meio ambiente.",
+        "E": "a reciclagem de nutrientes do solo é feita por meio da aplicação de agrotóxicos, que controlam as pragas e que promovem a fixação biológica do nitrogênio."
+      },
+      "correctAnswer": "D",
+      "explanation": "Segundo o texto, a adubação verde utiliza inoculantes biológicos e o plantio de leguminosas e gramíneas para ampliar a Fixação Biológica do Nitrogênio (FBN) — o que enriquece o solo com nitrogênio — e permite reduzir ou eliminar pesticidas e fertilizantes nitrogenados, diminuindo os riscos de poluição do solo e da água. Isso confirma **(D)**. As demais contradizem o texto: (A) não se trata apenas de restos em decomposição, e quem fixa nitrogênio são bactérias simbióticas, não diretamente as raízes; (B) os impactos são altamente positivos; (C) inoculantes são biológicos (não sintéticos) e a técnica visa reduzir fertilizantes químicos; (E) agrotóxicos não promovem FBN.",
+      "tip": "Em questões iniciadas por \"Com base no texto\", confirme cada afirmação diretamente nos parágrafos fornecidos, eliminando extrapolações ou inversões de sentido."
+    },
+    {
+      "id": "2sem25-q07",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 7,
+      "subject": "Biologia",
+      "topic": "Ecologia",
+      "subtopic": "Relações ecológicas (mutualismo) e ciclo do nitrogênio",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-02",
+        "instruction": "Leia o texto para responder às questões 06 e 07.",
+        "body": "A adubação verde pode ser feita por meio da aplicação de procedimentos agrobiológicos, tais como: o uso de inoculantes agrícolas (produtos biológicos compostos por micro-organismos, como alguns tipos de bactérias) e o plantio de determinadas espécies de plantas, preferencialmente, leguminosas e gramíneas.\n\nEsses procedimentos têm por objetivo aumentar a eficiência da Fixação Biológica do Nitrogênio (FBN), visando recuperar solos degradados, tornando-os mais férteis, além de conservar os que já são altamente produtivos.\n\nA cultura de leguminosas (feijão, soja, lentilhas etc), por exemplo, é importante devido à presença de bactérias do gênero *Rhizobium*, que vivem em simbiose nos nódulos das raízes dessas plantas, promovendo a fixação biológica do nitrogênio ($\\text{N}_2$) presente na atmosfera.\n\nA adubação verde tem impactos ambientais e socioeconômicos altamente positivos, pois o produtor poderá reduzir ou até mesmo eliminar a aplicação de pesticidas e fertilizantes nitrogenados, diminuindo os riscos de poluição do solo e dos mananciais hídricos."
+      },
+      "statement": "Na FBN, a participação das bactérias do gênero mencionado no texto é importante porque esses micro-organismos",
+      "options": {
+        "A": "atuam no processo de decomposição, permitindo a redução da quantidade de lixo orgânico e a manutenção do equilíbrio ecológico.",
+        "B": "realizam o processo de transformação dos nitratos — existentes nas raízes — em carboidratos, os quais fornecem a energia necessária ao desenvolvimento vegetal.",
+        "C": "desempenham importante função no processo de correção da acidez do solo, a fim de permitir a absorção direta do nitrogênio atmosférico pelas raízes das leguminosas.",
+        "D": "atuam como inoculantes biológicos, que reduzem a capacidade de as raízes fixarem sódio, potássio e magnésio, minerais prejudiciais à realização da fotossíntese.",
+        "E": "convertem nitrogênio atmosférico em compostos nitrogenados, que são assimilados pelas leguminosas, as quais fornecem às bactérias a matéria orgânica produzida na fotossíntese."
+      },
+      "correctAnswer": "E",
+      "explanation": "As bactérias do gênero *Rhizobium* estabelecem uma relação de **mutualismo** nos nódulos radiculares de leguminosas. Como as plantas não conseguem absorver diretamente o $\\text{N}_2$ atmosférico, as bactérias convertem esse gás em compostos nitrogenados assimiláveis (como amônia/amônio), essenciais para a síntese de aminoácidos e proteínas vegetais. Em troca, as leguminosas fornecem abrigo e compostos orgânicos (açúcares) produzidos na fotossíntese, o que corresponde à alternativa **(E)**. Em (B), nitratos não são transformados em carboidratos; em (C), raízes não absorvem $\\text{N}_2$ diretamente; em (D), potássio e magnésio não são prejudiciais à fotossíntese (o magnésio integra a própria clorofila!).",
+      "tip": "Lembre da troca do mutualismo Rhizobium + leguminosas: a bactéria entrega nitrogênio fixado e a planta devolve matéria orgânica da fotossíntese."
+    },
+    {
+      "id": "2sem25-q08",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 8,
+      "subject": "Geografia",
+      "topic": "Geografia Econômica e Energia",
+      "subtopic": "Matriz energética brasileira e Proálcool",
+      "difficulty": "facil",
+      "statement": "> A bioeconomia é um modelo de produção industrial baseado no uso de recursos biológicos. Esse modelo tem por objetivo oferecer soluções para a sustentabilidade dos sistemas de produção com vistas à substituição de recursos fósseis e não renováveis.\n>\n> *<https://tinyurl.com/2up3k4fm> Acesso em: 03.08.2024. Adaptado.*\n\nEsse tipo de economia é uma realidade no Brasil desde a década de 1970, quando foi criado(a)",
+      "options": {
+        "A": "o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), surgido para monitorar o uso e a exploração econômica de recursos naturais.",
+        "B": "o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), para desenvolver atividades de preservação do patrimônio natural.",
+        "C": "o Programa Nacional do Álcool (Proálcool), desenvolvido para enfrentar a crise mundial do petróleo e para incentivar a utilização do álcool combustível.",
+        "D": "a Petrobrás (Petróleo Brasileiro S/A), com o intuito de tornar o Brasil autossuficiente em petróleo e de diminuir a dependência externa do produto.",
+        "E": "a Companhia Siderúrgica Nacional (CSN), com o objetivo de implantar um parque siderúrgico totalmente nacional."
+      },
+      "correctAnswer": "C",
+      "explanation": "Criado em **1975** (década de 1970) como resposta ao primeiro choque do petróleo (1973), o **Proálcool** (Programa Nacional do Álcool) incentivou a produção em larga escala de etanol a partir da cana-de-açúcar para substituir a gasolina (combustível fóssil), sendo um marco histórico da bioeconomia brasileira — alternativa **(C)**. As demais não se encaixam nem na data nem no conceito: (A) ICMBio foi criado em 2007; (B) Ibama foi criado em 1989; (D) Petrobras foi fundada em 1953 e explora recurso fóssil; (E) CSN foi fundada em 1941 no governo Vargas e atua na siderurgia.",
+      "tip": "Associe marcos energéticos brasileiros às suas décadas: CSN (1941), Petrobras (1953), Proálcool (1975), Ibama (1989) e ICMBio (2007)."
+    },
+    {
+      "id": "2sem25-q09",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 9,
+      "subject": "Química",
+      "topic": "Reações Químicas",
+      "subtopic": "Equacionamento e balanceamento de reações químicas",
+      "difficulty": "facil",
+      "statement": "> Um grupo de moda brasileira anunciou a criação do primeiro tecido nacional capaz de capturar gás carbônico do meio ambiente e o eliminar a partir do processo de lavagem.\n>\n> O tecido captura o gás carbônico do ambiente e, na lavagem, esse gás reage com a água e com o estearato de sódio ($\\text{C}_{17}\\text{H}_{35}\\text{COONa}$) presente no sabão. A reação forma o ácido esteárico ($\\text{C}_{17}\\text{H}_{35}\\text{COOH}$) e o bicarbonato de sódio ($\\text{NaHCO}_3$), que são eliminados com a água durante o enxágue.\n>\n> *<https://tinyurl.com/2w7ft535> Acesso em: 03.10.2024. Adaptado.*\n\nAssinale a alternativa que apresenta a equação correta da reação química descrita no texto.",
+      "options": {
+        "A": "$\\text{CO}_3(\\text{g}) + \\text{H}_2\\text{O}(\\ell) + \\text{C}_{17}\\text{H}_{35}\\text{COONa}(\\text{aq}) \\rightarrow \\text{NaHCO}_3(\\text{aq}) + \\text{C}_{17}\\text{H}_{35}\\text{COOH}(\\text{aq})$",
+        "B": "$\\text{CO}(\\text{g}) + \\text{H}_2\\text{O}(\\ell) + \\text{C}_{17}\\text{H}_{35}\\text{COONa}(\\text{aq}) \\rightarrow \\text{C}_{17}\\text{H}_{35}\\text{COOH}(\\text{aq}) + \\text{NaHCO}_3(\\text{aq})$",
+        "C": "$\\text{CO}_2(\\text{g}) + \\text{H}_2\\text{O}(\\ell) + \\text{C}_{17}\\text{H}_{35}\\text{COONa}(\\text{aq}) \\rightarrow \\text{C}_{17}\\text{H}_{35}\\text{COOH}(\\text{aq}) + \\text{NaHCO}_3(\\text{aq})$",
+        "D": "$\\text{CO}_2(\\text{g}) + \\text{C}_{17}\\text{H}_{35}\\text{COONa}(\\text{aq}) \\rightarrow \\text{C}_{17}\\text{H}_{35}\\text{COOH}(\\text{aq})$",
+        "E": "$\\text{CO}_2(\\text{g}) + \\text{C}_{17}\\text{H}_{35}\\text{COONa}(\\text{aq}) + \\text{H}_2\\text{O}(\\ell) + \\text{C}_{17}\\text{H}_{35}\\text{COOH}(\\text{aq}) \\rightarrow \\text{NaHCO}_3(\\text{aq})$"
+      },
+      "correctAnswer": "C",
+      "explanation": "Pelo texto, os **reagentes** (antes da seta) são: gás carbônico ($\\text{CO}_2$), água ($\\text{H}_2\\text{O}$) e estearato de sódio ($\\text{C}_{17}\\text{H}_{35}\\text{COONa}$). Os **produtos** (após a seta) são: ácido esteárico ($\\text{C}_{17}\\text{H}_{35}\\text{COOH}$) e bicarbonato de sódio ($\\text{NaHCO}_3$). Montando a equação:\n$$\\text{CO}_2(\\text{g}) + \\text{H}_2\\text{O}(\\ell) + \\text{C}_{17}\\text{H}_{35}\\text{COONa}(\\text{aq}) \\rightarrow \\text{C}_{17}\\text{H}_{35}\\text{COOH}(\\text{aq}) + \\text{NaHCO}_3(\\text{aq})$$\nConferindo o balanceamento de átomos: C ($1+18 = 18+1 = 19$), H ($2+35 = 36+1 = 37$), O ($2+1+2 = 2+3 = 5$) e Na ($1 = 1$). Tudo balanceado na alternativa **(C)**! Em (A) aparece $\\text{CO}_3$; em (B) aparece monóxido de carbono ($\\text{CO}$); em (D) faltam água e bicarbonato; em (E) o ácido esteárico foi colocado erroneamente nos reagentes.",
+      "tip": "Em questões de equação química a partir de texto, separe \"reage com\" (reagentes à esquerda) de \"forma\" (produtos à direita) e confira o balanceamento de átomos."
+    },
+    {
+      "id": "2sem25-q10",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 10,
+      "subject": "Multidisciplinar",
+      "topic": "Estequiometria e Mol",
+      "subtopic": "Massa molar e constante de Avogadro",
+      "difficulty": "media",
+      "statement": "> A moda sustentável busca reduzir o impacto ambiental da indústria, promovendo o uso consciente de materiais e recursos. Visando alcançar esse objetivo, a tecnologia de materiais das áreas de construção civil e têxtil possibilitou o desenvolvimento de uma camiseta inovadora, capaz de absorver o $\\text{CO}_2$ do ar. A imagem retrata a quantidade de gás carbônico removida do ar, em um dia, por uma camiseta e por uma árvore adulta.\n>\n> *<https://tinyurl.com/2w7ft535> Acesso em: 03.10.2024. Adaptado.*\n\nDe acordo com os dados apresentados, podemos concluir corretamente que $X$ camisetas capturam, em um dia, a mesma quantidade de gás carbônico que uma árvore adulta captura diariamente.\n\n**Dados:** massa molar do $\\text{CO}_2 = 44\\text{ g/mol}$ e constante de Avogadro $= 6 \\times 10^{23}\\text{ /mol}$\n\nAssinale a alternativa que contém o valor correto de $X$.",
+      "images": [
+        {
+          "src": "images/exams/2sem25/q10.png",
+          "alt": "Ilustração comparando a absorção diária de gás carbônico: 22 g de CO2 absorvidos por uma camiseta e 75 × 10²³ moléculas de CO2 absorvidas por uma árvore adulta."
+        }
+      ],
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "20",
+        "E": "25"
+      },
+      "correctAnswer": "E",
+      "explanation": "Convertemos ambas as quantidades diárias de $\\text{CO}_2$ para a mesma unidade (número de mols):\n1. **1 camiseta:** absorve $22\\text{ g}$ de $\\text{CO}_2$. Como a massa molar é $M = 44\\text{ g/mol}$:\n$$n_{\\text{camiseta}} = \\frac{22}{44} = 0{,}5\\text{ mol}$$\n2. **1 árvore adulta:** absorve $75 \\times 10^{23}$ moléculas de $\\text{CO}_2$. Usando a constante de Avogadro ($N_A = 6 \\times 10^{23}\\text{ moléculas/mol}$):\n$$n_{\\text{árvore}} = \\frac{75 \\times 10^{23}}{6 \\times 10^{23}} = 12{,}5\\text{ mol}$$\n3. **Quantidade $X$ de camisetas:**\n$$X = \\frac{n_{\\text{árvore}}}{n_{\\text{camiseta}}} = \\frac{12{,}5}{0{,}5} = 25$$\nPortanto, são necessárias **25 camisetas**, alternativa **(E)**.",
+      "tip": "Sempre que a questão misturar massa (g) e número de moléculas, passe tudo para mols — o mol é a ponte universal da Química!"
+    },
+    {
+      "id": "2sem25-q11",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 11,
+      "subject": "História",
+      "topic": "Idade Média",
+      "subtopic": "Inovações agrícolas na Baixa Idade Média (rotação trienal)",
+      "difficulty": "facil",
+      "statement": "> É preciso lembrar que a Idade Média não foi um tempo de trevas nem uma longa transição estagnada. Os progressos técnicos são aí decisivos: o novo arado e o sistema de rotação trienal marcam o início da agricultura moderna.\n>\n> *LE GOFF, J.; TRUONG, N. Uma história do corpo na Idade Média. Rio de Janeiro: Civilização Brasileira, 2006, p. 29.*\n\nSobre o sistema mencionado no texto, é correto afirmar que sua principal vantagem consistia",
+      "options": {
+        "A": "na regeneração do solo e, consequentemente, de sua fertilidade, o que levou ao aumento da produção e da qualidade de vida das pessoas.",
+        "B": "na conservação das condições naturais locais do solo, da água e do ar, já que o sistema de rotação trienal mantém intocada a cobertura vegetal original.",
+        "C": "na integração entre a cadeia produtiva de alimentos, a logística de distribuição de longo alcance, o consumidor final, o meio ambiente e a sociedade.",
+        "D": "na utilização de motores a combustão e equipamentos automatizados, que requerem mão de obra qualificada e investimento de capitais.",
+        "E": "na produção de apenas uma espécie de planta, em propriedades rurais extensas, com uso de adubos químicos, defensivos agrícolas e agrotóxicos."
+      },
+      "correctAnswer": "A",
+      "explanation": "No **sistema de rotação trienal de culturas**, difundido na Europa medieval a partir dos séculos X–XI, as terras cultiváveis eram divididas em três lotes: um recebia cultivos de inverno (como trigo), outro cultivos de primavera (como aveia ou leguminosas) e o terceiro permanecia em **pousio** (descanso), alternando-se a cada ano. Isso evitava o esgotamento rápido do solo, permitia sua regeneração e aumentava significativamente a fertilidade e a oferta de alimentos, impulsionando o crescimento populacional e a melhoria das condições de vida — alternativa **(A)**. As alternativas (C), (D) e (E) são anacrônicas (descrevem logística contemporânea, motores a combustão e agronegócio químico), e (B) erra ao afirmar que a cobertura vegetal original era mantida intocada.",
+      "tip": "Em História Medieval, associe a rotação trienal + arado de ferro (charrua) ao aumento da produtividade agrícola e ao renascimento urbano/demográfico."
+    },
+    {
+      "id": "2sem25-q12",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 12,
+      "subject": "Multidisciplinar",
+      "topic": "Fontes de Energia",
+      "subtopic": "Biogás e energia de biomassa",
+      "difficulty": "facil",
+      "statement": "O biogás é um tipo de combustível que pode ser aproveitado para geração de energia. Seu uso, em larga escala, pode substituir combustíveis fósseis que prejudicam o meio ambiente, diminuindo a dependência dessa matriz energética e, assim, incrementar a economia verde.\n\nEsse gás é produzido a partir da",
+      "options": {
+        "A": "decomposição de matéria orgânica de origem vegetal ou animal.",
+        "B": "separação do metano, contido no $\\text{CO}_2$ emitido pelos veículos automotivos.",
+        "C": "dissolução de materiais inorgânicos encontrados em rochas magmáticas.",
+        "D": "destilação do nióbio, o mais recente elemento químico descoberto na natureza.",
+        "E": "eletrólise da água, realizada por baterias contidas nos motores dos carros elétricos."
+      },
+      "correctAnswer": "A",
+      "explanation": "O **biogás** (mistura gasosa rica em metano, $\\text{CH}_4$, e dióxido de carbono, $\\text{CO}_2$) é obtido pela **decomposição anaeróbia (biodigestão) de matéria orgânica de origem vegetal ou animal**, como resíduos agrícolas, esterco e lixo orgânico em aterros ou biodigestores — alternativa **(A)**. As demais opções são cientificamente incorretas: (B) não existe metano contido dentro da molécula de $\\text{CO}_2$; (C) rochas magmáticas são inorgânicas; (D) o nióbio é um metal de transição conhecido desde o século XIX e não produz biogás; (E) eletrólise da água produz gás hidrogênio ($\\text{H}_2$) e oxigênio ($\\text{O}_2$), não biogás.",
+      "tip": "O prefixo \"bio-\" em biogás e biocombustível sempre aponta para origem biológica (biomassa vegetal ou animal)."
+    },
+    {
+      "id": "2sem25-q13",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 13,
+      "subject": "Química",
+      "topic": "Termoquímica e Combustíveis",
+      "subtopic": "Combustão completa e impacto ambiental",
+      "difficulty": "facil",
+      "statement": "A gasolina é uma mistura de hidrocarbonetos, dentre eles, o octano ($\\text{C}_8\\text{H}_{18}$).\n\nNos motores, a combustão completa do octano produz gás carbônico e água, conforme a equação\n\n$$\\text{C}_8\\text{H}_{18}(\\text{g}) + \\frac{25}{2}\\,\\text{O}_2(\\text{g}) \\rightarrow 8\\,\\text{CO}_2(\\text{g}) + 9\\,\\text{H}_2\\text{O}(\\ell) \\qquad \\Delta_r H^0 = -5\\,471{,}0\\text{ kJ/mol}$$\n\nOutro combustível que pode ser usado é o metano ($\\text{CH}_4$), um dos componentes do biogás. A combustão completa do metano produz gás carbônico e água, conforme a equação\n\n$$\\text{CH}_4(\\text{g}) + 2\\,\\text{O}_2(\\text{g}) \\rightarrow \\text{CO}_2(\\text{g}) + 2\\,\\text{H}_2\\text{O}(\\ell) \\qquad \\Delta_r H^0 = -890{,}0\\text{ kJ/mol}$$\n\nConsiderando as informações apresentadas nessas equações, podemos concluir que o uso do metano como combustível, em vez do octano, apresenta menor impacto ambiental, pois a queima",
+      "options": {
+        "A": "do metano produz gás oxigênio, que é indispensável à vida no planeta.",
+        "B": "do metano absorve energia, o que contribui para diminuir o aquecimento global.",
+        "C": "do metano libera gás hidrogênio para a atmosfera, o que contribui para o crescimento dos vegetais.",
+        "D": "de 1 mol de moléculas de metano libera menos moléculas de gás carbônico que a queima de 1 mol de moléculas de octano.",
+        "E": "de 1 mol de moléculas de metano libera menos moléculas de água que a queima de 1 mol de moléculas de octano."
+      },
+      "correctAnswer": "D",
+      "explanation": "Comparando diretamente os coeficientes estequiométricos das duas equações:\n- A combustão de $1\\text{ mol}$ de octano ($\\text{C}_8\\text{H}_{18}$) libera **$8\\text{ mol}$ de $\\text{CO}_2$**.\n- A combustão de $1\\text{ mol}$ de metano ($\\text{CH}_4$) libera apenas **$1\\text{ mol}$ de $\\text{CO}_2$**.\nComo o gás carbônico ($\\text{CO}_2$) é o principal gás responsável pela intensificação do efeito estufa antrópico, emitir menos $\\text{CO}_2$ reduz o impacto ambiental — confirmando **(D)**. (Mesmo por energia liberada, o metano emite menos $\\text{CO}_2$ por kJ que o octano.) Erros das demais: (A) $\\text{O}_2$ é consumido (reagente), não produzido; (B) $\\Delta_r H^0 < 0$ indica reação exotérmica (libera energia); (C) não há liberação de $\\text{H}_2$; (E) a menor emissão de água não é o motivo de menor impacto poluente em relação ao aquecimento global.",
+      "tip": "Sinal negativo em ΔH significa processo exotérmico (libera calor); já os coeficientes diante de CO₂ mostram diretamente a proporção de gás de efeito estufa emitida."
+    },
+    {
+      "id": "2sem25-q14",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 14,
+      "subject": "Matemática",
+      "topic": "Função Quadrática",
+      "subtopic": "Equação do 2º grau com restrição de domínio",
+      "difficulty": "media",
+      "statement": "O uso de fontes renováveis de energia, como a energia eólica, cresceu nos últimos anos devido às crescentes demandas relacionadas ao desenvolvimento sustentável.\n\nEm uma determinada região, suponha que a potência gerada por um modelo de aerogerador possa ser modelada (ou aproximada) pela função $P(v) = -5v^2 + 160v - 470$, em que $P(v)$ representa a potência gerada em $\\text{kW}$ e $v$ corresponde à velocidade do vento em $\\text{m/s}$, sendo $4 \\le v \\le 16$.\n\nAssinale a alternativa que indica a velocidade do vento, em $\\text{m/s}$, necessária para que a potência gerada pelo aerogerador seja igual a $630\\text{ kW}$.",
+      "options": {
+        "A": "4",
+        "B": "7",
+        "C": "10",
+        "D": "13",
+        "E": "16"
+      },
+      "correctAnswer": "C",
+      "explanation": "Queremos encontrar $v \\in [4, 16]$ tal que $P(v) = 630$:\n$$-5v^2 + 160v - 470 = 630$$\n$$-5v^2 + 160v - 1100 = 0$$\nDividindo toda a equação por $-5$:\n$$v^2 - 32v + 220 = 0$$\nCalculando o discriminante ($\\Delta$):\n$$\\Delta = (-32)^2 - 4 \\cdot 1 \\cdot 220 = 1024 - 880 = 144 \\implies \\sqrt{\\Delta} = 12$$\nLogo, as raízes são:\n$$v = \\frac{32 \\pm 12}{2} \\implies v_1 = 22\\text{ m/s} \\quad \\text{ou} \\quad v_2 = 10\\text{ m/s}$$\nComo o domínio impõe $4 \\le v \\le 16$, descartamos $v_1 = 22$ e obtemos **$v = 10\\text{ m/s}$**, alternativa **(C)**.",
+      "tip": "Sempre simplifique a equação do 2º grau dividindo pelo coeficiente de v² (aqui, -5) e verifique qual raiz pertence ao intervalo de domínio dado!"
+    },
+    {
+      "id": "2sem25-q15",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 15,
+      "subject": "Física",
+      "topic": "Energia e Potência",
+      "subtopic": "Prefixos do SI e consumo de energia elétrica",
+      "difficulty": "facil",
+      "statement": "Ferramentas de Inteligência Artificial Generativas (IA Gen) têm se tornado um desafio para a economia verde, devido ao excessivo consumo de energia que esses recursos demandam.\n\nEssas ferramentas chegam a ultrapassar o consumo anual médio de energia de uma cidade cujo consumo por habitante é de $50\\text{ kWh}$. Para se ter uma ideia, em um ano, uma das principais ferramentas de IA Gen teve um consumo médio de energia de, aproximadamente, $450\\text{ MWh}$. **Dados:** $\\text{k} = 10^3$; $\\text{M} = 10^6$\n\nConsiderando que as informações sobre os consumos da cidade e da ferramenta de IA Gen foram coletados simultaneamente, e tendo-os como referência, podemos afirmar corretamente que, se fosse uma cidade, o consumo de energia despendido por essa ferramenta teria condições de suprir uma população aproximada de pessoas igual a",
+      "options": {
+        "A": "9 mil.",
+        "B": "22 mil.",
+        "C": "90 mil.",
+        "D": "22 milhões.",
+        "E": "900 milhões."
+      },
+      "correctAnswer": "A",
+      "explanation": "Convertemos ambos os consumos anuais de energia para a mesma unidade ($\\text{Wh}$):\n- Consumo da ferramenta de IA Gen: $E_{\\text{IA}} = 450\\text{ MWh} = 450 \\times 10^6\\text{ Wh}$\n- Consumo médio por habitante: $E_{\\text{hab}} = 50\\text{ kWh} = 50 \\times 10^3\\text{ Wh}$\nDividindo o consumo total pelo consumo por habitante:\n$$N = \\frac{450 \\times 10^6}{50 \\times 10^3} = 9 \\times 10^{6-3} = 9 \\times 10^3 = 9\\,000\\text{ pessoas} = 9\\text{ mil}$$\nAlternativa correta: **(A)**.",
+      "tip": "Transforme todos os prefixos métricos (k = 10³, M = 10⁶) em potências de 10 antes de dividir — isso evita erros de casas decimais!"
+    },
+    {
+      "id": "2sem25-q16",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 16,
+      "subject": "Inglês",
+      "topic": "Gramática Inglesa",
+      "subtopic": "Graus de comparação (comparatives)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-03",
+        "instruction": "Leia o texto para responder às questões 16 e 17.",
+        "title": "ARTIFICAL INTELLIGENCE",
+        "body": "**AI’s carbon footprint is bigger than you think**\n\nGenerating one image takes as much energy as fully charging your smartphone.\n\n*By Melissa Heikkilä — December 5, 2023*",
+        "source": "<https://tinyurl.com/4es9fs6a> Acesso em: 04.10.2024."
+      },
+      "statement": "O texto apresenta",
+      "options": {
+        "A": "um comparativo de superioridade e um comparativo de igualdade.",
+        "B": "um comparativo de igualdade e um comparativo de inferioridade.",
+        "C": "um superlativo e um comparativo de superioridade.",
+        "D": "um comparativo de inferioridade e um superlativo.",
+        "E": "um superlativo e um comparativo de igualdade."
+      },
+      "correctAnswer": "A",
+      "explanation": "No texto em inglês, identificamos duas estruturas comparativas clássicas:\n1. **“bigger than”** (*AI’s carbon footprint is **bigger than** you think*): adjetivo curto com sufixo *-er* + *than* → **comparativo de superioridade** (“maior do que”).\n2. **“as much ... as”** (*takes **as much** energy **as** fully charging your smartphone*): estrutura *as + adjetivo/quantificador + as* → **comparativo de igualdade** (“tanta energia quanto”).\nNão há superlativo (*the biggest*) nem comparativo de inferioridade (*less ... than*). Portanto, alternativa **(A)**.",
+      "tip": "Guarde o trio da comparação em Inglês: \"-er / more ... than\" (superioridade), \"as ... as\" (igualdade) e \"the -est / the most\" (superlativo)."
+    },
+    {
+      "id": "2sem25-q17",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 17,
+      "subject": "Multidisciplinar",
+      "topic": "Eletrodinâmica",
+      "subtopic": "Energia elétrica, carga em mAh e tensão elétrica",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-03",
+        "instruction": "Leia o texto para responder às questões 16 e 17.",
+        "title": "ARTIFICAL INTELLIGENCE",
+        "body": "**AI’s carbon footprint is bigger than you think**\n\nGenerating one image takes as much energy as fully charging your smartphone.\n\n*By Melissa Heikkilä — December 5, 2023*",
+        "source": "<https://tinyurl.com/4es9fs6a> Acesso em: 04.10.2024."
+      },
+      "statement": "Para o carregamento da bateria de um celular, considere os seguintes dados:\n\n- o valor médio da carga completa da bateria é de $3\\,000\\text{ mAh}$; e\n- o potencial elétrico de operação é $5{,}0\\text{ V}$.\n\nCom base nesses dados e na informação contida no texto, podemos afirmar corretamente que uma imagem gerada por IA Gen consome, aproximadamente, energia equivalente, em $\\text{Wh}$, a",
+      "options": {
+        "A": "0,000 000 15.",
+        "B": "0,000 15.",
+        "C": "15.",
+        "D": "15 000.",
+        "E": "15 000 000."
+      },
+      "correctAnswer": "C",
+      "explanation": "Segundo o texto, gerar uma imagem por IA consome tanta energia quanto carregar completamente um smartphone. Sabemos que a energia elétrica é dada por $E = P \\cdot \\Delta t = (U \\cdot i) \\cdot \\Delta t = U \\cdot (i \\cdot \\Delta t) = U \\cdot Q$.\n1. Convertemos a carga de miliampère-hora ($\\text{mAh}$) para ampère-hora ($\\text{Ah}$):\n$$Q = 3\\,000\\text{ mAh} = 3\\,000 \\times 10^{-3}\\text{ Ah} = 3\\text{ Ah}$$\n2. Multiplicamos pela tensão elétrica $U = 5{,}0\\text{ V}$ (lembrando que $1\\text{ V} \\cdot 1\\text{ A} = 1\\text{ W}$):\n$$E = U \\cdot Q = 5{,}0\\text{ V} \\times 3\\text{ Ah} = 15\\text{ Wh}$$\nAlternativa correta: **(C)**. O erro clássico dos distratores (D) e (B) é esquecer de converter $m$ ($10^{-3}$) para chegar em $\\text{Wh}$.",
+      "tip": "Para achar energia de bateria em Wh, converta mAh em Ah (dividindo por 1 000) e multiplique pela voltagem em V!"
+    },
+    {
+      "id": "2sem25-q18",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 18,
+      "subject": "Biologia",
+      "topic": "Saúde e Doenças",
+      "subtopic": "Doenças de veiculação hídrica e parasitoses",
+      "difficulty": "media",
+      "statement": "A economia verde é um modelo econômico que visa ao bem-estar social. Para alcançá-lo, é necessária a realização de várias ações, entre as quais está a universalização do saneamento básico que garante o acesso à água potável, o tratamento dos esgotos e, consequentemente, a prevenção de inúmeras doenças, como a leptospirose, a esquistossomose e a cólera.\n\nSobre essas doenças, é correto afirmar que",
+      "options": {
+        "A": "a cólera é uma doença viral que é transmitida pela picada de insetos ou pela ingestão de água e de alimentos contaminados.",
+        "B": "a leptospirose é causada pelas larvas dos vermes presentes nas fezes que o inseto barbeiro, enquanto suga o sangue, deposita sobre a pele da pessoa.",
+        "C": "a leptospirose é uma doença viral que se dissemina através de relações sexuais ou pela via fecal-oral, quando uma pessoa ingere algo que esteja contaminado por fezes.",
+        "D": "a esquistossomose é uma doença parasitária, causada por um tipo de verme cujas formas larvais se desenvolvem em caramujos aquáticos.",
+        "E": "a esquistossomose é uma doença que pode ser prevenida com a colocação de telas nas portas e nas janelas, a fim de impedir a entrada dos insetos hematófagos transmissores."
+      },
+      "correctAnswer": "D",
+      "explanation": "Analisando as doenças citadas:\n- **(D) Correta:** A **esquistossomose** (“barriga-d’água”) é uma verminose causada pelo platelminto *Schistosoma mansoni*, cujo hospedeiro intermediário são caramujos aquáticos de água doce (gênero *Biomphalaria*), nos quais se desenvolvem as larvas que liberam cercárias na água.\n- **(A) Incorreta:** A **cólera** é uma doença **bacteriana** (*Vibrio cholerae*), transmitida por água e alimentos contaminados, não por vírus nem picada de insetos.\n- **(B) e (C) Incorretas:** A **leptospirose** é causada por uma **bactéria** (*Leptospira*) eliminada na urina de ratos e contraída principalmente pelo contato com água/lama de enchentes. O inseto barbeiro transmite a doença de Chagas (causada pelo protozoário *Trypanosoma cruzi*).\n- **(E) Incorreta:** A esquistossomose não é transmitida por insetos hematófagos, mas pela penetração ativa de cercárias na pele em águas contaminadas.",
+      "tip": "Tríade clássica de saneamento na FATEC: Cólera (bactéria, água contaminada), Leptospirose (bactéria, urina de rato em enchentes) e Esquistossomose (platelminto, caramujo de água doce)."
+    },
+    {
+      "id": "2sem25-q19",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 19,
+      "subject": "Geografia",
+      "topic": "Meio Ambiente e Sustentabilidade",
+      "subtopic": "Economia circular",
+      "difficulty": "facil",
+      "statement": "Dentre os princípios da economia verde, destaca-se a economia circular, a qual",
+      "options": {
+        "A": "estabelece práticas de gestão que propõem a conservação e a preservação total dos ecossistemas, potencializando os impactos negativos das atividades humanas.",
+        "B": "prioriza o uso de fontes de energia limpas e não renováveis, como solar, eólica, hidrelétrica e biomassa, aumentando a dependência de combustíveis fósseis.",
+        "C": "propõe um modelo econômico que elimine o desperdício, reutilizando, reciclando e regenerando os recursos naturais e materiais.",
+        "D": "incentiva a punição e a responsabilização criminal dos assentamentos humanos em relação às suas práticas ambientais e religiosas.",
+        "E": "promove o uso eficiente dos recursos energéticos, aumentando o consumo e maximizando as emissões de gases de efeito estufa."
+      },
+      "correctAnswer": "C",
+      "explanation": "A **economia circular** substitui o modelo linear tradicional (“extrair → produzir → descartar”) por um ciclo fechado voltado à eliminação de resíduos e desperdícios, mantendo produtos e materiais em uso pelo maior tempo possível por meio da **reutilização, reciclagem e regeneração dos sistemas naturais** — alternativa **(C)**. Note que todas as demais alternativas contêm contradições evidentes: (A) fala em “potencializando impactos negativos”; (B) chama solar e eólica de “não renováveis” e fala em “aumentar dependência de fósseis”; (D) mistura punição criminal e práticas religiosas; (E) fala em “maximizar emissões de gases de efeito estufa”.",
+      "tip": "Leia sempre as alternativas até a última palavra: a FATEC adora colocar uma inversão absurda no final de frases que começam corretas (como \"potencializando impactos negativos\")."
+    },
+    {
+      "id": "2sem25-q20",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 20,
+      "subject": "Multidisciplinar",
+      "topic": "Teoria dos Conjuntos e Sustentabilidade",
+      "subtopic": "Interpretação de Diagrama de Euler-Venn",
+      "difficulty": "media",
+      "statement": "De acordo com o Diagrama de Euler-Venn apresentado, pode-se afirmar corretamente que a economia",
+      "images": [
+        {
+          "src": "images/exams/2sem25/q20.png",
+          "alt": "Diagrama de Euler-Venn intitulado Green Economy contendo os conjuntos A (Bioeconomy), B (Low Carbon Economy), C (Circular Economy) e D (Bio-based Economy, totalmente contido em A), cuja intersecção A ∩ B ∩ C ∩ D representa a Sustainable Economy."
+        }
+      ],
+      "options": {
+        "A": "circular, por não ter intersecção com a bioeconomia, não participa da economia verde.",
+        "B": "de base biológica contém a bioeconomia, que, por sua vez, está contida na economia sustentável.",
+        "C": "de baixa emissão de carbono resulta da intersecção da economia circular, da bioeconomia e da economia verde.",
+        "D": "circular e a de baixa emissão de carbono contêm a economia sustentável, que não está contida na bioeconomia.",
+        "E": "sustentável resulta da intersecção de elementos contidos na bioeconomia, na economia de baixa emissão de carbono e na circular."
+      },
+      "correctAnswer": "E",
+      "explanation": "Traduzindo a legenda e observando o diagrama dentro do conjunto universo *Green Economy* (Economia Verde):\n- $A$ = Bioeconomia (*Bioeconomy*)\n- $B$ = Economia de baixa emissão de carbono (*Low Carbon Economy*)\n- $C$ = Economia circular (*Circular Economy*)\n- $D$ = Economia de base biológica (*Bio-based Economy*), sendo $D \\subset A$\n- $A \\cap B \\cap C \\cap D$ = Economia sustentável (*Sustainable Economy*)\nLogo, a economia sustentável resulta da intersecção de elementos pertencentes a $A$, $B$, $C$ (e $D$, que está contido em $A$) — confirmando **(E)**. Erros das demais: (A) $C$ intersecta $A$ e está dentro da Economia Verde; (B) é $A$ que contém $D$, não o inverso; (C) $B$ é um conjunto próprio, não a intersecção dos outros; (D) a economia sustentável está, sim, contida em $A$ (bioeconomia).",
+      "tip": "Em diagramas de Venn em inglês, anote imediatamente a tradução das letras (A, B, C, D) e confira quem está contido em quem (D ⊂ A) antes de ler as opções."
+    },
+    {
+      "id": "2sem25-q21",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 21,
+      "subject": "Raciocínio Lógico",
+      "topic": "Lógica de Associação",
+      "subtopic": "Dedução lógica com tabela de restrições",
+      "difficulty": "media",
+      "statement": "A economia verde depende de profissionais voltados para o desenvolvimento sustentável. Entre as possíveis áreas de atuação, pode-se citar\n\n- **gestão ambiental**, que trabalha na redução de impactos ambientais;\n- **biocombustíveis**, que desenvolve combustíveis a partir de matéria orgânica de origem vegetal ou animal;\n- **produção agropecuária**, que pode promover práticas agropecuárias ecológicas; e\n- **meio ambiente e recursos hídricos**, que asseguram o uso eficiente dos recursos naturais, principalmente água.\n\nQuatro estudantes, Rose, Caio, Rita e Carlos, estão decididos a atuar em apenas uma dentre as áreas mencionadas. Sabe-se que:\n\n- cada área será escolhida por apenas um dos estudantes;\n- Rose não quer trabalhar com a redução de impactos ambientais;\n- Caio e Carlos não querem trabalhar com o uso eficiente de recursos naturais; e\n- Rita quer trabalhar com o desenvolvimento de biocombustíveis.\n\nAssinale a alternativa que é a única associação correta possível entre área escolhida e o estudante a partir das informações apresentadas.",
+      "options": {
+        "A": "**Rose:** tecnólogo em biocombustíveis | **Carlos:** tecnólogo em meio ambiente e recursos hídricos | **Caio:** tecnólogo em gestão ambiental",
+        "B": "**Rose:** tecnólogo em gestão ambiental | **Carlos:** tecnólogo em meio ambiente e recursos hídricos | **Caio:** tecnólogo em produção agropecuária",
+        "C": "**Rose:** tecnólogo em meio ambiente e recursos hídricos | **Carlos:** tecnólogo em produção agropecuária | **Caio:** tecnólogo em gestão ambiental",
+        "D": "**Rose:** tecnólogo em biocombustíveis | **Carlos:** tecnólogo em produção agropecuária | **Caio:** tecnólogo em meio ambiente e recursos hídricos",
+        "E": "**Rose:** tecnólogo em produção agropecuária | **Carlos:** tecnólogo em gestão ambiental | **Caio:** tecnólogo em biocombustíveis"
+      },
+      "correctAnswer": "C",
+      "explanation": "Traduzindo cada pista para a área correspondente:\n1. **Rita** escolheu *desenvolvimento de biocombustíveis* → **Rita = Biocombustíveis**. Isso já elimina qualquer alternativa que atribua Biocombustíveis a Rose ou Caio: eliminam-se **(A)**, **(D)** e **(E)**!\n2. **Caio e Carlos** não querem trabalhar com *uso eficiente de recursos naturais* (= **Meio Ambiente e Recursos Hídricos**). Como Rita já está em Biocombustíveis, a única pessoa restante para essa área é **Rose = Meio Ambiente e Recursos Hídricos** (o que também respeita a pista de que Rose não quer Gestão Ambiental). Isso elimina **(B)**.\n3. Sobram **Produção Agropecuária** e **Gestão Ambiental** para Carlos e Caio, o que bate perfeitamente com a alternativa **(C)**: Rose (meio ambiente e recursos hídricos), Carlos (produção agropecuária) e Caio (gestão ambiental).",
+      "tip": "Em problemas de associação lógica, comece sempre pelas afirmações positivas definitivas (Rita = Biocombustíveis) para eliminar rapidamente 3 alternativas de cara!"
+    },
+    {
+      "id": "2sem25-q22",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 22,
+      "subject": "Multidisciplinar",
+      "topic": "Energia e Meio Ambiente",
+      "subtopic": "Impactos socioambientais da cana-de-açúcar e biogás",
+      "difficulty": "facil",
+      "statement": "Estudos científicos demonstram aspectos positivos e negativos no cultivo de cana-de-açúcar tanto para o meio ambiente, quanto para a sociedade.\n\nEntre os aspectos positivos, temos",
+      "options": {
+        "A": "a presença de águas subterrâneas com fertilizantes e pesticidas.",
+        "B": "a redução da biodiversidade e o prejuízo para algumas espécies.",
+        "C": "a poluição do ar gerada pela queima da cana.",
+        "D": "o aumento de infestação de pragas.",
+        "E": "a utilização na produção de biogás."
+      },
+      "correctAnswer": "E",
+      "explanation": "Os subprodutos do processamento da cana-de-açúcar (como vinhaça, torta de filtro e bagaço) podem ser aproveitados na biodigestão para a **produção de biogás**, uma fonte de energia renovável que reduz a dependência de combustíveis fósseis — único aspecto positivo listado, alternativa **(E)**. Todas as demais opções — contaminação de lençóis freáticos (A), perda de biodiversidade (B), poluição atmosférica por queimadas (C) e proliferação de pragas associada à monocultura (D) — são impactos negativos.",
+      "tip": "Quando 4 alternativas trazem palavras claramente negativas (redução, prejuízo, poluição, pragas, contaminação), a alternativa positiva destaca-se de imediato."
+    },
+    {
+      "id": "2sem25-q23",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 23,
+      "subject": "História",
+      "topic": "Idade Contemporânea",
+      "subtopic": "Revolução Industrial e mundo do trabalho",
+      "difficulty": "facil",
+      "statement": "> No mundo do trabalho, ocorreram mudanças quanto à propriedade dos meios de produção e ao produto do trabalho, as mercadorias. Aos poucos, os artesãos deixaram de ser donos dos instrumentos de trabalho, passando a constituir a massa de trabalhadores assalariados, que começaram a enfrentar longas jornadas e novos ritmos de trabalho. As instalações, os equipamentos e os materiais se transformaram em mecanismos de agressão à saúde decorrente de vibrações, ruídos, temperatura e alta concentração de poluentes, entre outros.\n>\n> *<https://tinyurl.com/5ysc6t7p> Acesso em: 29.09.2024. Adaptado.*\n\nO texto caracteriza",
+      "options": {
+        "A": "a economia feudal.",
+        "B": "a Revolução Francesa.",
+        "C": "a Revolução Industrial.",
+        "D": "o trabalho na Grécia Antiga.",
+        "E": "a escravidão no Brasil colonial."
+      },
+      "correctAnswer": "C",
+      "explanation": "O texto descreve os elementos definidores da **Revolução Industrial** (iniciada na Inglaterra no século XVIII): a separação entre o trabalhador e os meios de produção (substituição das oficinas artesanais pelas fábricas mecanizadas), a consolidação do trabalho assalariado, jornadas extenuantes, ritmos impostos pelas máquinas e condições fabris insalubres (ruídos, vibrações, calor excessivo e poluentes) — alternativa **(C)**. Em (A) predominava a servidão agrária; em (D) e (E) prevalecia o trabalho escravizado; e (B) refere-se a um processo político-social na França, não à mecanização fabril descrita.",
+      "tip": "Palavras-chave da Revolução Industrial: perda dos instrumentos pelo artesão, trabalho assalariado, ritmo das máquinas e insalubridade fabril."
+    },
+    {
+      "id": "2sem25-q24",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 24,
+      "subject": "Geografia",
+      "topic": "Geografia Agrária e Energia",
+      "subtopic": "Biocombustíveis e segurança alimentar",
+      "difficulty": "facil",
+      "statement": "> Com a crescente preocupação ambiental e a necessidade de reduzir as emissões de carbono, a utilização de biocombustíveis tem se destacado como uma alternativa viável. No centro dessa revolução econômica verde, estão os produtores rurais, que desempenham um papel crucial na produção dessas fontes renováveis de energia.\n>\n> Porém, apesar dos benefícios à economia e ao meio ambiente, existem alguns aspectos negativos tanto na produção, quanto no uso dos biocombustíveis.\n>\n> *<https://tinyurl.com/2ynjmjzy> Acesso em: 22.07.2024. Adaptado.*\n\nDentre os **aspectos negativos**, podemos citar corretamente que",
+      "options": {
+        "A": "a utilização dos biocombustíveis promove a diminuição da emissão de gases do efeito estufa na atmosfera, contribuindo para a descarbonificação da economia.",
+        "B": "a expansão da plantação de matérias-primas para a produção de biocombustíveis pode ocupar áreas destinadas a culturas alimentares, causando uma elevação do preço de alimentos.",
+        "C": "a produção de matéria-prima para a transformação em biocombustíveis gera empregos locais, beneficiando as comunidades rurais e contribuindo para o desenvolvimento econômico regional.",
+        "D": "a utilização de biocombustíveis diminuiria a dependência dos combustíveis fósseis que, além de serem finitos, contribuem para o processo de aquecimento global, pois emitem grandes quantidades de gases do efeito estufa na atmosfera.",
+        "E": "a produção do biocombustível é realizada a partir de matéria-prima orgânica e renovável, isto é, cuja existência na natureza se recicla e não é finita, além de haver uma grande variedade de materiais que podem ser utilizados na fabricação desses combustíveis."
+      },
+      "correctAnswer": "B",
+      "explanation": "O enunciado pede explicitamente um **aspecto negativo** da produção/uso de biocombustíveis. Um dos debates mais recorrentes na Geografia Agrária é a competição pelo uso do solo agrícola: a expansão de monoculturas energéticas (como cana-de-açúcar, milho e soja para etanol e biodiesel) pode substituir áreas de cultivo de alimentos, reduzindo a oferta alimentar e elevando os preços — alternativa **(B)**. Todas as demais alternativas — (A) descarbonização, (C) geração de empregos rurais, (D) menor dependência de fósseis e (E) matéria-prima renovável e diversificada — descrevem vantagens (aspectos positivos).",
+      "tip": "Atente aos termos destacados em negrito no enunciado (\"aspectos negativos\") para não marcar automaticamente uma afirmação verdadeira, porém positiva!"
+    },
+    {
+      "id": "2sem25-q25",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 25,
+      "subject": "Física",
+      "topic": "Eletrostática e Eletrodinâmica",
+      "subtopic": "Diferença de potencial, campo elétrico e movimento de íons",
+      "difficulty": "media",
+      "statement": "Uma das polêmicas em torno de veículos elétricos (automóveis, motos ou bicicletas) é sobre o uso de baterias de lítio. Por esse motivo, tem-se investido em baterias de sais (sódio ou potássio).\n\n> As baterias de íons de sódio são compostas por: um eletrodo negativo (ou anodo), um eletrodo positivo (ou catodo) e uma substância eletrolítica entre eles (eletrólito). A cada carga e descarga da bateria, os íons de sódio se movem do catodo para o anodo (e vice-versa) por meio do eletrólito, em virtude de uma diferença de potencial criada entre os eletrodos.\n>\n> *<https://tinyurl.com/er46u9ky> Acesso em: 10.09.2024. Adaptado.*\n\nPodemos afirmar corretamente que um dos conceitos da Física implícito no texto está relacionado",
+      "options": {
+        "A": "ao movimento do potencial elétrico provocado pela corrente eletrônica.",
+        "B": "ao fato de que os íons não se aderem aos anodos e aos catodos.",
+        "C": "à observação de um intenso efeito Doppler no eletrodo.",
+        "D": "à movimentação dos íons ocasionada pela presença de um campo elétrico.",
+        "E": "à substância eletrolítica que promove uma diferença de potencial na bateria."
+      },
+      "correctAnswer": "D",
+      "explanation": "Quando existe uma **diferença de potencial elétrico** ($U$) entre o catodo e o anodo, estabelece-se um **campo elétrico** ($\\vec{E}$) na região entre os eletrodos. Esse campo elétrico exerce uma força elétrica ($\\vec{F} = q\\vec{E}$) sobre os íons de sódio (portadores de carga elétrica), impulsionando sua movimentação através do eletrólito — alternativa **(D)**. Erros das demais: (A) potencial elétrico é uma grandeza escalar de posição, não algo que \"se move\"; (B) na intercalação das baterias, íons interagem/inserem-se nos eletrodos; (C) efeito Doppler é um fenômeno ondulatório (frequência percebida em movimento relativo); (E) a ddp resulta das reações de oxirredução nos eletrodos, enquanto o eletrólito conduz os íons.",
+      "tip": "Lembre da cadeia física: diferença de potencial (U) gera campo elétrico (E), que exerce força elétrica (F = qE) e movimenta cargas (íons ou elétrons)."
+    },
+    {
+      "id": "2sem25-q26",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 26,
+      "subject": "História",
+      "topic": "Historiografia",
+      "subtopic": "História Ambiental e relação sociedade-natureza",
+      "difficulty": "facil",
+      "statement": "> A História Ambiental é o estudo da interação entre os seres humanos e não-humanos com o mundo natural ao longo do tempo. Esse ramo da História rejeita a premissa convencional de que a experiência humana se desenvolveu sem restrições naturais, de que os humanos são uma espécie distinta e “super-natural”, de que as consequências ecológicas dos seus feitos passados podem ser ignoradas.\n>\n> *<https://tinyurl.com/3ksvnsm9> Acesso em: 30.09.2024. Adaptado.*\n\nSegundo o texto, a História Ambiental",
+      "options": {
+        "A": "constrói narrativas em que os seres humanos aparecem como uma espécie distinta e “super-natural”, descolada do meio ambiente em que surgiu.",
+        "B": "segue a premissa convencional de que as sociedades humanas se desenvolveram de forma independente das paisagens naturais em que se estabeleceram.",
+        "C": "considera que o meio ambiente é um dos fatores determinantes da experiência humana e que as sociedades atuais sofrem as consequências ecológicas das ações do passado.",
+        "D": "é parte de um esforço para tornar a História mais inclusiva, minimizando a ideia de que as ações humanas no passado impactam o meio ambiente na atualidade.",
+        "E": "é fruto das ações dos humanos que, em diferentes partes do globo, desenvolveram sociedades independentes de restrições ecológicas."
+      },
+      "correctAnswer": "C",
+      "explanation": "O verbo-chave do texto é **“rejeita”**: a História Ambiental *rejeita* que a humanidade tenha se desenvolvido sem restrições naturais, *rejeita* que humanos sejam “super-naturais” e *rejeita* que consequências ecológicas passadas possam ser ignoradas. Portanto, ela defende exatamente o oposto dessas premissas convencionais: reconhece que o meio ambiente influencia decisivamente a experiência humana e que os impactos ecológicos do passado reverberam no presente — alternativa **(C)**. As opções (A), (B), (D) e (E) repetem justamente as ideias que o texto afirma serem **rejeitadas** pela História Ambiental.",
+      "tip": "Fique atento a verbos de oposição como \"rejeita\", \"critica\" ou \"contesta\": os distratores costumam repetir literalmente a tese rejeitada como se fosse defendida pelo autor."
+    },
+    {
+      "id": "2sem25-q27",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 27,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto Não Verbal",
+      "subtopic": "Charge em inglês, ironia e greenwashing",
+      "difficulty": "facil",
+      "statement": "Leia a charge.\n\n*<https://tinyurl.com/mu4339k6> Acesso em: 01.10.2024.*\n\nO humor do texto provém de",
+      "images": [
+        {
+          "src": "images/exams/2sem25/q27.png",
+          "alt": "Charge em inglês intitulada \"THE MAGIC OF MARKETING\" (de Singer), mostrando um cenário urbano fortemente poluído com usina nuclear, incinerador de lixo (\"TRASH BURNER #80\"), congestionamento de carros, fumaça de avião e lixo espalhado no chão, todos rotulados ironicamente como \"GREEN SKYSCRAPERS\", \"GREEN AIRCRAFT\", \"GREEN POWER\", \"GREEN WASTE DISPOSAL\", \"GREEN CARS\" e \"GREEN PACKAGING\"."
+        }
+      ],
+      "options": {
+        "A": "anacoluto, pois a concepção de sustentável se opõe à degradação ambiental apresentada.",
+        "B": "catacrese, pois considera apenas uma parcela da sociedade urbana.",
+        "C": "eufemismo, pois a imagem ameniza a real tragédia do mundo contemporâneo.",
+        "D": "prosopopeia, pois todos os personagens são originalmente máquinas.",
+        "E": "ironia, pois o texto verbal contradiz o texto não-verbal."
+      },
+      "correctAnswer": "E",
+      "explanation": "A charge intitulada *“THE MAGIC OF MARKETING”* critica o fenômeno do *greenwashing* (“maquiagem verde”): o texto verbal rotula tudo como ecológico (*Green Power*, *Green Aircraft*, *Green Cars*, *Green Packaging*, *Green Waste Disposal*), enquanto o texto não verbal (a imagem) retrata exatamente o oposto — usina nuclear, incinerador soltando fumaça, engarrafamento intenso e lixo espalhado nas ruas. Essa contradição intencional entre o que se diz e o que se mostra configura **ironia** — alternativa **(E)**. As demais figuras de linguagem estão mal aplicadas: anacoluto é quebra sintática; catacrese é metáfora desgastada (*pé da mesa*); eufemismo suaviza expressões desagradáveis; prosopopeia atribui características humanas a seres inanimados.",
+      "tip": "Em charges críticas, o contraste direto entre o que está escrito (texto verbal) e o que está desenhado (texto não verbal) é a marca registrada da ironia."
+    },
+    {
+      "id": "2sem25-q28",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 28,
+      "subject": "Raciocínio Lógico",
+      "topic": "Sequências Lógicas",
+      "subtopic": "Reconhecimento de padrões em sequências de letras",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-04",
+        "instruction": "Leia o texto para responder às questões de 28 a 30.",
+        "body": "A canção *Sementes*, composta por Drik Barbosa, Emicida, Nave e Thiago Jamelão, propõe sensibilizar, conscientizar e mudar o cenário do trabalho infantil por meio da poesia. Acompanhe um trecho.\n\n1. **Se** tem muita pressão\n2. Não desenvolve a semente\n3. É a mesma coisa com a gente\n4. **Que** é pra ser gentil\n5. **Como** flor é pra florir\n6. Mas sem água, sol e tempo\n7. Que botão vai **se** abrir?\n8. É muito triste, muito cedo\n9. É muito covarde\n10. Cortar infâncias pela metade\n11. **Pra** ser um adulto sem tumulto\n12. Não existe atalho, em resumo\n13. Crianças não têm trabalho, não, não, não"
+      },
+      "statement": "Utilizando os 3 primeiros versos da canção, é possível criar as sequências de letras:\n\n- S, T, M, M, T.\n- N, D, S, N, V.\n- M, S, M, C, S.\n\nEssas sequências possuem uma determinada lógica de formação.\n\nCaso a mesma lógica fosse aplicada ao quarto verso da canção, a sequência correspondente seria",
+      "options": {
+        "A": "Q, P, R, S, R.",
+        "B": "Q, U, R, S, R.",
+        "C": "P, Q, R, S, R.",
+        "D": "Q, U, R, R, R.",
+        "E": "P, Q, R, R, R."
+      },
+      "correctAnswer": "A",
+      "explanation": "Observando cada um dos três primeiros versos e extraindo apenas as **cinco primeiras consoantes** (ignorando vogais e espaços):\n- **1º verso:** “**S**e **t**e**m** **m**ui**t**a pressão” → **S, T, M, M, T**.\n- **2º verso:** “**N**ão **d**e**s**e**nv**olve a semente” → **N, D, S, N, V**.\n- **3º verso:** “É a **m**e**sm**a **c**oi**s**a com a gente” → **M, S, M, C, S**.\nAplicando a mesma regra ao **4º verso** (“**Q**ue é **pr**a **s**e**r** gentil”), as cinco primeiras consoantes são: **Q, P, R, S, R** — alternativa **(A)**! (Cuidado com a pegadinha de (B) e (D): a letra **U** em *Que* é vogal, não consoante.)",
+      "tip": "Em sequências de letras retiradas de frases, teste sempre padrões simples primeiro: iniciais das palavras, últimas letras, apenas vogais ou apenas consoantes!"
+    },
+    {
+      "id": "2sem25-q29",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 29,
+      "subject": "Raciocínio Lógico",
+      "topic": "Criptografia e Padrões",
+      "subtopic": "Codificação alfabética posicional (base zero)",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-04",
+        "instruction": "Leia o texto para responder às questões de 28 a 30.",
+        "body": "A canção *Sementes*, composta por Drik Barbosa, Emicida, Nave e Thiago Jamelão, propõe sensibilizar, conscientizar e mudar o cenário do trabalho infantil por meio da poesia. Acompanhe um trecho.\n\n1. **Se** tem muita pressão\n2. Não desenvolve a semente\n3. É a mesma coisa com a gente\n4. **Que** é pra ser gentil\n5. **Como** flor é pra florir\n6. Mas sem água, sol e tempo\n7. Que botão vai **se** abrir?\n8. É muito triste, muito cedo\n9. É muito covarde\n10. Cortar infâncias pela metade\n11. **Pra** ser um adulto sem tumulto\n12. Não existe atalho, em resumo\n13. Crianças não têm trabalho, não, não, não"
+      },
+      "statement": "Estudantes do curso de Ciências de Dados, durante uma aula, criaram um código para ocultar e proteger informações. Ao aplicá-lo à palavra SEMENTES, obtém-se a sequência:\n\n$$18 - 04 - 12 - 04 - 13 - 19 - 04 - 18$$\n\nUtilizando o mesmo código, assinale a alternativa na qual se apresenta o número do verso em que se encontra a palavra representada pela sequência:\n\n$$00 - 03 - 20 - 11 - 19 - 14$$",
+      "options": {
+        "A": "02",
+        "B": "06",
+        "C": "10",
+        "D": "11",
+        "E": "12"
+      },
+      "correctAnswer": "D",
+      "explanation": "Analisando o código aplicado a `SEMENTES`:\n- S = 18, E = 04, M = 12, E = 04, N = 13, T = 19, E = 04, S = 18.\nNote que `E` é a 5ª letra do alfabeto e recebeu `04` ($5 - 1$); `M` (13ª) recebeu `12`; `N` (14ª) recebeu `13`; `S` (19ª) recebeu `18`; `T` (20ª) recebeu `19`. Trata-se do alfabeto de 26 letras **indexado a partir do zero** (`A = 00`, `B = 01`, `C = 02`, `D = 03`, ..., `Z = 25`), muito comum em programação!\nDecodificando `00 - 03 - 20 - 11 - 19 - 14`:\n- `00` → **A** (1ª letra)\n- `03` → **D** (4ª letra)\n- `20` → **U** (21ª letra)\n- `11` → **L** (12ª letra)\n- `19` → **T** (20ª letra)\n- `14` → **O** (15ª letra)\nFormamos a palavra **ADULTO**, que aparece no **verso 11**: *“Pra ser um **adulto** sem tumulto”* — alternativa **(D)**.",
+      "tip": "Em códigos numéricos com o alfabeto de 26 letras, cheque logo se começa em A = 01 ou A = 00 (como aqui, em que 00 já denuncia indexação começando no zero!)."
+    },
+    {
+      "id": "2sem25-q30",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 30,
+      "subject": "Português",
+      "topic": "Morfossintaxe",
+      "subtopic": "Valores semânticos de preposições, conjunções e pronomes",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-04",
+        "instruction": "Leia o texto para responder às questões de 28 a 30.",
+        "body": "A canção *Sementes*, composta por Drik Barbosa, Emicida, Nave e Thiago Jamelão, propõe sensibilizar, conscientizar e mudar o cenário do trabalho infantil por meio da poesia. Acompanhe um trecho.\n\n1. **Se** tem muita pressão\n2. Não desenvolve a semente\n3. É a mesma coisa com a gente\n4. **Que** é pra ser gentil\n5. **Como** flor é pra florir\n6. Mas sem água, sol e tempo\n7. Que botão vai **se** abrir?\n8. É muito triste, muito cedo\n9. É muito covarde\n10. Cortar infâncias pela metade\n11. **Pra** ser um adulto sem tumulto\n12. Não existe atalho, em resumo\n13. Crianças não têm trabalho, não, não, não"
+      },
+      "statement": "Sobre os elementos em negrito na canção, é correto afirmar que",
+      "options": {
+        "A": "“se”, no verso 01, é conjunção integrante e expressa dúvida.",
+        "B": "“que”, no verso 04, é pronome relativo e retoma o termo “coisa”.",
+        "C": "“como”, no verso 05, é conjunção comparativa e equivale a “conforme”.",
+        "D": "“se”, no verso 07, é pronome reflexivo e pode ser retirado da oração.",
+        "E": "“pra”, no verso 11, é preposição e equivale a “a fim de”."
+      },
+      "correctAnswer": "E",
+      "explanation": "Analisando cada elemento em negrito no poema:\n- **(E) Correta:** No verso 11 (“**Pra** ser um adulto sem tumulto / Não existe atalho”), *pra* é a redução oral/poética da preposição *para*, introduzindo uma oração reduzida de infinitivo com valor de **finalidade**, exatamente equivalente à locução prepositiva *“a fim de”* (“A fim de ser um adulto sem tumulto...”).\n- **(A) Incorreta:** Em “**Se** tem muita pressão / Não desenvolve a semente”, *se* é conjunção subordinativa **condicional** (equivale a *caso*), não integrante.\n- **(B) Incorreta:** Em “É a mesma coisa com a gente / **Que** é pra ser gentil”, *que* retoma *“a gente”* (quem deve ser gentil somos nós/as crianças), não *“coisa”*.\n- **(C) Incorreta:** Em “**Como** flor é pra florir”, *como* é conjunção comparativa equivalente a *“assim como”* ou *“tal qual”*, e não a *“conforme”* (que é conformativa).\n- **(D) Incorreta:** Em “Que botão vai **se** abrir?”, *se* integra a construção pronominal/média do verbo *abrir-se* (com valor incoativo/espontâneo), não sendo um termo dispensável sem prejuízo à estrutura expressiva da frase.",
+      "tip": "Para testar valor de finalidade em \"para / pra\" + infinitivo, substitua por \"a fim de\": se o sentido permanecer idêntico, a finalidade está confirmada."
+    },
+    {
+      "id": "2sem25-q31",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 31,
+      "subject": "Multidisciplinar",
+      "topic": "Meio Ambiente e Inglês",
+      "subtopic": "Captura e armazenamento de carbono (CCS)",
+      "difficulty": "facil",
+      "statement": "> **What is carbon capture and storage?**\n>\n> Different options to try to reduce overall $\\text{CO}_2$ emissions are being investigated, but the main way to reduce $\\text{CO}_2$ emissions from large industrial sources is called carbon capture and storage, or CCS. CCS involves capturing carbon dioxide ($\\text{CO}_2$) at emission sources, transporting and then storing or burying it in a suitable deep, underground location. CCS can also mean the removal of $\\text{CO}_2$ directly or indirectly from the atmosphere.\n>\n> *<https://tinyurl.com/2zhm4hzr> Acesso em: 28.09.2024.*\n\nSegundo o texto, a tecnologia conhecida como CCS consiste em",
+      "options": {
+        "A": "capturar o oxigênio da atmosfera e enviá-lo para cidades com alto índice de monóxido de carbono.",
+        "B": "retirar o dióxido de carbono do local de sua emissão e armazená-lo em terreno subterrâneo.",
+        "C": "reduzir a emissão de carbono proveniente de indústrias e purificá-lo em terrenos controlados.",
+        "D": "investigar sobre a possível conversão de monóxido de carbono em fonte de energia renovável.",
+        "E": "enterrar as fontes emissoras de carbono em adequados terrenos nas profundezas dos oceanos."
+      },
+      "correctAnswer": "B",
+      "explanation": "O trecho central do texto define explicitamente o processo: *“CCS involves capturing carbon dioxide ($\\text{CO}_2$) at emission sources, transporting and then storing or burying it in a suitable deep, underground location.”* Traduzindo fielmente: capturar o **dióxido de carbono** (*carbon dioxide*) nos locais de emissão (*at emission sources*), transportá-lo e armazená-lo/enterrá-lo em local **subterrâneo** profundo adequado (*deep, underground location*) — alternativa **(B)**. Pegadinhas eliminadas: (A) e (D) trocam dióxido de carbono ($\\text{CO}_2$) por oxigênio ou monóxido de carbono; (C) inventa “purificá-lo”; (E) diz enterrar as *fontes* nos *oceanos* em vez de armazenar o gás no subsolo.",
+      "tip": "Em questões multidisciplinares com texto em inglês, fique atento a trocas químicas clássicas nos distratores: carbon dioxide (CO₂) ≠ carbon monoxide (CO) ≠ oxygen (O₂)."
+    },
+    {
+      "id": "2sem25-q32",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 32,
+      "subject": "Multidisciplinar",
+      "topic": "Nutrição e Leitura de Gráficos",
+      "subtopic": "Macronutrientes e pegada de carbono dos alimentos",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-05",
+        "instruction": "Leia o texto para responder às questões 32 e 33.",
+        "body": "A pegada de carbono mede as emissões de gases de efeito estufa de diversas atividades humanas, expressando-as em quilogramas de dióxido de carbono equivalente ($\\text{CO}_2\\text{eq}$). Ela é, portanto, uma unidade que permite comparar o impacto ambiental de diferentes gases para o aquecimento global.\n\nO gráfico mostra a pegada de carbono gerada por um quilograma de alimento, ao longo de toda a sua cadeia produtiva, para diferentes tipos de produtos.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx32-33.png",
+            "alt": "Gráfico de barras horizontais mostrando a pegada de carbono (em kg de CO2eq por kg de alimento): Carne bovina 99,5; Chocolate amargo 46,6; Carne de cordeiro 39,7; Café 28,5; Camarão de criadouro 26,9; Queijo 23,9; Peixe de criadouro 13,6; Carne suína 12,3; Carne avina 9,9; Ovo 4,7.",
+            "caption": "Pegada de carbono por kg de alimento (em kg de CO₂eq)"
+          }
+        ],
+        "source": "<https://tinyurl.com/2jr6sztz>. Acesso em: 13.11.2024."
+      },
+      "statement": "Em relação aos alimentos referidos no gráfico, assinale a alternativa correta.",
+      "options": {
+        "A": "Todos os cinco alimentos com maior pegada de carbono são considerados fontes ricas em carboidrato.",
+        "B": "Entre os alimentos listados, mais da metade é considerada fonte rica em proteína.",
+        "C": "Menos de um quarto dos alimentos apresentados é fonte de lipídios.",
+        "D": "Mais da metade dos alimentos listados é rica em açúcares.",
+        "E": "Todos os alimentos listados são fontes ricas em fibras."
+      },
+      "correctAnswer": "B",
+      "explanation": "Listando os **10 alimentos** presentes no gráfico e seus principais macronutrientes:\n1. Carne bovina (proteína + lipídios)\n2. Chocolate amargo (lipídios + carboidratos)\n3. Carne de cordeiro (proteína + lipídios)\n4. Café (infusão/estimulante)\n5. Camarão de criadouro (proteína)\n6. Queijo (proteína + lipídios)\n7. Peixe de criadouro (proteína + lipídios)\n8. Carne suína (proteína + lipídios)\n9. Carne avina (proteína)\n10. Ovo (proteína + lipídios)\nDos 10 alimentos listados, **8 deles** (80%, portanto bem mais da metade) são fontes ricas em **proteínas** — alternativa **(B)**. As demais estão erradas: (A) carne bovina, cordeiro e camarão não são fontes ricas em carboidratos; (C) carnes, queijo, ovo e chocolate amargo são fontes de lipídios (mais de 1/4); (D) apenas o chocolate amargo contém quantidade expressiva de açúcares; (E) alimentos de origem animal não contêm fibras vegetais.",
+      "tip": "Conte sempre o total de barras no gráfico (10 alimentos) para checar expressões quantitativas como \"mais da metade\" (> 5) e \"menos de um quarto\" (< 2,5)."
+    },
+    {
+      "id": "2sem25-q33",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 33,
+      "subject": "Matemática",
+      "topic": "Porcentagem e Gráficos",
+      "subtopic": "Leitura combinada de gráfico de barras e gráfico de setores",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-05",
+        "instruction": "Leia o texto para responder às questões 32 e 33.",
+        "body": "A pegada de carbono mede as emissões de gases de efeito estufa de diversas atividades humanas, expressando-as em quilogramas de dióxido de carbono equivalente ($\\text{CO}_2\\text{eq}$). Ela é, portanto, uma unidade que permite comparar o impacto ambiental de diferentes gases para o aquecimento global.\n\nO gráfico mostra a pegada de carbono gerada por um quilograma de alimento, ao longo de toda a sua cadeia produtiva, para diferentes tipos de produtos.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx32-33.png",
+            "alt": "Gráfico de barras horizontais mostrando a pegada de carbono (em kg de CO2eq por kg de alimento): Carne bovina 99,5; Chocolate amargo 46,6; Carne de cordeiro 39,7; Café 28,5; Camarão de criadouro 26,9; Queijo 23,9; Peixe de criadouro 13,6; Carne suína 12,3; Carne avina 9,9; Ovo 4,7.",
+            "caption": "Pegada de carbono por kg de alimento (em kg de CO₂eq)"
+          }
+        ],
+        "source": "<https://tinyurl.com/2jr6sztz>. Acesso em: 13.11.2024."
+      },
+      "statement": "O gráfico de setor apresenta a participação percentual de diferentes atividades humanas para a composição da pegada de carbono do chocolate amargo fornecida no gráfico de barras.\n\n*<https://tinyurl.com/2jr6sztz>. Acesso em: 13.11.2024.*\n\nConsiderando que a emissão total de $\\text{CO}_2\\text{eq}$ para produzir $1\\text{ kg}$ de chocolate amargo seja a soma de todas as categorias apresentadas, assinale a alternativa que indica, em $\\text{kg}$, a massa aproximada de $\\text{CO}_2\\text{eq}$ proveniente do “desmatamento” ao longo da cadeia produtiva do chocolate amargo.",
+      "images": [
+        {
+          "src": "images/exams/2sem25/q33.png",
+          "alt": "Gráfico de setores mostrando a composição percentual da pegada de carbono do chocolate amargo: Desmatamento 55,4%, Perdas 27,6%, Cultivo 14,4% e Outros 2,6%."
+        }
+      ],
+      "options": {
+        "A": "25,8",
+        "B": "46,6",
+        "C": "55,4",
+        "D": "78,2",
+        "E": "99,5"
+      },
+      "correctAnswer": "A",
+      "explanation": "Cruzando os dados dos dois gráficos:\n1. No **gráfico de barras** do texto-base, a pegada total de carbono para $1\\text{ kg}$ de **chocolate amargo** é $46{,}6\\text{ kg de CO}_2\\text{eq}$.\n2. No **gráfico de setores**, a parcela atribuída ao **desmatamento** corresponde a $55{,}4\\%$.\n3. Calculando $55{,}4\\%$ de $46{,}6\\text{ kg}$:\n$$m = 46{,}6 \\times 0{,}554 = 25{,}8164\\text{ kg} \\approx 25{,}8\\text{ kg}$$\nAlternativa correta: **(A)**. Note como os distratores (B), (C) e (E) são números retirados diretamente dos gráficos sem efetuar o cálculo percentual ($46{,}6$, $55{,}4$ e $99{,}5$).",
+      "tip": "Você nem precisa fazer a conta longa inteira: 55,4% é um pouco mais que metade (50%) de 46,6 (= 23,3), levando imediatamente a 25,8!"
+    },
+    {
+      "id": "2sem25-q34",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 34,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto em Inglês",
+      "subtopic": "Compreensão de texto informativo sobre sustentabilidade (os três Es)",
+      "difficulty": "facil",
+      "statement": "> **Three Dynamics of Sustainable Communities: Economy, Ecology, and Equity**\n>\n> *“A sustainable community uses its resources to meet current needs while ensuring that adequate resources are available for future generations. It involves all its citizens in an integrated, long-term planning process to protect the environment, expand economic opportunities, and meet social needs.”* —CONCERN, Inc.\n>\n> While many community dynamics are at work, three aspects are particularly important to building healthy and prosperous communities over the long term: economy, ecology, and equity - the three E’s.\n>\n> Economy is the management and use of resources to meet household and community needs.\n>\n> Ecology is the pattern of relationships between living things and their environment. We all know our shoe size. How many of us know the size of our “ecological footprint,” the amount of air, land, and water it takes to support us?\n>\n> Equity is fairness. Ideally everyone in a community shares in its well-being. Where there is equity, decisions are based on fairness and *everyone* (regardless of race, income, sex, age, language, sexual orientation, or disability) has opportunities and is treated with dignity.\n>\n> *<https://tinyurl.com/6j5wp9v5> Acesso em: 30.09.2024. Adaptado.*\n\nA respeito dos três Es, o texto menciona",
+      "options": {
+        "A": "a relação entre o fortalecimento da economia, a tomada rápida de decisão e a criação de novos postos de trabalho.",
+        "B": "a igualdade entre raças, o respeito à diversidade e a delimitação na atuação de agentes estrangeiros.",
+        "C": "a triagem de trabalhadores de alto desempenho, o estabelecimento de relações igualitárias e o livre comércio.",
+        "D": "a harmonia entre os seres vivos, a boa administração de recursos naturais e as decisões baseadas em equidade.",
+        "E": "a gestão dos recursos naturais por políticos escolhidos democraticamente e a criação de órgãos internacionais para a garantia de todos os direitos."
+      },
+      "correctAnswer": "D",
+      "explanation": "O texto define cada um dos três “Es” (*Economy, Ecology, and Equity*):\n- **Economy:** *management and use of resources to meet household and community needs* (boa administração e uso de recursos);\n- **Ecology:** *pattern of relationships between living things and their environment* (relações/harmonia entre os seres vivos e seu ambiente);\n- **Equity:** *decisions are based on fairness* (decisões baseadas em equidade/justiça).\nEsses três pilares estão sintetizados exatamente na alternativa **(D)**. As demais inserem elementos inexistentes no texto: (A) tomada rápida de decisão (o texto fala em *long-term planning*); (B) agentes estrangeiros; (C) triagem de trabalhadores e livre comércio; (E) políticos escolhidos democraticamente e órgãos internacionais.",
+      "tip": "Em interpretação de inglês na FATEC, elimine alternativas que trazem termos \"inventados\" fora do texto (como \"agentes estrangeiros\" ou \"livre comércio\")."
+    },
+    {
+      "id": "2sem25-q35",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 35,
+      "subject": "Matemática",
+      "topic": "Probabilidade",
+      "subtopic": "Probabilidade da intersecção (eventos dependentes / condicional)",
+      "difficulty": "facil",
+      "statement": "Em um município, foi implantado um programa de incentivo para reduzir emissões de carbono, ao qual $60\\%$ de suas empresas aderiram no momento de sua implantação. Contudo, ao final do primeiro ano, apenas $80\\%$ dessas empresas alcançaram as metas de redução estabelecidas.\n\nConsiderando que uma das empresas do município seja escolhida aleatoriamente, assinale a alternativa que apresenta a probabilidade de essa empresa ter aderido ao programa no momento da implantação e não ter atingido as metas propostas ao fim do primeiro ano.",
+      "options": {
+        "A": "12%",
+        "B": "20%",
+        "C": "40%",
+        "D": "48%",
+        "E": "60%"
+      },
+      "correctAnswer": "A",
+      "explanation": "Sejam os eventos $A$ = “a empresa aderiu ao programa” e $M$ = “a empresa atingiu as metas”:\n- $P(A) = 60\\% = 0{,}60$.\n- Entre as empresas que aderiram, $80\\%$ atingiram as metas, logo o percentual que **não** atingiu as metas dado que aderiu é:\n$$P(M^c \\mid A) = 100\\% - 80\\% = 20\\% = 0{,}20$$\n- Pela regra do produto (probabilidade de aderir **e** não atingir as metas):\n$$P(A \\cap M^c) = P(A) \\cdot P(M^c \\mid A) = 0{,}60 \\times 0{,}20 = 0{,}12 = 12\\%$$\nAlternativa correta: **(A)**. Cuidado com o distrator (D) $48\\%$, que corresponde às empresas que aderiram **e atingiram** as metas ($60\\% \\times 80\\%$), e com (B) $20\\%$, que é a taxa condicional apenas dentro do subgrupo que aderiu.",
+      "tip": "Imagine 100 empresas no município: 60 aderiram; 80% de 60 (= 48) bateram a meta, e as outras 12 não bateram → 12 em 100 = 12%!"
+    },
+    {
+      "id": "2sem25-q36",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 36,
+      "subject": "Matemática",
+      "topic": "Função Exponencial",
+      "subtopic": "Avaliação de modelo exponencial e potências de base 2",
+      "difficulty": "facil",
+      "statement": "Estudos apontam que, no Brasil, o aumento do número de veículos elétricos emplacados tem ocorrido de forma exponencial.\n\nSuponha que esse crescimento possa ser modelado, a partir de $2016$, pela função $N(t) = 70 \\cdot 2^{(t - 2016)}$, em que $N(t)$ é o número de veículos elétricos emplacados no ano $t$.\n\nDe acordo com o modelo apresentado, assinale a alternativa que indica corretamente a estimativa do número de veículos elétricos a serem emplacados no Brasil, no ano de $2025$.",
+      "options": {
+        "A": "1 260",
+        "B": "8 960",
+        "C": "16 970",
+        "D": "35 840",
+        "E": "70 680"
+      },
+      "correctAnswer": "D",
+      "explanation": "Substituímos $t = 2025$ na função $N(t) = 70 \\cdot 2^{(t - 2016)}$:\n$$N(2025) = 70 \\cdot 2^{(2025 - 2016)} = 70 \\cdot 2^9$$\nComo $2^9 = 512$ (pois $2^{10} = 1\\,024$, metade é $512$):\n$$N(2025) = 70 \\times 512 = 35\\,840$$\nAlternativa correta: **(D)**. Note que o distrator (A) $1\\,260$ surge do erro clássico de calcular $2 \\times 9 = 18$ em vez de $2^9$ ($70 \\times 18 = 1\\,260$).",
+      "tip": "Tenha na ponta da língua as potências de 2 até 2¹⁰ = 1024 (2⁸ = 256, 2⁹ = 512, 2¹⁰ = 1024) — elas caem o tempo todo em Matemática e Computação na FATEC!"
+    },
+    {
+      "id": "2sem25-q37",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 37,
+      "subject": "Raciocínio Lógico",
+      "topic": "Teoria dos Conjuntos",
+      "subtopic": "Operações entre conjuntos (diferença de conjuntos)",
+      "difficulty": "facil",
+      "statement": "A escritora sul-coreana Han Kang, ganhadora do Prêmio Nobel de Literatura de 2024, em seu romance *“A Vegetariana”*, conta a história de Yeong-hye, uma mulher que para de consumir todos os alimentos que contêm carne.\n\nSejam\n\n- $A$: conjunto de todos os alimentos que Yeong-hye comia antes de se tornar vegetariana;\n- $B$: conjunto de todos os alimentos que Yeong-hye pode consumir após se tornar vegetariana; e\n- $C$: conjunto de todos os alimentos que contêm carne.\n\nSupondo que a única mudança nos hábitos alimentares de Yeong-hye seja a descrita no texto, assinale a alternativa na qual a expressão representa corretamente o conjunto $B$.",
+      "options": {
+        "A": "$C \\cup A$",
+        "B": "$C - A$",
+        "C": "$A \\cap C$",
+        "D": "$A^C$",
+        "E": "$A - C$"
+      },
+      "correctAnswer": "E",
+      "explanation": "Yeong-hye mantém exatamente os alimentos que consumia antes (conjunto $A$), **retirando** todos os alimentos que contêm carne (conjunto $C$). Na Teoria dos Conjuntos, o conjunto formado pelos elementos que pertencem a $A$ e **não** pertencem a $C$ é a **diferença** $A - C$:\n$$B = \\{x \\mid x \\in A \\text{ e } x \\notin C\\} = A - C$$\nAlternativa correta: **(E)**. Erros das demais: (A) $C \\cup A$ uniria todos os alimentos com carne; (B) $C - A$ seriam carnes que ela não comia antes; (C) $A \\cap C$ seriam apenas os alimentos com carne que ela comia; (D) $A^C$ é o complementar de $A$ (tudo o que ela não comia antes).",
+      "tip": "Associe a operação de conjuntos à ideia da frase: \"tudo de A, exceto o que está em C\" = diferença A − C."
+    },
+    {
+      "id": "2sem25-q38",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 38,
+      "subject": "Geografia",
+      "topic": "Meio Ambiente e Geografia Econômica",
+      "subtopic": "Amazônia, serviços ecossistêmicos e bioeconomia",
+      "difficulty": "facil",
+      "statement": "> De acordo com o Banco Mundial, o valor de manter a Floresta Amazônica em pé é cerca de sete vezes superior ao lucro que pode ser obtido por meio de diferentes atividades de exploração econômica da região. A estimativa considera que a preservação da floresta vale, ao menos, US$ 317 bilhões por ano.\n>\n> *<https://tinyurl.com/ypanb4cu> Acesso em: 03.08.2024. Adaptado.*\n\nCom base no texto, é correto afirmar que",
+      "options": {
+        "A": "adotar, em curto prazo, uma política econômica, que avance com o desmatamento da Floresta Amazônica, gera benefícios ambientais.",
+        "B": "desflorestar a Floresta Amazônica é uma ação que deve ser implementada para proporcionar o desenvolvimento da mineração na região e, consequentemente, garantir a proteção da flora e da fauna Amazônica.",
+        "C": "aumentar a área de pastagens na Floresta Amazônica é o caminho para garantir a competitividade da pecuária de corte brasileira no cenário internacional, associando-a à preservação ambiental.",
+        "D": "derrubar a Floresta Amazônica para cultivar soja é mais rentável financeiramente do que a manter como está.",
+        "E": "desmatar a Floresta Amazônica, além de uma perda de biodiversidade, é, em termos econômicos, também uma destruição de riqueza."
+      },
+      "correctAnswer": "E",
+      "explanation": "O texto do Banco Mundial mostra que a floresta preservada gera um valor econômico (serviços ecossistêmicos, regulação climática, biodiversidade e bioeconomia) cerca de sete vezes maior que o lucro das atividades extrativas/agropecuárias predatórias (ao menos US$ 317 bilhões/ano). Portanto, desmatá-la não só destrói biodiversidade, mas representa também **destruição de riqueza econômica** — alternativa **(E)**. Todas as demais opções (A, B, C, D) contradizem frontalmente os dados apresentados.",
+      "tip": "Serviços ecossistêmicos (chuvas, estoque de carbono, biodiversidade) têm enorme valor econômico mensurável — a floresta em pé vale mais que derrubada."
+    },
+    {
+      "id": "2sem25-q39",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 39,
+      "subject": "História",
+      "topic": "História do Brasil",
+      "subtopic": "Segundo Reinado e expansão cafeeira para o Oeste Paulista",
+      "difficulty": "media",
+      "statement": "Por volta de 1850, o café ganhou destaque na produção agrícola do Vale do Paraíba. Nesse período, as cidades produtoras do Vale respondiam por cerca de 78% da produção nacional e o café era o principal produto de exportação do Brasil.\n\nPoucas décadas depois, entretanto, o café passou a ser cultivado no chamado “Oeste Paulista”, grande área que abrange os municípios de Campinas, Rio Claro e Ribeirão Preto, entre outros.\n\nTal mudança ocorreu, entre outros fatores, devido",
+      "options": {
+        "A": "ao esgotamento do solo no Vale do Paraíba e à escassez de mão de obra escravizada, consequência da extinção do tráfico transatlântico.",
+        "B": "ao êxodo rural, que resultou na expulsão dos pequenos proprietários e dos trabalhadores rurais responsáveis pela produção cafeeira do Vale do Paraíba.",
+        "C": "ao processo de privatização das terras comuns, conhecido como cercamento, que transformou as terras dos camponeses em propriedades de uso exclusivo.",
+        "D": "à promulgação da Lei de Terras, que gerou insatisfação entre os proprietários ao propor a distribuição das terras devolutas aos camponeses despossuídos.",
+        "E": "à abolição da escravidão na região do Vale do Paraíba e sua substituição pela mão de obra que para lá migrou, vinda do “Oeste Paulista”."
+      },
+      "correctAnswer": "A",
+      "explanation": "Na segunda metade do século XIX, a decadência cafeeira do Vale do Paraíba e o deslocamento do eixo produtivo para o **Oeste Paulista** (Campinas, Rio Claro, Ribeirão Preto) decorreram, entre outros fatores, de:\n1. **Esgotamento dos solos** do Vale do Paraíba devido às técnicas extensivas predatórias (queimadas e plantio morro abaixo em relevo acidentado), em contraste com a fértil *terra roxa* e relevo mais suave do Oeste Paulista;\n2. **Escassez e encarecimento da mão de obra escravizada** após a Lei Eusébio de Queirós (1850), que proibiu o tráfico transatlântico, levando os fazendeiros do Oeste Paulista a investir em ferrovias e imigração assalariada europeia.\nIsso confirma **(A)**. Erros das demais: (B) a cafeicultura era baseada em grandes latifúndios escravistas; (C) cercamentos (*enclosures*) ocorreram na Inglaterra; (D) a Lei de Terras (1850) fez o oposto — determinou que terras devolutas só poderiam ser adquiridas mediante compra, dificultando o acesso aos pobres/imigrantes; (E) a migração de mão de obra foi no sentido inverso (inclusive tráfico interprovincial para São Paulo) e a abolição foi nacional (1888).",
+      "tip": "Compare Vale do Paraíba (solo esgotado, relevo acidentado, escravismo tradicional, 1850) vs. Oeste Paulista (terra roxa, ferrovias, imigração europeia, mentalidade capitalista)."
+    },
+    {
+      "id": "2sem25-q40",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 40,
+      "subject": "Química",
+      "topic": "Tabela Periódica",
+      "subtopic": "Classificação dos elementos (metais) e períodos vs. grupos",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-06",
+        "instruction": "Leia o texto e o esboço da Tabela Periódica para responder às questões 40 e 41.",
+        "body": "O hidrogênio verde, uma fonte de energia limpa e sustentável, é obtido por meio da eletrólise da água. A eletrólise da água é um processo endotérmico em que a água ($\\text{H}_2\\text{O}$) é decomposta em gás hidrogênio e gás oxigênio.\n\nNesse processo, são utilizados catalisadores feitos com platina ou irídio, elementos raros e caros. Catalisadores são substâncias que aceleram reações químicas por propiciarem que elas se realizem com menor energia de ativação.\n\nUma equipe de cientistas europeus desenvolveu um novo catalisador para otimizar a produção de hidrogênio verde e, com o intuito de expandir sua aplicação para a produção industrial, já solicitou a patente do novo produto.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx40-41.png",
+            "alt": "Esboço da Tabela Periódica apresentando os símbolos dos elementos organizados em 7 períodos e 18 grupos, incluindo irídio (Ir) e platina (Pt) lado a lado no 6º período.",
+            "caption": "Esboço da Tabela Periódica"
+          }
+        ],
+        "source": "<https://tinyurl.com/d3s36det> Acesso em: 03.10.2024. Adaptado."
+      },
+      "statement": "Considerando os elementos raros e caros usados como catalisadores no processo de obtenção do hidrogênio verde, mencionados no texto, e as suas posições na Tabela Periódica, podemos concluir corretamente que esses elementos são",
+      "options": {
+        "A": "metais, localizados no mesmo grupo dessa tabela.",
+        "B": "metais, localizados no mesmo período dessa tabela.",
+        "C": "ametais, localizados no mesmo grupo dessa tabela.",
+        "D": "ametais, localizados no mesmo período dessa tabela.",
+        "E": "gases nobres, localizados no mesmo período dessa tabela."
+      },
+      "correctAnswer": "B",
+      "explanation": "O texto menciona **platina ($\\text{Pt}$)** e **irídio ($\\text{Ir}$)** como os elementos raros e caros usados nos catalisadores. Localizando-os no esboço da Tabela Periódica:\n- Ambos estão no bloco central (bloco $d$, **metais de transição**), portanto são **metais**.\n- $\\text{Ir}$ (grupo 9) e $\\text{Pt}$ (grupo 10) encontram-se lado a lado na mesma **linha horizontal** (6º **período**), e não na mesma coluna (grupo/família).\nLogo, são **metais, localizados no mesmo período** — alternativa **(B)**.",
+      "tip": "Lembre da orientação da Tabela Periódica: Período = linha horizontal (lado a lado); Grupo/Família = coluna vertical (um em cima do outro)."
+    },
+    {
+      "id": "2sem25-q41",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 41,
+      "subject": "Química",
+      "topic": "Cinética Química e Termoquímica",
+      "subtopic": "Diagrama de energia de reação endotérmica com e sem catalisador",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-06",
+        "instruction": "Leia o texto e o esboço da Tabela Periódica para responder às questões 40 e 41.",
+        "body": "O hidrogênio verde, uma fonte de energia limpa e sustentável, é obtido por meio da eletrólise da água. A eletrólise da água é um processo endotérmico em que a água ($\\text{H}_2\\text{O}$) é decomposta em gás hidrogênio e gás oxigênio.\n\nNesse processo, são utilizados catalisadores feitos com platina ou irídio, elementos raros e caros. Catalisadores são substâncias que aceleram reações químicas por propiciarem que elas se realizem com menor energia de ativação.\n\nUma equipe de cientistas europeus desenvolveu um novo catalisador para otimizar a produção de hidrogênio verde e, com o intuito de expandir sua aplicação para a produção industrial, já solicitou a patente do novo produto.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx40-41.png",
+            "alt": "Esboço da Tabela Periódica apresentando os símbolos dos elementos organizados em 7 períodos e 18 grupos, incluindo irídio (Ir) e platina (Pt) lado a lado no 6º período.",
+            "caption": "Esboço da Tabela Periódica"
+          }
+        ],
+        "source": "<https://tinyurl.com/d3s36det> Acesso em: 03.10.2024. Adaptado."
+      },
+      "statement": "Baseando-se na reação de eletrólise da água, com e sem catalisador, mencionada no texto, assinale a alternativa que contém o esboço gráfico correto da variação da energia envolvida nesse processo.",
+      "options": {
+        "A": "Gráfico A",
+        "B": "Gráfico B",
+        "C": "Gráfico C",
+        "D": "Gráfico D",
+        "E": "Gráfico E"
+      },
+      "optionImages": {
+        "A": "images/exams/2sem25/q41-a.png",
+        "B": "images/exams/2sem25/q41-b.png",
+        "C": "images/exams/2sem25/q41-c.png",
+        "D": "images/exams/2sem25/q41-d.png",
+        "E": "images/exams/2sem25/q41-e.png"
+      },
+      "correctAnswer": "B",
+      "explanation": "Precisamos verificar **duas informações** dadas explicitamente no texto:\n1. **Processo endotérmico:** a reação absorve energia, logo o patamar de energia dos **produtos** (à direita) deve ser **maior** que o patamar dos **reagentes** (à esquerda), ou seja, $\\Delta H > 0$. Isso elimina imediatamente **(D)** e **(E)**, que mostram processos exotérmicos (produtos abaixo dos reagentes).\n2. **Ação do catalisador:** o catalisador oferece um caminho alternativo de **menor energia de ativação** ($E_a$), sem alterar a energia inicial nem a final. Na legenda, a linha tracejada representa *“com catalisador”* e a linha contínua representa *“sem catalisador”*. Portanto, o pico da curva tracejada deve ficar **abaixo** do pico da curva contínua!\n- No gráfico **(A)**, a curva tracejada está acima da contínua (errado).\n- No gráfico **(C)**, a curva sem catalisador desce abaixo dos reagentes (fisicamente absurdo).\n- No gráfico **(B)**, o patamar final é mais alto que o inicial (endotérmico) e a curva tracejada (*com catalisador*) possui pico menor que a curva contínua (*sem catalisador*). Alternativa correta: **(B)**!",
+      "tip": "Em gráficos de cinética química, cheque sempre dois itens nessa ordem: (1) patamar final vs. inicial (endo = sobe, exo = desce) e (2) qual legenda é tracejada/contínua — o catalisador SEMPRE abaixa o pico!"
+    },
+    {
+      "id": "2sem25-q42",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 42,
+      "subject": "Biologia",
+      "topic": "Imunologia",
+      "subtopic": "Imunização passiva (soro antiofídico) vs. ativa (vacina)",
+      "difficulty": "facil",
+      "statement": "As cobras conhecidas como jararacas-ilhoas (*Bothrops insularis*) vivem isoladas, na Ilha da Queimada Grande, a 35 km do litoral paulista, entre os municípios de Itanhaém e Peruíbe.\n\nApesar de possuir um tipo de veneno, altamente tóxico, pois uma única picada pode matar uma pessoa em apenas seis horas, a jararaca-ilhoa é um grande alvo de biopirataria, ou seja, de traficantes que retiram ilegalmente recursos de biodiversidade.\n\nCaso uma pessoa seja picada por esse tipo de cobra, a terapia utilizada deve ser a de receber",
+      "options": {
+        "A": "o antibiótico, que neutraliza o efeito das infecções causadas pela picada.",
+        "B": "o soro, que contém os antígenos específicos já prontos contra o veneno.",
+        "C": "a vacina, que neutraliza os antígenos específicos do veneno.",
+        "D": "o soro, que contém os anticorpos específicos já prontos contra o veneno.",
+        "E": "a vacina para estimular a produção de anticorpos específicos contra o veneno."
+      },
+      "correctAnswer": "D",
+      "explanation": "Como o veneno ofídico age rapidamente (podendo ser fatal em poucas horas), não há tempo para o sistema imunológico produzir resposta própria. Por isso, o tratamento de urgência é a **imunização passiva** por meio do **soro antiofídico**, que fornece **anticorpos específicos já prontos** para neutralizar imediatamente as toxinas do veneno — alternativa **(D)**. Pegadinhas clássicas: (B) troca *anticorpos* por *antígenos* (antígeno é o agente estranho/veneno, não a defesa!); (C) e (E) falam em *vacina*, que contém antígenos e serve para prevenção (imunização ativa, lenta e duradoura); (A) antibióticos combatem bactérias, não veneno de serpente.",
+      "tip": "Regra de ouro em Imunologia: Vacina = prevenção (contém antígenos, estimula memória); Soro = cura imediata/emergência (contém anticorpos prontos)."
+    },
+    {
+      "id": "2sem25-q43",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 43,
+      "subject": "Biologia",
+      "topic": "Ecologia e Conservação",
+      "subtopic": "Impactos ambientais da biopirataria",
+      "difficulty": "facil",
+      "statement": "A biopirataria no Brasil deve ser combatida, pois impacta diretamente o meio ambiente e pode resultar na",
+      "options": {
+        "A": "ocorrência de mutações e na melhoria genética da fauna.",
+        "B": "redução da biodiversidade nacional e na extinção de espécies.",
+        "C": "exploração legal de recursos biológicos e de conhecimentos tradicionais para fins comerciais.",
+        "D": "introdução constante de espécies exóticas de outros países e em ganhos para a biodiversidade.",
+        "E": "extinção de espécies que, na cadeia alimentar, são consumidas pelas espécies vitimadas pela biopirataria."
+      },
+      "correctAnswer": "B",
+      "explanation": "A **biopirataria** consiste na retirada ilegal e apropriação indevida de recursos biológicos (fauna, flora, material genético) e conhecimentos tradicionais. Do ponto de vista ecológico, a retirada predatória de indivíduos da natureza reduz populações silvestres, provoca desequilíbrios ecossistêmicos e pode levar à **redução da biodiversidade nacional e à extinção de espécies** (especialmente espécies endêmicas como a jararaca-ilhoa) — alternativa **(B)**. Erros das demais: (A) biopirataria não causa mutações benéficas; (C) é exploração *ilegal*, não legal; (D) espécies exóticas invasoras geram perdas, não ganhos à biodiversidade nativa; (E) se um predador é retirado pela biopirataria, suas presas tendem inicialmente a *aumentar* em população, e não a se extinguir diretamente por falta do predador.",
+      "tip": "Pense na teia alimentar ao checar (E): retirar um predador reduz a pressão sobre suas presas, logo não causa diretamente a extinção delas."
+    },
+    {
+      "id": "2sem25-q44",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 44,
+      "subject": "Raciocínio Lógico",
+      "topic": "Análise de Tabelas e Lógica",
+      "subtopic": "Leitura e validação de proposições em matriz de resultados",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-07",
+        "instruction": "Leia o texto para responder às questões 44 e 45.",
+        "body": "O Green Game Jam é um evento que desafia estúdios de jogos a incorporarem temas ambientais em seus títulos. Em 2024, os organizadores propuseram reunir os jogadores para agir no mundo real.\n\nSuponha que, como parte dessas ações que reuniram os jogadores, houve um campeonato. O quadro a seguir reúne os resultados de algumas partidas disputadas entre 5 competidores que se enfrentaram uma única vez. Cada letra no interior do quadro indica um resultado possível:\n\n- *E* indica um empate entre os jogadores;\n- *V* indica a vitória do jogador da linha em questão; e\n- *D* indica a derrota do jogador da linha correspondente.\n\n| | **Alice** | **Bruno** | **Carla** | **Diego** | **Elias** |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Alice** | — | *D* | *E* | *V* | *E* |\n| **Bruno** | *V* | — | *D* | *V* | *V* |\n| **Carla** | *E* | *V* | — | *D* | *V* |\n| **Diego** | *D* | *D* | *V* | — | *E* |\n| **Elias** | *E* | *D* | *D* | *E* | — |"
+      },
+      "statement": "As informações descritas no quadro permitem concluir corretamente que",
+      "options": {
+        "A": "Alice conseguiu mais empates do que qualquer outro participante no campeonato, contudo ela perdeu mais jogos do que venceu.",
+        "B": "Bruno foi o único jogador que venceu todas as partidas contra jogadores que tiveram pelo menos um empate ao longo do campeonato.",
+        "C": "Carla não enfrentou nenhum jogador que terminou o campeonato sem empates, apesar de ter conseguido algumas vitórias.",
+        "D": "Diego conseguiu vencer exatamente dois jogos contra adversários que terminaram o campeonato com mais vitórias do que derrotas.",
+        "E": "Elias foi o único jogador a terminar o campeonato com mais empates do que vitórias, sem conseguir derrotar nenhum adversário."
+      },
+      "correctAnswer": "E",
+      "explanation": "Contando os resultados (Vitórias $V$, Empates $E$, Derrotas $D$) na linha de cada participante:\n- **Alice:** $1V$ (Diego), $2E$ (Carla, Elias), $1D$ (Bruno)\n- **Bruno:** $3V$ (Alice, Diego, Elias), $0E$, $1D$ (Carla)\n- **Carla:** $2V$ (Bruno, Elias), $1E$ (Alice), $1D$ (Diego)\n- **Diego:** $1V$ (Carla), $1E$ (Elias), $2D$ (Alice, Bruno)\n- **Elias:** $0V$, $2E$ (Alice, Diego), $2D$ (Bruno, Carla)\nAgora testamos cada alternativa:\n- **(A) Falsa:** Alice teve 2 empates (empatada com Elias, não mais que qualquer outro) e teve $1V$ e $1D$ (não perdeu mais do que venceu).\n- **(B) Falsa:** Carla teve 1 empate, e Bruno **perdeu** ($D$) para Carla.\n- **(C) Falsa:** Bruno terminou sem empates ($0E$) e Carla **enfrentou** (e venceu) Bruno.\n- **(D) Falsa:** Diego venceu apenas **1 jogo** no campeonato inteiro (contra Carla), não dois.\n- **(E) Verdadeira:** Elias terminou com $2E > 0V$ (mais empates do que vitórias) e $0V$ (sem derrotar nenhum adversário), sendo o **único** jogador que satisfaz essa condição completa (Alice também teve $2E > 1V$, mas derrotou Diego). Alternativa **(E)**.",
+      "tip": "Em quadros de campeonato, escreva logo ao lado de cada linha o resumo \"V / E / D\" de cada jogador — todas as 5 alternativas são verificadas em segundos!"
+    },
+    {
+      "id": "2sem25-q45",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 45,
+      "subject": "Matemática",
+      "topic": "Probabilidade",
+      "subtopic": "Probabilidade clássica (espaço amostral equiprovável)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-07",
+        "instruction": "Leia o texto para responder às questões 44 e 45.",
+        "body": "O Green Game Jam é um evento que desafia estúdios de jogos a incorporarem temas ambientais em seus títulos. Em 2024, os organizadores propuseram reunir os jogadores para agir no mundo real.\n\nSuponha que, como parte dessas ações que reuniram os jogadores, houve um campeonato. O quadro a seguir reúne os resultados de algumas partidas disputadas entre 5 competidores que se enfrentaram uma única vez. Cada letra no interior do quadro indica um resultado possível:\n\n- *E* indica um empate entre os jogadores;\n- *V* indica a vitória do jogador da linha em questão; e\n- *D* indica a derrota do jogador da linha correspondente.\n\n| | **Alice** | **Bruno** | **Carla** | **Diego** | **Elias** |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Alice** | — | *D* | *E* | *V* | *E* |\n| **Bruno** | *V* | — | *D* | *V* | *V* |\n| **Carla** | *E* | *V* | — | *D* | *V* |\n| **Diego** | *D* | *D* | *V* | — | *E* |\n| **Elias** | *E* | *D* | *D* | *E* | — |"
+      },
+      "statement": "Assinale a alternativa que apresenta corretamente a probabilidade de que um jogador, escolhido aleatoriamente dentre os cinco competidores mencionados no texto, tenha vencido, pelo menos, uma partida.",
+      "options": {
+        "A": "1,0",
+        "B": "0,8",
+        "C": "0,6",
+        "D": "0,4",
+        "E": "0,2"
+      },
+      "correctAnswer": "B",
+      "explanation": "Verificando quantos dos $5$ competidores têm pelo menos uma letra $V$ na sua linha do quadro:\n- Alice: $1V$ ✓\n- Bruno: $3V$ ✓\n- Carla: $2V$ ✓\n- Diego: $1V$ ✓\n- Elias: $0V$ ✗\nPortanto, $4$ dos $5$ competidores venceram pelo menos uma partida. A probabilidade pedida é:\n$$P = \\frac{4}{5} = 0{,}8$$\nAlternativa correta: **(B)**.",
+      "tip": "Fração simples sobre 5: 1/5 = 0,2; 2/5 = 0,4; 3/5 = 0,6; 4/5 = 0,8; 5/5 = 1,0."
+    },
+    {
+      "id": "2sem25-q46",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 46,
+      "subject": "Português",
+      "topic": "Interpretação de Texto Poético",
+      "subtopic": "Leitura de poema e compreensão global",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-08",
+        "instruction": "Leia o texto para responder às questões de 46 a 49.",
+        "body": "> Palmeiras! Babaçuais!\n>\n> Terra fértil, olha a riqueza no chão.\n>\n> Folhas verdes, oh que maravilha.\n>\n> A natureza traz o fruto, a perfeição.\n>\n> Senhoras guerreiras, vão à luta, custear alimentação\n>\n> Exportadores das exportações.\n>\n> Nosso produto assim chegou em outras nações.\n>\n> Eu vou gargalhar, eu estou feliz!\n>\n> Nossa matéria-prima circulando no país.",
+        "source": "SILVA e SILVA, A. O (En)canto das Quebradeiras de Coco Babaçu no Maranhão. UFMA. <https://tinyurl.com/3r6j99a9> Acesso em: 17.10.2024."
+      },
+      "statement": "De acordo com o texto, é correto afirmar que",
+      "options": {
+        "A": "a felicidade expressa pelo eu lírico decorre da importação de produtos estrangeiros presentes finalmente em regiões afastadas da floresta.",
+        "B": "a riqueza extraída da terra é desperdiçada devido à falta de mão de obra para colher os frutos das palmeiras.",
+        "C": "a natureza é a responsável pela arrecadação de doações para os povos originários da região.",
+        "D": "o trabalho das mulheres na extração das riquezas naturais garante tanto sua subsistência quanto a matéria-prima para exportação.",
+        "E": "a manutenção do comércio e da indústria é possível devido aos embates travados com outras nações que exploram nossos recursos naturais."
+      },
+      "correctAnswer": "D",
+      "explanation": "Nos versos *“Senhoras guerreiras, vão à luta, custear alimentação / Exportadores das exportações. / Nosso produto assim chegou em outras nações. / ... / Nossa matéria-prima circulando no país”*, o poema exalta o trabalho das quebradeiras de coco babaçu, mostrando que a extração desses frutos assegura tanto o sustento de suas famílias (**“custear alimentação”**) quanto o fornecimento de matéria-prima que circula no Brasil e segue para **exportação** (“chegou em outras nações”) — alternativa **(D)**. Em (A) ocorre o inverso (exportação, não importação); em (B), (C) e (E) há informações totalmente ausentes ou contraditórias ao poema.",
+      "tip": "Em poemas sobre trabalho e cultura popular, ligue diretamente cada parte da alternativa a um verso específico (\"custear alimentação\" = subsistência; \"outras nações\" = exportação)."
+    },
+    {
+      "id": "2sem25-q47",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 47,
+      "subject": "Português",
+      "topic": "Análise Sintática",
+      "subtopic": "Termos essenciais da oração (sujeito)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-08",
+        "instruction": "Leia o texto para responder às questões de 46 a 49.",
+        "body": "> Palmeiras! Babaçuais!\n>\n> Terra fértil, olha a riqueza no chão.\n>\n> Folhas verdes, oh que maravilha.\n>\n> A natureza traz o fruto, a perfeição.\n>\n> Senhoras guerreiras, vão à luta, custear alimentação\n>\n> Exportadores das exportações.\n>\n> Nosso produto assim chegou em outras nações.\n>\n> Eu vou gargalhar, eu estou feliz!\n>\n> Nossa matéria-prima circulando no país.",
+        "source": "SILVA e SILVA, A. O (En)canto das Quebradeiras de Coco Babaçu no Maranhão. UFMA. <https://tinyurl.com/3r6j99a9> Acesso em: 17.10.2024."
+      },
+      "statement": "O termo sublinhado exerce a função de sujeito em",
+      "options": {
+        "A": "“$\\underline{\\text{Terra}}$ fértil, olha a riqueza no chão”.",
+        "B": "“Folhas verdes, oh que $\\underline{\\text{maravilha}}$”.",
+        "C": "“A $\\underline{\\text{natureza}}$ traz o fruto, a perfeição”.",
+        "D": "“Senhoras guerreiras, vão à luta, custear $\\underline{\\text{alimentação}}$”.",
+        "E": "“Nosso produto assim chegou em outras $\\underline{\\text{nações}}$”."
+      },
+      "correctAnswer": "C",
+      "explanation": "Analisando a função sintática de cada termo sublinhado:\n- **(C) Correta:** Em “A **natureza** traz o fruto, a perfeição”, quem pratica a ação expressa pelo verbo *trazer*? “A natureza” — logo, *natureza* é o núcleo do **sujeito** simples da oração!\n- **(A) Incorreta:** “**Terra** fértil,” isolado por vírgula antes do imperativo *olha*, exerce função de **vocativo** (chamamento).\n- **(B) Incorreta:** “oh que **maravilha**” é uma frase nominal exclamativa (não há verbo nem sujeito).\n- **(D) Incorreta:** “**alimentação**” completa o verbo transitivo direto *custear* → **objeto direto**.\n- **(E) Incorreta:** “em outras **nações**” indica lugar onde o produto chegou → núcleo do **adjunto adverbial de lugar** (o sujeito dessa oração é *Nosso produto*).",
+      "tip": "Para localizar o sujeito com segurança, pergunte \"quem/o quê\" antes do verbo e confira a concordância: \"O que traz o fruto?\" → \"A natureza\". Nunca confunda vocativo (separado por vírgula!) com sujeito."
+    },
+    {
+      "id": "2sem25-q48",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 48,
+      "subject": "Português",
+      "topic": "Morfologia Verbal",
+      "subtopic": "Formação do modo imperativo afirmativo (verbo ir)",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem25-ctx-08",
+        "instruction": "Leia o texto para responder às questões de 46 a 49.",
+        "body": "> Palmeiras! Babaçuais!\n>\n> Terra fértil, olha a riqueza no chão.\n>\n> Folhas verdes, oh que maravilha.\n>\n> A natureza traz o fruto, a perfeição.\n>\n> Senhoras guerreiras, vão à luta, custear alimentação\n>\n> Exportadores das exportações.\n>\n> Nosso produto assim chegou em outras nações.\n>\n> Eu vou gargalhar, eu estou feliz!\n>\n> Nossa matéria-prima circulando no país.",
+        "source": "SILVA e SILVA, A. O (En)canto das Quebradeiras de Coco Babaçu no Maranhão. UFMA. <https://tinyurl.com/3r6j99a9> Acesso em: 17.10.2024."
+      },
+      "statement": "Transpondo o verbo do verso “Senhoras guerreiras, vão à luta” para o imperativo afirmativo, na segunda pessoa do plural, teríamos",
+      "options": {
+        "A": "vá.",
+        "B": "vai.",
+        "C": "ide.",
+        "D": "vamos.",
+        "E": "venham."
+      },
+      "correctAnswer": "C",
+      "explanation": "No verso, *vão* é a forma do verbo **ir** na 3ª pessoa do plural (*vocês vão*). Para formar o **imperativo afirmativo** na **2ª pessoa do plural (*vós*)**, toma-se a 2ª pessoa do plural do presente do indicativo (*vós ides*) e elimina-se o **-s** final:\n$$\\text{vós } \\text{ide}\\cancel{\\text{s}} \\implies \\textbf{ide}$$\nAlternativa correta: **(C)**. Conferindo os distratores: (A) *vá* é 3ª pessoa do singular (*você*); (B) *vai* é 2ª pessoa do singular (*tu*); (D) *vamos* é 1ª pessoa do plural (*nós*); (E) *venham* pertence ao verbo *vir* (3ª pessoa do plural).",
+      "tip": "Regra infalível do imperativo afirmativo: para TU e VÓS, pegue o presente do indicativo e corte o \"-s\" final (tu vais → vai; vós ides → ide)!"
+    },
+    {
+      "id": "2sem25-q49",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 49,
+      "subject": "Português",
+      "topic": "Figuras de Linguagem",
+      "subtopic": "Personificação (prosopopeia)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-08",
+        "instruction": "Leia o texto para responder às questões de 46 a 49.",
+        "body": "> Palmeiras! Babaçuais!\n>\n> Terra fértil, olha a riqueza no chão.\n>\n> Folhas verdes, oh que maravilha.\n>\n> A natureza traz o fruto, a perfeição.\n>\n> Senhoras guerreiras, vão à luta, custear alimentação\n>\n> Exportadores das exportações.\n>\n> Nosso produto assim chegou em outras nações.\n>\n> Eu vou gargalhar, eu estou feliz!\n>\n> Nossa matéria-prima circulando no país.",
+        "source": "SILVA e SILVA, A. O (En)canto das Quebradeiras de Coco Babaçu no Maranhão. UFMA. <https://tinyurl.com/3r6j99a9> Acesso em: 17.10.2024."
+      },
+      "statement": "No verso “A natureza traz o fruto, a perfeição”, ocorre",
+      "options": {
+        "A": "antítese.",
+        "B": "paradoxo.",
+        "C": "catacrese.",
+        "D": "eufemismo.",
+        "E": "personificação."
+      },
+      "correctAnswer": "E",
+      "explanation": "No verso *“A natureza traz o fruto, a perfeição”*, atribui-se a um ser inanimado/abstrato (*a natureza*) uma ação típica de seres animados/humanos (*trazer*, entregar voluntariamente o fruto), configurando **personificação** (também chamada de **prosopopeia**) — alternativa **(E)**. As demais não ocorrem: (A) antítese aproxima palavras de sentidos opostos; (B) paradoxo expressa ideia contraditória aparentemente absurda; (C) catacrese é metáfora cristalizada por falta de termo próprio (*braço da cadeira*); (D) eufemismo suaviza uma ideia desagradável.",
+      "tip": "Quando um elemento natural (natureza, vento, terra, sol) aparece como sujeito praticando ações humanas intencionais, marque personificação/prosopopeia."
+    },
+    {
+      "id": "2sem25-q50",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 50,
+      "subject": "Português",
+      "topic": "Gêneros Textuais",
+      "subtopic": "Características do gênero charge e leitura crítica",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-09",
+        "instruction": "Leia o texto para responder às questões 50 e 51.",
+        "body": "Observe atentamente a charge a seguir.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx50-51.png",
+            "alt": "Charge intitulada \"CRISE CLIMÁTICA\" mostrando uma pessoa em pé diante de duas placas na parede: à esquerda \"PREVENIDOS — SALA 1\" e à direita \"DESPREPARADOS — SALAS 2 A 100\"."
+          }
+        ],
+        "source": "<https://tinyurl.com/3apz9yr8> Acesso em: 04.10.2024. Original colorido."
+      },
+      "statement": "Sobre o texto, é correto afirmar que se trata de",
+      "options": {
+        "A": "uma tirinha, cujo intuito é aliviar a tensão das preocupações ambientais por meio do humor.",
+        "B": "um cartum, que representa, imparcialmente, a liderança de acadêmicos no combate ao desmatamento.",
+        "C": "uma charge, cujo humor tem por objetivo criticar a falta de precaução dos indivíduos no enfrentamento da crise climática.",
+        "D": "uma ilustração, que ironiza o interesse da população em geral por assuntos relacionados à economia verde.",
+        "E": "um quadrinho, cuja simplicidade dos traços busca mimetizar a resolução da crise climática por medidas paliativas."
+      },
+      "correctAnswer": "C",
+      "explanation": "O texto apresenta um quadro único com desenho e linguagem verbal concisa tratando de um tema atual e urgente — a **crise climática** — com humor ácido e intencionalidade crítica: apenas **1 sala** basta para os *“prevenidos”*, enquanto são necessárias **99 salas** (*salas 2 a 100*) para acomodar os *“despreparados”*. Trata-se tipicamente de uma **charge** cujo humor critica a falta de precaução e preparo da sociedade diante da crise climática — alternativa **(C)**. Erros das demais: (A) tirinha tem sequência de quadros e aqui o objetivo é criticar, não aliviar tensão; (B) não há referência a acadêmicos nem imparcialidade; (D) não trata de economia verde; (E) extrapola o sentido da imagem.",
+      "tip": "Charge = quadro único + tema atual/social + humor crítico. Compare sempre o detalhe numérico da imagem (\"Sala 1\" vs. \"Salas 2 a 100\")!"
+    },
+    {
+      "id": "2sem25-q51",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 51,
+      "subject": "Português",
+      "topic": "Estrutura e Formação de Palavras",
+      "subtopic": "Derivação prefixal (prefixo des-)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-09",
+        "instruction": "Leia o texto para responder às questões 50 e 51.",
+        "body": "Observe atentamente a charge a seguir.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx50-51.png",
+            "alt": "Charge intitulada \"CRISE CLIMÁTICA\" mostrando uma pessoa em pé diante de duas placas na parede: à esquerda \"PREVENIDOS — SALA 1\" e à direita \"DESPREPARADOS — SALAS 2 A 100\"."
+          }
+        ],
+        "source": "<https://tinyurl.com/3apz9yr8> Acesso em: 04.10.2024. Original colorido."
+      },
+      "statement": "O prefixo usado em “despreparado” está presente também em",
+      "options": {
+        "A": "apático.",
+        "B": "diálogo.",
+        "C": "alinhado.",
+        "D": "desabrigo.",
+        "E": "denunciado."
+      },
+      "correctAnswer": "D",
+      "explanation": "A palavra **despreparado** é formada por derivação prefixal com o prefixo latino **des-** (indicando negação, privação ou ação contrária) + *preparado*. Esse mesmo prefixo **des-** aparece em **desabrigo** (**des-** + *abrigo*, falta de abrigo) — alternativa **(D)**. Nos demais casos, os prefixos são diferentes: (A) *apático* usa o prefixo grego *a-* (negação); (B) *diálogo* usa o prefixo grego *dia-* (através de); (C) *alinhado* usa *a-* (derivação parassintética a partir de *linha*); (E) *denunciado* deriva do latim *denuntiare* (prefixo *de-*).",
+      "tip": "Para confirmar um prefixo de negação como \"des-\", retire-o e veja se resta uma palavra autônoma com sentido oposto: des- + preparado; des- + abrigo."
+    },
+    {
+      "id": "2sem25-q52",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 52,
+      "subject": "Matemática",
+      "topic": "Funções",
+      "subtopic": "Valor numérico de função composta / mudança de variável",
+      "difficulty": "facil",
+      "statement": "Considere a função real $f$, definida pela expressão $f(2 - x) = 3x^2$.\n\nAssinale a alternativa que apresenta corretamente o valor de $f(-1)$.",
+      "options": {
+        "A": "0",
+        "B": "3",
+        "C": "16",
+        "D": "27",
+        "E": "48"
+      },
+      "correctAnswer": "D",
+      "explanation": "Para obter $f(-1)$ a partir de $f(2 - x) = 3x^2$, devemos primeiro descobrir qual valor de $x$ faz o argumento $(2 - x)$ ser igual a $-1$:\n$$2 - x = -1 \\implies -x = -3 \\implies x = 3$$\nAgora substituímos $x = 3$ na expressão da função:\n$$f(2 - 3) = 3 \\cdot (3)^2 \\implies f(-1) = 3 \\cdot 9 = 27$$\nAlternativa correta: **(D)**. Atenção à pegadinha clássica da alternativa (B) $3$: ocorre quando o aluno substitui diretamente $x = -1$ em $3x^2$ ($3(-1)^2 = 3$), esquecendo que o argumento é $2 - x$ e não $x$!",
+      "tip": "Quando a função é dada na forma f(expressão em x), NUNCA jogue o número direto no lugar de x: iguale a expressão dentro dos parênteses ao número desejado primeiro!"
+    },
+    {
+      "id": "2sem25-q53",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 53,
+      "subject": "Matemática",
+      "topic": "Geometria Espacial",
+      "subtopic": "Volume do cilindro e conversão de m³ para litros",
+      "difficulty": "facil",
+      "statement": "O Departamento de Saneamento e Meio Ambiente de uma cidade está planejando a construção de um piscinão sustentável para ajudar no combate às enchentes. O piscinão será um reservatório subterrâneo de formato cilíndrico com altura de $5\\text{ m}$ e área da base igual a $200\\,000\\text{ m}^2$.\n\nO volume do piscinão é, em litros, igual a",
+      "options": {
+        "A": "10 000 000.",
+        "B": "20 000 000.",
+        "C": "100 000 000.",
+        "D": "500 000 000.",
+        "E": "1 000 000 000."
+      },
+      "correctAnswer": "E",
+      "explanation": "O volume de um cilindro (ou qualquer prisma) é o produto da área da base pela altura:\n$$V = A_{\\text{base}} \\cdot h = 200\\,000\\text{ m}^2 \\times 5\\text{ m} = 1\\,000\\,000\\text{ m}^3 = 10^6\\text{ m}^3$$\nComo o enunciado pede o volume em **litros** e sabemos que $1\\text{ m}^3 = 1\\,000\\text{ L} = 10^3\\text{ L}$:\n$$V = 10^6 \\times 10^3\\text{ L} = 10^9\\text{ L} = 1\\,000\\,000\\,000\\text{ litros}$$\nAlternativa correta: **(E)**.",
+      "tip": "Decore para a prova toda: 1 m³ = 1 000 litros (acrescente 3 zeros ao passar de m³ para L) e 1 dm³ = 1 litro."
+    },
+    {
+      "id": "2sem25-q54",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 54,
+      "subject": "Multidisciplinar",
+      "topic": "História Contemporânea e Inglês",
+      "subtopic": "Segunda Guerra Mundial, esforço de guerra e reciclagem",
+      "difficulty": "facil",
+      "statement": "Durante a Segunda Guerra Mundial, nos Estados Unidos, foram feitas campanhas publicitárias que chamavam a população a contribuir, de diferentes formas, para os esforços de guerra. Os cartazes ilustram um dos aspectos dessas campanhas.\n\n*<https://tinyurl.com/yj5zaz4u> Acesso em: 26.09.2024.*\n\nA partir dos cartazes, pode-se concluir corretamente que",
+      "images": [
+        {
+          "src": "images/exams/2sem25/q54.png",
+          "alt": "Dois cartazes de propaganda da Segunda Guerra Mundial: à esquerda, três donas de casa carregando jornais e metais com os dizeres \"UP HOUSEWIVES AND AT 'EM! PUT OUT YOUR PAPER · METAL · BONES — THEY MAKE PLANES, GUNS, TANKS, SHIPS, & AMMUNITION\"; à direita, latões separados rotulados COPPER, ALUMINUM, BRONZE, BRASS, RUBBER, IRON, STEEL etc. com os dizeres \"SCRAP! WILL HELP WIN — Don't mix it! COME ON, C-H... DO MORE! THIS ISN'T PEACE — IT'S WAR!!\"."
+        }
+      ],
+      "options": {
+        "A": "a compostagem de resíduos orgânicos, tarefa atribuída às donas de casa, era uma demanda central dos esforços de guerra.",
+        "B": "a insuficiência de matérias-primas para a produção de armamentos impôs a necessidade de separar e reciclar diferentes tipos de materiais.",
+        "C": "a campanha estimula os cidadãos a estocar recursos, como papéis e alimentos enlatados, para resistir aos dias de carestia provocados pela guerra.",
+        "D": "o governo estadunidense promulgou o Plano Nacional dos Resíduos Sólidos para promover crescimento econômico em tempos difíceis.",
+        "E": "os cartazes fazem referência a uma campanha de saúde pública, por meio do reforço dos hábitos de higiene considerados saudáveis."
+      },
+      "correctAnswer": "B",
+      "explanation": "Lendo as mensagens dos dois cartazes:\n- **Cartaz 1:** *“Put out your PAPER · METAL · BONES — They make planes, guns, tanks, ships, & ammunition”* (Disponibilize papel, metal e ossos — eles fabricam aviões, armas, tanques, navios e munição).\n- **Cartaz 2:** *“SCRAP! WILL HELP WIN — Don’t mix it!”* (Sucata ajudará a vencer — não misture!), exibindo recipientes separados para cobre, alumínio, bronze, latão, borracha, ferro, aço, zinco e estanho.\nConclui-se diretamente que a escassez de matérias-primas para a indústria bélica levou à mobilização civil para **separar e reciclar** diversos materiais — alternativa **(B)**. As demais distorcem os cartazes: (A) não trata de compostagem; (C) pede para *entregar* (*put out*) sucata, não estocar; (D) mistura a PNRS brasileira contemporânea; (E) não é campanha de higiene.",
+      "tip": "Em cartazes históricos em inglês, foque nas palavras em destaque: \"SCRAP\" (sucata), \"Don't mix it!\" (não misture = separação) e \"planes, guns, tanks, ammunition\" (armamentos)."
+    },
+    {
+      "id": "2sem25-q55",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 55,
+      "subject": "Química",
+      "topic": "Estudo dos Gases",
+      "subtopic": "Equação de Clapeyron (P·V = n·R·T) e conversão de unidades",
+      "difficulty": "dificil",
+      "statement": "> O diesel comercializado no Brasil é uma mistura que contém atualmente $14\\%$ de biodiesel. Se esse percentual for aumentado para $25\\%$, o Brasil deixará de emitir mais de $330\\text{ milhões de toneladas}$ de $\\text{CO}_2$ em $10\\text{ anos}$.\n>\n> *<https://tinyurl.com/yc568vmh> Acesso em: 01.10.2024. Adaptado.*\n\nConsiderando que a pressão é de $1\\text{ atm}$ e que a temperatura é $300\\text{ K}$, assinale a alternativa a qual indica o volume aproximado de $\\text{CO}_2$, em litros, que deixará de ser emitido pelo Brasil ao realizar a mudança, descrita no texto, na composição do diesel.\n\n**Dados:** massa molar do $\\text{CO}_2 = 44\\text{ g/mol}$, $1\\text{ t} = 10^6\\text{ g}$; Equação de estado de um gás: $P \\cdot V = n \\cdot R \\cdot T$; $R = 0{,}082\\,\\frac{\\text{atm} \\cdot \\text{L}}{\\text{K} \\cdot \\text{mol}}$",
+      "options": {
+        "A": "$1{,}50 \\times 10^{12}$",
+        "B": "$2{,}46 \\times 10^{12}$",
+        "C": "$7{,}50 \\times 10^{12}$",
+        "D": "$4{,}50 \\times 10^{14}$",
+        "E": "$1{,}84 \\times 10^{14}$"
+      },
+      "correctAnswer": "E",
+      "explanation": "Resolvendo passo a passo com notação científica:\n1. **Massa total de $\\text{CO}_2$ em gramas:**\n$$m = 330\\text{ milhões de toneladas} = 330 \\times 10^6\\text{ t} = 330 \\times 10^6 \\times 10^6\\text{ g} = 330 \\times 10^{12}\\text{ g} = 3{,}3 \\times 10^{14}\\text{ g}$$\n2. **Número de mols ($n$) de $\\text{CO}_2$** ($M = 44\\text{ g/mol}$):\n$$n = \\frac{m}{M} = \\frac{330 \\times 10^{12}}{44} = \\frac{30 \\times 10^{12}}{4} = 7{,}5 \\times 10^{12}\\text{ mol}$$\n*(Atenção: o distrator (C) para exatamente aqui, no número de mols!)*\n3. **Volume ($V$) pela equação de Clapeyron** ($P \\cdot V = n \\cdot R \\cdot T$):\n$$1 \\cdot V = (7{,}5 \\times 10^{12}) \\cdot 0{,}082 \\cdot 300$$\nPrimeiro calculamos $0{,}082 \\times 300 = 24{,}6$:\n$$V = 7{,}5 \\times 24{,}6 \\times 10^{12} = 184{,}5 \\times 10^{12} = 1{,}845 \\times 10^{14}\\text{ L} \\approx 1{,}84 \\times 10^{14}\\text{ L}$$\nAlternativa correta: **(E)**.",
+      "tip": "Em contas com Clapeyron a 300 K e 1 atm, multiplique primeiro R·T = 0,082 × 300 = 24,6 L/mol (o volume molar nessa condição) e depois multiplique pelo número de mols!"
+    },
+    {
+      "id": "2sem25-q56",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 56,
+      "subject": "Inglês",
+      "topic": "Interpretação de Infográfico em Inglês",
+      "subtopic": "Definição contextual de vocabulário (food miles)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-10",
+        "instruction": "Leia o texto para responder às questões 56 e 57.",
+        "body": "Observe atentamente o infográfico a seguir.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx56-57.png",
+            "alt": "Infográfico em inglês intitulado \"How far did your fruit commute?\", mostrando as milhas percorridas pelos ingredientes de uma salada de frutas vendida no Reino Unido (Apples from New Zealand: 11,690 Miles; Bananas from Costa Rica: 5,424 Miles; Sugar Cane from Jamaica: 4,683 Miles; Strawberries from USA: 3,666 Miles; Pineapples from Ghana: 3,176 Miles; Grapes from Egypt: 2,181 Miles; Oranges from Morocco: 1,254 Miles; Total: 43,345 Miles), informando que 95% das frutas e 50% dos vegetais no Reino Unido são importados, explicando o conceito de \"food miles\" e finalizando com \"BUY LOCAL & BUY IN SEASON\"."
+          }
+        ],
+        "source": "<https://tinyurl.com/2m2buenx> Acesso em: 30.09.2024."
+      },
+      "statement": "De acordo com o texto, é correto afirmar que a expressão *food miles* pode ser entendida como",
+      "options": {
+        "A": "as milhares de frutas que são consumidas diariamente em diversos países do mundo.",
+        "B": "as milhas alcançadas pelas viagens turísticas na alta temporada dos países apresentados.",
+        "C": "a quantidade de frutas utilizadas para a produção de saladas de frutas nos diversos supermercados do Reino Unido.",
+        "D": "a distância percorrida por diversos alimentos desde o seu país de origem até o consumidor final.",
+        "E": "a quantidade de dióxido de carbono emitido nas viagens comerciais entre o continente americano e o europeu."
+      },
+      "correctAnswer": "D",
+      "explanation": "O quadro explicativo na parte inferior do infográfico define o termo de maneira direta: *“Food miles are the distance a certain food has to travel from its point of origin to its destination - our kitchen table.”* Ou seja, trata-se da **distância percorrida pelos alimentos desde sua origem até o consumidor final** (nossa mesa) — alternativa **(D)**. Note o falso cognato explorado em (A): *miles* significa *milhas* (unidade de distância), e não *milhares* (*thousands*).",
+      "tip": "Cuidado com o falso cognato \"miles\" = milhas (distância), nunca \"milhares\"! Além disso, procure sempre a caixa de texto explicativa nos infográficos."
+    },
+    {
+      "id": "2sem25-q57",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 57,
+      "subject": "Inglês",
+      "topic": "Interpretação de Infográfico em Inglês",
+      "subtopic": "Objetivo comunicativo de campanha ambiental",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem25-ctx-10",
+        "instruction": "Leia o texto para responder às questões 56 e 57.",
+        "body": "Observe atentamente o infográfico a seguir.",
+        "images": [
+          {
+            "src": "images/exams/2sem25/ctx56-57.png",
+            "alt": "Infográfico em inglês intitulado \"How far did your fruit commute?\", mostrando as milhas percorridas pelos ingredientes de uma salada de frutas vendida no Reino Unido (Apples from New Zealand: 11,690 Miles; Bananas from Costa Rica: 5,424 Miles; Sugar Cane from Jamaica: 4,683 Miles; Strawberries from USA: 3,666 Miles; Pineapples from Ghana: 3,176 Miles; Grapes from Egypt: 2,181 Miles; Oranges from Morocco: 1,254 Miles; Total: 43,345 Miles), informando que 95% das frutas e 50% dos vegetais no Reino Unido são importados, explicando o conceito de \"food miles\" e finalizando com \"BUY LOCAL & BUY IN SEASON\"."
+          }
+        ],
+        "source": "<https://tinyurl.com/2m2buenx> Acesso em: 30.09.2024."
+      },
+      "statement": "A campanha tem por objetivo",
+      "options": {
+        "A": "sensibilizar o leitor para consumir produtos alimentícios disponíveis na estação e produzidos na sua região.",
+        "B": "incentivar o leitor a consumir frutas e legumes frescos por serem mais saudáveis e para dinamizar a exportação britânica de *commodities*.",
+        "C": "conscientizar o leitor de como a globalização possibilitou a variedade de oferta de alimentos na mesa dos europeus e dos americanos.",
+        "D": "promover o intercâmbio de sementes e plantas dos mais variados países para sanar a insegurança alimentar no mundo.",
+        "E": "fortalecer a produção agrícola nos países emergentes para o aumento de suas exportações indiretas."
+      },
+      "correctAnswer": "A",
+      "explanation": "Após mostrar que uma simples salada de frutas no Reino Unido acumula 43.345 milhas de transporte (gerando alto impacto ambiental pela emissão de $\\text{CO}_2$), a campanha encerra com a chamada principal em destaque: **“BUY LOCAL & BUY IN SEASON”** (“Compre produtos locais e da estação”). Portanto, seu objetivo é **sensibilizar o leitor para consumir alimentos da estação produzidos na sua própria região** — alternativa **(A)**.",
+      "tip": "Em campanhas publicitárias ou educativas em inglês, o objetivo central quase sempre está resumido no slogan final em letras garrafais (\"BUY LOCAL & BUY IN SEASON\")."
+    },
+    {
+      "id": "2sem25-q58",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 58,
+      "subject": "Matemática",
+      "topic": "Sequências e Progressões",
+      "subtopic": "Progressão Aritmética (PA) e cálculo da razão",
+      "difficulty": "facil",
+      "statement": "Como parte de um projeto ambiental, foram plantadas mudas de árvores frutíferas em um terreno, dispostas em linha reta mantendo sempre a mesma distância entre as árvores.\n\nA primeira muda foi plantada a $2\\text{ metros}$ do início do terreno. A segunda, a uma distância de $(6 + x)\\text{ metros}$ também do início do terreno. E, a terceira, ficou a $18\\text{ metros}$ do início do terreno.\n\nLogo, essa sequência de distâncias forma uma Progressão",
+      "options": {
+        "A": "Aritmética (PA) de razão 4.",
+        "B": "Geométrica (PG) de razão 4.",
+        "C": "Aritmética (PA) de razão 6.",
+        "D": "Geométrica (PG) de razão 8.",
+        "E": "Aritmética (PA) de razão 8."
+      },
+      "correctAnswer": "E",
+      "explanation": "Como as mudas estão em linha reta **mantendo sempre a mesma distância** entre árvores consecutivas, a diferença entre termos consecutivos é constante — logo, trata-se de uma **Progressão Aritmética (PA)** de razão $r$:\n- $a_1 = 2$\n- $a_2 = 6 + x$\n- $a_3 = 18$\nPela fórmula do termo geral da PA ($a_3 = a_1 + 2r$):\n$$18 = 2 + 2r \\implies 2r = 16 \\implies r = 8\\text{ m}$$\n(Conferindo: $a_2 = 2 + 8 = 10$, o que dá $x = 4$ — atenção para não marcar a razão como $4$, que é apenas o valor de $x$ e está na pegadinha (A)!)\nPortanto, é uma **Progressão Aritmética (PA) de razão 8** — alternativa **(E)**.",
+      "tip": "Cuidado com a pegadinha clássica: x = 4 é só a incógnita dentro de (6 + x), mas a questão pediu a RAZÃO da PA (r = 8)!"
+    },
+    {
+      "id": "2sem25-q59",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 59,
+      "subject": "Matemática",
+      "topic": "Análise Combinatória",
+      "subtopic": "Permutação com elementos repetidos (anagramas)",
+      "difficulty": "facil",
+      "statement": "Sabendo que $n! = n \\cdot (n - 1) \\cdot (n - 2) \\dots 3 \\cdot 2 \\cdot 1$, com $n$ natural, pode-se afirmar que o número total de permutações distintas formadas com as 8 letras da palavra SEMENTES é dado por",
+      "options": {
+        "A": "$8!$",
+        "B": "$8! \\div (3! \\cdot 2!)$",
+        "C": "$8! \\div (8 - 8)!$",
+        "D": "$8! \\div (2! \\cdot 2! \\cdot 2!)$",
+        "E": "$8! \\div (2! \\cdot 2!)$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Contamos as frequências de cada letra na palavra **SEMENTES** (total de $8$ letras):\n- **S:** aparece **2 vezes**\n- **E:** aparece **3 vezes**\n- **M:** aparece 1 vez\n- **N:** aparece 1 vez\n- **T:** aparece 1 vez\nPela fórmula da permutação com elementos repetidos ($P_n^{a,b} = \\frac{n!}{a! \\cdot b!}$):\n$$P_8^{3,2} = \\frac{8!}{3! \\cdot 2!} = 8! \\div (3! \\cdot 2!)$$\nAlternativa correta: **(B)**.",
+      "tip": "Riscar e contar cada letra repetida com calma (S-E-M-E-N-T-E-S → 3 letras E e 2 letras S) garante acerto instantâneo em permutações com repetição."
+    },
+    {
+      "id": "2sem25-q60",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 60,
+      "subject": "Física",
+      "topic": "Termologia e Calorimetria",
+      "subtopic": "Calor sensível (Q = m·c·Δθ) e sustentabilidade térmica",
+      "difficulty": "media",
+      "statement": "Uma das práticas de sustentabilidade é o uso de “telhados verdes” ou “eco telhados”. Trata-se de uma cobertura vegetal colocada sobre o telhado de uma construção. Esses telhados têm a função de reduzir a temperatura interna das edificações e melhorar a umidade relativa do ar no local, reduzindo significativamente o alto consumo de energia.\n\nConsidere a cobertura de uma construção sem o uso do telhado verde, mas, sim, de um concreto cujo calor específico do material seja $1\\,000\\text{ J/kg}\\cdot{}^\\circ\\text{C}$ e massa total de $5\\,000\\text{ kg}$. Em uma situação específica, esse material absorve $75\\text{ MJ}$ de energia em um dia de exposição direta ao Sol. Nessa mesma situação, caso fosse usado o telhado verde, a temperatura seria reduzida em $5\\,^\\circ\\text{C}$.\n\nSabendo que $Q = m \\cdot c \\cdot \\Delta\\theta$, assinale a alternativa que apresenta corretamente a variação da temperatura observada, em °C, caso fosse usado o telhado verde nas condições apresentadas.",
+      "options": {
+        "A": "25.",
+        "B": "20.",
+        "C": "15.",
+        "D": "10.",
+        "E": "5."
+      },
+      "correctAnswer": "D",
+      "explanation": "1. **Cálculo da variação de temperatura SEM telhado verde (apenas concreto):**\n- $Q = 75\\text{ MJ} = 75 \\times 10^6\\text{ J}$\n- $m = 5\\,000\\text{ kg} = 5 \\times 10^3\\text{ kg}$\n- $c = 1\\,000\\text{ J/(kg}\\cdot{}^\\circ\\text{C)} = 10^3\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$\nAplicando a equação fundamental da calorimetria ($Q = m \\cdot c \\cdot \\Delta\\theta$):\n$$75 \\times 10^6 = (5 \\times 10^3) \\cdot (10^3) \\cdot \\Delta\\theta_{\\text{concreto}}$$\n$$75 \\times 10^6 = 5 \\times 10^6 \\cdot \\Delta\\theta_{\\text{concreto}} \\implies \\Delta\\theta_{\\text{concreto}} = \\frac{75}{5} = 15\\,^\\circ\\text{C}$$\n2. **Aplicando a redução do telhado verde ($5\\,^\\circ\\text{C}$ a menos):**\n$$\\Delta\\theta_{\\text{verde}} = 15\\,^\\circ\\text{C} - 5\\,^\\circ\\text{C} = 10\\,^\\circ\\text{C}$$\nAlternativa correta: **(D)**. Cuidado com o distrator (C) $15\\,^\\circ\\text{C}$, que é o resultado intermediário *antes* de descontar os $5\\,^\\circ\\text{C}$ do telhado verde!",
+      "tip": "Releia sempre a pergunta final antes de marcar: aqui 15 °C é a variação do concreto puro, mas a pergunta pede COM telhado verde (15 − 5 = 10 °C)!"
+    },
+    {
+      "id": "2sem25-q61",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 61,
+      "subject": "Física",
+      "topic": "Óptica Geométrica",
+      "subtopic": "Reflexão, refração e eficiência de painéis fotovoltaicos",
+      "difficulty": "facil",
+      "statement": "Painéis solares fotovoltaicos convertem energia luminosa em energia elétrica. Entretanto, parte da luz solar que incide sobre eles é refletida em vez absorvida pelo material semicondutor, diminuindo, assim, a eficiência da conversão de energia.\n\nA fim de melhorar essa eficiência, utilizam-se revestimentos antirreflexo. Para isso, escolhem-se revestimentos cujo índice de refração minimize a reflexão e maximize a transmissão, aumentando, consequentemente, a absorção de energia luminosa pelo material semicondutor.\n\nCom base nessas informações, assinale a alternativa que apresenta corretamente a justificativa de como o revestimento antirreflexo aumenta a eficiência dos painéis solares.",
+      "options": {
+        "A": "Diminuir a intensidade da luz refletida pelo material aumenta a quantidade de luz absorvida pelo painel.",
+        "B": "Aumentar a reflexão da luz, ao bloquear a sua transmissão, força-a a ser absorvida pelo material semicondutor.",
+        "C": "Aumentar o ângulo de reflexão e direcionar a luz totalmente para o ambiente externo melhora a eficiência energética do painel.",
+        "D": "Refletir completamente a luz incidente permite que seja alterado o índice de refração e que a luz seja absorvida e convertida em eletricidade.",
+        "E": "Utilizar material com índice de refração nulo entre o ar e o semicondutor minimiza a reflexão da luz e aumenta a quantidade de luz refratada."
+      },
+      "correctAnswer": "A",
+      "explanation": "Pela conservação da energia luminosa incidente na superfície do painel, a parcela de luz que não é refletida é transmitida (refratada) para o interior do semicondutor, onde pode ser absorvida e convertida em energia elétrica. O revestimento antirreflexo tem justamente a função de **diminuir a intensidade da luz refletida**, aumentando a transmissão e, consequentemente, a **quantidade de luz absorvida pelo painel** — alternativa **(A)**. Erros das demais: (B), (C) e (D) afirmam que aumentar/completar a reflexão melhoraria a absorção (contradição direta); (E) é fisicamente impossível, pois o índice de refração absoluto $n = c/v$ de qualquer meio material satisfaz $n \\ge 1$ (nunca pode ser nulo).",
+      "tip": "Lembre de Óptica: o índice de refração absoluto n = c/v é sempre maior ou igual a 1 (jamais zero), e em painéis solares queremos MENOS reflexão e MAIS transmissão/absorção."
+    },
+    {
+      "id": "2sem25-q62",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 62,
+      "subject": "Matemática",
+      "topic": "Geometria Plana e Grandezas",
+      "subtopic": "Área de retângulos, ladrilhamento e proporcionalidade",
+      "difficulty": "facil",
+      "statement": "Uma empresa de placas solares vende placas em formato retangular que medem $1\\text{ metro}$ de largura por $2\\text{ metros}$ de comprimento. Cada placa tem a capacidade de gerar $1{,}2\\text{ kWh}$ de energia por dia, em média, considerando boas condições de insolação.\n\nUm cliente deseja instalar essas placas em seu telhado, que também tem formato retangular e possui medidas de $8\\text{ metros}$ de comprimento por $5\\text{ metros}$ de largura.\n\nSabendo que as placas solares devem ser instaladas de forma a cobrir toda a área disponível no telhado sem sobreposição de placas, assinale a alternativa que indica, em $\\text{kWh}$, a quantidade total de energia que poderá ser gerada em um mês de $30\\text{ dias}$ com o uso dessas placas.",
+      "options": {
+        "A": "180",
+        "B": "240",
+        "C": "360",
+        "D": "540",
+        "E": "720"
+      },
+      "correctAnswer": "E",
+      "explanation": "1. **Quantidade de placas que cabem no telhado (verificando encaixe exato sem sobras):**\n- Área do telhado: $8\\text{ m} \\times 5\\text{ m} = 40\\text{ m}^2$.\n- Área de cada placa: $2\\text{ m} \\times 1\\text{ m} = 2\\text{ m}^2$.\n- Alinhando o lado de $2\\text{ m}$ da placa ao longo dos $8\\text{ m}$ do telhado ($8 \\div 2 = 4$ placas) e o lado de $1\\text{ m}$ ao longo dos $5\\text{ m}$ ($5 \\div 1 = 5$ placas), cobrimos exatamente $100\\%$ do telhado com:\n$$N = 4 \\times 5 = 20\\text{ placas}$$\n2. **Energia diária gerada pelas 20 placas:**\n$$E_{\\text{dia}} = 20 \\times 1{,}2\\text{ kWh} = 24\\text{ kWh/dia}$$\n3. **Energia total em um mês de 30 dias:**\n$$E_{\\text{mês}} = 24 \\times 30 = 720\\text{ kWh}$$\nAlternativa correta: **(E)**.",
+      "tip": "Em problemas de recobrimento de retângulos, cheque sempre se as dimensões permitem encaixe exato (aqui 8 é múltiplo de 2 e 5 é múltiplo de 1 → 4 × 5 = 20 placas)."
+    },
+    {
+      "id": "2sem25-q63",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 63,
+      "subject": "Física",
+      "topic": "Cinemática",
+      "subtopic": "Movimento uniforme (gráfico S × t) e leitura integrada de gráficos",
+      "difficulty": "media",
+      "statement": "Uma revista especializada em automóveis publicou um teste feito com um veículo 2.0 abastecido com gasolina em uma viagem planejada. Nesse teste, eles relacionaram diferentes velocidades ao consumo de combustível do veículo, conforme o gráfico 1.\n\nNo gráfico 2, é possível determinar uma das velocidades aferida do automóvel durante os testes.\n\nConsiderando que cada litro de gasolina emita cerca de $2\\text{ kg}$ de $\\text{CO}_2$, assinale a alternativa correta que apresenta a massa $\\text{CO}_2$, em $\\text{kg}$, emitida pelo veículo nas condições apresentadas.",
+      "images": [
+        {
+          "src": "images/exams/2sem25/q63-g1.png",
+          "alt": "Gráfico 1: Consumo de gasolina (L) em função da Velocidade (km/h), destacando os pontos (80 km/h; 10,0 L), (100 km/h; 12,5 L) e (120 km/h; 20,0 L).",
+          "caption": "Gráfico 1 — Consumo de gasolina versus Velocidade"
+        },
+        {
+          "src": "images/exams/2sem25/q63-g2.png",
+          "alt": "Gráfico 2: Posição (km) em função do Tempo (h), apresentando uma reta crescente passando pelos pontos (0 h; 50 km), (0,5 h; 100 km), (1,0 h; 150 km) e (1,5 h; 200 km).",
+          "caption": "Gráfico 2 — Posição versus Tempo"
+        }
+      ],
+      "options": {
+        "A": "2",
+        "B": "20",
+        "C": "25",
+        "D": "40",
+        "E": "200"
+      },
+      "correctAnswer": "C",
+      "explanation": "Resolvemos integrando a leitura dos dois gráficos:\n1. **Velocidade do automóvel pelo Gráfico 2 ($S \\times t$):**\nComo o gráfico é uma reta, o movimento é uniforme (velocidade constante). Pegando os pontos extremos $(t_0 = 0\\text{ h},\\ S_0 = 50\\text{ km})$ e $(t = 1{,}5\\text{ h},\\ S = 200\\text{ km})$:\n$$v = \\frac{\\Delta S}{\\Delta t} = \\frac{200 - 50}{1{,}5 - 0} = \\frac{150}{1{,}5} = 100\\text{ km/h}$$\n*(Cuidado: não esqueça que o veículo partiu de $S_0 = 50\\text{ km}$, e não de $0$!)*\n2. **Consumo de gasolina pelo Gráfico 1:**\nPara a velocidade $v = 100\\text{ km/h}$, o ponto no Gráfico 1 indica consumo de **$12{,}5\\text{ L}$** de gasolina.\n3. **Massa de $\\text{CO}_2$ emitida:**\nComo cada litro emite $2\\text{ kg}$ de $\\text{CO}_2$:\n$$m_{\\text{CO}_2} = 12{,}5\\text{ L} \\times 2\\text{ kg/L} = 25\\text{ kg}$$\nAlternativa correta: **(C)**.",
+      "tip": "Em gráficos de Posição × Tempo, verifique sempre o ponto inicial no eixo vertical (aqui S₀ = 50 km, não 0!) antes de calcular v = ΔS / Δt."
+    },
+    {
+      "id": "2sem25-q64",
+      "source": "oficial",
+      "examId": "2sem25",
+      "examLabel": "FATEC 2º Sem/2025",
+      "number": 64,
+      "subject": "Geografia",
+      "topic": "Meio Ambiente e Geopolítica Ambiental",
+      "subtopic": "Mercado de créditos de carbono e transição energética",
+      "difficulty": "facil",
+      "statement": "> O crédito de carbono é um mecanismo monetário que visa reduzir ou remover as emissões de dióxido de carbono da atmosfera. Eles são obtidos por meio de diversas iniciativas e projetos.\n>\n> *<https://tinyurl.com/58akfkww> Acesso em: 16.07.2024. Adaptado.*\n\nAssinale a iniciativa que contribui efetivamente para a obtenção dos créditos citados no texto.",
+      "options": {
+        "A": "Ampliar a utilização de combustíveis fósseis, pois eles são responsáveis pela eliminação de dióxido de carbono na natureza.",
+        "B": "Derrubar áreas florestais para a expansão da agricultura mecanizada, uma vez que esta atividade não gera impacto ambiental.",
+        "C": "Incrementar a utilização de altos-fornos para a queima de lixos residenciais e industriais, visando diminuir as áreas de aterro sanitário.",
+        "D": "Incentivar as emissões de $\\text{CO}_2$, pois, dessa maneira, entrarão mais créditos de carbono que impactarão positivamente na economia.",
+        "E": "Implementar e desenvolver tecnologias de energia limpa e renovável para reduzir as emissões de gases de efeito estufa (GEE)."
+      },
+      "correctAnswer": "E",
+      "explanation": "Cada **crédito de carbono** equivale a uma tonelada métrica de $\\text{CO}_2$ equivalente que **deixou de ser emitida** ou foi **removida** da atmosfera por projetos sustentáveis (reflorestamento, conservação florestal, captura de metano ou substituição de matrizes fósseis por fontes renováveis). Logo, **implementar e desenvolver tecnologias de energia limpa e renovável para reduzir emissões de GEE** gera créditos de carbono — alternativa **(E)**. Todas as demais opções (queimar fósseis, desmatar, incinerar lixo em altos-fornos, incentivar emissões de $\\text{CO}_2$) aumentam as emissões de gases de efeito estufa.",
+      "tip": "1 crédito de carbono = 1 tonelada de CO₂ evitada ou capturada; portanto, só projetos que reduzem ou sequestram carbono geram créditos."
+    }
+  ],
+  "essay": {
+    "id": "2sem25-redacao",
+    "source": "oficial",
+    "examId": "2sem25",
+    "examLabel": "Vestibular 2º Sem/2025 (29/06/2025)",
+    "theme": "Como a tecnologia pode afetar o desenvolvimento de uma economia sustentável?",
+    "genres": [
+      "Dissertativo-argumentativo",
+      "Narrativo"
+    ],
+    "texts": [
+      {
+        "label": "Texto I",
+        "body": "Tecnologia sustentável ou ecológica é qualquer tecnologia cujo objetivo é desenvolver produtos que facilitem a vida das pessoas e que também causem menos impactos ambientais.\n\nEsse tipo de tecnologia se tornou um aliado na busca por respostas para os desafios ambientais, como o aquecimento global e a manutenção da sustentabilidade. Um exemplo é o desenvolvimento de projetos de conservação por meio do monitoramento da biodiversidade, do controle de poluição e do mapeamento de áreas de risco ambiental por meio de satélites.",
+        "source": "<https://tinyurl.com/4874u79h> Acesso em: 18.10.2024. Adaptado."
+      },
+      {
+        "label": "Texto II",
+        "body": "Alguns impactos negativos da tecnologia no meio ambiente:\n\n- **Emissões de Gases de Efeito Estufa** — a produção e o uso de tecnologia frequentemente envolvem a queima de combustíveis fósseis, que libera dióxido de carbono e outros gases de efeito estufa na atmosfera.\n- **Esgotamento de Recursos Naturais** — a produção de tecnologia requer a extração de recursos naturais, incluindo minerais raros, o que pode levar ao esgotamento de recursos valiosos e à degradação ambiental.\n- **Resíduos Eletrônicos** — a rápida obsolescência de dispositivos eletrônicos leva a uma quantidade significativa de resíduos eletrônicos que, frequentemente, contêm substâncias tóxicas (como metais pesados) e poluentes, os quais contaminam o solo e a água se não forem adequadamente descartados ou reciclados.",
+        "source": "<https://tinyurl.com/msc24da5> Acesso em: 18.10.2024. Adaptado."
+      },
+      {
+        "label": "Texto III",
+        "image": "images/exams/2sem25/redacao-t3.png",
+        "imageAlt": "Charge de Arionauro mostrando dois catadores remexendo sacos em meio a uma imensa montanha de lixo eletrônico (monitores, gabinetes, teclados e celulares descartados), enquanto um deles ergue um aparelho velho e olha entusiasmado para um grande telão luminoso anunciando \"NOVO CELULAR\".",
+        "source": "<https://tinyurl.com/3xr7vf4b> Acesso em: 18.10.2024. Original colorido."
+      }
+    ],
+    "instructions": [
+      "A partir da coletânea apresentada, elabore um texto narrativo ou um texto dissertativo-argumentativo explorando o tema: \"Como a tecnologia pode afetar o desenvolvimento de uma economia sustentável?\".",
+      "Narração – explore adequadamente os elementos desse gênero: fato(s), personagem(ns), tempo e lugar.",
+      "Dissertação – selecione, organize e relacione os argumentos, fatos e opiniões para sustentar suas ideias e pontos de vista.",
+      "Atribua um título para sua redação.",
+      "Não o redija em versos.",
+      "Organize-o em parágrafos.",
+      "Empregue apenas a norma culta da língua portuguesa.",
+      "Não copie os textos apresentados na coletânea e na prova.",
+      "Utilize apenas caneta de tinta azul ou preta para elaborar a versão definitiva.",
+      "Faça um rascunho antes de passar para a Folha de Redação."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "A tecnologia atua de maneira ambivalente sobre a economia sustentável: pode ser a principal alavanca da transição ecológica, mas, sem regulação ética e circularidade, aprofunda o extrativismo e o descarte predatório.",
+        "O impacto da inovação tecnológica na sustentabilidade depende do modelo econômico que a orienta: quando guiada pela lógica da obsolescência programada, intensifica crises ambientais; quando direcionada à eficiência energética e à economia circular, viabiliza prosperidade de baixo carbono.",
+        "Embora as tecnologias verdes sejam indispensáveis para descarbonizar cadeias produtivas e monitorar biomas, sua eficácia só se concretiza mediante políticas públicas de logística reversa, matriz energética limpa e educação para o consumo consciente."
+      ],
+      "arguments": [
+        "Potencial transformador das tecnologias limpas: energia solar e eólica, hidrogênio verde, agricultura de precisão, sensoriamento remoto por satélites e inteligência artificial aplicada à otimização de redes elétricas reduzem desperdícios e emissões.",
+        "Paradoxo energético e material da digitalização: data centers, modelos de IA generativa e mineração de terras raras e lítio demandam grande volume de eletricidade, água e recursos finitos, transferindo custos ecológicos a países periféricos.",
+        "Obsolescência programada e crise do lixo eletrônico (e-waste): o estímulo incessante à troca de smartphones e dispositivos, retratado na charge de Arionauro, multiplica resíduos tóxicos com metais pesados que contaminam solos e lençóis freáticos.",
+        "Governança, economia circular e regulação: leis de direito ao reparo, ecodesign modular, logística reversa obrigatória e incentivos fiscais à pesquisa sustentável convertem o avanço técnico em aliado genuíno da equidade intergeracional."
+      ],
+      "repertoire": [
+        "Hans Jonas (O Princípio Responsabilidade, 1979): defende uma ética voltada ao futuro, segundo a qual o poder técnico humano deve ser guiado pela cautela para não comprometer a permanência da vida autêntica na Terra.",
+        "Zygmunt Bauman (Vida para Consumo, 2008): analisa a sociedade líquido-moderna na qual mercadorias — especialmente eletrônicos — são rapidamente descartadas para alimentar novos ciclos de desejo, agravando a geração de resíduos.",
+        "Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010): estabelece no Brasil a responsabilidade compartilhada pelo ciclo de vida dos produtos e a obrigatoriedade da logística reversa para eletroeletrônicos.",
+        "Relatório Global E-waste Monitor (ONU/UNITAR, 2024): aponta que o mundo gerou cerca de 62 milhões de toneladas de lixo eletrônico em 2022, com menos de um quarto oficialmente reciclado de forma segura.",
+        "Agenda 2030 da ONU (ODS 9 e ODS 12): propõe conciliar inovação tecnológica e infraestrutura resiliente (ODS 9) com padrões sustentáveis de produção e consumo (ODS 12).",
+        "Sistema DETER/PRODES do INPE (Brasil): exemplo concreto de tecnologia espacial aplicada ao monitoramento em tempo real do desmatamento na Amazônia e no Cerrado."
+      ],
+      "pitfalls": [
+        "Esquecer o título: diferentemente do ENEM, a FATEC exige explicitamente um título obrigatório e bem alinhado à tese.",
+        "Abordar apenas um lado da questão: a pergunta \"Como a tecnologia pode afetar...\" pede análise crítica e equilibrada, considerando tanto os benefícios das tecnologias verdes quanto os riscos ambientais (emissões, mineração, lixo eletrônico).",
+        "Copiar trechos ou dados literais da coletânea ou das questões da própria prova (o caderno inteiro gira em torno de economia verde — use ideias próprias e repertório externo sem parafrasear mecanicamente os enunciados).",
+        "Misturar gêneros: escolha claramente entre o texto dissertativo-argumentativo (mais seguro para sustentar tese e repertório) ou o narrativo, sem fundir os dois.",
+        "Tratar a redação da FATEC como um \"molde ENEM\" engessado: na Fundação FAT, uma conclusão crítica e sintetizadora bem articulada à tese vale muito mais do que uma proposta de intervenção decorada e superficial."
+      ],
+      "sampleTitle": "Entre o código verde e a sucata digital: a tecnologia na encruzilhada sustentável",
+      "sampleEssay": "Desde a Primeira Revolução Industrial, o progresso técnico redefiniu o ritmo de exploração dos recursos naturais e consolidou um modelo econômico pautado pelo crescimento contínuo. No século XXI, contudo, a urgência climática impõe a transição para uma economia sustentável, capaz de conciliar prosperidade material, equidade social e respeito aos limites ecológicos do planeta. Nesse cenário, a tecnologia exerce papel profundamente ambivalente: pode atuar tanto como vetor decisivo da descarbonização quanto como catalisadora de novas formas de degradação ambiental, a depender das escolhas econômicas e éticas que norteiam seu desenvolvimento.\n\nPor um lado, as inovações científicas ampliam de maneira inédita a eficiência produtiva e a capacidade de preservação ambiental. O avanço de fontes renováveis, como a energia solar fotovoltaica e a eólica, aliado a sistemas inteligentes de gestão elétrica, permite substituir matrizes fósseis com custos progressivamente menores. No Brasil, o monitoramento por satélites operado pelo Instituto Nacional de Pesquisas Espaciais (INPE) exemplifica como o sensoriamento remoto fortalece o combate ao desmatamento e orienta políticas de conservação. Além disso, soluções de agricultura de precisão e biotecnologia reduzem o desperdício hídrico e o uso excessivo de insumos químicos, demonstrando que o conhecimento técnico, quando orientado ao interesse coletivo, viabiliza cadeias produtivas mais limpas.\n\nPor outro lado, a expansão tecnológica desprovida de responsabilidade socioambiental produz passivos alarmantes. A fabricação de dispositivos digitais exige a extração intensiva de minerais estratégicos, como lítio e terras raras, enquanto o funcionamento de grandes centros de dados e sistemas de inteligência artificial eleva exponencialmente a demanda por eletricidade. Soma-se a isso a lógica da obsolescência programada, criticada por pensadores como Zygmunt Bauman ao analisar a efemeridade do consumo contemporâneo: estimulados a substituir aparelhos perfeitamente funcionais a cada lançamento, os consumidores alimentam montanhas de resíduos eletrônicos carregados de metais pesados. Conforme alerta a Organização das Nações Unidas, menos de um quarto de todo o lixo eletrônico mundial recebe reciclagem adequada, o que ameaça solos, mananciais e comunidades vulneráveis.\n\nDiante dessa dualidade, fica evidente que a tecnologia não é neutra nem garante, por si só, um futuro ecologicamente equilibrado. Como propôs o filósofo Hans Jonas em seu \"Princípio Responsabilidade\", o poder técnico humano precisa ser submetido a uma ética voltada às próximas gerações. Para que a inovação impulsione efetivamente a economia sustentável, é imprescindível fortalecer instrumentos como a Política Nacional de Resíduos Sólidos, exigir ecodesign durável e direito ao reparo na indústria eletrônica e atrelar a expansão digital a fontes de energia limpa. Apenas subordinando a técnica à circularidade e à prudência ambiental será possível transformar o avanço tecnológico de ameaça silenciosa em alicerce duradouro da sustentabilidade."
+    }
+  }
+}

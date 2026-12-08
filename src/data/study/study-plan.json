@@ -1,0 +1,291 @@
+[
+  {
+    "dayIndex": 1,
+    "dayLabel": "Dia 1 — Terça-feira (08/12)",
+    "title": "Diagnóstico Real (60q) + Núcleo Duro: Português & Matemática",
+    "goal": "Medir seu nível atual no formato oficial de 60 questões (Prova 2SEM26), identificar lacunas no Raio-X e atacar imediatamente Português e Matemática (16 questões juntas — mais de 25% da prova!).",
+    "estimatedHours": "4h00 a 4h30",
+    "tasks": [
+      {
+        "id": "d1-t1",
+        "title": "Simulado Diagnóstico Oficial — FATEC 2º Sem/2026 (60 questões)",
+        "detail": "Configure seu curso/Peso 2 antes de começar! Resolva a prova oficial mais recente no novo formato (60q) em ritmo real, sem consultar gabarito. Objetivo: calibrar tempo e mapear sua nota ponderada inicial (NPC).",
+        "category": "simulado",
+        "targetRoute": "simulados",
+        "durationMin": 120
+      },
+      {
+        "id": "d1-t2",
+        "title": "Raio-X do Simulado & Cadastro no Caderno de Erros",
+        "detail": "Analise quais matérias mais derrubaram sua nota ponderada (atenção dobrada às suas 2 disciplinas de Peso 2!). Leia as resoluções comentadas de TODAS as questões que você errou ou chutou.",
+        "category": "revisao",
+        "targetRoute": "erros",
+        "durationMin": 30
+      },
+      {
+        "id": "d1-t3",
+        "title": "Português Essencial (8 questões na prova): Interpretação, Crase e Conjunções",
+        "detail": "Estude na Apostila os tópicos campeões de Português na Fundação FAT: interpretação crítica, crase, concordância (haver/SE) e valor semântico das conjunções. Depois faça 10 questões filtradas.",
+        "category": "teoria",
+        "targetRoute": "apostila",
+        "subject": "Português",
+        "durationMin": 45
+      },
+      {
+        "id": "d1-t4",
+        "title": "Matemática Essencial (8 questões na prova): Porcentagem, Regra de 3 e Funções",
+        "detail": "Revise os pilares que aparecem em TODA prova da FATEC: fatores de aumento/desconto, regra de três composta, função afim e quadrática (vértice!). Pratique resolvendo 10 questões comentadas.",
+        "category": "questoes",
+        "targetRoute": "questoes",
+        "subject": "Matemática",
+        "durationMin": 45
+      },
+      {
+        "id": "d1-t5",
+        "title": "Sessão Rápida de Flashcards: Português + Matemática",
+        "detail": "Finalize o dia fixando 20 flashcards de Português e Matemática usando repetição espaçada (avalie com sinceridade o que precisa rever amanhã).",
+        "category": "revisao",
+        "targetRoute": "flashcards",
+        "durationMin": 20
+      }
+    ]
+  },
+  {
+    "dayIndex": 2,
+    "dayLabel": "Dia 2 — Quarta-feira (09/12)",
+    "title": "Blitz Peso 2: Matemática & Raciocínio Lógico + Redação #1",
+    "goal": "Turbinar sua nota ponderada dominando as disciplinas de maior retorno (Peso 2 + Raciocínio Lógico + Geometria) e produzir sua primeira Redação cronometrada no padrão FATEC.",
+    "estimatedHours": "3h45 a 4h15",
+    "tasks": [
+      {
+        "id": "d2-t1",
+        "title": "Raciocínio Lógico Intensivo: Equivalências, Negações e Diagramas",
+        "detail": "Domine de vez Tabela-Verdade, Contrapositiva, NEYMAR, MANÉ (negação da condicional), De Morgan, quantificadores (Todo/Nenhum/Algum) e Diagramas de Venn. Em cursos de TI, cada acerto vale 2 pontos!",
+        "category": "teoria",
+        "targetRoute": "apostila",
+        "subject": "Raciocínio Lógico",
+        "durationMin": 50
+      },
+      {
+        "id": "d2-t2",
+        "title": "Bateria de Questões: Raciocínio Lógico + Matemática (Geometria e Estatística)",
+        "detail": "Resolva 15 a 20 questões (oficiais + inéditas) focando em áreas, volumes/litros, Pitágoras, média/mediana, sequências lógicas e verdades/mentiras. Anote cada erro no Caderno de Erros.",
+        "category": "questoes",
+        "targetRoute": "questoes",
+        "subject": "Matemática",
+        "durationMin": 55
+      },
+      {
+        "id": "d2-t3",
+        "title": "Redação #1 Cronometrada — Tema Oficial FATEC 1º Sem/2026",
+        "detail": "Leia os textos motivadores, planeje em 10 min (tese + 2 argumentos + repertório) e escreva uma dissertação de 22 a 28 linhas COM TÍTULO OBRIGATÓRIO em até 50 min. Faça a autoavaliação pelos 5 critérios FATEC!",
+        "category": "redacao",
+        "targetRoute": "redacao",
+        "subject": "Português",
+        "durationMin": 60
+      },
+      {
+        "id": "d2-t4",
+        "title": "Reforço Direcionado nas Suas 2 Matérias de Peso 2",
+        "detail": "Se o seu curso tem Peso 2 em outras matérias (como Física, Química, Biologia, Geografia, História ou Inglês), dedique este bloco exclusivamente a 12 questões delas no Banco de Questões.",
+        "category": "questoes",
+        "targetRoute": "questoes",
+        "durationMin": 40
+      },
+      {
+        "id": "d2-t5",
+        "title": "Flashcards SRS: Raciocínio Lógico + Revisão de Ontem",
+        "detail": "Revise os cards pendentes do Dia 1 e adicione os 16 flashcards de Raciocínio Lógico até acertar equivalências e negações no reflexo!",
+        "category": "revisao",
+        "targetRoute": "flashcards",
+        "subject": "Raciocínio Lógico",
+        "durationMin": 25
+      }
+    ]
+  },
+  {
+    "dayIndex": 3,
+    "dayLabel": "Dia 3 — Quinta-feira (10/12)",
+    "title": "Ciências da Natureza (15q) + Simulado Oficial 1SEM26",
+    "goal": "Garantir pontos preciosos em Biologia, Química e Física focando nos tópicos de altíssima incidência e validar sua evolução no segundo Simulado Oficial de 60 questões.",
+    "estimatedHours": "4h00 a 4h30",
+    "tasks": [
+      {
+        "id": "d3-t1",
+        "title": "Física Express (5q): Cinemática, Leis de Newton, Potência Elétrica (kWh) e Ondas",
+        "detail": "Revise na Apostila e na Folha de Bolso as fórmulas que mais caem (conversão km/h↔m/s, Ohm, P=Ui, kWh, calorimetria, v=λf). Resolva 8 questões focando em leitura de unidades!",
+        "category": "teoria",
+        "targetRoute": "apostila",
+        "subject": "Física",
+        "durationMin": 40
+      },
+      {
+        "id": "d3-t2",
+        "title": "Química Express (5q): Estequiometria, pH, Separação de Misturas e Orgânica",
+        "detail": "Estude os tópicos de maior retorno na FATEC: concentração/diluição, escala de pH, funções orgânicas, chuva ácida e pilhas (CR-AO). Pratique 8 questões comentadas.",
+        "category": "teoria",
+        "targetRoute": "apostila",
+        "subject": "Química",
+        "durationMin": 40
+      },
+      {
+        "id": "d3-t3",
+        "title": "Biologia Express (5q): Ecologia, Citologia, Genética, Imunologia e Doenças",
+        "detail": "Revise eutrofização, ciclo do nitrogênio, vacina vs. soro, osmose, fotossíntese/respiração e doenças transmitidas por vetores. Resolva 8 questões rapidamente.",
+        "category": "teoria",
+        "targetRoute": "apostila",
+        "subject": "Biologia",
+        "durationMin": 35
+      },
+      {
+        "id": "d3-t4",
+        "title": "Simulado Oficial Completo — FATEC 1º Sem/2026 (60 questões)",
+        "detail": "Simule condições reais de prova (sem distrações, cronômetro ativo). Compare sua nota ponderada (NPC) com a do Dia 1 e veja o salto em exatas e natureza!",
+        "category": "simulado",
+        "targetRoute": "simulados",
+        "durationMin": 120
+      },
+      {
+        "id": "d3-t5",
+        "title": "Operação Caderno de Erros + Flashcards de Natureza",
+        "detail": "Limpe as questões erradas do Simulado 1SEM26 entendendo O PORQUÊ de cada erro (falta de conteúdo, conta ou leitura apressada) e rode 20 flashcards de Física, Química e Biologia.",
+        "category": "revisao",
+        "targetRoute": "erros",
+        "durationMin": 35
+      }
+    ]
+  },
+  {
+    "dayIndex": 4,
+    "dayLabel": "Dia 4 — Sexta-feira (11/12)",
+    "title": "Humanas, Inglês & Multidisciplinar (24q!) + Redação #2",
+    "goal": "Fechar os blocos de maior custo-benefício da prova — Multidisciplinar (9q!), História (5q), Geografia (5q) e Inglês (5q) — e treinar uma proposta inédita quente de Redação 2026.",
+    "estimatedHours": "3h45 a 4h30",
+    "tasks": [
+      {
+        "id": "d4-t1",
+        "title": "Multidisciplinar (9 questões — maior bloco!): Tecnologia, ESG, LGPD e Gráficos",
+        "detail": "Leia o guia de Multidisciplinar na Apostila: matriz energética/elétrica brasileira, economia circular, Indústria 4.0, IA/viés algorítmico, LGPD e leitura crítica de gráficos. Resolva 12 questões inéditas.",
+        "category": "teoria",
+        "targetRoute": "apostila",
+        "subject": "Multidisciplinar",
+        "durationMin": 45
+      },
+      {
+        "id": "d4-t2",
+        "title": "História (5q) + Geografia (5q): Brasil Contemporâneo, Biomas, Escalas e Geopolítica",
+        "detail": "Revise linha do tempo do Brasil (Abolição → Era Vargas → Ditadura → Constituição 1988) + cartografia (escalas/fusos), biomas, El Niño, urbanização e blocos econômicos. Faça 12 questões mistas.",
+        "category": "questoes",
+        "targetRoute": "questoes",
+        "subject": "Geografia",
+        "durationMin": 50
+      },
+      {
+        "id": "d4-t3",
+        "title": "Inglês FATEC (5q): Falsos Cognatos, Conectivos e Referência Pronominal",
+        "detail": "Treine a estratégia 'pergunta primeiro, scanning depois' em 10 questões de Inglês (oficiais + inéditas). Memorize os falsos cognatos campeões (actually, pretend, realize, eventually, push).",
+        "category": "questoes",
+        "targetRoute": "questoes",
+        "subject": "Inglês",
+        "durationMin": 35
+      },
+      {
+        "id": "d4-t4",
+        "title": "Redação #2 Cronometrada — Proposta Inédita Quente (IA ou Crise Climática)",
+        "detail": "Escolha uma das 5 Propostas Inéditas FATEC 2026 (recomendado: IA e Mercado de Trabalho ou Eventos Climáticos Extremos). Escreva em 55 min com título impactante, conectivos variados e compare com a redação-modelo!",
+        "category": "redacao",
+        "targetRoute": "redacao",
+        "subject": "Português",
+        "durationMin": 60
+      },
+      {
+        "id": "d4-t5",
+        "title": "Flashcards SRS: História, Geografia, Inglês e Multidisciplinar",
+        "detail": "Bateria de consolidação rápida de 30 flashcards cobrindo datas-chave, falsos cognatos, biomas, escalas e siglas (ESG, LGPD, ODS, SUS).",
+        "category": "revisao",
+        "targetRoute": "flashcards",
+        "durationMin": 30
+      }
+    ]
+  },
+  {
+    "dayIndex": 5,
+    "dayLabel": "Dia 5 — Sábado (12/12)",
+    "title": "Ensaio Geral (Simulado Inédito 60q) + Zerar Erros + Desaceleração",
+    "goal": "Fazer o ensaio final cronometrado com questões inéditas no estilo Fundação FAT, zerar o Caderno de Erros, revisar a Folha de Bolso e descansar cedo para chegar com o cérebro descansado no domingo!",
+    "estimatedHours": "3h30 a 4h00 (+ sono cedo!)",
+    "tasks": [
+      {
+        "id": "d5-t1",
+        "title": "Ensaio Geral Cronometrado — Simulado Inédito Completo (60 questões)",
+        "detail": "Execute o Simulado Inédito de 60 questões no formato exato de amanhã (8 Port, 8 Mat, 9 Multi, 5 de cada demais), simulando a mesma ordem de resolução que você usará na prova real!",
+        "category": "simulado",
+        "targetRoute": "simulados",
+        "durationMin": 125
+      },
+      {
+        "id": "d5-t2",
+        "title": "Missão Zerar o Caderno de Erros",
+        "detail": "Refaça TODAS as questões pendentes no seu Caderno de Erros (especialmente as de Peso 2!). Só descanse quando entender a pegadinha por trás de cada erro recorrente.",
+        "category": "revisao",
+        "targetRoute": "erros",
+        "durationMin": 45
+      },
+      {
+        "id": "d5-t3",
+        "title": "Revisão Panorâmica na Folha de Bolso (Fórmulas, Lógica e Redação)",
+        "detail": "Passe o olho pelos 12 grupos da Folha de Bolso: fórmulas de Matemática e Física, equivalências/negações de Lógica, falsos cognatos de Inglês e conectivos + repertórios coringa de Redação.",
+        "category": "revisao",
+        "targetRoute": "formulas",
+        "durationMin": 30
+      },
+      {
+        "id": "d5-t4",
+        "title": "Kit da Prova Pronto + Higiene do Sono (Parar de Estudar até as 20h!)",
+        "detail": "Separe HOJE à noite: documento oficial original com foto (RG/CNH/Passaporte), 2 canetas esferográficas azul ou preta de corpo transparente, lápis/borracha (se permitido no edital — a folha de respostas é só caneta!), comprovante/local de prova conferido, garrafa de água sem rótulo e lanche leve. Durma pelo menos 8 horas!",
+        "category": "revisao",
+        "targetRoute": "formulas",
+        "durationMin": 20
+      }
+    ]
+  },
+  {
+    "dayIndex": 6,
+    "dayLabel": "Dia 6 — Domingo (13/12) — DIA DA PROVA",
+    "title": "Foco, Calma, Logística e Execução Impecável das 5 Horas",
+    "goal": "Chegar com folga, manter a mente serena e executar a estratégia de gestão de tempo que maximiza sua Nota Final FATEC (80% Objetiva com Peso 2 + 20% Redação).",
+    "estimatedHours": "1h00 pré-prova + 5h00 de prova",
+    "tasks": [
+      {
+        "id": "d6-t1",
+        "title": "Manhã Leve: Café da Manhã Reforçado e Zero Matéria Nova",
+        "detail": "Acorde sem correria, alimente-se bem com comida habitual (nada pesado ou diferente do costume) e evite grupos ansiosos discutindo matéria nova. Você já construiu sua base!",
+        "category": "revisao",
+        "durationMin": 20
+      },
+      {
+        "id": "d6-t2",
+        "title": "Aquecimento de 20 Minutos na Folha de Bolso",
+        "detail": "Faça uma leitura calma e leve apenas dos quadros essenciais: fórmulas de Matemática/Física, MANÉ/NEYMAR de Lógica, regras de crase e o checklist da Redação (lembre do TÍTULO obrigatório!).",
+        "category": "revisao",
+        "targetRoute": "formulas",
+        "durationMin": 20
+      },
+      {
+        "id": "d6-t3",
+        "title": "Checklist de Saída & Logística (Portões Fecham às 13h00!)",
+        "detail": "Saia de casa para chegar ao local de prova por volta das 12h00–12h15 (portões abrem normalmente às 12h15 e FECHAM IMPRETERIVELMENTE às 13h00!). Conferência final na mochila: Documento original com foto + 2 canetas azul/preta transparentes + água sem rótulo + chocolate/barrinha/banana + celular desligado no saquinho lacrado.",
+        "category": "revisao",
+        "durationMin": 15
+      },
+      {
+        "id": "d6-t4",
+        "title": "Estratégia Oficial das 5 Horas de Prova (13h00 às 18h00)",
+        "detail": "1) 13h00–13h10: Leia a proposta de Redação primeiro (seu cérebro vai maturando ideias enquanto você faz as objetivas!). 2) 13h10–15h30: Resolva as 60 questões em 2 rodadas — 1ª rodada rápida garantindo TODAS as fáceis/médias (atenção especial às de Peso 2!); pule questões travadas marcando um asterisco. 3) 15h30–16h45: Rascunhe, revise e passe a limpo a Redação (22–28 linhas COM TÍTULO!). 4) 16h45–17h30: Volte às questões puladas com calma. 5) 17h30–17h55: Passe o gabarito com atenção dupla linha por linha — jamais deixe bolinha em branco!",
+        "category": "simulado",
+        "targetRoute": "formulas",
+        "durationMin": 15
+      }
+    ]
+  }
+]

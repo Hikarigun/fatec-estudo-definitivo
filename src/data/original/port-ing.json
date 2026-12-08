@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "orig-port-01",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Interpretação de Texto",
+    "subtopic": "Ideia Principal e Inferência",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-port-ctx-01",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Cidades-esponja: repensando a drenagem urbana",
+      "body": "Durante décadas, o planejamento urbano brasileiro enfrentou as enchentes com uma lógica predominantemente hidráulica: canalizar córregos em galerias de concreto e acelerar o escoamento das águas pluviais para longe dos bairros centrais. Com a intensificação dos eventos climáticos extremos, porém, esse modelo revelou seus limites. A impermeabilização excessiva do solo impede a infiltração natural da água da chuva, **uma vez que** o asfalto e o concreto criam barreiras contínuas sobre o terreno.\n\nDiante desse cenário, urbanistas e engenheiros têm defendido o conceito de \"cidades-esponja\". Em vez de combater a água como um obstáculo a ser expulso rapidamente, essa abordagem busca absorvê-la, filtrá-la e armazená-la no próprio local onde ela cai. Entre as soluções adotadas estão pavimentos permeáveis, jardins de chuva, telhados verdes e parques lineares alagáveis, frequentemente integrados a sensores de umidade que monitoram o nível de saturação do solo em tempo real. Embora exijam revisão dos planos diretores e investimento público inicial, essas intervenções reduzem drasticamente os prejuízos recorrentes com alagamentos e ainda reabastecem os lençóis freáticos urbanos.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "De acordo com o texto, o modelo das \"cidades-esponja\" diferencia-se da estratégia tradicional de drenagem urbana porque",
+    "options": {
+      "A": "prioriza a ampliação de galerias de concreto para acelerar a expulsão da água das chuvas para fora da cidade.",
+      "B": "substitui integralmente o planejamento público por iniciativas privadas de monitoramento climático.",
+      "C": "propõe reter, infiltrar e aproveitar a água da chuva no próprio espaço urbano, em vez de apenas escoá-la rapidamente.",
+      "D": "elimina a necessidade de investimentos iniciais ao dispensar qualquer alteração nos planos diretores municipais.",
+      "E": "impede a recarga dos lençóis freáticos urbanos para evitar a saturação excessiva do subsolo."
+    },
+    "correctAnswer": "C",
+    "explanation": "O segundo parágrafo contrapõe explicitamente os dois modelos: enquanto a lógica tradicional tenta expulsar a água rapidamente por galerias de concreto, as cidades-esponja buscam \"absorvê-la, filtrá-la e armazená-la no próprio local onde ela cai\", por meio de pisos permeáveis, jardins de chuva e parques alagáveis.\n\n- **(A) Incorreta:** descreve justamente o modelo hidráulico tradicional criticado no 1º parágrafo.\n- **(B) Incorreta:** o texto menciona explicitamente a necessidade de \"investimento público inicial\" e revisão dos planos diretores, não de substituição do poder público.\n- **(D) Incorreta:** contradiz o trecho final, que afirma que essas intervenções \"exigem revisão dos planos diretores e investimento público inicial\".\n- **(E) Incorreta:** ocorre o oposto — o modelo \"ainda reabastece os lençóis freáticos urbanos\".",
+    "tip": "Em questões de comparação de ideias na FATEC, localize conectivos de contraste como 'em vez de' e 'porém', pois eles marcam exatamente a diferença central cobrada no gabarito."
+  },
+  {
+    "id": "orig-port-02",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Coesão e Coerência",
+    "subtopic": "Conectivos Causais",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-01",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Cidades-esponja: repensando a drenagem urbana",
+      "body": "Durante décadas, o planejamento urbano brasileiro enfrentou as enchentes com uma lógica predominantemente hidráulica: canalizar córregos em galerias de concreto e acelerar o escoamento das águas pluviais para longe dos bairros centrais. Com a intensificação dos eventos climáticos extremos, porém, esse modelo revelou seus limites. A impermeabilização excessiva do solo impede a infiltração natural da água da chuva, **uma vez que** o asfalto e o concreto criam barreiras contínuas sobre o terreno.\n\nDiante desse cenário, urbanistas e engenheiros têm defendido o conceito de \"cidades-esponja\". Em vez de combater a água como um obstáculo a ser expulso rapidamente, essa abordagem busca absorvê-la, filtrá-la e armazená-la no próprio local onde ela cai. Entre as soluções adotadas estão pavimentos permeáveis, jardins de chuva, telhados verdes e parques lineares alagáveis, frequentemente integrados a sensores de umidade que monitoram o nível de saturação do solo em tempo real. Embora exijam revisão dos planos diretores e investimento público inicial, essas intervenções reduzem drasticamente os prejuízos recorrentes com alagamentos e ainda reabastecem os lençóis freáticos urbanos.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "No trecho \"A impermeabilização excessiva do solo impede a infiltração natural da água da chuva, **uma vez que** o asfalto e o concreto criam barreiras contínuas sobre o terreno\", a expressão destacada introduz uma relação de causa e pode ser substituída, sem prejuízo de sentido nem de correção gramatical, por",
+    "options": {
+      "A": "visto que.",
+      "B": "conquanto.",
+      "C": "contanto que.",
+      "D": "portanto.",
+      "E": "a fim de que."
+    },
+    "correctAnswer": "A",
+    "explanation": "A locução conjuntiva **uma vez que** introduz a causa/motivo pela qual o solo impermeabilizado impede a infiltração da água (o asfalto e o concreto criam barreiras contínuas). Entre as alternativas, apenas **visto que** tem exatamente o mesmo valor causal e mantém o verbo no modo indicativo (*criam*) sem qualquer alteração sintática.\n\n- **(B) Incorreta:** *conquanto* é conjunção **concessiva** (equivale a *embora*) e exigiria verbo no subjuntivo.\n- **(C) Incorreta:** *contanto que* expressa **condição** (equivale a *desde que*).\n- **(D) Incorreta:** *portanto* é conjunção **conclusiva** (inverteria causa e consequência).\n- **(E) Incorreta:** *a fim de que* expressa **finalidade** (objetivo).",
+    "tip": "Decore o trio causal campeão de provas da FATEC: 'uma vez que' = 'visto que' = 'já que' (todas pedem indicativo e expressam causa)."
+  },
+  {
+    "id": "orig-port-03",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Crase",
+    "subtopic": "Emprego do Acento Indicativo de Crase",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-01",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Cidades-esponja: repensando a drenagem urbana",
+      "body": "Durante décadas, o planejamento urbano brasileiro enfrentou as enchentes com uma lógica predominantemente hidráulica: canalizar córregos em galerias de concreto e acelerar o escoamento das águas pluviais para longe dos bairros centrais. Com a intensificação dos eventos climáticos extremos, porém, esse modelo revelou seus limites. A impermeabilização excessiva do solo impede a infiltração natural da água da chuva, **uma vez que** o asfalto e o concreto criam barreiras contínuas sobre o terreno.\n\nDiante desse cenário, urbanistas e engenheiros têm defendido o conceito de \"cidades-esponja\". Em vez de combater a água como um obstáculo a ser expulso rapidamente, essa abordagem busca absorvê-la, filtrá-la e armazená-la no próprio local onde ela cai. Entre as soluções adotadas estão pavimentos permeáveis, jardins de chuva, telhados verdes e parques lineares alagáveis, frequentemente integrados a sensores de umidade que monitoram o nível de saturação do solo em tempo real. Embora exijam revisão dos planos diretores e investimento público inicial, essas intervenções reduzem drasticamente os prejuízos recorrentes com alagamentos e ainda reabastecem os lençóis freáticos urbanos.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Com base na norma-padrão da língua portuguesa, assinale a alternativa que preenche, correta e respectivamente, as lacunas do período a seguir, elaborado a partir do tema do texto:\n\n*\"_____ medida que as tempestades se tornam frequentes, prefeituras passam _____ investir em áreas permeáveis, garantindo proteção _____ população local.\"*",
+    "options": {
+      "A": "A – à – a",
+      "B": "À – à – a",
+      "C": "A – a – à",
+      "D": "À – à – à",
+      "E": "À – a – à"
+    },
+    "correctAnswer": "E",
+    "explanation": "Analisando cada lacuna segundo as regras de emprego do acento indicativo de crase:\n\n1. **À medida que:** locução conjuntiva proporcional formada por substantivo feminino (*medida*). O acento grave é **obrigatório**.\n2. **passam a investir:** *investir* é um verbo no infinitivo. **Nunca** ocorre crase antes de verbo, pois verbos não admitem artigo definido feminino — logo, apenas a preposição **a**.\n3. **proteção à população local:** o substantivo *proteção* exige a preposição *a* (proteção a alguém) e o substantivo feminino determinado *população local* admite o artigo *a*. A fusão ($a + a$) resulta em **à** (teste do masculino: *garantindo proteção **ao** morador local*).\n\nPortanto, a sequência correta é **À – a – à**, correspondente à alternativa **(E)**.",
+    "tip": "Antes de verbo no infinitivo (como 'a investir', 'a fazer') NUNCA há crase; já na locução proporcional 'à medida que', a crase é sempre obrigatória."
+  },
+  {
+    "id": "orig-port-04",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Interpretação de Texto",
+    "subtopic": "Leitura de Texto e Tabela",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-port-ctx-02",
+      "instruction": "Leia o texto e analise o quadro para responder às questões.",
+      "title": "Leitura em telas e compreensão profunda",
+      "body": "Um estudo conduzido com 1.200 universitários brasileiros comparou a compreensão de textos técnicos complexos em três suportes distintos: papel impresso, leitor digital com tela *e-ink* (sem conexão à internet) e smartphone conectado à rede. Os participantes tiveram de responder a questões de inferência e síntese argumentativa imediatamente após a leitura.\n\n| Suporte de leitura | Compreensão profunda (acertos) | Interrupções médias por sessão | Percepção de cansaço visual |\n| :--- | :---: | :---: | :---: |\n| Papel impresso | 82% | 0,4 | Baixa |\n| Leitor digital (*e-ink*, offline) | 79% | 0,6 | Baixa |\n| Smartphone conectado | 61% | 4,8 | Alta |\n\nOs resultados revelaram que os leitores em smartphones apresentaram maior fragmentação da atenção. Segundo os pesquisadores, **esse padrão** não decorre da tela em si, mas do hábito de alternar rapidamente entre notificações, mensagens e leitura em varredura. Já os leitores de dispositivos com tela *e-ink* sem conexão à internet mantiveram desempenho muito próximo ao do papel, o que **lhes** garantiu melhor retenção de argumentos complexos.",
+      "source": "Texto e dados originais elaborados no estilo FATEC."
+    },
+    "statement": "A partir da leitura conjunta do texto e do quadro, conclui-se corretamente que",
+    "options": {
+      "A": "qualquer formato digital inviabiliza a compreensão profunda de textos técnicos, independentemente do tipo de tela.",
+      "B": "a queda no desempenho em smartphones relaciona-se sobretudo às interrupções frequentes e à leitura fragmentada, e não ao meio digital isoladamente.",
+      "C": "os estudantes que leram no papel impresso sofreram mais interrupções por sessão do que os usuários de leitores *e-ink*.",
+      "D": "o leitor digital *e-ink* superou o papel impresso na taxa de compreensão profunda por eliminar completamente o cansaço visual.",
+      "E": "o uso de smartphones conectados elevou a retenção de argumentos complexos graças à rapidez da leitura em varredura."
+    },
+    "correctAnswer": "B",
+    "explanation": "O texto afirma explicitamente que a maior fragmentação da atenção \"não decorre da tela em si, mas do hábito de alternar rapidamente entre notificações, mensagens e leitura em varredura\", o que é corroborado pelo quadro: o leitor digital *e-ink* offline obteve 79% de acertos (próximo aos 82% do papel) com apenas 0,6 interrupção, enquanto o smartphone conectado caiu para 61% com 4,8 interrupções.\n\n- **(A) Incorreta:** generalização falsa, desmentida pelo bom desempenho do leitor digital *e-ink* (79%).\n- **(C) Incorreta:** no quadro, o papel teve 0,4 interrupção média, menos que o *e-ink* (0,6).\n- **(D) Incorreta:** o papel teve 82% e o *e-ink* teve 79% (não superou o papel), e ambos tiveram percepção de cansaço visual \"baixa\".\n- **(E) Incorreta:** contradiz frontalmente os dados (o smartphone teve o pior índice: 61%).",
+    "tip": "Em questões com tabela na FATEC, desconfie de palavras absolutistas como 'qualquer', 'completamente' ou 'nunca' e confira cada número antes de marcar."
+  },
+  {
+    "id": "orig-port-05",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Coesão e Coerência",
+    "subtopic": "Referenciação Pronominal",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-02",
+      "instruction": "Leia o texto e analise o quadro para responder às questões.",
+      "title": "Leitura em telas e compreensão profunda",
+      "body": "Um estudo conduzido com 1.200 universitários brasileiros comparou a compreensão de textos técnicos complexos em três suportes distintos: papel impresso, leitor digital com tela *e-ink* (sem conexão à internet) e smartphone conectado à rede. Os participantes tiveram de responder a questões de inferência e síntese argumentativa imediatamente após a leitura.\n\n| Suporte de leitura | Compreensão profunda (acertos) | Interrupções médias por sessão | Percepção de cansaço visual |\n| :--- | :---: | :---: | :---: |\n| Papel impresso | 82% | 0,4 | Baixa |\n| Leitor digital (*e-ink*, offline) | 79% | 0,6 | Baixa |\n| Smartphone conectado | 61% | 4,8 | Alta |\n\nOs resultados revelaram que os leitores em smartphones apresentaram maior fragmentação da atenção. Segundo os pesquisadores, **esse padrão** não decorre da tela em si, mas do hábito de alternar rapidamente entre notificações, mensagens e leitura em varredura. Já os leitores de dispositivos com tela *e-ink* sem conexão à internet mantiveram desempenho muito próximo ao do papel, o que **lhes** garantiu melhor retenção de argumentos complexos.",
+      "source": "Texto e dados originais elaborados no estilo FATEC."
+    },
+    "statement": "No último parágrafo do texto, as expressões destacadas **\"esse padrão\"** e **\"lhes\"** retomam, correta e respectivamente,",
+    "options": {
+      "A": "o desempenho próximo ao do papel — aos pesquisadores do estudo.",
+      "B": "o hábito de alternar entre notificações — aos textos técnicos complexos.",
+      "C": "a compreensão em três suportes distintos — aos leitores em smartphones.",
+      "D": "a maior fragmentação da atenção — aos leitores de dispositivos com tela *e-ink* sem conexão à internet.",
+      "E": "a percepção de cansaço visual — aos 1.200 universitários brasileiros."
+    },
+    "correctAnswer": "D",
+    "explanation": "A coesão anafórica (retomada de referentes já mencionados) funciona da seguinte maneira no parágrafo:\n\n1. **\"esse padrão\"** retoma o comportamento descrito na frase imediatamente anterior: a **maior fragmentação da atenção** observada nos leitores em smartphones (note que o texto explica que *esse padrão* decorre do hábito de alternar entre notificações — portanto, o hábito é a causa, não o referente de *esse padrão*!).\n2. **\"lhes\"** (objeto indireto de *garantiu*: garantiu *a quem*?) refere-se ao sujeito da oração anterior: **os leitores de dispositivos com tela *e-ink* sem conexão à internet**.\n\nAs demais alternativas trocam os referentes por termos distantes ou confundem causa com consequência.",
+    "tip": "Para confirmar o referente de um pronome ('esse', 'lhes', 'o qual'), substitua o pronome pelo termo candidato diretamente na frase e verifique se o sentido permanece lógico."
+  },
+  {
+    "id": "orig-port-06",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Vozes Verbais",
+    "subtopic": "Transposição de Voz Ativa para Voz Passiva",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-02",
+      "instruction": "Leia o texto e analise o quadro para responder às questões.",
+      "title": "Leitura em telas e compreensão profunda",
+      "body": "Um estudo conduzido com 1.200 universitários brasileiros comparou a compreensão de textos técnicos complexos em três suportes distintos: papel impresso, leitor digital com tela *e-ink* (sem conexão à internet) e smartphone conectado à rede. Os participantes tiveram de responder a questões de inferência e síntese argumentativa imediatamente após a leitura.\n\n| Suporte de leitura | Compreensão profunda (acertos) | Interrupções médias por sessão | Percepção de cansaço visual |\n| :--- | :---: | :---: | :---: |\n| Papel impresso | 82% | 0,4 | Baixa |\n| Leitor digital (*e-ink*, offline) | 79% | 0,6 | Baixa |\n| Smartphone conectado | 61% | 4,8 | Alta |\n\nOs resultados revelaram que os leitores em smartphones apresentaram maior fragmentação da atenção. Segundo os pesquisadores, **esse padrão** não decorre da tela em si, mas do hábito de alternar rapidamente entre notificações, mensagens e leitura em varredura. Já os leitores de dispositivos com tela *e-ink* sem conexão à internet mantiveram desempenho muito próximo ao do papel, o que **lhes** garantiu melhor retenção de argumentos complexos.",
+      "source": "Texto e dados originais elaborados no estilo FATEC."
+    },
+    "statement": "Considere a seguinte frase, elaborada com base no texto:\n\n*\"Os pesquisadores avaliaram o desempenho de mil e duzentos estudantes em três suportes distintos.\"*\n\nTranspondo essa frase para a voz passiva analítica, mantendo-se o mesmo tempo e modo verbal e respeitando a norma-padrão, obtém-se:",
+    "options": {
+      "A": "O desempenho de mil e duzentos estudantes foi avaliado pelos pesquisadores em três suportes distintos.",
+      "B": "O desempenho de mil e duzentos estudantes foram avaliados pelos pesquisadores em três suportes distintos.",
+      "C": "O desempenho de mil e duzentos estudantes era avaliado pelos pesquisadores em três suportes distintos.",
+      "D": "O desempenho de mil e duzentos estudantes seria avaliado pelos pesquisadores em três suportes distintos.",
+      "E": "Avaliaram-se o desempenho de mil e duzentos estudantes pelos pesquisadores em três suportes distintos."
+    },
+    "correctAnswer": "A",
+    "explanation": "Na transposição da voz ativa para a voz passiva analítica:\n\n1. O **objeto direto** (*o desempenho de mil e duzentos estudantes*) torna-se **sujeito paciente**. Seu núcleo é **desempenho** (masculino singular).\n2. O verbo principal (*avaliaram*, no **pretérito perfeito do indicativo**) transforma-se na locução *verbo ser no mesmo tempo + particípio*, concordando com o núcleo do sujeito paciente (*desempenho*): **foi avaliado**.\n3. O sujeito agente (*Os pesquisadores*) passa a **agente da passiva**: *pelos pesquisadores*.\n\n- **(B) Incorreta:** erro de concordância — o verbo não concorda com o adjunto *estudantes*, mas com o núcleo *desempenho*.\n- **(C) e (D) Incorretas:** alteraram o tempo verbal para pretérito imperfeito (*era*) e futuro do pretérito (*seria*).\n- **(E) Incorreta:** usa voz passiva sintética com erro de concordância (*Avaliaram-se o desempenho*, em vez de *Avaliou-se*) e de forma inadequada com agente expresso.",
+    "tip": "Na passagem da ativa para a passiva analítica, o verbo auxiliar 'ser' SEMPRE herda o tempo exato do verbo original (avaliaram -> foi avaliado) e concorda com o núcleo do novo sujeito."
+  },
+  {
+    "id": "orig-port-07",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Gêneros Textuais",
+    "subtopic": "Crônica e Finalidade Comunicativa",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-port-ctx-03",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Doze minutos sem sinal",
+      "body": "Às sete da manhã, o vagão do metrô se transforma num arquipélago de ilhas invisíveis. Os passageiros — quase todos blindados por fones com cancelamento de ruído — evitam trocar olhares enquanto rolam feeds infinitos no vidro iluminado dos celulares. Embora estejamos ombro a ombro, cada pessoa habita um fuso horário afetivo diferente.\n\nNa última terça-feira, porém, uma falha de energia deteve a composição no meio do túnel e derrubou o sinal de internet. Nos primeiros segundos, reinou o desconforto de quem perde a bússola. Depois, como num ensaio combinado, os fones começaram a cair dos ouvidos. Uma senhora comentou com ironia que o atraso era o único luxo gratuito da semana; um rapaz de mochila emprestou seu leque portátil à moça ao lado; dois desconhecidos descobriram que desciam na mesma estação havia três anos sem jamais terem trocado um \"bom dia\".\n\nPor exatos doze minutos, o vagão deixou de ser corredor e voltou a ser praça. Quando as luzes piscaram e os celulares vibraram em uníssono anunciando a volta da conexão, ninguém disse nada — mas todos recolocaram seus fones um pouco mais devagar.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Considerando a linguagem, a estrutura e a temática do texto \"Doze minutos sem sinal\", pode-se classificá-lo como uma crônica cujo propósito comunicativo principal é",
+    "options": {
+      "A": "apresentar um relatório técnico sobre falhas no sistema de energia e telecomunicações do transporte metroviário.",
+      "B": "convencer os leitores, por meio de estatísticas formais, a abandonarem definitivamente o uso de smartphones.",
+      "C": "ensinar protocolos de segurança que devem ser seguidos pelos passageiros durante paradas emergenciais em túneis.",
+      "D": "noticiar, com objetividade jornalística imparcial, um incidente ocorrido na linha metropolitana na última terça-feira.",
+      "E": "refletir, a partir de um episódio banal do cotidiano urbano, sobre o isolamento digital e o valor do convívio presencial."
+    },
+    "correctAnswer": "E",
+    "explanation": "A **crônica** caracteriza-se por partir de um fato simples do cotidiano (uma parada de doze minutos no metrô sem sinal de internet) para elaborar, em tom subjetivo, leve e reflexivo, uma observação sobre o comportamento humano contemporâneo — neste caso, como a hiperconexão digital isola as pessoas fisicamente próximas e como sua breve interrupção restaurou o convívio.\n\n- **(A) Incorreta:** não há linguagem técnica nem diagnóstico de engenharia.\n- **(B) Incorreta:** não há estatísticas nem discurso proibitivo contra smartphones.\n- **(C) Incorreta:** não é um texto instrucional/injuntivo de segurança.\n- **(D) Incorreta:** embora mencione um episódio na terça-feira, o foco é poético e reflexivo (\"arquipélago de ilhas invisíveis\", \"voltou a ser praça\"), e não noticioso imparcial.",
+    "tip": "Reconheça a crônica na FATEC pela fórmula clássica: cena comum do dia a dia + linguagem leve/figurada + reflexão sutil sobre a vida em sociedade."
+  },
+  {
+    "id": "orig-port-08",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Figuras de Linguagem",
+    "subtopic": "Metáfora",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-03",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Doze minutos sem sinal",
+      "body": "Às sete da manhã, o vagão do metrô se transforma num arquipélago de ilhas invisíveis. Os passageiros — quase todos blindados por fones com cancelamento de ruído — evitam trocar olhares enquanto rolam feeds infinitos no vidro iluminado dos celulares. Embora estejamos ombro a ombro, cada pessoa habita um fuso horário afetivo diferente.\n\nNa última terça-feira, porém, uma falha de energia deteve a composição no meio do túnel e derrubou o sinal de internet. Nos primeiros segundos, reinou o desconforto de quem perde a bússola. Depois, como num ensaio combinado, os fones começaram a cair dos ouvidos. Uma senhora comentou com ironia que o atraso era o único luxo gratuito da semana; um rapaz de mochila emprestou seu leque portátil à moça ao lado; dois desconhecidos descobriram que desciam na mesma estação havia três anos sem jamais terem trocado um \"bom dia\".\n\nPor exatos doze minutos, o vagão deixou de ser corredor e voltou a ser praça. Quando as luzes piscaram e os celulares vibraram em uníssono anunciando a volta da conexão, ninguém disse nada — mas todos recolocaram seus fones um pouco mais devagar.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "No período inicial — *\"Às sete da manhã, o vagão do metrô se transforma num arquipélago de ilhas invisíveis\"* —, o autor constrói sentido figurado predominantemente por meio de",
+    "options": {
+      "A": "metonímia, ao substituir a parte pelo todo para nomear o transporte público.",
+      "B": "metáfora, ao identificar os passageiros isolados no vagão a um conjunto de ilhas separadas, por comparação implícita.",
+      "C": "eufemismo, ao suavizar a gravidade dos problemas mecânicos enfrentados no transporte coletivo.",
+      "D": "catacrese, ao empregar uma expressão desgastada pelo uso por falta de termo próprio na língua.",
+      "E": "onomatopeia, ao reproduzir graficamente os sons emitidos pelo vagão e pelos fones de ouvido."
+    },
+    "correctAnswer": "B",
+    "explanation": "A **metáfora** consiste na transferência de sentido baseada numa relação de semelhança (comparação implícita, sem o conectivo *como*). Chamar o vagão cheio de passageiros isolados de \"arquipélago de ilhas invisíveis\" transfere a imagem geográfica de terras cercadas e separadas umas das outras para expressar o isolamento emocional de quem está fisicamente próximo.\n\n- **(A) Incorreta:** metonímia baseia-se em contiguidade lógica (ex.: *ler Machado*, *beber um copo*), não em semelhança figurada criativa.\n- **(C) Incorreta:** não há suavização de uma ideia chocante ou trágica.\n- **(D) Incorreta:** catacrese ocorre em expressões já cristalizadas por falta de nome específico (*braço da cadeira*, *pé da mesa*).\n- **(E) Incorreta:** não há imitação de ruídos ou sons no trecho.",
+    "tip": "Metáfora é comparação SEM conectivo ('o vagão é/vira um arquipélago'); se houvesse 'como' ('como num ensaio combinado'), seria comparação (símile)."
+  },
+  {
+    "id": "orig-port-09",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Pontuação",
+    "subtopic": "Emprego de Travessões",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-03",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Doze minutos sem sinal",
+      "body": "Às sete da manhã, o vagão do metrô se transforma num arquipélago de ilhas invisíveis. Os passageiros — quase todos blindados por fones com cancelamento de ruído — evitam trocar olhares enquanto rolam feeds infinitos no vidro iluminado dos celulares. Embora estejamos ombro a ombro, cada pessoa habita um fuso horário afetivo diferente.\n\nNa última terça-feira, porém, uma falha de energia deteve a composição no meio do túnel e derrubou o sinal de internet. Nos primeiros segundos, reinou o desconforto de quem perde a bússola. Depois, como num ensaio combinado, os fones começaram a cair dos ouvidos. Uma senhora comentou com ironia que o atraso era o único luxo gratuito da semana; um rapaz de mochila emprestou seu leque portátil à moça ao lado; dois desconhecidos descobriram que desciam na mesma estação havia três anos sem jamais terem trocado um \"bom dia\".\n\nPor exatos doze minutos, o vagão deixou de ser corredor e voltou a ser praça. Quando as luzes piscaram e os celulares vibraram em uníssono anunciando a volta da conexão, ninguém disse nada — mas todos recolocaram seus fones um pouco mais devagar.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Na frase *\"Os passageiros — quase todos blindados por fones com cancelamento de ruído — evitam trocar olhares\"*, os travessões foram empregados com a finalidade de",
+    "options": {
+      "A": "indicar a mudança de interlocutor em um diálogo direto entre passageiros.",
+      "B": "separar obrigatoriamente o sujeito do predicado por meio de pausa conclusiva.",
+      "C": "isolar uma informação explicativa intercalada, podendo ser substituídos por vírgulas ou parênteses sem prejuízo gramatical.",
+      "D": "introduzir uma citação literal retirada de outro texto publicado anteriormente.",
+      "E": "marcar a elipse de um verbo já mencionado na oração anterior."
+    },
+    "correctAnswer": "C",
+    "explanation": "O par de travessões isola o segmento intercalado *\"quase todos blindados por fones com cancelamento de ruído\"*, que acrescenta um esclarecimento/caracterização sobre o sujeito (*Os passageiros*). Esse tipo de intercalação explicativa pode ser demarcado igualmente por **duas vírgulas** ou por **parênteses**, mantendo a correção sintática e o sentido essencial (mudando apenas o grau de destaque estilístico).\n\n- **(A) Incorreta:** não há discurso direto nem alternância de falantes.\n- **(B) Incorreta:** nunca se separa sujeito de predicado com uma pausa simples; aqui os travessões funcionam em par para isolar o termo intercalado, e não para separar sujeito e verbo.\n- **(D) Incorreta:** citações literais costumam usar aspas (ou dois-pontos + aspas).\n- **(E) Incorreta:** não ocorre omissão (elipse) verbal nesse segmento.",
+    "tip": "Quando aparecem em PAR no meio de uma frase, os travessões funcionam como vírgulas duplas ou parênteses: servem para destacar um termo explicativo intercalado."
+  },
+  {
+    "id": "orig-port-10",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Interpretação de Texto",
+    "subtopic": "Tese e Argumentação",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-04",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Automação criativa e o valor da autoria humana",
+      "body": "A difusão das ferramentas de inteligência artificial generativa tem sido **tão acelerada que** a legislação de direitos autorais ainda não conseguiu acompanhar seus impactos. Em estúdios de design, agências de conteúdo e redações, softwares capazes de produzir ilustrações, códigos e textos em segundos já aceleram rascunhos e automatizam tarefas repetitivas.\n\nO problema surge quando essa eficiência técnica é confundida com criação autônoma. Modelos generativos operam por meio da recombinação estatística de acervos imensos produzidos previamente por artistas, jornalistas, programadores e tradutores humanos — muitas vezes utilizados no treinamento sem consentimento ou remuneração. Por isso, o debate contemporâneo não deve opor de maneira simplista \"progresso tecnológico\" e \"resistência ao novo\". O verdadeiro desafio consiste em estabelecer regras claras de transparência sobre as bases de dados e mecanismos justos de remuneração autoral, assegurando que a inovação tecnológica fortaleça — e não precarize — o trabalho criativo humano.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Com base na leitura do texto, o ponto de vista defendido pelo autor em relação à inteligência artificial generativa caracteriza-se por",
+    "options": {
+      "A": "rejeitar qualquer emprego de algoritmos em estúdios e redações por considerá-los ineficientes até mesmo em tarefas repetitivas.",
+      "B": "defender que os softwares generativos possuem criatividade autônoma equivalente à dos artistas humanos.",
+      "C": "afirmar que a legislação de direitos autorais atual já resolve plenamente a remuneração pelo treinamento de algoritmos.",
+      "D": "reconhecer a utilidade prática dessas ferramentas em etapas operacionais, mas defender transparência e regulamentação que protejam a autoria humana.",
+      "E": "propor o encerramento imediato da inovação tecnológica como única forma de impedir a precarização do trabalho criativo."
+    },
+    "correctAnswer": "D",
+    "explanation": "O texto adota uma posição equilibrada e crítica: no 1º parágrafo reconhece que as ferramentas \"aceleram rascunhos e automatizam tarefas repetitivas\"; no 2º parágrafo recusa a falsa oposição entre \"progresso tecnológico\" e \"resistência ao novo\", defendendo \"regras claras de transparência sobre as bases de dados e mecanismos justos de remuneração autoral\".\n\n- **(A) e (E) Incorretas:** extremos que contradizem a recusa do autor à polarização simplista.\n- **(B) Incorreta:** o autor afirma exatamente o contrário — os modelos fazem \"recombinação estatística de acervos\", não criação autônoma.\n- **(C) Incorreta:** o 1º período afirma que a legislação \"ainda não conseguiu acompanhar seus impactos\".",
+    "tip": "Artigos opinativos da FATEC raramente defendem extremos ('proibir tudo' ou 'liberar tudo'); procure a alternativa que sintetiza a nuance argumentativa do autor."
+  },
+  {
+    "id": "orig-port-11",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Coesão e Coerência",
+    "subtopic": "Relações de Causa e Consequência",
+    "difficulty": "dificil",
+    "sharedContext": {
+      "id": "orig-port-ctx-04",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Automação criativa e o valor da autoria humana",
+      "body": "A difusão das ferramentas de inteligência artificial generativa tem sido **tão acelerada que** a legislação de direitos autorais ainda não conseguiu acompanhar seus impactos. Em estúdios de design, agências de conteúdo e redações, softwares capazes de produzir ilustrações, códigos e textos em segundos já aceleram rascunhos e automatizam tarefas repetitivas.\n\nO problema surge quando essa eficiência técnica é confundida com criação autônoma. Modelos generativos operam por meio da recombinação estatística de acervos imensos produzidos previamente por artistas, jornalistas, programadores e tradutores humanos — muitas vezes utilizados no treinamento sem consentimento ou remuneração. Por isso, o debate contemporâneo não deve opor de maneira simplista \"progresso tecnológico\" e \"resistência ao novo\". O verdadeiro desafio consiste em estabelecer regras claras de transparência sobre as bases de dados e mecanismos justos de remuneração autoral, assegurando que a inovação tecnológica fortaleça — e não precarize — o trabalho criativo humano.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "No primeiro período do texto — *\"A difusão das ferramentas de inteligência artificial generativa tem sido **tão acelerada que** a legislação de direitos autorais ainda não conseguiu acompanhar seus impactos\"* —, a oração introduzida pela estrutura correlativa destacada expressa uma relação lógico-semântica de",
+    "options": {
+      "A": "consequência.",
+      "B": "causa.",
+      "C": "finalidade.",
+      "D": "concessão.",
+      "E": "condição."
+    },
+    "correctAnswer": "A",
+    "explanation": "As estruturas correlativas **tão ... que**, **tanto ... que**, **tal ... que** e **tamanho ... que** introduzem **orações subordinadas adverbiais consecutivas**, indicando o **efeito (consequência)** resultante da intensidade expressa na oração principal. Aqui, a rapidez extrema da difusão (causa) gerou como **consequência** o fato de a legislação ainda não ter conseguido acompanhar seus impactos.\n\n- **(B) Incorreta:** pegadinha clássica! A causa está na 1ª oração (*difusão acelerada*); a oração iniciada por *que* traz o resultado/consequência.\n- **(C), (D) e (E) Incorretas:** não há objetivo (*para que*), ressalva (*embora*) nem hipótese (*caso*).",
+    "tip": "Viu 'tão... que', 'tanto... que' ou 'tal... que'? É oração CONSECUTIVA (consequência) — nunca confunda com causa!"
+  },
+  {
+    "id": "orig-port-12",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Concordância Verbal",
+    "subtopic": "Partícula SE e Verbos Impessoais",
+    "difficulty": "dificil",
+    "sharedContext": {
+      "id": "orig-port-ctx-04",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Automação criativa e o valor da autoria humana",
+      "body": "A difusão das ferramentas de inteligência artificial generativa tem sido **tão acelerada que** a legislação de direitos autorais ainda não conseguiu acompanhar seus impactos. Em estúdios de design, agências de conteúdo e redações, softwares capazes de produzir ilustrações, códigos e textos em segundos já aceleram rascunhos e automatizam tarefas repetitivas.\n\nO problema surge quando essa eficiência técnica é confundida com criação autônoma. Modelos generativos operam por meio da recombinação estatística de acervos imensos produzidos previamente por artistas, jornalistas, programadores e tradutores humanos — muitas vezes utilizados no treinamento sem consentimento ou remuneração. Por isso, o debate contemporâneo não deve opor de maneira simplista \"progresso tecnológico\" e \"resistência ao novo\". O verdadeiro desafio consiste em estabelecer regras claras de transparência sobre as bases de dados e mecanismos justos de remuneração autoral, assegurando que a inovação tecnológica fortaleça — e não precarize — o trabalho criativo humano.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Assinale a alternativa em que a frase, elaborada a partir da temática do texto, respeita integralmente as regras de **concordância verbal** da norma-padrão da língua portuguesa.",
+    "options": {
+      "A": "Fazem alguns anos que os debates sobre direitos autorais na era da inteligência artificial ganharam destaque internacional.",
+      "B": "Devem haver critérios transparentes para remunerar artistas cujas obras servem ao treinamento de algoritmos.",
+      "C": "Discutem-se, nos fóruns jurídicos internacionais, novas regras para a atribuição de autoria digital.",
+      "D": "Precisam-se de leis atualizadas que protejam a propriedade intelectual diante da automação criativa.",
+      "E": "Nem todos os especialistas em tecnologia concorda com restrições rígidas ao treinamento de modelos generativos."
+    },
+    "correctAnswer": "C",
+    "explanation": "Analisando cada alternativa segundo a norma-padrão:\n\n- **(C) Correta:** o verbo *discutir* é transitivo direto (quem discute, discute algo); portanto, o **se** atua como **pronome apassivador** e o sujeito paciente é *novas regras para a atribuição de autoria digital* (plural). Assim, o verbo vai corretamente para o plural: **Discutem-se** (= *Novas regras são discutidas*).\n- **(A) Incorreta:** o verbo *fazer* indicando tempo decorrido é **impessoal** e fica sempre na 3ª pessoa do singular (*Faz alguns anos*).\n- **(B) Incorreta:** o verbo *haver* no sentido de *existir* é **impessoal** e transmite essa impessoalidade ao verbo auxiliar da locução (*Deve haver critérios*).\n- **(D) Incorreta:** *precisar de* é transitivo indireto; logo, o *se* é **índice de indeterminação do sujeito** e o verbo deve ficar obrigatoriamente no singular (*Precisa-se de leis*).\n- **(E) Incorreta:** o sujeito *Nem todos os especialistas* exige verbo no plural (*concordam*).",
+    "tip": "Regra de ouro com o SE: VTD + SE concorda com o sujeito ('Discutem-se regras'); VTI + preposição + SE fica SEMPRE no singular ('Precisa-se de leis')."
+  },
+  {
+    "id": "orig-port-13",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Interpretação de Texto",
+    "subtopic": "Comparação de Textos e Enfoque Editorial",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-05",
+      "instruction": "Leia os textos para responder às questões.",
+      "title": "Dois olhares sobre a semana de quatro dias",
+      "body": "**Texto I**\n### EMPRESAS QUE ADOTARAM SEMANA DE QUATRO DIAS MANTÊM FATURAMENTO E REDUZEM FALTAS\n*Levantamento piloto com 22 companhias brasileiras aponta queda de 38% no esgotamento profissional e estabilidade nas metas comerciais.*\n\n---\n\n**Texto II**\n### SEMANA DE QUATRO DIAS EXIGE REESTRUTURAÇÃO PROFUNDA E AINDA DESAFIA PEQUENOS NEGÓCIOS\n*Especialistas alertam que setores dependentes de atendimento presencial enfrentam custos extras ao reduzir a carga horária.*",
+      "source": "Manchetes originais elaboradas no estilo FATEC."
+    },
+    "statement": "Ao comparar as duas manchetes e suas respectivas linhas finas, conclui-se corretamente que",
+    "options": {
+      "A": "ambos os textos adotam posicionamento idêntico, condenando a redução da jornada de trabalho por considerá-la inviável.",
+      "B": "o Texto I evidencia benefícios operacionais e de saúde mental observados em testes-piloto, enquanto o Texto II destaca entraves estruturais e financeiros para determinados setores.",
+      "C": "o Texto II comprova que as 22 companhias brasileiras do levantamento piloto registraram queda acentuada no faturamento.",
+      "D": "o Texto I restringe os ganhos da semana de quatro dias aos setores de atendimento presencial, ignorando empresas digitais.",
+      "E": "os dois textos contradizem-se factualmente sobre o mesmo dado estatístico relativo ao percentual de esgotamento profissional."
+    },
+    "correctAnswer": "B",
+    "explanation": "As duas manchetes tratam do mesmo tema (semana de quatro dias), mas selecionam recortes editoriais distintos e complementares: o **Texto I** coloca em destaque os ganhos (manutenção do faturamento, redução de faltas e queda de 38% no esgotamento); já o **Texto II** põe em foco os obstáculos (necessidade de reestruturação e custos extras em pequenos negócios e serviços presenciais).\n\n- **(A) Incorreta:** o Texto I apresenta resultados positivos, não condena o modelo.\n- **(C) Incorreta:** o Texto II não menciona queda de faturamento nas 22 empresas do piloto; fala de desafios em pequenos negócios e setores presenciais.\n- **(D) Incorreta:** o Texto I não restringe o piloto a setores presenciais.\n- **(E) Incorreta:** o Texto II nem sequer contesta o dado de 38% mencionado no Texto I.",
+    "tip": "Quando a FATEC compara duas manchetes, observe qual aspecto cada título escolheu colocar como sujeito e verbo principal: isso revela o enfoque editorial."
+  },
+  {
+    "id": "orig-port-14",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Coesão e Coerência",
+    "subtopic": "Conectivos Adversativos e Coerência",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-port-ctx-05",
+      "instruction": "Leia os textos para responder às questões.",
+      "title": "Dois olhares sobre a semana de quatro dias",
+      "body": "**Texto I**\n### EMPRESAS QUE ADOTARAM SEMANA DE QUATRO DIAS MANTÊM FATURAMENTO E REDUZEM FALTAS\n*Levantamento piloto com 22 companhias brasileiras aponta queda de 38% no esgotamento profissional e estabilidade nas metas comerciais.*\n\n---\n\n**Texto II**\n### SEMANA DE QUATRO DIAS EXIGE REESTRUTURAÇÃO PROFUNDA E AINDA DESAFIA PEQUENOS NEGÓCIOS\n*Especialistas alertam que setores dependentes de atendimento presencial enfrentam custos extras ao reduzir a carga horária.*",
+      "source": "Manchetes originais elaboradas no estilo FATEC."
+    },
+    "statement": "Assinale a alternativa que integra as ideias centrais dos Textos I e II em um único período de forma coesa, coerente e gramaticalmente correta.",
+    "options": {
+      "A": "Testes-piloto apontam estabilidade nas metas e redução do esgotamento profissional com a semana de quatro dias; portanto, pequenos negócios enfrentam custos extras ao adotar o modelo.",
+      "B": "Testes-piloto apontam estabilidade nas metas e redução do esgotamento profissional com a semana de quatro dias, porque setores de atendimento presencial sofrem com custos extras.",
+      "C": "Testes-piloto apontam estabilidade nas metas e redução do esgotamento profissional com a semana de quatro dias, a fim de que pequenos negócios enfrentem desafios estruturais.",
+      "D": "Testes-piloto apontam estabilidade nas metas e redução do esgotamento profissional com a semana de quatro dias; entretanto, especialistas alertam que a medida ainda impõe desafios estruturais e custos extras a pequenos negócios e setores presenciais.",
+      "E": "Embora testes-piloto apontem estabilidade nas metas e redução do esgotamento profissional, mas especialistas alertam que pequenos negócios enfrentam custos extras ao reduzir a jornada."
+    },
+    "correctAnswer": "D",
+    "explanation": "A relação entre as informações dos Textos I (resultados positivos no piloto) e II (obstáculos em pequenos negócios e setores presenciais) é de **oposição/ressalva**.\n\n- **(D) Correta:** emprega adequadamente a conjunção coordenativa adversativa **entretanto** para contrapor os benefícios aos desafios, mantendo clareza, fidelidade aos textos e correção gramatical.\n- **(A) Incorreta:** *portanto* indica conclusão — os custos extras não são consequência lógica dos resultados positivos.\n- **(B) Incorreta:** *porque* indica causa — os custos extras não causam a estabilidade nas metas.\n- **(C) Incorreta:** *a fim de que* indica finalidade absurda.\n- **(E) Incorreta:** erro gramatical grave — acumula indevidamente uma conjunção concessiva (*Embora*) com uma adversativa (*mas*) no mesmo período.",
+    "tip": "Fique atento à pegadinha clássica: NUNCA use 'embora' e 'mas/porém' juntos na mesma frase — escolha apenas um conectivo para marcar o contraste."
+  },
+  {
+    "id": "orig-port-15",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Literatura Brasileira",
+    "subtopic": "Realismo — Machado de Assis",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-06",
+      "instruction": "Leia o excerto do Capítulo I de *Memórias Póstumas de Brás Cubas*, de Machado de Assis, para responder às questões.",
+      "title": "Óbito do autor",
+      "body": "> Algum tempo hesitei se devia abrir estas memórias pelo princípio ou pelo fim, isto é, se poria em primeiro lugar o meu nascimento ou a minha morte. **Suposto** o uso vulgar seja começar pelo nascimento, duas considerações me levaram a adotar diferente método: a primeira é que eu não sou propriamente um **autor defunto**, mas um **defunto autor**, para quem a campa foi outro berço; a segunda é que o escrito ficaria assim mais galante e mais novo.",
+      "source": "ASSIS, Machado de. Memórias Póstumas de Brás Cubas (1881). Domínio Público."
+    },
+    "statement": "Publicado em 1881 e considerado marco inaugural do Realismo brasileiro, o romance de Machado de Assis evidencia, já no fragmento apresentado, uma característica marcante da estética machadiana:",
+    "options": {
+      "A": "o emprego da ironia e da metalinguagem, que rompem com a linearidade narrativa convencional ao discutir abertamente o próprio método de escrita.",
+      "B": "a idealização sentimental do herói romântico, guiado pelo sacrifício amoroso e pela exaltação da natureza brasileira.",
+      "C": "o determinismo biológico rigoroso, que explica o comportamento do narrador exclusivamente por fatores hereditários e patológicos.",
+      "D": "o uso de linguagem estritamente regionalista e oralizada para retratar o cotidiano sertanejo do século XIX.",
+      "E": "a busca por um narrador inteiramente impessoal e afastado de comentários subjetivos sobre o texto."
+    },
+    "correctAnswer": "A",
+    "explanation": "O excerto exibe traços inconfundíveis da fase realista de Machado de Assis: a **metalinguagem** (o narrador discute a própria organização da narrativa — se deve começar pelo nascimento ou pela morte), a **quebra das convenções literárias tradicionais** (rejeita \"o uso vulgar\") e a **ironia refinada** (um narrador morto que escreve do além para que o livro fique \"mais galante e mais novo\").\n\n- **(B) Incorreta:** descreve o **Romantismo**, justamente superado pela ironia machadiana.\n- **(C) Incorreta:** refere-se ao **Naturalismo** (como em Aluísio Azevedo), e não ao foco psicológico/irônico de Machado.\n- **(D) Incorreta:** o léxico é culto e urbano (*suposto*, *galante*, *campa*), não regionalista sertanejo.\n- **(E) Incorreta:** Brás Cubas é um narrador em 1ª pessoa altamente intrusivo e subjetivo.",
+    "tip": "Machado de Assis na fase realista = análise psicológica + ironia fina + metalinguagem (diálogo direto sobre o ato de escrever) + quebra da idealização romântica."
+  },
+  {
+    "id": "orig-port-16",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Semântica",
+    "subtopic": "Ordem dos Termos e Alteração de Sentido",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-06",
+      "instruction": "Leia o excerto do Capítulo I de *Memórias Póstumas de Brás Cubas*, de Machado de Assis, para responder às questões.",
+      "title": "Óbito do autor",
+      "body": "> Algum tempo hesitei se devia abrir estas memórias pelo princípio ou pelo fim, isto é, se poria em primeiro lugar o meu nascimento ou a minha morte. **Suposto** o uso vulgar seja começar pelo nascimento, duas considerações me levaram a adotar diferente método: a primeira é que eu não sou propriamente um **autor defunto**, mas um **defunto autor**, para quem a campa foi outro berço; a segunda é que o escrito ficaria assim mais galante e mais novo.",
+      "source": "ASSIS, Machado de. Memórias Póstumas de Brás Cubas (1881). Domínio Público."
+    },
+    "statement": "No fragmento, a oposição construída pelo narrador entre **\"autor defunto\"** e **\"defunto autor\"** explora um recurso expressivo da língua portuguesa segundo o qual a inversão da ordem dos termos altera o sentido porque",
+    "options": {
+      "A": "transforma duas palavras antônimas em sinônimos absolutos no interior da frase.",
+      "B": "elimina o valor conotativo da expressão \"a campa foi outro berço\", tornando-a estritamente literal.",
+      "C": "converte ambos os vocábulos em advérbios de modo que modificam o verbo \"sou\".",
+      "D": "indica que o narrador escreveu toda a obra em vida e só morreu após a publicação do livro.",
+      "E": "modifica qual palavra funciona como núcleo substantivo e qual atua como qualificador, distinguindo um escritor que morreu de um morto que resolveu escrever."
+    },
+    "correctAnswer": "E",
+    "explanation": "Em português, a troca de posição entre dois termos que podem atuar ora como substantivo, ora como adjetivo muda radicalmente o significado:\n\n- **\"autor defunto\"**: o núcleo substantivo é *autor* (qualificado por *defunto*) — ou seja, um escritor que já faleceu (algo banal).\n- **\"defunto autor\"**: o núcleo substantivo é *defunto* (qualificado por *autor*) — isto é, um morto que, já no túmulo (\"para quem a campa foi outro berço\"), decidiu iniciar a carreira de escritor.\n\nAs demais alternativas incorrem em erros gramaticais ou contrariam frontalmente a lógica do texto (como D, que descreve exatamente o \"autor defunto\" negado por Brás Cubas).",
+    "tip": "Em pares invertidos como 'homem grande / grande homem' ou 'autor defunto / defunto autor', o primeiro termo costuma carregar o núcleo principal de sentido quando ambos podem ser substantivos."
+  },
+  {
+    "id": "orig-port-17",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Coesão e Coerência",
+    "subtopic": "Conectivos Concessivos",
+    "difficulty": "dificil",
+    "sharedContext": {
+      "id": "orig-port-ctx-06",
+      "instruction": "Leia o excerto do Capítulo I de *Memórias Póstumas de Brás Cubas*, de Machado de Assis, para responder às questões.",
+      "title": "Óbito do autor",
+      "body": "> Algum tempo hesitei se devia abrir estas memórias pelo princípio ou pelo fim, isto é, se poria em primeiro lugar o meu nascimento ou a minha morte. **Suposto** o uso vulgar seja começar pelo nascimento, duas considerações me levaram a adotar diferente método: a primeira é que eu não sou propriamente um **autor defunto**, mas um **defunto autor**, para quem a campa foi outro berço; a segunda é que o escrito ficaria assim mais galante e mais novo.",
+      "source": "ASSIS, Machado de. Memórias Póstumas de Brás Cubas (1881). Domínio Público."
+    },
+    "statement": "No período *\"**Suposto** o uso vulgar seja começar pelo nascimento, duas considerações me levaram a adotar diferente método\"*, o vocábulo destacado desempenha papel de conectivo e pode ser substituído, mantendo-se integralmente o sentido original e a correção gramatical, por",
+    "options": {
+      "A": "Portanto.",
+      "B": "Embora.",
+      "C": "Porque.",
+      "D": "Conforme.",
+      "E": "Logo que."
+    },
+    "correctAnswer": "B",
+    "explanation": "Na língua literária clássica, **suposto** (ou *posto que*) seguido de verbo no subjuntivo (*seja*) tem valor **concessivo**, equivalendo exatamente a **embora** ou **ainda que**: mesmo sendo comum começar pelo nascimento, o narrador escolheu outro método. Substituindo: *\"**Embora** o uso vulgar seja começar pelo nascimento, duas considerações me levaram a adotar diferente método\"* — sentido e regência verbal 100% preservados.\n\n- **(A) Incorreta:** *Portanto* é conclusivo.\n- **(C) Incorreta:** *Porque* é causal/explicativo (inverteria a lógica, pois o costume vulgar não foi a causa da escolha do método diferente!).\n- **(D) Incorreta:** *Conforme* indica conformidade.\n- **(E) Incorreta:** *Logo que* indica tempo.",
+    "tip": "Atenção ao verbo no SUBJUNTIVO ('seja'): 'posto que', 'suposto' e 'conquanto' + subjuntivo têm valor CONCESSIVO (= 'embora')!"
+  },
+  {
+    "id": "orig-port-18",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Interpretação de Texto",
+    "subtopic": "Compreensão e Inferência",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-port-ctx-07",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Mineração urbana: o tesouro escondido no lixo eletrônico",
+      "body": "Uma tonelada de placas de circuito retiradas de smartphones e notebooks descartados pode conter até quarenta vezes mais ouro do que uma tonelada de minério extraído de jazidas convencionais, além de quantidades relevantes de cobre, cobalto e terras-raras. O processo de recuperar esses materiais a partir de equipamentos fora de uso recebe o nome de \"mineração urbana\" e constitui um dos pilares da economia circular.\n\nApesar de figurar entre os maiores geradores de resíduos eletrônicos da América Latina, o Brasil ainda recicla formalmente menos de 4% desse volume. Especialistas em gestão ambiental ressaltam que políticas efetivas de logística reversa e o fortalecimento de cooperativas certificadas são indispensáveis **para que** metais tóxicos, como chumbo, cádmio e mercúrio, não contaminem o solo e os lençóis freáticos. Assim, transformar sucata tecnológica em matéria-prima secundária reduz simultaneamente a pressão extrativista sobre os ecossistemas e os riscos à saúde pública.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Segundo o texto, a ampliação da \"mineração urbana\" de resíduos eletrônicos traz um duplo benefício socioambiental porque",
+    "options": {
+      "A": "elimina completamente o consumo de aparelhos eletrônicos e dispensa o trabalho de cooperativas de reciclagem.",
+      "B": "permite extrair minério virgem de jazidas convencionais com menor gasto energético do que em placas de circuito.",
+      "C": "recupera metais de alto valor econômico já inseridos na cadeia produtiva e evita a contaminação ambiental por substâncias tóxicas.",
+      "D": "comprova que o Brasil já lidera a reciclagem formal na América Latina, reaproveitando quase toda a sucata tecnológica gerada.",
+      "E": "substitui metais tóxicos como o cobre e o ouro por materiais orgânicos biodegradáveis nos smartphones."
+    },
+    "correctAnswer": "C",
+    "explanation": "O texto demonstra que a mineração urbana gera dois grandes ganhos simultâneos: (1) recupera materiais valiosos (ouro, cobre, cobalto, terras-raras), reduzindo a pressão extrativista sobre jazidas naturais; e (2) impede que metais tóxicos (chumbo, cádmio, mercúrio) contaminem solo e lençóis freáticos, protegendo a saúde pública.\n\n- **(A) Incorreta:** o texto defende justamente o \"fortalecimento de cooperativas certificadas\" e não prega o fim do consumo eletrônico.\n- **(B) Incorreta:** a mineração urbana recupera metais de resíduos descartados, substituindo parte da extração de minério virgem.\n- **(D) Incorreta:** o Brasil recicla formalmente *menos de 4%* do volume que gera.\n- **(E) Incorreta:** não há menção a substituição de cobre e ouro por materiais biodegradáveis, e os metais citados como tóxicos são chumbo, cádmio e mercúrio.",
+    "tip": "Quando o enunciado pede 'duplo benefício' ou 'duas causas', verifique se a alternativa escolhida contempla AMBOS os elementos apresentados no texto."
+  },
+  {
+    "id": "orig-port-19",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Coesão e Coerência",
+    "subtopic": "Conectivos de Finalidade",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-07",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Mineração urbana: o tesouro escondido no lixo eletrônico",
+      "body": "Uma tonelada de placas de circuito retiradas de smartphones e notebooks descartados pode conter até quarenta vezes mais ouro do que uma tonelada de minério extraído de jazidas convencionais, além de quantidades relevantes de cobre, cobalto e terras-raras. O processo de recuperar esses materiais a partir de equipamentos fora de uso recebe o nome de \"mineração urbana\" e constitui um dos pilares da economia circular.\n\nApesar de figurar entre os maiores geradores de resíduos eletrônicos da América Latina, o Brasil ainda recicla formalmente menos de 4% desse volume. Especialistas em gestão ambiental ressaltam que políticas efetivas de logística reversa e o fortalecimento de cooperativas certificadas são indispensáveis **para que** metais tóxicos, como chumbo, cádmio e mercúrio, não contaminem o solo e os lençóis freáticos. Assim, transformar sucata tecnológica em matéria-prima secundária reduz simultaneamente a pressão extrativista sobre os ecossistemas e os riscos à saúde pública.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "No trecho *\"políticas efetivas de logística reversa e o fortalecimento de cooperativas certificadas são indispensáveis **para que** metais tóxicos, como chumbo, cádmio e mercúrio, não contaminem o solo\"*, a locução conjuntiva destacada expressa ideia de finalidade e pode ser substituída, sem prejuízo de sentido ou correção gramatical, por",
+    "options": {
+      "A": "à medida que.",
+      "B": "desde que.",
+      "C": "visto que.",
+      "D": "mesmo que.",
+      "E": "a fim de que."
+    },
+    "correctAnswer": "E",
+    "explanation": "A locução **para que** introduz uma oração subordinada adverbial **final** (objetivo/propósito das políticas de logística reversa). Sua equivalente exata, preservando o verbo no presente do subjuntivo (*contaminem*), é **a fim de que** (sempre grafada separada: *a fim de*, com valor de finalidade!).\n\n- **(A) Incorreta:** *à medida que* expressa **proporção**.\n- **(B) Incorreta:** *desde que* expressa **condição**.\n- **(C) Incorreta:** *visto que* expressa **causa** (além de exigir indicativo).\n- **(D) Incorreta:** *mesmo que* expressa **concessão**.",
+    "tip": "'Para que' = 'a fim de que' = 'com o intuito de que' (todas finais). Cuidado com a ortografia: 'a fim de' (finalidade) é separado; 'afim' (semelhante/parente) é junto."
+  },
+  {
+    "id": "orig-port-20",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Regência Verbal",
+    "subtopic": "Regência com Pronomes Relativos",
+    "difficulty": "dificil",
+    "sharedContext": {
+      "id": "orig-port-ctx-07",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Mineração urbana: o tesouro escondido no lixo eletrônico",
+      "body": "Uma tonelada de placas de circuito retiradas de smartphones e notebooks descartados pode conter até quarenta vezes mais ouro do que uma tonelada de minério extraído de jazidas convencionais, além de quantidades relevantes de cobre, cobalto e terras-raras. O processo de recuperar esses materiais a partir de equipamentos fora de uso recebe o nome de \"mineração urbana\" e constitui um dos pilares da economia circular.\n\nApesar de figurar entre os maiores geradores de resíduos eletrônicos da América Latina, o Brasil ainda recicla formalmente menos de 4% desse volume. Especialistas em gestão ambiental ressaltam que políticas efetivas de logística reversa e o fortalecimento de cooperativas certificadas são indispensáveis **para que** metais tóxicos, como chumbo, cádmio e mercúrio, não contaminem o solo e os lençóis freáticos. Assim, transformar sucata tecnológica em matéria-prima secundária reduz simultaneamente a pressão extrativista sobre os ecossistemas e os riscos à saúde pública.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Considerando a **regência verbal** e o emprego adequado dos pronomes relativos conforme a norma-padrão da língua portuguesa, assinale a alternativa correta.",
+    "options": {
+      "A": "A política de logística reversa a que aderiram diversas fabricantes reduziu o descarte irregular de equipamentos.",
+      "B": "Os metais pesados cujos os resíduos ameaçam os lençóis freáticos exigem coleta certificada.",
+      "C": "A cooperativa ambiental onde os técnicos entregaram o lote de celulares recebeu prêmio internacional.",
+      "D": "Muitos consumidores esquecem-se o impacto causado pela troca anual de dispositivos eletrônicos.",
+      "E": "A população assistiu o crescimento desordenado do lixo eletrônico sem acesso a pontos de coleta."
+    },
+    "correctAnswer": "A",
+    "explanation": "Analisando cada alternativa segundo a regência verbal e os pronomes relativos na norma-padrão:\n\n- **(A) Correta:** o verbo *aderir* é transitivo indireto regido pela preposição **a** (quem adere, adere *a* algo). Essa preposição desloca-se corretamente para antes do pronome relativo: **a que aderiram**.\n- **(B) Incorreta:** o pronome relativo *cujo* (e suas flexões) **nunca** admite artigo depois de si (o correto seria *cujos resíduos*, jamais *cujos os resíduos*).\n- **(C) Incorreta:** o verbo *entregar* pede preposição *a* (entregar algo *a* alguém), não *em*; além disso, *onde* indica apenas lugar físico estático regido por *em* (o correto seria *à qual os técnicos entregaram*).\n- **(D) Incorreta:** quando usado com pronome (*esquecer-se*), o verbo exige a preposição **de** (*esquecem-se do impacto*).\n- **(E) Incorreta:** no sentido de *ver/presenciar*, o verbo *assistir* é transitivo indireto e exige preposição **a** (*assistiu ao crescimento*).",
+    "tip": "Dica de ouro em regência com relativo: pergunte qual preposição o verbo da oração subordinada exige ('aderiram A quê?') e coloque essa preposição imediatamente antes de 'que' ou 'qual'."
+  },
+  {
+    "id": "orig-port-21",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Variação Linguística",
+    "subtopic": "Dinamismo Lexical e Adequação Situacional",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-port-ctx-08",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Printar, linkar e a vitalidade da língua",
+      "body": "Ao longo de sua história, o português falado no Brasil jamais foi um idioma fechado em uma redoma. Incorporou milhares de vocábulos indígenas e africanos, assimilou termos franceses nos salões do século XIX e, hoje, convive diariamente com expressões oriundas da cultura digital em língua inglesa, como *feedback*, *spoiler* e *podcast*.\n\nMais revelador do que o simples empréstimo vocabular é o processo de aportuguesamento morfológico: falantes conjugam naturalmente verbos como \"printar\", \"deletar\" e \"linkar\" seguindo as regras da primeira conjugação (*printei*, *deletamos*, *linkariam*). Para a linguística contemporânea, esse fenômeno não representa a \"degeneração\" do idioma, mas a prova de sua vitalidade estrutural. Isso não significa, contudo, que todas as formas sirvam indistintamente a qualquer situação: saber transitar entre a espontaneidade de uma conversa digital e a formalidade de um relatório técnico ou de uma redação oficial é justamente o que define a competência comunicativa do falante.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Com base no texto, a criação e a conjugação de verbos como \"printar\" e \"linkar\" no português brasileiro demonstram que",
+    "options": {
+      "A": "o idioma português perdeu suas regras morfológicas próprias e encontra-se em processo irreversível de extinção.",
+      "B": "expressões informais nascidas na internet devem substituir integralmente a norma-padrão em relatórios técnicos e provas oficiais.",
+      "C": "os empréstimos linguísticos constituem um fenômeno inédito do século XXI, ausente na formação histórica do português no Brasil.",
+      "D": "a língua é um sistema vivo e produtivo capaz de adaptar termos estrangeiros às suas próprias regras, cabendo ao falante adequar o registro ao contexto.",
+      "E": "a competência comunicativa consiste em utilizar exclusivamente a variedade formal da língua em todas as interações cotidianas."
+    },
+    "correctAnswer": "D",
+    "explanation": "O segundo parágrafo explica que conjugar *printar* e *linkar* na 1ª conjugação comprova a \"vitalidade estrutural\" do idioma (não sua degeneração), mas ressalva que a competência comunicativa envolve **adequação linguística** — saber escolher o registro compatível com a situação (conversa digital vs. relatório técnico).\n\n- **(A) Incorreta:** o texto afirma exatamente o oposto — a adaptação às regras da 1ª conjugação prova a força estrutural do português.\n- **(B) e (E) Incorretas:** ambas negam o princípio da adequação situacional defendido no final do texto.\n- **(C) Incorreta:** o 1º parágrafo lembra que o idioma incorporou vocábulos indígenas, africanos e franceses ao longo da história.",
+    "tip": "Na FATEC, a postura científica da linguística sempre une dois princípios: não existe 'língua degenerada' (combate ao preconceito linguístico) e cada situação exige um registro adequado (adequação situacional)."
+  },
+  {
+    "id": "orig-port-22",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Pontuação",
+    "subtopic": "Emprego da Vírgula",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-port-ctx-08",
+      "instruction": "Leia o texto para responder às questões.",
+      "title": "Printar, linkar e a vitalidade da língua",
+      "body": "Ao longo de sua história, o português falado no Brasil jamais foi um idioma fechado em uma redoma. Incorporou milhares de vocábulos indígenas e africanos, assimilou termos franceses nos salões do século XIX e, hoje, convive diariamente com expressões oriundas da cultura digital em língua inglesa, como *feedback*, *spoiler* e *podcast*.\n\nMais revelador do que o simples empréstimo vocabular é o processo de aportuguesamento morfológico: falantes conjugam naturalmente verbos como \"printar\", \"deletar\" e \"linkar\" seguindo as regras da primeira conjugação (*printei*, *deletamos*, *linkariam*). Para a linguística contemporânea, esse fenômeno não representa a \"degeneração\" do idioma, mas a prova de sua vitalidade estrutural. Isso não significa, contudo, que todas as formas sirvam indistintamente a qualquer situação: saber transitar entre a espontaneidade de uma conversa digital e a formalidade de um relatório técnico ou de uma redação oficial é justamente o que define a competência comunicativa do falante.",
+      "source": "Texto original elaborado no estilo FATEC."
+    },
+    "statement": "Assinale a alternativa em que o emprego da **vírgula** atende integralmente às prescrições da norma-padrão da língua portuguesa.",
+    "options": {
+      "A": "Os falantes de língua portuguesa, incorporam novos termos estrangeiros conforme as necessidades de cada época.",
+      "B": "Atualmente, o português brasileiro incorpora termos digitais sem perder sua estrutura gramatical.",
+      "C": "A linguística contemporânea analisa, as transformações históricas do vocabulário urbano.",
+      "D": "A adaptação, de verbos estrangeiros à primeira conjugação comprova a produtividade da língua.",
+      "E": "O vocabulário tecnológico, embora muito frequente nas redes sociais não substitui o léxico tradicional."
+    },
+    "correctAnswer": "B",
+    "explanation": "Verificando o uso da vírgula em cada frase:\n\n- **(B) Correta:** a vírgula isola o adjunto adverbial de tempo deslocado para o início da frase (*Atualmente,*), sem interromper a sequência direta entre sujeito, verbo e complemento.\n- **(A) Incorreta:** erro gravíssimo de separar o **sujeito** (*Os falantes de língua portuguesa*) do **verbo** (*incorporam*).\n- **(C) Incorreta:** erro de separar o **verbo** (*analisa*) de seu **objeto direto** (*as transformações históricas...*).\n- **(D) Incorreta:** erro de separar o substantivo (*A adaptação*) de seu complemento (*de verbos estrangeiros*).\n- **(E) Incorreta:** falta a segunda vírgula para fechar a oração concessiva intercalada (*, embora muito frequente nas redes sociais, não substitui...*).",
+    "tip": "Regra máxima da vírgula: NUNCA separe Sujeito | Verbo | Complemento na ordem direta; se houver um termo intercalado no meio, ele precisa de DUAS vírgulas (uma para abrir, outra para fechar)."
+  },
+  {
+    "id": "orig-port-23",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Interpretação de Texto",
+    "subtopic": "Leitura de Tirinha e Linguagem Mista",
+    "difficulty": "facil",
+    "statement": "Analise a tirinha a seguir.\n\nA crítica construída pela articulação entre linguagem verbal e não verbal na tirinha evidencia",
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 245\" width=\"640\" height=\"245\" role=\"img\" aria-label=\"Tirinha em dois quadros sobre discurso corporativo e trabalho fora do expediente\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"245\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"300\" height=\"225\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"10\" y=\"10\" width=\"300\" height=\"28\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"160\" y=\"29\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">SEXTA-FEIRA, 14h — INTEGRAÇÃO</text><rect x=\"22\" y=\"48\" width=\"118\" height=\"46\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"81\" y=\"66\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">CULTURA 4.0</text><text x=\"81\" y=\"82\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"9.5\" fill=\"#78350f\">Equilíbrio &amp; Bem-estar</text><rect x=\"148\" y=\"46\" width=\"152\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"168,102 156,115 180,102\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"169\" y1=\"102\" x2=\"179\" y2=\"102\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><text x=\"224\" y=\"64\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">Aqui valorizamos sua</text><text x=\"224\" y=\"79\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">saúde mental e sua</text><text x=\"224\" y=\"94\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">autonomia!</text><circle cx=\"120\" cy=\"142\" r=\"16\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"115\" cy=\"139\" r=\"1.8\" fill=\"#1e293b\"/><circle cx=\"125\" cy=\"139\" r=\"1.8\" fill=\"#1e293b\"/><path d=\"M114 148 Q120 153 126 148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M98 220 L104 162 L136 162 L142 220 Z\" fill=\"#1e3a8a\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"117,162 123,162 121,192 119,192\" fill=\"#dc2626\"/><text x=\"120\" y=\"230\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#334155\">GESTOR</text><circle cx=\"235\" cy=\"148\" r=\"15\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"145\" r=\"1.8\" fill=\"#1e293b\"/><circle cx=\"240\" cy=\"145\" r=\"1.8\" fill=\"#1e293b\"/><path d=\"M229 153 Q235 158 241 153\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M215 220 L220 167 L250 167 L255 220 Z\" fill=\"#0f766e\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"235\" y=\"230\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#334155\">FUNCIONÁRIO</text><rect x=\"330\" y=\"10\" width=\"300\" height=\"225\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"330\" y=\"10\" width=\"300\" height=\"28\" rx=\"6\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"480\" y=\"29\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#ffffff\">DOMINGO, 22h15 — EM CASA</text><rect x=\"348\" y=\"48\" width=\"264\" height=\"66\" rx=\"10\" fill=\"#ffffff\" stroke=\"#b91c1c\" stroke-width=\"2\"/><text x=\"362\" y=\"65\" font-family=\"Inter, Arial, sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">MENSAGEM DO GESTOR • AGORA</text><text x=\"362\" y=\"83\" font-family=\"Inter, Arial, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">\"Preciso do relatório amanhã às 7h.</text><text x=\"362\" y=\"99\" font-family=\"Inter, Arial, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">Conto com seu espírito de dono!\"</text><polygon points=\"492,114 480,132 504,114\" fill=\"#ffffff\" stroke=\"#b91c1c\" stroke-width=\"2\"/><line x1=\"493\" y1=\"114\" x2=\"503\" y2=\"114\" stroke=\"#ffffff\" stroke-width=\"3\"/><rect x=\"355\" y=\"175\" width=\"115\" height=\"42\" rx=\"8\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"412\" cy=\"150\" r=\"16\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"406\" cy=\"147\" r=\"2.8\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"406\" cy=\"147\" r=\"1.1\" fill=\"#1e293b\"/><circle cx=\"418\" cy=\"147\" r=\"2.8\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"418\" cy=\"147\" r=\"1.1\" fill=\"#1e293b\"/><line x1=\"406\" y1=\"157\" x2=\"418\" y2=\"157\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M394 198 L398 168 L426 168 L430 198 Z\" fill=\"#0f766e\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"458\" y=\"142\" width=\"34\" height=\"58\" rx=\"5\" fill=\"#0f172a\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"462\" y=\"148\" width=\"26\" height=\"44\" rx=\"2\" fill=\"#dbeafe\"/><circle cx=\"488\" cy=\"146\" r=\"7\" fill=\"#dc2626\"/><text x=\"488\" y=\"149.5\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#ffffff\">1</text><text x=\"480\" y=\"230\" text-anchor=\"middle\" font-family=\"Inter, Arial, sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#475569\">Notificação no celular durante o descanso</text></svg>",
+    "options": {
+      "A": "a eficiência dos aplicativos de mensagens na integração afetiva entre gestores e equipes.",
+      "B": "a falta de preparo técnico do funcionário para elaborar relatórios dentro do horário comercial.",
+      "C": "a contradição entre o discurso corporativo de cuidado com o bem-estar e a invasão do tempo de descanso do trabalhador.",
+      "D": "o sucesso da chamada \"Cultura 4.0\" em garantir plena autonomia aos empregados nos fins de semana.",
+      "E": "a necessidade de eliminar reuniões presenciais de integração nas sextas-feiras."
+    },
+    "correctAnswer": "C",
+    "explanation": "O humor ácido e a crítica social da tirinha nascem do contraste direto entre os dois quadros: no 1º quadro (sexta-feira, 14h), o gestor exalta a \"Cultura 4.0\", a saúde mental e a autonomia sob um cartaz de \"Equilíbrio & Bem-estar\"; no 2º quadro (domingo, 22h15, em casa), o mesmo gestor exige um relatório para as 7h da manhã seguinte usando o jargão \"espírito de dono\" para naturalizar a invasão do descanso, o que explica a expressão chocada e exausta do funcionário.\n\n- **(A) e (D) Incorretas:** fazem leitura literal e acrítica, ignorando a ironia do contraste entre os quadros.\n- **(B) Incorreta:** não há nenhum indício de incompetência técnica do funcionário.\n- **(E) Incorreta:** o alvo da crítica não é o dia da reunião de integração, mas a hipocrisia da gestão.",
+    "tip": "Em tirinhas e charges da FATEC, a chave da crítica quase sempre está no contraste entre o que se DIZ no 1º quadro e o que se FAZ (ou se mostra visualmente) no último."
+  },
+  {
+    "id": "orig-port-24",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Gêneros Textuais",
+    "subtopic": "Tipologia Injuntiva e Propósito Comunicativo",
+    "difficulty": "media",
+    "statement": "Leia o comunicado a seguir.\n\n> **ALERTA METEOROLÓGICO — DEFESA CIVIL ESTADUAL**\n> *Previsão de umidade relativa do ar abaixo de 20% e temperaturas acima de 36 °C entre 11h e 17h.*\n>\n> - Hidrate-se continuamente, mesmo sem sentir sede.\n> - Evite exercícios físicos ao ar livre nos horários de pico solar.\n> - Mantenha ambientes internos ventilados e umidificados.\n> - Em caso de tontura, mal-estar intenso ou foco de incêndio em vegetação, acione imediatamente os canais 192 (SAMU) ou 193 (Bombeiros).\n\nConsiderando a estrutura linguística e o emprego predominante de verbos no modo imperativo, o comunicado apresentado caracteriza-se principalmente pela finalidade de",
+    "options": {
+      "A": "narrar episódios passados de ondas de calor registrados no território estadual.",
+      "B": "persuadir o leitor a adquirir equipamentos comerciais de climatização residencial.",
+      "C": "expor hipóteses científicas controversas sobre as causas atmosféricas da baixa umidade.",
+      "D": "descrever poeticamente as transformações da paisagem durante períodos de estiagem.",
+      "E": "orientar a população a adotar condutas preventivas e procedimentos de emergência diante de um risco climático."
+    },
+    "correctAnswer": "E",
+    "explanation": "O comunicado é uma **nota de alerta de utilidade pública** que articula uma breve informação contextual (umidade abaixo de 20% e calor acima de 36 °C) a uma sequência de orientações em **tipologia injuntiva/instrucional**, marcada pelos verbos no imperativo (*Hidrate-se*, *Evite*, *Mantenha*, *acione*). Seu propósito central é orientar comportamentos preventivos e ações em emergência.\n\n- **(A) Incorreta:** não há narrativa de fatos passados.\n- **(B) Incorreta:** não tem caráter publicitário ou comercial.\n- **(C) Incorreta:** não discute hipóteses científicas controversas, apenas informa um dado objetivo de previsão.\n- **(D) Incorreta:** a linguagem é denotativa, direta e objetiva, sem intenção poética.",
+    "tip": "Verbos no imperativo ('hidrate-se', 'evite', 'acione') são a marca clássica da tipologia INJUNTIVA (instrucional), voltada a orientar ou recomendar ações."
+  },
+  {
+    "id": "orig-port-25",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Interpretação de Texto",
+    "subtopic": "Pressupostos e Implícitos",
+    "difficulty": "dificil",
+    "statement": "Leia o fragmento de reportagem:\n\n*\"Após substituir 18% de sua frota por ônibus elétricos no último biênio, a metrópole **finalmente começou** a reduzir a emissão de material particulado nos corredores centrais, embora o ritmo atual ainda seja insuficiente para cumprir a meta municipal de 2030.\"*\n\nA partir dos marcadores linguísticos presentes no trecho, infere-se corretamente que",
+    "options": {
+      "A": "a eletrificação de 18% da frota já eliminou por completo a poluição por material particulado nos corredores centrais.",
+      "B": "a meta municipal de 2030 foi oficialmente cancelada devido ao baixo desempenho dos ônibus elétricos.",
+      "C": "a redução das emissões nos corredores centrais vinha ocorrendo de forma acelerada há mais de uma década.",
+      "D": "a redução das emissões nos corredores centrais era aguardada há algum tempo sem ter se iniciado antes desse processo, e a renovação da frota precisará ganhar velocidade para atingir o objetivo de 2030.",
+      "E": "os ônibus elétricos mostram-se tecnicamente incapazes de diminuir a emissão de poluentes no transporte coletivo."
+    },
+    "correctAnswer": "D",
+    "explanation": "Os marcadores de pressuposição revelam duas informações implícitas seguras:\n\n1. O advérbio **\"finalmente\"** aliado ao verbo **\"começou\"** pressupõe que a redução das emissões ainda **não havia começado anteriormente** e já era esperada.\n2. A ressalva **\"embora o ritmo atual ainda seja insuficiente para cumprir a meta municipal de 2030\"** permite inferir que, se o ritmo não for acelerado, a meta não será alcançada — logo, será preciso aumentar a velocidade da renovação da frota.\n\n- **(A) Incorreta:** *começou a reduzir* ≠ *eliminou por completo*.\n- **(B) Incorreta:** o texto não diz que a meta foi cancelada.\n- **(C) Incorreta:** contradiz o pressuposto de *finalmente começou*.\n- **(E) Incorreta:** contradiz o texto, pois os ônibus elétricos *iniciaram* a redução das emissões.",
+    "tip": "Palavras como 'finalmente', 'ainda', 'deixar de' e 'começar a' carregam PRESSUPOSTOS lógicos que a FATEC adora cobrar em questões de inferência."
+  },
+  {
+    "id": "orig-port-26",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Coesão e Coerência",
+    "subtopic": "Conectivos Condicionais",
+    "difficulty": "media",
+    "statement": "Leia a frase a seguir, extraída de um manual sobre financiamento sustentável:\n\n*\"Os pequenos produtores rurais terão acesso às linhas de crédito verde com juros reduzidos, **contanto que** comprovem a regularidade ambiental de suas propriedades.\"*\n\nA locução conjuntiva destacada estabelece uma relação de condição e pode ser substituída, sem prejuízo de sentido ou de correção gramatical, por",
+    "options": {
+      "A": "desde que.",
+      "B": "conquanto.",
+      "C": "porquanto.",
+      "D": "conforme.",
+      "E": "à proporção que."
+    },
+    "correctAnswer": "A",
+    "explanation": "A locução **contanto que** é conjunção subordinativa **condicional** (impõe um requisito indispensável para o acesso ao crédito verde). Sua equivalente exata, mantendo o verbo no presente do subjuntivo (*comprovem*), é **desde que**.\n\n- **(B) Incorreta:** pegadinha sonora clássica! **Conquanto** não tem relação com *contanto que*; *conquanto* é conjunção **concessiva** (equivale a *embora*).\n- **(C) Incorreta:** **porquanto** é conjunção **causal/explicativa** (equivale a *porque*).\n- **(D) Incorreta:** *conforme* expressa **conformidade**.\n- **(E) Incorreta:** *à proporção que* expressa **proporção**.",
+    "tip": "Não caia na armadilha sonora: CONTANTO QUE = condição ('desde que'); CONQUANTO = concessão ('embora'); PORQUANTO = causa ('porque')."
+  },
+  {
+    "id": "orig-port-27",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Pontuação",
+    "subtopic": "Emprego de Dois-pontos e Ponto e Vírgula",
+    "difficulty": "media",
+    "statement": "Analise a pontuação empregada no período a seguir:\n\n*\"O edital de bolsas de iniciação tecnológica estabelece três critérios de seleção: rendimento acadêmico consistente; participação em projetos práticos de extensão; e domínio instrumental de língua estrangeira.\"*\n\nSobre o emprego dos **dois-pontos** e do **ponto e vírgula** nesse enunciado, é correto afirmar que",
+    "options": {
+      "A": "os dois-pontos assinalam uma interrupção brusca do pensamento, enquanto o ponto e vírgula indica discurso direto.",
+      "B": "o ponto e vírgula foi usado incorretamente, pois jamais pode preceder a conjunção aditiva \"e\".",
+      "C": "os dois-pontos separam indevidamente o verbo de seu complemento direto, ferindo a norma-padrão.",
+      "D": "os dois-pontos introduzem a enumeração dos critérios anunciados, enquanto o ponto e vírgula separa os itens enumerados, conferindo clareza à leitura.",
+      "E": "ambos os sinais atuam como equivalentes exatos do ponto final, encerrando períodos gramaticalmente independentes."
+    },
+    "correctAnswer": "D",
+    "explanation": "Os **dois-pontos** foram empregados com uma de suas funções clássicas: **introduzir uma enumeração explicativa** dos \"três critérios de seleção\" anunciados previamente. Já o **ponto e vírgula** separa com nitidez e equilíbrio os itens dessa enumeração — uso amplamente consagrado em editais, leis e textos técnicos, inclusive antes do \"e\" que antecede o último item.\n\n- **(A) Incorreta:** interrupção brusca é função das reticências, e não há discurso direto.\n- **(B) Incorreta:** em enumerações estruturadas com ponto e vírgula, é perfeitamente correto manter o ponto e vírgula antes do \"e\" final.\n- **(C) Incorreta:** o objeto direto *três critérios de seleção* já está completo antes dos dois-pontos; o que vem depois é um aposto enumerativo.\n- **(E) Incorreta:** nenhum dos dois sinais encerra o período sintático.",
+    "tip": "Os dois-pontos têm três funções principais em prova: anunciar enumeração, introduzir explicação/esclarecimento ou abrir citação/fala direta."
+  },
+  {
+    "id": "orig-port-28",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Concordância Nominal",
+    "subtopic": "Anexo, Bastante e É Proibido",
+    "difficulty": "media",
+    "statement": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do aviso institucional a seguir, conforme a norma-padrão da língua portuguesa:\n\n*\"Seguem _____ ao e-mail as planilhas atualizadas do evento; a coordenação informou que ainda há _____ vagas para as oficinas de robótica e que, no laboratório, é _____ a entrada de visitantes sem crachá.\"*\n",
+    "options": {
+      "A": "anexo – bastante – proibido",
+      "B": "anexas – bastantes – proibida",
+      "C": "anexas – bastante – proibido",
+      "D": "anexo – bastantes – proibida",
+      "E": "anexos – bastantes – proibido"
+    },
+    "correctAnswer": "B",
+    "explanation": "Analisando os três casos clássicos de **concordância nominal**:\n\n1. **anexas:** o vocábulo *anexo* é adjetivo e concorda em gênero e número com o substantivo a que se refere (*as planilhas atualizadas* → feminino plural = **anexas**). (Apenas a locução *em anexo* é invariável!)\n2. **bastantes:** quando acompanha um substantivo (*vagas*) equivalendo a *muitas*, *bastante* atua como pronome/adjetivo indefinido e **varia no plural** (**bastantes vagas** = *muitas vagas*). Só fica invariável quando é advérbio modificando verbo, adjetivo ou advérbio (ex.: *estão bastante ocupados*).\n3. **proibida:** em expressões como *é proibido*, *é necessário* e *é bom*, quando o sujeito vem **determinado por artigo ou pronome** (*a entrada*), o adjetivo concorda com ele no feminino (**é proibida a entrada**). Sem artigo, ficaria no masculino (*É proibido entrada*).\n\nPortanto, a única sequência correta é **anexas – bastantes – proibida**, alternativa **(B)**.",
+    "tip": "Macete infalível: troque 'bastante' por 'muito/muitos' — se virar 'muitos/muitas', use 'bastantes'! E em 'é proibido/proibida', olhe se há artigo antes do substantivo."
+  },
+  {
+    "id": "orig-port-29",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Colocação Pronominal",
+    "subtopic": "Próclise, Ênclise e Fatores de Atração",
+    "difficulty": "dificil",
+    "statement": "Em relação às regras de **colocação pronominal** previstas pela norma-padrão da língua portuguesa, assinale a alternativa inteiramente correta.",
+    "options": {
+      "A": "Me avisaram que o aplicativo atualizou sua política de privacidade ontem à noite.",
+      "B": "Muitos usuários não preocupam-se com o compartilhamento excessivo de dados biométricos.",
+      "C": "A empresa comprometeu-se a proteger as informações que coletaram-se durante o cadastro.",
+      "D": "Quando tratar-se de vazamento de senhas, o usuário deve bloquear o acesso imediatamente.",
+      "E": "Nunca se descuide da proteção de senhas; recomenda-se ativar a autenticação em duas etapas."
+    },
+    "correctAnswer": "E",
+    "explanation": "Verificando as regras de colocação dos pronomes oblíquos átonos:\n\n- **(E) Correta:** na 1ª oração, o advérbio negativo **Nunca** atua como fator obrigatório de **próclise** (*Nunca se descuide*); na 2ª oração, após o ponto e vírgula e sem palavra atrativa, inicia-se o período/oração corretamente com **ênclise** (*recomenda-se*).\n- **(A) Incorreta:** na norma-padrão, não se inicia período com pronome oblíquo átono (*Avisaram-me*).\n- **(B) Incorreta:** a palavra negativa **não** exige próclise (*não se preocupam*).\n- **(C) Incorreta:** o pronome relativo **que** é fator obrigatório de próclise (*que se coletaram*).\n- **(D) Incorreta:** a conjunção subordinativa **Quando** atrai o pronome para antes do verbo (*Quando se tratar*).",
+    "tip": "Quatro ímãs obrigatórios de PRÓCLISE na FATEC: palavras negativas ('não', 'nunca'), pronomes relativos ('que', 'onde'), conjunções subordinativas ('quando', 'embora', 'se') e advérbios sem vírgula."
+  },
+  {
+    "id": "orig-port-30",
+    "source": "inedita",
+    "subject": "Português",
+    "topic": "Concordância Verbal",
+    "subtopic": "Verbos Existir, Haver, Fazer e Sujeito Posposto",
+    "difficulty": "media",
+    "statement": "Assinale a alternativa em que a **concordância verbal** está integralmente de acordo com a norma-padrão da língua portuguesa.",
+    "options": {
+      "A": "Houveram avanços expressivos na geração de energia solar residencial no território nacional.",
+      "B": "Faltou investimentos estratégicos para concluir a nova linha de transmissão regional.",
+      "C": "Existem, no território brasileiro, condições climáticas favoráveis que impulsionam a geração fotovoltaica.",
+      "D": "Tratam-se de projetos prioritários voltados à descarbonização da matriz elétrica.",
+      "E": "Fazem dez anos que o país ampliou os leilões dedicados às usinas eólicas."
+    },
+    "correctAnswer": "C",
+    "explanation": "Avaliando a concordância verbal em cada opção:\n\n- **(C) Correta:** diferentemente de *haver*, o verbo **existir** é **pessoal** e concorda normalmente com o seu sujeito posposto (*condições climáticas favoráveis* → plural: **Existem**). Do mesmo modo, o verbo *impulsionam* concorda com o referente do pronome *que* (*condições*).\n- **(A) Incorreta:** *haver* no sentido de *existir* é impessoal e não vai ao plural (*Houve avanços*).\n- **(B) Incorreta:** o sujeito posposto está no plural (*investimentos estratégicos*), exigindo o verbo no plural (*Faltaram investimentos*).\n- **(D) Incorreta:** *tratar-se de* é transitivo indireto com sujeito indeterminado, ficando sempre na 3ª pessoa do singular (*Trata-se de projetos*).\n- **(E) Incorreta:** *fazer* indicando tempo decorrido é impessoal (*Faz dez anos*).",
+    "tip": "Não confunda o par clássico: 'HAVER' (existir) = impessoal, sempre no singular ('Houve avanços'); 'EXISTIR' = pessoal, concorda com o sujeito ('Existem condições')."
+  },
+  {
+    "id": "orig-ing-01",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "subtopic": "Ideia Principal e Compreensão Geral",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-01",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Can Artificial Intelligence Really Speed Up Emergency Care?",
+      "body": "Several public hospitals have adopted a **novel** screening system designed to assist nurses in crowded emergency rooms. **Although** many patients assume the algorithm replaces medical judgment, it **actually** serves only to flag high-risk symptoms faster so doctors can prioritize urgent cases. A recent trial showed that waiting times for cardiac patients dropped by 28% after the tool was deployed. **However**, researchers warn that clinicians must remain vigilant: if a patient fails to describe subtle pain clearly, the system might underestimate the severity of the condition. For this reason, hospital boards insist that digital triage should **support** human expertise rather than replace it.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "De acordo com o texto, o sistema de triagem baseado em inteligência artificial adotado em hospitais públicos",
+    "options": {
+      "A": "substitui integralmente o diagnóstico realizado por médicos e enfermeiros em prontos-socorros lotados.",
+      "B": "atua como ferramenta de apoio para sinalizar sintomas de alto risco com maior rapidez, sem substituir a avaliação humana.",
+      "C": "aumentou em 28% o tempo médio de espera de pacientes cardíacos devido a falhas de comunicação.",
+      "D": "dispensa a vigilância dos profissionais de saúde mesmo quando o paciente relata dores sutis de forma imprecisa.",
+      "E": "foi rejeitado pelos conselhos hospitalares por não conseguir identificar casos urgentes."
+    },
+    "correctAnswer": "B",
+    "explanation": "O texto afirma que o sistema \"serves only to flag high-risk symptoms faster so doctors can prioritize urgent cases\" e conclui que a triagem digital \"should support human expertise rather than replace it\" (deve apoiar a perícia humana em vez de substituí-la).\n\n- **(A) Incorreta:** o texto nega explicitamente que o algoritmo substitua o julgamento médico.\n- **(C) Incorreta:** o tempo de espera *dropped by 28%* (**caiu** 28%, não aumentou).\n- **(D) Incorreta:** os pesquisadores alertam justamente que os médicos *must remain vigilant* (devem permanecer vigilantes).\n- **(E) Incorreta:** os conselhos hospitalares defendem o uso da ferramenta como suporte, não sua rejeição.",
+    "tip": "Em provas de Inglês da FATEC, preste atenção a verbos de direção de tendência como 'drop/decrease' (cair) vs. 'rise/increase' (subir) — os distratores costumam inverter esse sentido."
+  },
+  {
+    "id": "orig-ing-02",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Vocabulário e Falsos Cognatos",
+    "subtopic": "Falsos Cognatos (novel, actually, support)",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-01",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Can Artificial Intelligence Really Speed Up Emergency Care?",
+      "body": "Several public hospitals have adopted a **novel** screening system designed to assist nurses in crowded emergency rooms. **Although** many patients assume the algorithm replaces medical judgment, it **actually** serves only to flag high-risk symptoms faster so doctors can prioritize urgent cases. A recent trial showed that waiting times for cardiac patients dropped by 28% after the tool was deployed. **However**, researchers warn that clinicians must remain vigilant: if a patient fails to describe subtle pain clearly, the system might underestimate the severity of the condition. For this reason, hospital boards insist that digital triage should **support** human expertise rather than replace it.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No contexto em que aparecem no texto, os termos destacados **\"novel\"**, **\"actually\"** e **\"support\"** podem ser traduzidos, correta e respectivamente, por",
+    "options": {
+      "A": "ficcional — atualmente — tolerar.",
+      "B": "romântico — efetivamente — suportar.",
+      "C": "inovador — atualmente — aguentar.",
+      "D": "inovador — na verdade — apoiar.",
+      "E": "novela — atualmente — sustentar fisicamente."
+    },
+    "correctAnswer": "D",
+    "explanation": "Os três vocábulos são **falsos cognatos** (ou termos polissêmicos) muito cobrados na FATEC:\n\n1. **novel** (como adjetivo antes de *screening system*): significa **novo / inovador / inédito** (e não *novela*, que é *soap opera*; como substantivo, *novel* = *romance* literário).\n2. **actually**: significa **na verdade / de fato** (e não *atualmente*, que em inglês é *currently* ou *nowadays*).\n3. **support**: significa **apoiar / dar suporte / auxiliar** (e não *suportar/aguentar*, que em inglês é *stand/bear/tolerate*).\n\nLogo, a sequência exata é **inovador — na verdade — apoiar**, alternativa **(D)**.",
+    "tip": "Trio clássico de falsos cognatos: 'actually' = na verdade ('currently' = atualmente); 'support' = apoiar; 'novel' (adjetivo) = novo/inovador."
+  },
+  {
+    "id": "orig-ing-03",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Conectivos em Inglês",
+    "subtopic": "Concessão e Oposição (Although e However)",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-01",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Can Artificial Intelligence Really Speed Up Emergency Care?",
+      "body": "Several public hospitals have adopted a **novel** screening system designed to assist nurses in crowded emergency rooms. **Although** many patients assume the algorithm replaces medical judgment, it **actually** serves only to flag high-risk symptoms faster so doctors can prioritize urgent cases. A recent trial showed that waiting times for cardiac patients dropped by 28% after the tool was deployed. **However**, researchers warn that clinicians must remain vigilant: if a patient fails to describe subtle pain clearly, the system might underestimate the severity of the condition. For this reason, hospital boards insist that digital triage should **support** human expertise rather than replace it.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No texto, os conectivos destacados **\"Although\"** e **\"However\"** estabelecem, respectivamente, relações de",
+    "options": {
+      "A": "concessão (equivalente a \"embora\") e contraste/oposição (equivalente a \"no entanto\").",
+      "B": "adição (equivalente a \"além disso\") e conclusão (equivalente a \"portanto\").",
+      "C": "causa (equivalente a \"porque\") e finalidade (equivalente a \"a fim de\").",
+      "D": "condição (equivalente a \"caso\") e explicação (equivalente a \"isto é\").",
+      "E": "tempo (equivalente a \"enquanto\") e consequência (equivalente a \"por isso\")."
+    },
+    "correctAnswer": "A",
+    "explanation": "Ambos os conectivos introduzem quebra de expectativa/contraste:\n\n1. **Although** = **embora / ainda que** (conjunção subordinativa **concessiva**, ligando a suposição equivocada dos pacientes ao real papel do algoritmo).\n2. **However** = **no entanto / contudo / porém** (advérbio conectivo de **contraste/oposição**, contrapondo a redução de 28% no tempo de espera ao alerta de que os médicos precisam continuar vigilantes).\n\nTodas as demais alternativas atribuem valores semânticos incorretos (adição, causa, condição, tempo).",
+    "tip": "Memorize a família do contraste em inglês: 'Although / Even though' (= embora), 'Despite / In spite of' (= apesar de) e 'However / Nevertheless' (= no entanto)."
+  },
+  {
+    "id": "orig-ing-04",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "subtopic": "Compreensão Detalhada",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-02",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Growing Greens Inside Skyscrapers",
+      "body": "Vertical farms use stacked hydroponic trays and LED lighting to cultivate leafy vegetables inside former warehouses. **Whereas** conventional agriculture depends heavily on seasonal rainfall and vast tracts of land, indoor farms recycle up to 95% of their water and operate year-round close to consumers. **Furthermore**, locating crops near supermarkets cuts long-distance freight emissions. **Despite** these environmental gains, high electricity bills remain a major hurdle for startups in this sector. Many investors initially failed to **realize** that artificial lighting consumes enormous amounts of power; **therefore**, vertical farming will hardly become price-competitive with open-field lettuce **unless** operators transition to affordable renewable energy.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "Segundo o texto, qual é o principal entrave econômico enfrentado pelas startups de fazendas verticais para competir em preço com a agricultura tradicional?",
+    "options": {
+      "A": "A dependência rigorosa de chuvas sazonais e de extensas áreas rurais.",
+      "B": "O elevado custo de transporte rodoviário de longa distância até os supermercados.",
+      "C": "A incapacidade de reciclar mais do que 5% da água utilizada no cultivo hidropônico.",
+      "D": "A impossibilidade de produzir hortaliças folhosas ao longo de todo o ano.",
+      "E": "As altas despesas com energia elétrica decorrentes do uso intenso de iluminação artificial."
+    },
+    "correctAnswer": "E",
+    "explanation": "O texto destaca explicitamente que *\"high electricity bills remain a major hurdle for startups in this sector\"* (contas altas de eletricidade continuam sendo um grande obstáculo) porque *\"artificial lighting consumes enormous amounts of power\"* (a iluminação artificial consome enormes quantidades de energia).\n\n- **(A) Incorreta:** essa característica pertence à agricultura convencional (*conventional agriculture*).\n- **(B) Incorreta:** fazendas verticais *reduzem* emissões e fretes de longa distância por ficarem próximas aos supermercados.\n- **(C) Incorreta:** o texto afirma que elas reciclam **até 95%** da água (*up to 95%*).\n- **(D) Incorreta:** elas operam o ano inteiro (*operate year-round*).",
+    "tip": "Em textos de sustentabilidade em inglês, faça uma lista mental rápida: 'Prós' (recycle 95%, year-round, cuts freight) vs. 'Contras' (high electricity bills)."
+  },
+  {
+    "id": "orig-ing-05",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Vocabulário e Falsos Cognatos",
+    "subtopic": "Falso Cognato (realize) e Condicional (unless)",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-02",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Growing Greens Inside Skyscrapers",
+      "body": "Vertical farms use stacked hydroponic trays and LED lighting to cultivate leafy vegetables inside former warehouses. **Whereas** conventional agriculture depends heavily on seasonal rainfall and vast tracts of land, indoor farms recycle up to 95% of their water and operate year-round close to consumers. **Furthermore**, locating crops near supermarkets cuts long-distance freight emissions. **Despite** these environmental gains, high electricity bills remain a major hurdle for startups in this sector. Many investors initially failed to **realize** that artificial lighting consumes enormous amounts of power; **therefore**, vertical farming will hardly become price-competitive with open-field lettuce **unless** operators transition to affordable renewable energy.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No último período do texto, os termos destacados **\"realize\"** e **\"unless\"** podem ser traduzidos, correta e respectivamente, por",
+    "options": {
+      "A": "realizar — embora.",
+      "B": "concretizar — enquanto.",
+      "C": "perceber — a menos que.",
+      "D": "alcançar — apesar de.",
+      "E": "perceber — portanto."
+    },
+    "correctAnswer": "C",
+    "explanation": "Analisando os dois vocábulos no contexto:\n\n1. **realize**: falso cognato clássico! No trecho *\"Many investors initially failed to realize that artificial lighting consumes...\"*, significa **perceber / dar-se conta** (e não *realizar/executar*, que costuma ser *carry out / perform / accomplish*).\n2. **unless**: conjunção condicional negativa que equivale a **a menos que / a não ser que** (*if ... not*): a agricultura vertical dificilmente será competitiva em preço **a menos que** os operadores migrem para energia renovável acessível.\n\nLogo, a alternativa correta é **(C)**.",
+    "tip": "Guarde esta dupla infalível: 'realize' = perceber (dar-se conta); 'unless' = a menos que (condição negativa = 'if not')."
+  },
+  {
+    "id": "orig-ing-06",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Conectivos em Inglês",
+    "subtopic": "Whereas, Furthermore, Despite e Therefore",
+    "difficulty": "dificil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-02",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Growing Greens Inside Skyscrapers",
+      "body": "Vertical farms use stacked hydroponic trays and LED lighting to cultivate leafy vegetables inside former warehouses. **Whereas** conventional agriculture depends heavily on seasonal rainfall and vast tracts of land, indoor farms recycle up to 95% of their water and operate year-round close to consumers. **Furthermore**, locating crops near supermarkets cuts long-distance freight emissions. **Despite** these environmental gains, high electricity bills remain a major hurdle for startups in this sector. Many investors initially failed to **realize** that artificial lighting consumes enormous amounts of power; **therefore**, vertical farming will hardly become price-competitive with open-field lettuce **unless** operators transition to affordable renewable energy.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "Os conectivos **\"Whereas\"**, **\"Furthermore\"**, **\"Despite\"** e **\"therefore\"** expressam no texto, correta e respectivamente, relações lógico-semânticas de",
+    "options": {
+      "A": "contraste, adição, concessão e conclusão.",
+      "B": "adição, conclusão, contraste e condição.",
+      "C": "causa, contraste, adição e concessão.",
+      "D": "conclusão, concessão, causa e adição.",
+      "E": "contraste, concessão, finalidade e conclusão."
+    },
+    "correctAnswer": "A",
+    "explanation": "Cada conectivo cumpre uma função lógica específica na progressão argumentativa do texto:\n\n1. **Whereas** (*enquanto / ao passo que*) → **contraste** entre a agricultura convencional e as fazendas internas.\n2. **Furthermore** (*além disso / ademais*) → **adição** de mais uma vantagem ambiental (redução das emissões de frete).\n3. **Despite** (*apesar de*) → **concessão**, reconhecendo os ganhos ambientais antes de apresentar o obstáculo das contas de luz.\n4. **therefore** (*portanto / logo*) → **conclusão**, sintetizando a consequência econômica do alto gasto energético.\n\nPortanto, a ordem correta é **contraste, adição, concessão e conclusão**, alternativa **(A)**.",
+    "tip": "Os 4 pilares dos conectivos em inglês: Whereas (contraste), Furthermore/Moreover (adição), Despite (concessão + substantivo) e Therefore/Thus (conclusão)."
+  },
+  {
+    "id": "orig-ing-07",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Referência Pronominal",
+    "subtopic": "The former e The latter",
+    "difficulty": "dificil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-03",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Why Companies Are Rethinking Entry-Level Hiring",
+      "body": "Over the past five years, technology firms **have shifted** from requiring four-year degrees to evaluating practical portfolios. Candidates who **attend** intensive technical bootcamps often end up working alongside university alumni, and managers report that **the latter** usually bring deeper theoretical foundations, while **the former** adapt quickly to agile workflows. When applicants **resume** their job search after a career break, recruiters advise them not to **pretend** they master every programming language listed in a job post. Instead, presenting a **sensible** learning plan and real collaborative projects proves far more convincing during interviews.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No segundo período do texto, as expressões destacadas **\"the latter\"** e **\"the former\"** referem-se, correta e respectivamente, a",
+    "options": {
+      "A": "\"candidates who attend intensive technical bootcamps\" e \"university alumni\".",
+      "B": "\"university alumni\" e \"candidates who attend intensive technical bootcamps\".",
+      "C": "\"technology firms\" e \"practical portfolios\".",
+      "D": "\"managers\" e \"recruiters\".",
+      "E": "\"agile workflows\" e \"deeper theoretical foundations\"."
+    },
+    "correctAnswer": "B",
+    "explanation": "Em inglês, quando dois elementos são citados em sequência (Elemento 1 e Elemento 2):\n\n- **the former** = *o primeiro / os primeiros* mencionados (**candidates who attend intensive technical bootcamps**).\n- **the latter** = *o último / os últimos* mencionados (**university alumni**, ou seja, egressos universitários).\n\nComo o texto apresenta **\"the latter\"** primeiro e **\"the former\"** depois, a correspondência respectiva é **\"university alumni\"** (que trazem base teórica mais profunda) e **\"candidates who attend intensive technical bootcamps\"** (que se adaptam rápido a fluxos ágeis). Portanto, a alternativa correta é **(B)**.",
+    "tip": "Truque mnemônico imbatível: 'the FORMER' começa com F de First (o primeiro citado); 'the LATTER' começa com L de Last (o último citado)!"
+  },
+  {
+    "id": "orig-ing-08",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Vocabulário e Falsos Cognatos",
+    "subtopic": "Falsos Cognatos (attend, resume, pretend, sensible)",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-03",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Why Companies Are Rethinking Entry-Level Hiring",
+      "body": "Over the past five years, technology firms **have shifted** from requiring four-year degrees to evaluating practical portfolios. Candidates who **attend** intensive technical bootcamps often end up working alongside university alumni, and managers report that **the latter** usually bring deeper theoretical foundations, while **the former** adapt quickly to agile workflows. When applicants **resume** their job search after a career break, recruiters advise them not to **pretend** they master every programming language listed in a job post. Instead, presenting a **sensible** learning plan and real collaborative projects proves far more convincing during interviews.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "Considerando o sentido no texto, os termos destacados **\"attend\"**, **\"resume\"**, **\"pretend\"** e **\"sensible\"** significam, correta e respectivamente,",
+    "options": {
+      "A": "atender — resumir — pretender — sensível.",
+      "B": "frequentar — resumir — fingir — sensível.",
+      "C": "atender — retomar — pretender — sensato.",
+      "D": "frequentar — retomar — fingir — sensato.",
+      "E": "participar de — sintetizar — planejar — emotivo."
+    },
+    "correctAnswer": "D",
+    "explanation": "Os quatro vocábulos estão no topo da lista de **falsos cognatos** do vestibular:\n\n1. **attend** (um curso, aula ou evento) = **frequentar / comparecer a** (e não *atender*).\n2. **resume** (como verbo: *resume their job search*) = **retomar / recomeçar** (e não *resumir*, que é *summarize*).\n3. **pretend** = **fingir** (e não *pretender*, que é *intend*).\n4. **sensible** = **sensato / razoável / prudente** (e não *sensível*, que é *sensitive*).\n\nAssim, apenas a alternativa **(D)** traduz corretamente os quatro termos.",
+    "tip": "Cuidado com o par que mais derruba candidatos: 'sensible' = sensato; 'sensitive' = sensível! E 'pretend' SEMPRE significa fingir."
+  },
+  {
+    "id": "orig-ing-09",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Tempos Verbais em Inglês",
+    "subtopic": "Present Perfect",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-03",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Why Companies Are Rethinking Entry-Level Hiring",
+      "body": "Over the past five years, technology firms **have shifted** from requiring four-year degrees to evaluating practical portfolios. Candidates who **attend** intensive technical bootcamps often end up working alongside university alumni, and managers report that **the latter** usually bring deeper theoretical foundations, while **the former** adapt quickly to agile workflows. When applicants **resume** their job search after a career break, recruiters advise them not to **pretend** they master every programming language listed in a job post. Instead, presenting a **sensible** learning plan and real collaborative projects proves far more convincing during interviews.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "Na primeira frase do texto (*\"Over the past five years, technology firms **have shifted** from requiring four-year degrees to evaluating practical portfolios\"*), o uso do tempo verbal *Present Perfect* (**have shifted**) indica que a mudança no critério de contratação",
+    "options": {
+      "A": "ocorreu em um instante isolado do passado distante e já foi completamente revertida.",
+      "B": "é apenas uma hipótese futura que ainda não começou a acontecer nas empresas de tecnologia.",
+      "C": "expressa uma ordem obrigatória imposta por lei às universidades brasileiras.",
+      "D": "acontecia antes de outro evento passado encerrado, sem relação com o cenário atual.",
+      "E": "iniciou-se nos últimos anos e conecta-se ao presente, refletindo uma transformação ainda vigente no mercado."
+    },
+    "correctAnswer": "E",
+    "explanation": "O **Present Perfect** (*have/has + past participle*), especialmente acompanhado de expressões de intervalo que chegam até o agora (*Over the past five years*), descreve ações ou processos que **começaram no passado e continuam produzindo efeitos ou permanecem em curso no presente**.\n\n- **(A) Incorreta:** descreveria uma ação encerrada do *Simple Past*, sem vínculo atual.\n- **(B) Incorreta:** refere-se ao futuro (*will shift*), não ao *Present Perfect*.\n- **(C) Incorreta:** não há verbo modal de obrigação nem menção a leis brasileiras.\n- **(D) Incorreta:** descreve o *Past Perfect* (*had shifted*), que situa um passado anterior a outro passado.",
+    "tip": "Viu 'have/has + particípio' com expressões como 'over the past five years', 'since' ou 'recently'? É Present Perfect: passado conectado ao PRESENTE."
+  },
+  {
+    "id": "orig-ing-10",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Modal Verbs",
+    "subtopic": "Must com Valor de Dedução Lógica",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-04",
+      "instruction": "Leia o diálogo em inglês para responder às questões.",
+      "title": "Lab Dialogue — Five Minutes Before the Demo",
+      "body": "**Maya:** Lucas, the battery indicator is blinking red again! We charged the solar rover all night — something **must** be draining the circuit.\n\n**Lucas:** Wait... Look at the sensor cable **which** connects the rear camera to the main board. Its insulation is loose!\n\n**Maya:** Good catch! Don't **push** the connector too hard, or you'll bend the pins. Let me grab the backup cable **whose** plug locks automatically.\n\n**Lucas:** If we swap it right now, the rover should run smoothly during the presentation. We'll **eventually** laugh about this, right?\n\n**Maya:** Only if it crosses the finish line first!",
+      "source": "Diálogo original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "Na primeira fala de Maya (*\"We charged the solar rover all night — something **must** be draining the circuit\"*), o verbo modal **\"must\"** expressa ideia de",
+    "options": {
+      "A": "dedução lógica.",
+      "B": "obrigação legal.",
+      "C": "permissão formal.",
+      "D": "habilidade física.",
+      "E": "pedido educado."
+    },
+    "correctAnswer": "A",
+    "explanation": "O modal **must** possui dois valores principais em inglês: *obrigação* e **dedução lógica** (forte conclusão baseada em evidências). Aqui, Maya constata duas evidências concretas (carregaram o rover a noite toda, mas o indicador continua piscando vermelho) e **deduz** que *algo deve estar drenando o circuito* (*something must be draining the circuit*). Note que a forma contínua (*must be + -ing*) reforça ainda mais o valor de dedução!\n\n- **(B) Incorreta:** não há ordem ou norma obrigando algo a drenar o circuito.\n- **(C), (D) e (E) Incorretas:** correspondem a usos típicos de *may/can/could*, não de *must*.",
+    "tip": "Questão queridinha da FATEC: 'must' nem sempre é obrigação! Quando traz conclusão baseada em pista/evidência ('must be...'), significa DEDUÇÃO ('deve estar...')."
+  },
+  {
+    "id": "orig-ing-11",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Vocabulário e Falsos Cognatos",
+    "subtopic": "Falsos Cognatos (push e eventually)",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-04",
+      "instruction": "Leia o diálogo em inglês para responder às questões.",
+      "title": "Lab Dialogue — Five Minutes Before the Demo",
+      "body": "**Maya:** Lucas, the battery indicator is blinking red again! We charged the solar rover all night — something **must** be draining the circuit.\n\n**Lucas:** Wait... Look at the sensor cable **which** connects the rear camera to the main board. Its insulation is loose!\n\n**Maya:** Good catch! Don't **push** the connector too hard, or you'll bend the pins. Let me grab the backup cable **whose** plug locks automatically.\n\n**Lucas:** If we swap it right now, the rover should run smoothly during the presentation. We'll **eventually** laugh about this, right?\n\n**Maya:** Only if it crosses the finish line first!",
+      "source": "Diálogo original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No diálogo, as palavras destacadas **\"push\"** e **\"eventually\"** têm, correta e respectivamente, o sentido de",
+    "options": {
+      "A": "puxar — por acaso.",
+      "B": "puxar — com o tempo.",
+      "C": "empurrar — por fim (com o tempo).",
+      "D": "empurrar — ocasionalmente.",
+      "E": "desconectar — imediatamente."
+    },
+    "correctAnswer": "C",
+    "explanation": "Dois falsos cognatos de altíssima incidência em provas técnicas:\n\n1. **push** = **empurrar / pressionar** (Maya pede para Lucas não *empurrar* o conector com força demais para não entortar os pinos; o verbo para *puxar* em inglês é **pull**).\n2. **eventually** = **por fim / finalmente / com o tempo** (Lucas diz que *um dia / com o tempo* eles vão rir do susto; *eventualmente/ocasionalmente* em inglês seria *occasionally / by chance*).\n\nPortanto, a resposta correta é **(C)**.",
+    "tip": "Lembre das portas de vidro: PUSH = empurre, PULL = puxe! E 'eventually' = finalmente / com o tempo (NUNCA 'por acaso')."
+  },
+  {
+    "id": "orig-ing-12",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Referência Pronominal",
+    "subtopic": "Pronomes Relativos (which e whose)",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-04",
+      "instruction": "Leia o diálogo em inglês para responder às questões.",
+      "title": "Lab Dialogue — Five Minutes Before the Demo",
+      "body": "**Maya:** Lucas, the battery indicator is blinking red again! We charged the solar rover all night — something **must** be draining the circuit.\n\n**Lucas:** Wait... Look at the sensor cable **which** connects the rear camera to the main board. Its insulation is loose!\n\n**Maya:** Good catch! Don't **push** the connector too hard, or you'll bend the pins. Let me grab the backup cable **whose** plug locks automatically.\n\n**Lucas:** If we swap it right now, the rover should run smoothly during the presentation. We'll **eventually** laugh about this, right?\n\n**Maya:** Only if it crosses the finish line first!",
+      "source": "Diálogo original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No diálogo, os pronomes relativos destacados **\"which\"** e **\"whose\"** retomam, correta e respectivamente,",
+    "options": {
+      "A": "\"the rear camera\" e \"the pins\".",
+      "B": "\"the main board\" e \"the connector\".",
+      "C": "\"the solar rover\" e \"the presentation\".",
+      "D": "\"the sensor cable\" e \"the backup cable\".",
+      "E": "\"the battery indicator\" e \"the sensor cable\"."
+    },
+    "correctAnswer": "D",
+    "explanation": "Observando o antecedente imediato de cada pronome relativo:\n\n1. *\"Look at **the sensor cable** **which** connects the rear camera to the main board\"* → **which** (que / o qual) refere-se a **the sensor cable** (é o cabo do sensor que conecta a câmera à placa).\n2. *\"Let me grab **the backup cable** **whose** plug locks automatically\"* → **whose** (cujo) indica posse e refere-se a **the backup cable** (o plugue *do cabo reserva* trava automaticamente).\n\nLogo, a alternativa correta é **(D)**.",
+    "tip": "Em inglês, 'whose' (= cujo/cuja) sempre liga o termo ANTERIOR (possuidor: 'the backup cable') ao termo SEGUINTE (possuído: 'plug')."
+  },
+  {
+    "id": "orig-ing-13",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "subtopic": "Inferência e Limitações Científicas",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-05",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Microbes That Digest Plastic in Cold Oceans",
+      "body": "Marine biologists have discovered bacteria living near Arctic shipwrecks that secrete specialized enzymes capable of breaking down polyester fibers at low temperatures. Previously, most plastic-degrading microbes **were found** in warm industrial compost facilities, where temperatures exceed 50 °C. Because heating giant recycling reactors is expensive, cold-adapted microbes offer a cheaper alternative. **They** still act far too slowly to clean the oceans on their own, **yet** genetic engineers believe their enzymes may be optimized in laboratories over the next decade. Even so, scientists emphasize that biological recycling cannot replace urgent reductions in single-use packaging.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "A partir da leitura do texto, conclui-se corretamente que os cientistas avaliam a descoberta das bactérias adaptadas ao frio como",
+    "options": {
+      "A": "uma solução imediata capaz de limpar os oceanos sozinha em menos de um ano.",
+      "B": "um avanço promissor para baratear a reciclagem biológica, mas que não substitui a redução urgente de embalagens descartáveis.",
+      "C": "um método mais caro do que os reatores industriais aquecidos acima de 50 °C.",
+      "D": "uma prova de que o poliéster se decompõe espontaneamente no Ártico sem a ação de enzimas.",
+      "E": "uma tecnologia já consolidada que dispensará o trabalho de engenheiros genéticos na próxima década."
+    },
+    "correctAnswer": "B",
+    "explanation": "O texto equilibra o potencial e os limites da descoberta: os microrganismos adaptados ao frio oferecem uma alternativa mais barata por dispensarem aquecimento caro (*offer a cheaper alternative*) e suas enzimas podem ser otimizadas na próxima década; contudo, ainda agem lentamente e *\"biological recycling cannot replace urgent reductions in single-use packaging\"* (a reciclagem biológica não pode substituir a redução urgente de embalagens de uso único).\n\n- **(A) Incorreta:** o texto diz que agem *far too slowly to clean the oceans on their own* (lento demais para limpar os oceanos sozinhas).\n- **(C) Incorreta:** o método é potencialmente **mais barato** (*cheaper*), não mais caro.\n- **(D) Incorreta:** a degradação ocorre justamente graças às *specialized enzymes* secretadas pelas bactérias.\n- **(E) Incorreta:** engenheiros genéticos ainda pretendem otimizar essas enzimas nos próximos dez anos.",
+    "tip": "Fique de olho na última frase de textos científicos da FATEC (introduzida por 'Even so', 'However' ou 'Nevertheless'): ela costuma trazer a ressalva principal cobrada no gabarito."
+  },
+  {
+    "id": "orig-ing-14",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Referência Pronominal",
+    "subtopic": "Pronome (They) e Conjunção (yet)",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-05",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Microbes That Digest Plastic in Cold Oceans",
+      "body": "Marine biologists have discovered bacteria living near Arctic shipwrecks that secrete specialized enzymes capable of breaking down polyester fibers at low temperatures. Previously, most plastic-degrading microbes **were found** in warm industrial compost facilities, where temperatures exceed 50 °C. Because heating giant recycling reactors is expensive, cold-adapted microbes offer a cheaper alternative. **They** still act far too slowly to clean the oceans on their own, **yet** genetic engineers believe their enzymes may be optimized in laboratories over the next decade. Even so, scientists emphasize that biological recycling cannot replace urgent reductions in single-use packaging.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No trecho *\"**They** still act far too slowly to clean the oceans on their own, **yet** genetic engineers believe their enzymes may be optimized\"*, o pronome **\"They\"** refere-se a ______ e o conectivo **\"yet\"** expressa ideia de ______.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas.",
+    "options": {
+      "A": "\"cold-adapted microbes\" — oposição/contraste.",
+      "B": "\"giant recycling reactors\" — tempo.",
+      "C": "\"marine biologists\" — causa.",
+      "D": "\"Arctic shipwrecks\" — conclusão.",
+      "E": "\"single-use packaging\" — adição."
+    },
+    "correctAnswer": "A",
+    "explanation": "Analisando os dois elementos destacados:\n\n1. **They**: retoma o sujeito da oração imediatamente anterior, **\"cold-adapted microbes\"** (são os micróbios adaptados ao frio que ainda agem devagar demais para limpar os oceanos por conta própria).\n2. **yet** (como conjunção coordenativa entre duas orações, precedida de vírgula): tem valor de **oposição/contraste**, equivalente a *porém / contudo / todavia* (e não o advérbio temporal *ainda*, que já aparece antes na palavra *still*!).\n\nPortanto, a resposta exata é **(A)**.",
+    "tip": "Atenção ao duplo papel de 'yet': no final de frase negativa significa 'ainda' ('not yet'); entre duas orações (', yet ...') é conjunção ADVERSATIVA (= 'porém/contudo')!"
+  },
+  {
+    "id": "orig-ing-15",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Voz Passiva em Inglês",
+    "subtopic": "Simple Past Passive",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-05",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Microbes That Digest Plastic in Cold Oceans",
+      "body": "Marine biologists have discovered bacteria living near Arctic shipwrecks that secrete specialized enzymes capable of breaking down polyester fibers at low temperatures. Previously, most plastic-degrading microbes **were found** in warm industrial compost facilities, where temperatures exceed 50 °C. Because heating giant recycling reactors is expensive, cold-adapted microbes offer a cheaper alternative. **They** still act far too slowly to clean the oceans on their own, **yet** genetic engineers believe their enzymes may be optimized in laboratories over the next decade. Even so, scientists emphasize that biological recycling cannot replace urgent reductions in single-use packaging.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "Na frase *\"Previously, most plastic-degrading microbes **were found** in warm industrial compost facilities\"*, a estrutura verbal destacada está na voz passiva no passado e corresponde, em português, a",
+    "options": {
+      "A": "encontraram.",
+      "B": "serão encontrados.",
+      "C": "têm encontrado.",
+      "D": "estão encontrando.",
+      "E": "eram encontrados."
+    },
+    "correctAnswer": "E",
+    "explanation": "A estrutura **were + found** (*verb to be* no Simple Past + particípio passado do verbo irregular *find – found – found*) forma a **voz passiva no passado**. Como o advérbio *Previously* indica um cenário habitual anterior à nova descoberta, sua tradução natural em português é **eram encontrados** (ou *foram encontrados*), mantendo a voz passiva (os micróbios sofrem a ação de ser encontrados).\n\n- **(A), (C) e (D) Incorretas:** todas estão na **voz ativa** (como se os micróbios encontrassem algo).\n- **(B) Incorreta:** altera o tempo verbal para o **futuro** (*will be found*).",
+    "tip": "Fórmula universal da Voz Passiva em inglês: TO BE (no tempo da frase) + PAST PARTICIPLE (3ª coluna dos verbos irregulares: 'were found' = eram/foram encontrados)."
+  },
+  {
+    "id": "orig-ing-16",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "subtopic": "Argumentos Favoráveis e Críticas",
+    "difficulty": "media",
+    "sharedContext": {
+      "id": "orig-ing-ctx-06",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Reclaiming Neighborhood Time: The 15-Minute City",
+      "body": "Urban planners across Europe and Latin America are experimenting with the \"15-minute city\", a model in which residents can reach schools, clinics, parks, and grocery stores within a short walk or bike ride. Supporters argue that decentralizing essential services reduces traffic congestion and lowers carbon emissions. However, critics point out that **if** housing policies fail to protect low-income families, newly revitalized districts **will** quickly become **unaffordable**, pushing working-class residents farther to the outskirts. Consequently, urban sociologists argue that redesigning streets is only half the task: cities **must** pair greener mobility with affordable housing to ensure that proximity becomes a shared right rather than a luxury.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "De acordo com o texto, a principal crítica levantada ao modelo da \"cidade de 15 minutos\" diz respeito ao risco de",
+    "options": {
+      "A": "aumentar o congestionamento viário e as emissões de carbono devido ao incentivo às bicicletas.",
+      "B": "concentrar escolas, clínicas e supermercados exclusivamente nas áreas periféricas distantes.",
+      "C": "encarecer o custo de moradia nos bairros revitalizados, deslocando famílias trabalhadoras de baixa renda para a periferia.",
+      "D": "impedir que moradores tenham acesso a parques públicos e serviços essenciais a pé.",
+      "E": "inviabilizar qualquer projeto de reforma viária na Europa e na América Latina."
+    },
+    "correctAnswer": "C",
+    "explanation": "O texto apresenta o alerta dos críticos após o conectivo *However*: se as políticas habitacionais não protegerem famílias de baixa renda (*low-income families*), os bairros revitalizados rapidamente se tornarão financeiramente inacessíveis (*unaffordable*), empurrando moradores da classe trabalhadora para ainda mais longe, na periferia (*pushing working-class residents farther to the outskirts*) — fenômeno conhecido como gentrificação.\n\n- **(A) Incorreta:** o modelo *reduz* congestionamento e emissões de carbono.\n- **(B) e (D) Incorretas:** o modelo propõe justamente descentralizar serviços para que sejam acessíveis a pé ou de bicicleta em até 15 minutos.\n- **(E) Incorreta:** o texto não afirma que reformas viárias sejam inviáveis, mas que precisam vir acompanhadas de moradia acessível.",
+    "tip": "Em textos de debate urbano/social, localize pares como 'Supporters argue...' (defensores) e 'However, critics point out...' (críticos) para separar quem defende cada argumento."
+  },
+  {
+    "id": "orig-ing-17",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Conditionals e Formação de Palavras",
+    "subtopic": "First Conditional e Afixos (unaffordable)",
+    "difficulty": "dificil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-06",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Reclaiming Neighborhood Time: The 15-Minute City",
+      "body": "Urban planners across Europe and Latin America are experimenting with the \"15-minute city\", a model in which residents can reach schools, clinics, parks, and grocery stores within a short walk or bike ride. Supporters argue that decentralizing essential services reduces traffic congestion and lowers carbon emissions. However, critics point out that **if** housing policies fail to protect low-income families, newly revitalized districts **will** quickly become **unaffordable**, pushing working-class residents farther to the outskirts. Consequently, urban sociologists argue that redesigning streets is only half the task: cities **must** pair greener mobility with affordable housing to ensure that proximity becomes a shared right rather than a luxury.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "No trecho *\"**if** housing policies fail to protect low-income families, newly revitalized districts **will** quickly become **unaffordable**\"*, a estrutura condicional empregada e o adjetivo destacado indicam, correta e respectivamente,",
+    "options": {
+      "A": "uma hipótese impossível no passado — \"ambientalmente insustentáveis\".",
+      "B": "uma condição real com consequência provável no futuro — \"financeiramente inacessíveis\".",
+      "C": "uma situação imaginária irreal no presente — \"excessivamente baratos\".",
+      "D": "uma certeza absoluta já concretizada no passado — \"totalmente desabitados\".",
+      "E": "uma recomendação de cortesia — \"facilmente acessíveis\"."
+    },
+    "correctAnswer": "B",
+    "explanation": "A frase combina dois tópicos essenciais de Inglês na FATEC:\n\n1. **First Conditional** (*If + Simple Present [`fail`] ..., will + infinitive [`will become`]*): expressa uma **condição real e possível** cuja consequência é **provável no futuro**.\n2. **Formação de palavras (Afixos)**: **un-** (prefixo de negação) + **afford** (ter condições financeiras de pagar/arcar) + **-able** (sufixo que indica capacidade/possibilidade) → **unaffordable** = **que não se pode pagar / financeiramente inacessível**.\n\nAs demais alternativas erram o tipo de condicional (confundindo com 2nd ou 3rd Conditional) ou invertem o significado do prefixo negativo *un-*.",
+    "tip": "Desmonte palavras longas em inglês por afixos: UN- (não) + AFFORD (poder pagar) + -ABLE (capaz de) = financeiramente inacessível! E 'If + presente, will' = First Conditional (futuro provável)."
+  },
+  {
+    "id": "orig-ing-18",
+    "source": "inedita",
+    "subject": "Inglês",
+    "topic": "Modal Verbs",
+    "subtopic": "Must com Valor de Necessidade/Obrigação",
+    "difficulty": "facil",
+    "sharedContext": {
+      "id": "orig-ing-ctx-06",
+      "instruction": "Leia o texto em inglês para responder às questões.",
+      "title": "Reclaiming Neighborhood Time: The 15-Minute City",
+      "body": "Urban planners across Europe and Latin America are experimenting with the \"15-minute city\", a model in which residents can reach schools, clinics, parks, and grocery stores within a short walk or bike ride. Supporters argue that decentralizing essential services reduces traffic congestion and lowers carbon emissions. However, critics point out that **if** housing policies fail to protect low-income families, newly revitalized districts **will** quickly become **unaffordable**, pushing working-class residents farther to the outskirts. Consequently, urban sociologists argue that redesigning streets is only half the task: cities **must** pair greener mobility with affordable housing to ensure that proximity becomes a shared right rather than a luxury.",
+      "source": "Texto original em inglês elaborado no estilo FATEC."
+    },
+    "statement": "Na frase final do texto (*\"cities **must** pair greener mobility with affordable housing to ensure that proximity becomes a shared right rather than a luxury\"*), o verbo modal **\"must\"** indica",
+    "options": {
+      "A": "uma permissão opcional, sugerindo que moradia acessível é dispensável em projetos urbanos.",
+      "B": "uma dúvida remota sobre a viabilidade de se combinarem transporte e habitação.",
+      "C": "uma habilidade passada que as cidades europeias perderam ao longo do século XX.",
+      "D": "uma necessidade/obrigação, reforçando que a mobilidade sustentável precisa ser acompanhada de políticas de habitação acessível.",
+      "E": "uma proibição expressa de se redesenharem ruas em bairros residenciais."
+    },
+    "correctAnswer": "D",
+    "explanation": "Diferentemente do uso dedutivo, aqui o modal **must** atua com valor de **necessidade/obrigação forte** (*as cidades devem / precisam combinar* mobilidade mais verde com moradia acessível) para garantir que viver perto dos serviços seja um direito compartilhado (*shared right*), e não um luxo (*luxury*).\n\n- **(A) Incorreta:** *must* expressa obrigação/necessidade, exatamente o oposto de algo opcional ou dispensável.\n- **(B) Incorreta:** dúvida/possibilidade remota seria expressa por *might/may*.\n- **(C) Incorreta:** habilidade passada seria expressa por *could*.\n- **(E) Incorreta:** proibição exigiria a forma negativa *must not (mustn't)*.",
+    "tip": "Compare os dois usos de 'must': 'must be + indício' = dedução ('deve estar'); 'must + ação recomendada com firmeza' = necessidade/obrigação ('deve/precisa fazer')."
+  }
+]

@@ -1,0 +1,1478 @@
+{
+  "id": "1sem24",
+  "title": "Vestibular FATEC 1º Sem/2024",
+  "shortTitle": "1SEM24",
+  "date": "07/01/2024",
+  "durationMinutes": 300,
+  "totalQuestions": 54,
+  "formatNote": "Formato tradicional de 54 questões (5 por disciplina + 9 Multidisciplinares, ordem mista) + Redação.",
+  "questions": [
+    {
+      "id": "1sem24-q01",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 1,
+      "subject": "Raciocínio Lógico",
+      "topic": "Lógica Proposicional",
+      "subtopic": "Conectivos lógicos e condicional",
+      "difficulty": "facil",
+      "statement": "> **Se a realidade virtual é entendida como a capacidade de criar ambientes que não existem na natureza, então ela foi uma criação do paleolítico**, um exemplo são as pinturas rupestres. Entretanto, por volta de 3 500 a.C., surgiu a forma mais poderosa de realidade virtual: a escrita, que transformava o registro oral em algo concreto, capaz de durar para sempre.\n>\n> *Revista Super Interessante*, edição 453, julho 2023, p. 5. Adaptado.\n\nAo considerar a frase destacada em negrito no texto, é correto afirmar que o conectivo lógico utilizado",
+      "options": {
+        "A": "apresenta uma oposição de ideias entre duas proposições, e representa a operação de negação.",
+        "B": "“soma” as ideias apresentadas por duas proposições, e representa a operação de conjunção.",
+        "C": "une proposições cujas ideias nunca poderiam ocorrer simultaneamente, e representa a operação de disjunção.",
+        "D": "subordina a ocorrência da segunda proposição à concretização da primeira proposição, e representa a operação condicional.",
+        "E": "estabelece a equivalência entre as ideias presentes em ambas as proposições, e representa a operação bicondicional."
+      },
+      "correctAnswer": "D",
+      "explanation": "A frase destacada em negrito possui a estrutura lógica **“Se $p$, então $q$”** (*“Se a realidade virtual é entendida como..., então ela foi uma criação do paleolítico”*). Esse conectivo ($p \\rightarrow q$) corresponde à **operação condicional** (implicação lógica), na qual a ocorrência da segunda proposição (consequente $q$) está subordinada à condição expressa pela primeira proposição (antecedente $p$). Analisando os distratores: **(A)** negação ($\\neg p$) inverte o valor lógico de uma proposição, não liga duas com “se... então”; **(B)** conjunção ($p \\land q$) usa o conectivo “e”; **(C)** disjunção ($p \\lor q$) usa “ou” (e na disjunção inclusiva ambas podem ocorrer simultaneamente); **(E)** bicondicional ($p \\leftrightarrow q$) exige o conectivo “se e somente se”.",
+      "tip": "Memorize os 5 conectivos clássicos: “e” = conjunção ($\\land$), “ou” = disjunção ($\\lor$), “se..., então...” = condicional ($\\rightarrow$), “se e somente se” = bicondicional ($\\leftrightarrow$), “não” = negação ($\\neg$)."
+    },
+    {
+      "id": "1sem24-q02",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 2,
+      "subject": "História",
+      "topic": "Pré-História e Arte Rupestre no Brasil",
+      "subtopic": "Diversidade cultural dos registros rupestres",
+      "difficulty": "facil",
+      "statement": "> A diversidade do registro gráfico rupestre no território nacional é impressionante devido à multiplicidade de suas temáticas, ao grau de abstração intelectual das representações e às diversas técnicas de confecção dos registros rupestres realizados pelos grupos humanos do passado. O que torna evidente, de algum modo, que os inscritos nas rochas foram realizados por uma multiplicidade de grupos, em tempos imemoriais, com seus inúmeros interesses e com suas complexidades artísticas, políticas e socioculturais.\n>\n> JUSTAMAND, M.; MARTINELLI, S. A.; OLIVEIRA, G. F.; SILVA, S. D. B. “A arte rupestre em perspectiva histórica: uma história escrita nas rochas”. In: *Revista Arqueologia Pública*. Campinas, SP. V. 11, n. 1, p. 130-172, julho/2017.\n\nDe acordo com o texto, é correto afirmar que",
+      "options": {
+        "A": "o número reduzido de registros gráficos em território nacional impede a realização de estudos sobre a diversidade dos grupos humanos do passado.",
+        "B": "o estudo sistemático dos registros rupestres revelou a existência de um padrão de temática repetitivo, que se estendeu por todo o território nacional.",
+        "C": "o significado dos registros rupestres em território nacional varia de acordo com o contexto, a tecnologia e a organização de cada um dos diferentes povos do passado.",
+        "D": "os inscritos nas rochas foram realizados por povos que, pela ausência de abstração intelectual, desenvolveram técnicas rudimentares para a confecção de registros.",
+        "E": "os grupos humanos do passado deixaram registros que, pela multiplicidade de interesses, revelam ter sido produzidos por um único povo."
+      },
+      "correctAnswer": "C",
+      "explanation": "O excerto enfatiza que a arte rupestre brasileira apresenta grande diversidade de temáticas, abstração intelectual e técnicas variadas, evidenciando que foi produzida por **múltiplos grupos humanos** com diferentes complexidades artísticas, políticas e socioculturais. Isso confirma exatamente a alternativa **(C)**. As demais contradizem frontalmente o texto: **(A)** fala em “número reduzido” quando o texto destaca a “diversidade impressionante”; **(B)** afirma “padrão repetitivo” contra a “multiplicidade de temáticas”; **(D)** alega “ausência de abstração intelectual” quando o texto exalta justamente o “grau de abstração intelectual”; **(E)** reduz a produção a “um único povo”, contradizendo a “multiplicidade de grupos”.",
+      "tip": "Em questões de História com o comando “De acordo com o texto”, elimine imediatamente alternativas que usem antônimos diretos do excerto (como “único povo” ou “ausência de abstração”)."
+    },
+    {
+      "id": "1sem24-q03",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 3,
+      "subject": "Biologia",
+      "topic": "Evolução Humana e Pré-História",
+      "subtopic": "Serra da Capivara e relação ser humano–natureza",
+      "difficulty": "facil",
+      "statement": "> No Brasil, o Parque Nacional da Serra da Capivara, no Piauí, abriga o maior e mais antigo acervo rupestre da América do Sul. Essa arte se caracteriza por pinturas e gravuras encontradas nos sítios arqueológicos, feitas pelos grupos pré-históricos que habitavam a região. Esses grupos utilizavam, em suas pinturas, carvão, argila de várias cores e minerais triturados. Acredita-se ainda que usassem substâncias como sangue, clara de ovo, resinas vegetais, excrementos e saliva humana para ajudar na fixação dos pigmentos.\n>\n> Essas pinturas retratavam o cotidiano da época, os rituais religiosos, as práticas humanas em adoração ao redor de árvores e em representações de danças coletivas, de caças ou de lutas. Além disso, representavam também figuras de animais, como capivaras, tatus, onças, cervos, entre outros.\n>\n> <https://tinyurl.com/yx3cab3y> Acesso em: 21.08.2023. Adaptado.\n\nDe acordo com o texto, esse importante patrimônio cultural brasileiro auxilia os pesquisadores nos estudos sobre",
+      "options": {
+        "A": "os vários tipos de ferramentas, de resinas, de óleos e de tintas, fabricados e comercializados pelos povos pré-cambrianos, para realizar pinturas e gravuras encontradas nos sítios arqueológicos.",
+        "B": "as etapas detalhadas dos processos de criação e de domesticação dos animais selvagens, como capivaras e onças, os quais eram utilizados nos serviços de tração animal nas plantações.",
+        "C": "o desenvolvimento das atuações sociais e culturais do homem pré-histórico, e sobre suas práticas e costumes representados na caça, na dança e na luta.",
+        "D": "os conflitos entre os povos indígenas e os europeus, durante as etapas da colonização no Brasil, que tinham por objetivo a exploração dos recursos naturais do país.",
+        "E": "os rituais religiosos envolvendo sacrifícios dos grandes animais, como os dinossauros, que eram oferecidos aos deuses junto aos pedidos de chuvas e de boas colheitas."
+      },
+      "correctAnswer": "C",
+      "explanation": "O texto explicita que as pinturas rupestres do Parque Nacional da Serra da Capivara retratavam o cotidiano, os rituais religiosos, danças coletivas, caças e lutas dos grupos pré-históricos — o que valida diretamente a alternativa **(C)**. Os erros biológicos e históricos dos distratores são marcantes: **(A)** o **Pré-Cambriano** encerrou-se há cerca de 541 milhões de anos, quando só existiam seres unicelulares e invertebrados primitivos — não havia seres humanos; **(B)** onças e capivaras nunca foram domesticadas para tração agrícola; **(D)** os sítios são pré-históricos, muito anteriores à colonização europeia do século XVI; **(E)** dinossauros não-avianos foram extintos há 66 milhões de anos (fim do Cretáceo), nunca conviveram com seres humanos.",
+      "tip": "Fique atento a anacronismos biológicos clássicos da FATEC: humanos não existiam no Pré-Cambriano nem conviveram com dinossauros não-avianos."
+    },
+    {
+      "id": "1sem24-q04",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 4,
+      "subject": "Multidisciplinar",
+      "topic": "Civilizações Pré-Colombianas, Geografia e Porcentagem",
+      "subtopic": "Astecas, localização geográfica e variação percentual",
+      "difficulty": "media",
+      "statement": "> O *atlatl* é um artefato manual asteca que encaixa na parte traseira de uma lança e pode impulsioná-la a uma velocidade de $150\\text{ km/h}$, além de fazê-la gerar uma pressão que chega a $75\\text{ kgf/cm}^2$ em seu alvo. Trata-se de uma estrutura capaz de intensificar o arremesso da lança por seu usuário, tornando-a mais letal que um leão e mais veloz que um guepardo, uma vez que a pressão da mordida de um leão gera $50\\text{ kgf/cm}^2$ e que um guepardo, perseguindo uma presa, chega a $130\\text{ km/h}$.\n>\n> Fonte dos dados: *Revista Super Interessante*, edição 453, julho 2023, p. 5.\n\nAo ler o texto, é correto afirmar que o *atlatl* provavelmente poderia ser encontrado em sítios arqueológicos localizados na região do atual $\\underline{\\quad\\text{I}\\quad}$, que se situa no hemisfério $\\underline{\\quad\\text{II}\\quad}$, dado ser esta a região habitada pela civilização referida no texto, antes da chegada de Cristóvão Colombo ao continente americano em 1492. Além disso, esse artefato intensifica o arremesso da lança por seu usuário em cerca de $\\underline{\\quad\\text{III}\\quad}\\%$ no que se refere à $\\underline{\\quad\\text{IV}\\quad}$ do felino.\n\nAssinale a alternativa que completa corretamente os espaços numerados.",
+      "options": {
+        "A": "I: México | II: Norte | III: 15 | IV: velocidade",
+        "B": "I: Peru | II: Norte | III: 15 | IV: velocidade",
+        "C": "I: México | II: Sul | III: 25 | IV: velocidade",
+        "D": "I: Peru | II: Sul | III: 25 | IV: pressão",
+        "E": "I: México | II: Norte | III: 15 | IV: pressão"
+      },
+      "correctAnswer": "A",
+      "explanation": "Resolvendo lacuna por lacuna:\n\n1. **História e Geografia (I e II):** A civilização **asteca** floresceu na Mesoamérica, na região do atual **México** (capital Tenochtitlán), localizado integralmente no **Hemisfério Norte** (acima da Linha do Equador). Os incas é que habitaram a região do atual Peru (Hemisfério Sul).\n2. **Matemática — variação percentual (III e IV):**\n   - Comparando a **velocidade** da lança ($150\\text{ km/h}$) com a do guepardo ($130\\text{ km/h}$):\n     $$\\frac{150 - 130}{130} = \\frac{20}{130} \\approx 0,1538 = 15,38\\% \\approx 15\\%$$\n   - Comparando a **pressão** da lança ($75\\text{ kgf/cm}^2$) com a mordida do leão ($50\\text{ kgf/cm}^2$):\n     $$\\frac{75 - 50}{50} = \\frac{25}{50} = 0,50 = 50\\%$$\n\nComo o valor $15\\%$ corresponde à **velocidade** (e não à pressão, que seria $50\\%$), a sequência correta é **México – Norte – 15 – velocidade**, alternativa **(A)**.",
+      "tip": "Em questões multidisciplinares com lacunas, resolva primeiro as de conhecimento mais direto (Astecas = México/Norte; Incas = Peru/Sul) e depois calcule a porcentagem exata sobre o valor de referência."
+    },
+    {
+      "id": "1sem24-q05",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 5,
+      "subject": "Geografia",
+      "topic": "Cartografia",
+      "subtopic": "História da Cartografia e projeções cartográficas",
+      "difficulty": "facil",
+      "statement": "> A prática de traçar mapas é antiga. O mais antigo mapa que representa um Estado, foi produzido na Suméria, em uma pequena tábua de argila. Já os gregos, por volta do século VI a.C. elaboraram mapas decorrentes de navegações e de expedições militares.\n>\n> Com o início das Grandes Navegações, a Cartografia ressurge como meio de representação das novas descobertas.\n>\n> O processo de representação de uma superfície esférica em uma superfície plana recebe a denominação de projeção cartográfica.\n>\n> Cartografia, portanto, é a arte e a ciência de, graficamente, representar uma área geográfica em uma superfície plana.\n>\n> <https://tinyurl.com/45pke5xp> Acesso em: 22.08.2023. Adaptado.\n\nCom base no texto, é correto afirmar que",
+      "options": {
+        "A": "a Cartografia nasceu como ciência, mas, com o decorrer dos séculos, transformou-se em arte.",
+        "B": "os mapas da Antiguidade já eram elaborados com a utilização de técnicas de sensoriamento remoto.",
+        "C": "o mapa mais antigo encontrado representava um Estado, data do século IV a.C. e foi produzido na Grécia.",
+        "D": "a projeção cartográfica foi desenvolvida para permitir a representação da esfericidade terrestre em um plano.",
+        "E": "a arte de traçar mapas começa com os gregos, no século V a.C., e se expande com os sumérios, que descobriram a argila."
+      },
+      "correctAnswer": "D",
+      "explanation": "O texto define explicitamente projeção cartográfica como “o processo de representação de uma superfície esférica em uma superfície plana”, o que corresponde exatamente à alternativa **(D)**. Conferindo os erros das demais: **(A)** o texto define Cartografia como arte **e** ciência simultaneamente, sem dizer que deixou de ser ciência; **(B)** sensoriamento remoto (satélites, radares, aerofotogrametria) é tecnologia contemporânea, inexistente na Antiguidade; **(C)** o mapa mais antigo de um Estado foi produzido na **Suméria**, não na Grécia, e os gregos citados são do século VI a.C.; **(E)** inverte a cronologia (sumérios são muito anteriores aos gregos do século VI a.C.).",
+      "tip": "Lembre-se do conceito essencial de projeção cartográfica: projetar a superfície geoide/esférica da Terra sobre um plano (sempre gerando alguma distorção de área, forma ou distância)."
+    },
+    {
+      "id": "1sem24-q06",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 6,
+      "subject": "Matemática",
+      "topic": "Estatística",
+      "subtopic": "Moda e mediana em gráficos de colunas",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem24-ctx-01",
+        "instruction": "Leia o texto para responder às questões 06 e 07.",
+        "body": "O Museu do Louvre em Paris, na França, é atualmente o museu mais visitado do mundo.",
+        "source": "Fonte dos dados: <https://tinyurl.com/8973c75k> Acesso em: 19.10.2023.",
+        "images": [
+          {
+            "src": "images/exams/1sem24/ctx01-louvre.png",
+            "alt": "Gráfico de colunas mostrando o número de visitantes ao Museu do Louvre de 2007 a 2022, em milhões: 2007 (8,3), 2008 (8,5), 2009 (8,5), 2010 (8,5), 2011 (8,9), 2012 (9,7), 2013 (9,3), 2014 (9,3), 2015 (8,6), 2016 (7,3), 2017 (8,1), 2018 (10,2), 2019 (9,6), 2020 (2,7), 2021 (2,8) e 2022 (7,7).",
+            "caption": "Número de visitantes ao Museu do Louvre de 2007 a 2022 (em milhões)."
+          }
+        ]
+      },
+      "statement": "Analisando os dados do número de visitantes ao Museu do Louvre, em milhões, assinale a alternativa que apresenta, correta e respectivamente, a moda e a mediana desse conjunto.",
+      "options": {
+        "A": "8,5 e 9,3",
+        "B": "8,5 e 8,6",
+        "C": "8,5 e 8,5",
+        "D": "10,2 e 8,6",
+        "E": "10,2 e 8,5"
+      },
+      "correctAnswer": "C",
+      "explanation": "O gráfico apresenta $16$ valores anuais (de 2007 a 2022). Para encontrar a moda e a mediana, colocamos os $16$ dados em **ordem crescente (rol)**:\n\n$$2,7;\\; 2,8;\\; 7,3;\\; 7,7;\\; 8,1;\\; 8,3;\\; 8,5;\\; \\mathbf{8,5};\\; \\mathbf{8,5};\\; 8,6;\\; 8,9;\\; 9,3;\\; 9,3;\\; 9,6;\\; 9,7;\\; 10,2$$\n\n- **Moda** (valor que aparece com maior frequência): **$8,5$** aparece $3$ vezes (em 2008, 2009 e 2010), enquanto $9,3$ aparece $2$ vezes e os demais apenas $1$ vez. Logo, $\\text{Mo} = 8,5$. (Atenção: $10,2$ é o valor máximo, **não** a moda!)\n- **Mediana**: como há $n = 16$ elementos (quantidade par), a mediana é a média aritmética dos dois termos centrais (8º e 9º elementos do rol):\n$$\\text{Me} = \\frac{8,5 + 8,5}{2} = 8,5$$\n\nPortanto, moda e mediana são, respectivamente, **$8,5$ e $8,5$** — alternativa **(C)**.",
+      "tip": "Nunca calcule a mediana sem antes ordenar os dados! E cuidado com a pegadinha clássica de confundir moda (mais frequente) com o maior valor do gráfico."
+    },
+    {
+      "id": "1sem24-q07",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 7,
+      "subject": "Multidisciplinar",
+      "topic": "Atualidades, Biologia e Leitura de Gráficos",
+      "subtopic": "Impacto da pandemia de covid-19 no turismo mundial",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-01",
+        "instruction": "Leia o texto para responder às questões 06 e 07.",
+        "body": "O Museu do Louvre em Paris, na França, é atualmente o museu mais visitado do mundo.",
+        "source": "Fonte dos dados: <https://tinyurl.com/8973c75k> Acesso em: 19.10.2023.",
+        "images": [
+          {
+            "src": "images/exams/1sem24/ctx01-louvre.png",
+            "alt": "Gráfico de colunas mostrando o número de visitantes ao Museu do Louvre de 2007 a 2022, em milhões: 2007 (8,3), 2008 (8,5), 2009 (8,5), 2010 (8,5), 2011 (8,9), 2012 (9,7), 2013 (9,3), 2014 (9,3), 2015 (8,6), 2016 (7,3), 2017 (8,1), 2018 (10,2), 2019 (9,6), 2020 (2,7), 2021 (2,8) e 2022 (7,7).",
+            "caption": "Número de visitantes ao Museu do Louvre de 2007 a 2022 (em milhões)."
+          }
+        ]
+      },
+      "statement": "A análise do gráfico permite notar variações quanto ao número de visitantes ano a ano.\n\nEm relação ao ano anterior, é correto afirmar que, no ano de",
+      "options": {
+        "A": "2009, devido à pandemia provocada pelo vírus H1N1, que ficou conhecida como gripe suína, registrou-se uma redução no número de visitantes.",
+        "B": "2015, em razão do roubo da Monalisa, famosa obra de Leonardo da Vinci e principal atração de turistas ao museu, houve um aumento no número de visitantes.",
+        "C": "2019, em decorrência de um incêndio que manteve o museu fechado por mais de um ano para obras de reparo, ocorreu uma redução no número de visitantes.",
+        "D": "2020, por causa da pandemia de covid-19, doença causada pelo coronavírus SARS-CoV-2, verificou-se uma redução no número de visitantes.",
+        "E": "2022, em virtude do fechamento das fronteiras da França por conta de sua saída da União Europeia, aconteceu um aumento no número de visitantes."
+      },
+      "correctAnswer": "D",
+      "explanation": "Observando o gráfico, o número de visitantes despencou de $9,6$ milhões em 2019 para $2,7$ milhões em 2020 (uma queda superior a $70\\%$), consequência direta da **pandemia de covid-19**, doença causada pelo coronavírus **SARS-CoV-2**, que impôs fechamento de fronteiras e lockdowns — confirmando **(D)**. Erros nas outras opções: **(A)** em 2009 manteve-se estável em $8,5$ milhões (igual a 2008), sem redução; **(B)** em 2015 houve queda (de $9,3$ para $8,6$ milhões) e o famoso roubo da *Mona Lisa* ocorreu em 1911; **(C)** o grande incêndio de 2019 em Paris atingiu a Catedral de Notre-Dame, não o Louvre (que recebeu $9,6$ milhões em 2019); **(E)** a França **não** saiu da União Europeia (quem saiu foi o Reino Unido, no Brexit) e fechar fronteiras diminuiria, não aumentaria, as visitas.",
+      "tip": "Cruze sempre os dados numéricos do gráfico com os fatos históricos/científicos: basta checar se a barra subiu ou desceu para descartar metade das alternativas."
+    },
+    {
+      "id": "1sem24-q08",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 8,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto e Vocabulário",
+      "subtopic": "Semântica de adjetivos e advérbios no contexto",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-02",
+        "instruction": "Leia o texto para responder às questões de 08 a 10.",
+        "body": "The $\\underline{\\text{longstanding}}$ mystery surrounding Antarctica’s Blood Falls has $\\underline{\\text{finally}}$ been solved. The deep red falls were first discovered in Antarctica in 1911 where scientists noticed a river had stained the surrounding cliff of ice with a dark red color. Previously, they had believed it was due to algae discoloring the water, however that hypothesis was never verified.\n\nNow, thanks to research by the University of Alaska Fairbanks, we know the true origin of the Blood Falls flowing from the Taylor Glacier. The deep red coloring is **due to** oxidized iron in brine saltwater, the same process that gives iron a dark red color when it rusts. When the iron bearing saltwater comes into contact with oxygen the iron undergoes oxidation and takes on a red coloring, in effect dying the water to a deep red color.\n\nThe research team calculates that the brine water takes approximately 1.5 million years to finally reach the Blood Falls as it makes its way through fissures and channels in the glacier.",
+        "source": "<https://tinyurl.com/22vb439j> Acesso em: 16.08.2023."
+      },
+      "statement": "As palavras *longstanding* e *finally*, sublinhadas no primeiro período do texto, evidenciam a",
+      "options": {
+        "A": "incompetência dos pesquisadores na solução de um caso corriqueiro.",
+        "B": "contínua influência do aquecimento global na desfiguração das geleiras do Polo Norte.",
+        "C": "impaciência demonstrada pelo autor ao não conseguir respostas para suas perguntas.",
+        "D": "longa busca por respostas para as manchas vermelhas em encostas geladas do Polo Sul.",
+        "E": "prostração da comunidade científica diante de um mistério que já dura mais de um século."
+      },
+      "correctAnswer": "D",
+      "explanation": "Na frase *“The **longstanding** mystery surrounding Antarctica’s Blood Falls has **finally** been solved”*, o adjetivo ***longstanding*** significa “antigo / de longa data / duradouro” (descoberto em 1911) e o advérbio ***finally*** significa “finalmente”. Juntos, evidenciam a **longa busca por respostas** até a solução do mistério das manchas vermelhas na Antártida (**Polo Sul**), confirmando **(D)**. Erros: **(A)** não critica a competência dos cientistas nem trata o caso como corriqueiro; **(B)** Antártida fica no **Polo Sul**, não no Polo Norte, e o texto não trata de aquecimento global; **(C)** e **(E)** contradizem o fato de o mistério ter sido *resolvido* (*has finally been solved*).",
+      "tip": "Atenção à geografia em textos de Inglês: *Antarctica* = Polo Sul; *Arctic* = Polo Norte. A FATEC adora trocar os polos em distratores!"
+    },
+    {
+      "id": "1sem24-q09",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 9,
+      "subject": "Inglês",
+      "topic": "Linking Words (Conectivos)",
+      "subtopic": "Locução prepositiva de causa (due to)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-02",
+        "instruction": "Leia o texto para responder às questões de 08 a 10.",
+        "body": "The $\\underline{\\text{longstanding}}$ mystery surrounding Antarctica’s Blood Falls has $\\underline{\\text{finally}}$ been solved. The deep red falls were first discovered in Antarctica in 1911 where scientists noticed a river had stained the surrounding cliff of ice with a dark red color. Previously, they had believed it was due to algae discoloring the water, however that hypothesis was never verified.\n\nNow, thanks to research by the University of Alaska Fairbanks, we know the true origin of the Blood Falls flowing from the Taylor Glacier. The deep red coloring is **due to** oxidized iron in brine saltwater, the same process that gives iron a dark red color when it rusts. When the iron bearing saltwater comes into contact with oxygen the iron undergoes oxidation and takes on a red coloring, in effect dying the water to a deep red color.\n\nThe research team calculates that the brine water takes approximately 1.5 million years to finally reach the Blood Falls as it makes its way through fissures and channels in the glacier.",
+        "source": "<https://tinyurl.com/22vb439j> Acesso em: 16.08.2023."
+      },
+      "statement": "A expressão *due to*, em negrito, introduz",
+      "options": {
+        "A": "causa.",
+        "B": "obrigação.",
+        "C": "contestação.",
+        "D": "determinação.",
+        "E": "finalidade."
+      },
+      "correctAnswer": "A",
+      "explanation": "No trecho *“The deep red coloring is **due to** oxidized iron in brine saltwater”* (“A coloração vermelho-escura é **devida ao** / **causada pelo** ferro oxidado em água salgada”), a locução ***due to*** equivale a *because of* / *owing to* (“devido a”, “por causa de”), introduzindo uma relação de **causa** — alternativa **(A)**. Obrigação seria expressa por modais como *must*/*have to*; contestação por *however*/*although*; finalidade por *in order to*/*so that*.",
+      "tip": "Conectivos de causa campeões na FATEC: *due to*, *because of*, *owing to*, *since*, *as* e *thanks to*."
+    },
+    {
+      "id": "1sem24-q10",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 10,
+      "subject": "Multidisciplinar",
+      "topic": "Interpretação de Texto em Inglês e Química",
+      "subtopic": "Reação de oxidação do ferro",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-02",
+        "instruction": "Leia o texto para responder às questões de 08 a 10.",
+        "body": "The $\\underline{\\text{longstanding}}$ mystery surrounding Antarctica’s Blood Falls has $\\underline{\\text{finally}}$ been solved. The deep red falls were first discovered in Antarctica in 1911 where scientists noticed a river had stained the surrounding cliff of ice with a dark red color. Previously, they had believed it was due to algae discoloring the water, however that hypothesis was never verified.\n\nNow, thanks to research by the University of Alaska Fairbanks, we know the true origin of the Blood Falls flowing from the Taylor Glacier. The deep red coloring is **due to** oxidized iron in brine saltwater, the same process that gives iron a dark red color when it rusts. When the iron bearing saltwater comes into contact with oxygen the iron undergoes oxidation and takes on a red coloring, in effect dying the water to a deep red color.\n\nThe research team calculates that the brine water takes approximately 1.5 million years to finally reach the Blood Falls as it makes its way through fissures and channels in the glacier.",
+        "source": "<https://tinyurl.com/22vb439j> Acesso em: 16.08.2023."
+      },
+      "statement": "Segundo o texto, o que explica corretamente o aparecimento da coloração vermelho-escura na água é",
+      "options": {
+        "A": "o descoramento das algas vermelhas.",
+        "B": "o congelamento das algas em contato com o sal.",
+        "C": "a oxidação do ferro em contato com o oxigênio.",
+        "D": "a baixa densidade da água salgada em relação à água pura.",
+        "E": "o contato da água salgada com o sangue de animais mortos."
+      },
+      "correctAnswer": "C",
+      "explanation": "O segundo parágrafo explica que a hipótese antiga das algas nunca foi confirmada e que a verdadeira origem da cor vermelho-escura é o ferro oxidado presente na água salgada: *“When the iron bearing saltwater comes into contact with oxygen the iron undergoes oxidation and takes on a red coloring”* (“Quando a água salgada rica em ferro entra em contato com o oxigênio, o ferro sofre oxidação e adquire coloração vermelha”), exatamente o mesmo processo da ferrugem ($\\text{Fe}_2\\text{O}_3 \\cdot n\\text{H}_2\\text{O}$). Isso corresponde à alternativa **(C)**. Além disso, na **(D)** há erro físico/químico: a água salgada tem densidade *maior* que a água pura.",
+      "tip": "Relacione palavras cognatas no texto em inglês com conceitos de Química: *iron* = ferro, *oxygen* = oxigênio, *oxidation* = oxidação, *rusts* = enferruja."
+    },
+    {
+      "id": "1sem24-q11",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 11,
+      "subject": "Raciocínio Lógico",
+      "topic": "Calendários e Aritmética Modular",
+      "subtopic": "Contagem de dias em ano bissexto",
+      "difficulty": "media",
+      "statement": "Em 2019, a Unesco definiu 15 de abril como o dia Mundial da Arte: uma data para difundir como a arte alimenta a criatividade, a inovação e a diversidade cultural, além de desempenhar um papel importante no compartilhamento de conhecimento e no incentivo à curiosidade, ao diálogo e à paz.\n\nSe, em um determinado ano bissexto, o dia 3 de janeiro ocorre em uma quarta-feira, então o dia Mundial da Arte nesse ano será comemorado em uma",
+      "options": {
+        "A": "segunda-feira.",
+        "B": "terça-feira.",
+        "C": "quarta-feira.",
+        "D": "quinta-feira.",
+        "E": "sexta-feira."
+      },
+      "correctAnswer": "A",
+      "explanation": "Como o ano é **bissexto**, o mês de **fevereiro tem $29$ dias** (e não $28$). Calculamos quantos dias transcorrem de **3 de janeiro** até **15 de abril**:\n\n- Dias restantes em janeiro: $31 - 3 = 28$ dias\n- Dias em fevereiro (ano bissexto): $29$ dias\n- Dias em março: $31$ dias\n- Dias em abril até o dia 15: $15$ dias\n\nTotal de dias decorridos:\n$$28 + 29 + 31 + 15 = 103\\text{ dias}$$\n\nComo os dias da semana se repetem em ciclos de $7$, dividimos $103$ por $7$:\n$$103 = 14 \\times 7 + 5 \\quad (\\text{resto } 5)$$\n\nAvançando $5$ dias a partir de **quarta-feira**:\n- $+1$: quinta-feira\n- $+2$: sexta-feira\n- $+3$: sábado\n- $+4$: domingo\n- $+5$: **segunda-feira**\n\nPortanto, 15 de abril cairá em uma **segunda-feira** — alternativa **(A)**.",
+      "tip": "Em problemas de calendário, sublinhe imediatamente se o ano é bissexto (fev = 29) e use o truque dos restos por 7: $28 \\equiv 0$, $29 \\equiv 1$, $31 \\equiv 3$, $15 \\equiv 1 \\Rightarrow 0+1+3+1 = 5$!"
+    },
+    {
+      "id": "1sem24-q12",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 12,
+      "subject": "Multidisciplinar",
+      "topic": "História da Ciência e Botânica",
+      "subtopic": "Avanços científicos históricos e classificação vegetal",
+      "difficulty": "media",
+      "statement": "> Ao longo da história da humanidade, a atividade artística recebeu, e continua recebendo, influências tecnológicas.\n>\n> Nas Ciências Biológicas, a relação entre botânica e arte tem sido fascinante, sendo as plantas retratadas em pinturas, em esculturas e em outras formas de manifestação artística.\n>\n> Na Grécia Antiga, a arte botânica era utilizada para representar a natureza divina das plantas. Na Idade Média, as ilustrações botânicas eram usadas para identificar plantas medicinais e venenosas. Já na Renascença, as flores eram frequentemente utilizadas para simbolizar a beleza e a fragilidade da vida humana.\n>\n> Na Idade Contemporânea, são conhecidas mais de 300 mil espécies de plantas que variam quanto ao tamanho, à forma e à organização corporal. Há desde espécies com organização pouco complexa, como os musgos, até organismos mais evoluídos, como as plantas frutíferas.\n>\n> <https://tinyurl.com/yc42tmdr> Acesso em: 25.08.2023. Adaptado.\n\nAssinale a alternativa que associa, corretamente, as informações contidas no texto aos avanços tecnológicos e aos conhecimentos científicos relativos a cada período histórico mencionado.",
+      "options": {
+        "A": "Na Grécia Antiga, o uso de microscópios primitivos permitiu que a arte botânica representasse as células vegetais com núcleos detalhados.",
+        "B": "Na Idade Média, as ilustrações botânicas, usadas para identificar plantas medicinais e venenosas, baseavam-se nos conhecimentos existentes dos genes e dos ácidos nucleicos.",
+        "C": "Durante a Renascença, as flores eram utilizadas para simbolizar a beleza e a fragilidade da vida humana, devido aos estudos dos ciclos de vida das plantas realizados com microscopia eletrônica.",
+        "D": "Na Idade Contemporânea, apesar de existirem milhares de espécies conhecidas de plantas diferentes, com diversidade de características, pode-se afirmar que todas elas possuem flores e frutos.",
+        "E": "Na Idade Contemporânea, os conhecimentos sobre a diversidade das plantas permitem agrupá-las considerando, por exemplo, as características morfológicas e as relações evolutivas de seus grupos."
+      },
+      "correctAnswer": "E",
+      "explanation": "Analisando o rigor histórico e biológico de cada alternativa:\n\n- **(A) Incorreta:** O microscópio óptico só foi inventado no final do século XVI / século XVII (Zacharias Janssen, Robert Hooke, Leeuwenhoek), e o núcleo celular foi descrito no século XIX — jamais na Grécia Antiga.\n- **(B) Incorreta:** Os conceitos de genes (Mendel, séc. XIX) e ácidos nucleicos (Miescher, 1869; estrutura do DNA em 1953) são da Idade Contemporânea, não da Idade Média.\n- **(C) Incorreta:** A microscopia eletrônica surgiu apenas na década de 1930 (séc. XX), muito depois do Renascimento (sécs. XIV–XVI).\n- **(D) Incorreta:** Nem todas as plantas possuem flores e frutos — briófitas (como os musgos citados no texto), pteridófitas e gimnospermas não produzem frutos; flores e frutos são características exclusivas das **angiospermas**.\n- **(E) Correta:** Atualmente, a taxonomia e a sistemática filogenética classificam as plantas combinando critérios morfológicos, anatômicos, genéticos e relações evolutivas.",
+      "tip": "Nas questões multidisciplinares de História da Ciência, teste sempre a compatibilidade temporal da tecnologia citada (microscópio óptico = séc. XVII; genética = séc. XIX/XX; microscópio eletrônico = séc. XX)."
+    },
+    {
+      "id": "1sem24-q13",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 13,
+      "subject": "Matemática",
+      "topic": "Geometria Espacial e Proporcionalidade",
+      "subtopic": "Área lateral do cilindro e cálculo de custo",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem24-ctx-03",
+        "instruction": "Leia o texto para responder às questões 13 e 14.",
+        "body": "Na ilha de Marajó, pertencente ao Pará, a arte marajoara é composta principalmente por artefatos de cerâmica trabalhados de maneira cuidadosa e detalhada. Para isso, povos pré-históricos brasileiros daquela região aplicavam técnicas de combinação de cores que tornavam as peças sofisticadas e requintadas. Essas cores eram extraídas de elementos da natureza local, como urucum, caulim, e jenipapo.\n\nNo Pará, podemos visitar diversos museus que expõem a arte Marajoara. Considere que, em uma dessas exposições, haja um vaso de cerâmica em formato de um cilindro circular reto, com $30\\text{ cm}$ de altura e raio da base igual a $10\\text{ cm}$.",
+        "source": "<https://tinyurl.com/2s474vzp> Acesso em: 23.08.23. Adaptado."
+      },
+      "statement": "Um artista cria uma cópia exata do vaso de cerâmica mencionado no texto. Para começar, ele decide pintar toda a área lateral externa desse vaso com tinta de urucum.\n\nPara fazer essa tinta, ele usa uma receita própria que consiste em misturar, em um recipiente, $30\\text{ mL}$ de azeite de oliva a $12\\text{ g}$ de urucum em pó. A tintura obtida rende a pintura de uma área de $450\\text{ cm}^2$.\n\nConsidere que $1\\,000\\text{ mL}$ de azeite custe R$ 60,00 e que $100\\text{ g}$ de urucum em pó custe R$ 2,00.\n\nAssinale a alternativa que apresenta, corretamente, o custo com matéria-prima para a elaboração da receita de tinta de urucum na quantidade necessária para que o artista realize a pintura proposta. (Utilize $\\pi = 3$)",
+      "options": {
+        "A": "R$ 8,16",
+        "B": "R$ 7,20",
+        "C": "R$ 4,50",
+        "D": "R$ 1,68",
+        "E": "R$ 0,96"
+      },
+      "correctAnswer": "A",
+      "explanation": "Resolvemos em três passos diretos:\n\n1. **Área lateral externa do cilindro** ($r = 10\\text{ cm}$, $h = 30\\text{ cm}$, $\\pi = 3$):\n   $$A_L = 2 \\cdot \\pi \\cdot r \\cdot h = 2 \\cdot 3 \\cdot 10 \\cdot 30 = 1\\,800\\text{ cm}^2$$\n\n2. **Quantidade de receitas necessárias** (cada receita pinta $450\\text{ cm}^2$):\n   $$N = \\frac{1\\,800}{450} = 4\\text{ receitas}$$\n\n3. **Custo de matéria-prima:**\n   - **Azeite:** $4 \\times 30\\text{ mL} = 120\\text{ mL}$. Como $1\\,000\\text{ mL}$ custam R$ 60,00 ($0,06$ por mL):\n     $$120 \\times 0,06 = \\text{R\\$ } 7,20$$\n   - **Urucum em pó:** $4 \\times 12\\text{ g} = 48\\text{ g}$. Como $100\\text{ g}$ custam R$ 2,00 ($0,02$ por g):\n     $$48 \\times 0,02 = \\text{R\\$ } 0,96$$\n   - **Custo total:** R$ 7,20 + R$ 0,96 = **R$ 8,16**.\n\nObserve as pegadinhas nos distratores: **(B)** R$ 7,20 é apenas o custo do azeite e **(E)** R$ 0,96 é apenas o custo do urucum! Resposta correta: **(A)**.",
+      "tip": "Leia com atenção se a questão pede área *lateral* ($2\\pi r h$) ou área *total* ($2\\pi r h + 2\\pi r^2$), e nunca esqueça de somar todos os ingredientes da receita!"
+    },
+    {
+      "id": "1sem24-q14",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 14,
+      "subject": "Matemática",
+      "topic": "Geometria Espacial",
+      "subtopic": "Semelhança de sólidos e volume do cilindro",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-03",
+        "instruction": "Leia o texto para responder às questões 13 e 14.",
+        "body": "Na ilha de Marajó, pertencente ao Pará, a arte marajoara é composta principalmente por artefatos de cerâmica trabalhados de maneira cuidadosa e detalhada. Para isso, povos pré-históricos brasileiros daquela região aplicavam técnicas de combinação de cores que tornavam as peças sofisticadas e requintadas. Essas cores eram extraídas de elementos da natureza local, como urucum, caulim, e jenipapo.\n\nNo Pará, podemos visitar diversos museus que expõem a arte Marajoara. Considere que, em uma dessas exposições, haja um vaso de cerâmica em formato de um cilindro circular reto, com $30\\text{ cm}$ de altura e raio da base igual a $10\\text{ cm}$.",
+        "source": "<https://tinyurl.com/2s474vzp> Acesso em: 23.08.23. Adaptado."
+      },
+      "statement": "Um artesão quer criar miniaturas proporcionais ao vaso de cerâmica mencionado no texto para vender aos turistas.\n\nSabendo que o raio da base da miniatura é de $2\\text{ cm}$, o volume desta, em $\\text{cm}^3$, será de",
+      "options": {
+        "A": "$30\\pi.$",
+        "B": "$24\\pi.$",
+        "C": "$18\\pi.$",
+        "D": "$12\\pi.$",
+        "E": "$6\\pi.$"
+      },
+      "correctAnswer": "B",
+      "explanation": "O vaso original é um cilindro circular reto com $r = 10\\text{ cm}$ e $h = 30\\text{ cm}$. Como a miniatura é **proporcional** (sólido semelhante) e tem raio $r' = 2\\text{ cm}$, a razão de semelhança linear é:\n$$k = \\frac{r'}{r} = \\frac{2}{10} = \\frac{1}{5}$$\n\nAssim, podemos calcular o volume da miniatura de duas maneiras:\n\n- **Método 1 (pela altura proporcional):**\n  $$h' = h \\cdot k = 30 \\cdot \\frac{1}{5} = 6\\text{ cm}$$\n  $$V' = \\pi (r')^2 h' = \\pi \\cdot 2^2 \\cdot 6 = 24\\pi\\text{ cm}^3$$\n\n- **Método 2 (pela razão entre volumes $k^3$):**\n  $$V_{\\text{original}} = \\pi \\cdot 10^2 \\cdot 30 = 3\\,000\\pi\\text{ cm}^3 \\implies V' = 3\\,000\\pi \\cdot \\left(\\frac{1}{5}\\right)^3 = \\frac{3\\,000\\pi}{125} = 24\\pi\\text{ cm}^3$$\n\nLogo, a alternativa correta é **(B)**.",
+      "tip": "Em miniaturas proporcionais, TODAS as dimensões lineares (raio e altura) reduzem na mesma razão $k$, enquanto áreas variam por $k^2$ e volumes variam por $k^3$."
+    },
+    {
+      "id": "1sem24-q15",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 15,
+      "subject": "Química",
+      "topic": "Estrutura Atômica",
+      "subtopic": "Modelos atômicos e salto quântico (Bohr)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-04",
+        "instruction": "Leia o texto para responder às questões 15 e 16.",
+        "body": "Cândido Portinari, um dos principais pintores brasileiros do século 20, residiu em uma casa que hoje é o Museu Casa de Portinari, localizado no interior do estado de São Paulo. Há alguns anos, em um dos cômodos da casa, um pesquisador encontrou um pontinho azul em um reboco e foi descascando a parede até chegar a uma pintura oculta. Seria Portinari o autor da misteriosa obra? A análise química pode ajudar a responder a esse mistério.\n\nUma das técnicas utilizadas para análise é a de fluorescência em raios X, em que os pesquisadores emitem quantidades moderadas de raios X sobre a pintura, excitando os elétrons dos elementos constituintes das tintas. Quando o elétron retorna para o estado fundamental, ocorre emissão de luz cuja cor e intensidade variam de um elemento químico para outro, o que permite identificar o composto presente na tinta. Segundo os pesquisadores, o verde de Portinari era obtido com sais de cromo ou uma mistura de sais de cobalto e cádmio. No branco, há a presença do óxido de zinco; no vermelho, há, em geral, sais e óxidos de ferro, manganês, cádmio e selênio.",
+        "source": "<https://tinyurl.com/ykp5t3zp> Acesso em: 20.08.2023. Adaptado."
+      },
+      "statement": "A emissão de luz, que ocorre na técnica de análise mencionada no texto, é explicada corretamente pelo modelo atômico de",
+      "options": {
+        "A": "Demócrito.",
+        "B": "Leucipo.",
+        "C": "Dalton.",
+        "D": "Thomson.",
+        "E": "Bohr."
+      },
+      "correctAnswer": "E",
+      "explanation": "O texto descreve o fenômeno de excitação de elétrons por raios X e a **emissão de luz** (com cor/frequência característica de cada elemento) quando o elétron retorna ao estado fundamental. Esse mecanismo corresponde aos **saltos quânticos entre níveis estacionários de energia**, postulado no **modelo atômico de Niels Bohr (1913)**: ao absorver energia, o elétron salta para uma camada mais externa; ao retornar à camada de menor energia, libera a diferença na forma de fóton (luz). Analisando os demais: **(A)** Demócrito e **(B)** Leucipo são filósofos gregos da Antiguidade (atomismo filosófico); **(C)** Dalton propôs a esfera maciça e indivisível (“bola de bilhar”), sem elétrons; **(D)** Thomson descobriu o elétron (“pudim de passas”), mas sem níveis quantizados de energia.",
+      "tip": "Viu “excitação de elétrons”, “retorno ao estado fundamental”, “emissão de luz”, “fogos de artifício” ou “teste de chama”? A resposta é sempre o modelo de Bohr!"
+    },
+    {
+      "id": "1sem24-q16",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 16,
+      "subject": "Química",
+      "topic": "Funções Inorgânicas",
+      "subtopic": "Formulação de óxidos (óxido de zinco)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-04",
+        "instruction": "Leia o texto para responder às questões 15 e 16.",
+        "body": "Cândido Portinari, um dos principais pintores brasileiros do século 20, residiu em uma casa que hoje é o Museu Casa de Portinari, localizado no interior do estado de São Paulo. Há alguns anos, em um dos cômodos da casa, um pesquisador encontrou um pontinho azul em um reboco e foi descascando a parede até chegar a uma pintura oculta. Seria Portinari o autor da misteriosa obra? A análise química pode ajudar a responder a esse mistério.\n\nUma das técnicas utilizadas para análise é a de fluorescência em raios X, em que os pesquisadores emitem quantidades moderadas de raios X sobre a pintura, excitando os elétrons dos elementos constituintes das tintas. Quando o elétron retorna para o estado fundamental, ocorre emissão de luz cuja cor e intensidade variam de um elemento químico para outro, o que permite identificar o composto presente na tinta. Segundo os pesquisadores, o verde de Portinari era obtido com sais de cromo ou uma mistura de sais de cobalto e cádmio. No branco, há a presença do óxido de zinco; no vermelho, há, em geral, sais e óxidos de ferro, manganês, cádmio e selênio.",
+        "source": "<https://tinyurl.com/ykp5t3zp> Acesso em: 20.08.2023. Adaptado."
+      },
+      "statement": "Assinale a alternativa que contém a fórmula química correta do composto que confere cor branca à tinta utilizada por Portinari.",
+      "options": {
+        "A": "$\\text{ZnO}$",
+        "B": "$\\text{OZn}$",
+        "C": "$\\text{MnO}_2$",
+        "D": "$\\text{OFe}$",
+        "E": "$\\text{ZrO}$"
+      },
+      "correctAnswer": "A",
+      "explanation": "O texto afirma: *“No branco, há a presença do **óxido de zinco**”*. Para montar a fórmula química desse óxido iônico:\n\n- **Zinco** (símbolo $\\text{Zn}$) possui número de oxidação fixo $+2$ ($\\text{Zn}^{2+}$).\n- **Oxigênio** (símbolo $\\text{O}$) nos óxidos comuns possui NOX $-2$ ($\\text{O}^{2-}$).\n- Por convenção internacional (IUPAC), escreve-se primeiro o elemento menos eletronegativo (cátion metálico $\\text{Zn}$) e depois o mais eletronegativo (ânion $\\text{O}$). Como as cargas $+2$ e $-2$ se anulam na proporção $1:1$, a fórmula correta é **$\\text{ZnO}$** — alternativa **(A)**.\n\nDistratores: **(B)** $\\text{OZn}$ inverte a ordem convencional dos elementos; **(C)** $\\text{MnO}_2$ é dióxido de manganês; **(D)** $\\text{OFe}$ refere-se ao ferro (e invertido); **(E)** $\\text{Zr}$ é o símbolo do zircônio, não do zinco.",
+      "tip": "Na escrita de compostos binários inorgânicos, o metal (cátion, menos eletronegativo) sempre vem à esquerda e o oxigênio (ânion) à direita — nunca troque $\\text{Zn}$ (zinco) por $\\text{Zr}$ (zircônio)!"
+    },
+    {
+      "id": "1sem24-q17",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 17,
+      "subject": "Biologia",
+      "topic": "Zoologia de Invertebrados e Ecologia",
+      "subtopic": "Aracnídeos: anatomia, bioquímica e papel ecológico",
+      "difficulty": "facil",
+      "statement": "As teias de seda das aranhas são obras de arte da natureza. Por sua arquitetura, por sua composição química e por sua característica elástica, pegajosa e resistente, as teias serviram de inspiração para a produção de tipos diferentes de materiais, como, por exemplo, curativos cirúrgicos e próteses.\n\nA seda dessas teias é composta por proteínas produzidas nas fiandeiras, estruturas localizadas na parte posterior do corpo das aranhas. No entanto, apesar de todas as espécies de aranhas produzirem seda, apenas a minoria tece teias.\n\nAlém disso, as aranhas são muito importantes para o equilíbrio dos ecossistemas, pois se alimentam de insetos e de outros pequenos animais, ajudando a controlar a população desses seres. Outra característica das aranhas é sua carapaça externa, leve e resistente, denominada de exoesqueleto, que dá forma e suporte estrutural ao corpo dos animais.\n\nDe acordo com o texto, é correto afirmar que as aranhas",
+      "options": {
+        "A": "apresentam um esqueleto interno flexível, responsável pela sustentação do corpo.",
+        "B": "inoculam veneno, por meio das fiandeiras abdominais, nas presas capturadas nas teias.",
+        "C": "fabricam teias de seda com carboidratos e lipídios, a partir de folhas e frutas que consomem na natureza.",
+        "D": "exercem importante função ecológica ao manter o controle natural da densidade populacional de insetos.",
+        "E": "produzem, na maioria das vezes, teias cujos fios de seda são muito frágeis, pouco elásticos e arrebentam facilmente na captura das presas."
+      },
+      "correctAnswer": "D",
+      "explanation": "O terceiro parágrafo informa diretamente que as aranhas “são muito importantes para o equilíbrio dos ecossistemas, pois se alimentam de insetos e de outros pequenos animais, ajudando a controlar a população desses seres”, validando a alternativa **(D)**. Conferindo os erros das demais: **(A)** aranhas são artrópodes e possuem **exoesqueleto** (carapaça externa de quitina), não esqueleto interno; **(B)** as fiandeiras produzem seda, enquanto a inoculação de peçonha ocorre pelas **quelíceras** na região anterior; **(C)** a seda é formada por **proteínas** e aranhas são animais predadores/carnívoros (não herbívoros); **(E)** contradiz tanto “apenas a minoria tece teias” quanto “elástica, pegajosa e resistente”.",
+      "tip": "Aracnídeos (aranhas e escorpiões) são artrópodes: possuem exoesqueleto de quitina, corpo dividido em cefalotórax e abdome, 4 pares de patas e quelíceras (não antenas)."
+    },
+    {
+      "id": "1sem24-q18",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 18,
+      "subject": "Multidisciplinar",
+      "topic": "Interpretação de Tirinha, Física e Evolução",
+      "subtopic": "Conceitos científicos em letras de músicas (ano-luz, som e luz, eras geológicas)",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem24-ctx-05",
+        "instruction": "Leia a tirinha para responder às questões 18 e 19.",
+        "body": "",
+        "source": "<https://tinyurl.com/3yp3w7df> Acesso em: 25.08.2023. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem24/ctx04-cientirinhas.png",
+            "alt": "Tirinha Cientirinhas #48 intitulada \"Songs to listen to doing scientific facepalm\". Quadrinho 2 (camiseta Iron Maiden): \"In a time when dinosaurs walked the earth... to search for landscapes men would roam\". Quadrinho 3 (disco de Joan Baez): \"And here I sit, hand on the telephone, hearing a voice I’d known a couple of light-years ago\". Quadrinho 4 (pôster de Sheryl Crow): \"Everytime you hear the rolling thunder you turn around before the lightning strikes\". Em todos os quadrinhos, os ouvintes levam a mão ao rosto em sinal de frustração científica.",
+            "caption": "Cientirinhas #48 — Songs to listen to doing scientific facepalm."
+          }
+        ]
+      },
+      "statement": "Analisando a linguagem verbal e não verbal da tirinha, é correto afirmar que a frustração da personagem,",
+      "options": {
+        "A": "no segundo quadrinho, é gerada pela referência a um conceito geográfico incorreto, pois dinossauros e homens ocuparam regiões diferentes no período Cambriano.",
+        "B": "no segundo quadrinho, é resultado de uma análise incorreta da História, pois os humanos domesticaram pequenas espécies de dinossauros durante o período Cretáceo.",
+        "C": "no terceiro quadrinho, resulta de um erro gramatical, já que a expressão “light-years”, como metáfora, deveria apresentar-se grafada entre aspas.",
+        "D": "no terceiro quadrinho, refere-se ao uso da unidade de medida “ano-luz”, que designa distância e não tempo, como no contexto apresentado.",
+        "E": "no quarto quadrinho, procede do equívoco presente na letra da canção a qual ignora ser a velocidade da luz menor que a do som."
+      },
+      "correctAnswer": "D",
+      "explanation": "A tirinha (*“Songs to listen to doing scientific facepalm”*) brinca com erros científicos presentes em letras de músicas famosas:\n\n- **2º quadrinho (Iron Maiden):** coloca dinossauros e humanos vivendo na mesma época — erro biológico/geológico, pois dinossauros não-avianos foram extintos no fim do Cretáceo (~66 milhões de anos atrás), muito antes do surgimento humano (e não existiam no Cambriano nem foram domesticados, invalidando **A** e **B**).\n- **3º quadrinho (Joan Baez):** usa *“a couple of light-years ago”* (“há alguns anos-luz atrás”) como medida de **tempo**. Contudo, **ano-luz é unidade de distância** (a distância que a luz percorre no vácuo em um ano), e não de tempo — o que confirma exatamente **(D)** (e invalida **C**, que fala em mero erro gramatical).\n- **4º quadrinho (Sheryl Crow):** sugere ouvir o trovão *antes* do relâmpago (*“hear the rolling thunder... before the lightning strikes”*). O erro científico é porque a velocidade da luz ($\\approx 3 \\times 10^8\\text{ m/s}$) é muito **maior** (e não menor!) que a do som no ar ($\\approx 340\\text{ m/s}$), invalidando **(E)**.",
+      "tip": "A pegadinha mais recorrente sobre astronomia em vestibulares é justamente esta: **ano-luz** tem a palavra “ano”, mas mede **DISTÂNCIA**, nunca tempo!"
+    },
+    {
+      "id": "1sem24-q19",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 19,
+      "subject": "Física",
+      "topic": "Cinemática e Notação Científica",
+      "subtopic": "Velocidade da luz e cálculo de 1 ano-luz",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-05",
+        "instruction": "Leia a tirinha para responder às questões 18 e 19.",
+        "body": "",
+        "source": "<https://tinyurl.com/3yp3w7df> Acesso em: 25.08.2023. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem24/ctx04-cientirinhas.png",
+            "alt": "Tirinha Cientirinhas #48 intitulada \"Songs to listen to doing scientific facepalm\". Quadrinho 2 (camiseta Iron Maiden): \"In a time when dinosaurs walked the earth... to search for landscapes men would roam\". Quadrinho 3 (disco de Joan Baez): \"And here I sit, hand on the telephone, hearing a voice I’d known a couple of light-years ago\". Quadrinho 4 (pôster de Sheryl Crow): \"Everytime you hear the rolling thunder you turn around before the lightning strikes\". Em todos os quadrinhos, os ouvintes levam a mão ao rosto em sinal de frustração científica.",
+            "caption": "Cientirinhas #48 — Songs to listen to doing scientific facepalm."
+          }
+        ]
+      },
+      "statement": "A expressão “anos-luz” é utilizada em muitas representações artísticas, de tirinhas a quadros, de músicas a poemas entre outras. Entretanto, qual é, realmente, o valor $\\underline{\\text{aproximado}}$ de $1$ ano-luz?\n\nAdote: velocidade da luz **$c = 3,0 \\times 10^8\\text{ m/s}$** e **$1\\text{ ano} = 3,2 \\times 10^7\\text{ s}$**.\n\nPodemos afirmar que a resposta correta a essa pergunta é, aproximadamente,",
+      "options": {
+        "A": "$1,0 \\times 10^9\\text{ m/s}.$",
+        "B": "$1,1 \\times 10^{11}\\text{ s}.$",
+        "C": "$2,6 \\times 10^{12}\\text{ s}.$",
+        "D": "$6,1 \\times 10^{13}\\text{ m}.$",
+        "E": "$9,6 \\times 10^{15}\\text{ m}.$"
+      },
+      "correctAnswer": "E",
+      "explanation": "Por definição, $1$ ano-luz é a **distância** percorrida pela luz no vácuo durante $1$ ano. Como a luz se propaga no vácuo em movimento uniforme ($\\Delta s = c \\cdot \\Delta t$):\n\n$$\\Delta s = (3,0 \\times 10^8\\text{ m/s}) \\cdot (3,2 \\times 10^7\\text{ s})$$\n$$\\Delta s = (3,0 \\cdot 3,2) \\times 10^{8+7}\\text{ m}$$\n$$\\Delta s = 9,6 \\times 10^{15}\\text{ m}$$\n\nAlém do cálculo, a análise dimensional já eliminaria **(A)** ($\\text{m/s}$, velocidade), **(B)** e **(C)** ($\\text{s}$, tempo), restando apenas unidades de distância em metros. Resposta correta: **(E)**.",
+      "tip": "Na multiplicação em notação científica, multiplique as mantissas ($3,0 \\times 3,2 = 9,6$) e SOME os expoentes de base 10 ($8 + 7 = 15$), checando sempre a unidade final!"
+    },
+    {
+      "id": "1sem24-q20",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 20,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto",
+      "subtopic": "Arte urbana e função social do grafite",
+      "difficulty": "facil",
+      "statement": "> Graffiti provides a platform for individuals to express themselves and share their ideas with a wider audience. It allows people to communicate their thoughts, emotions, and messages in a way that may not be possible through traditional forms of communication. For many, graffiti is a way to assert their identity and create a sense of belonging within their community.\n>\n> In marginalized communities, graffiti can serve as a powerful tool for self-expression and resistance. It can be used to reclaim public spaces and give a voice to those who may not have one otherwise.\n>\n> <https://tinyurl.com/5ff8bpsu> Acesso em: 24.08.2023.\n\nDe acordo com o texto, a manifestação artística em questão alia",
+      "options": {
+        "A": "autoexpressão ao sentimento de pertencimento.",
+        "B": "identidade à cultura tradicionalista.",
+        "C": "comunicação à vontade de vandalizar.",
+        "D": "conformismo à expressão de emoções.",
+        "E": "resistência ao Impressionismo histórico."
+      },
+      "correctAnswer": "A",
+      "explanation": "O texto afirma que o grafite permite às pessoas se expressarem (*“express themselves”*, *“powerful tool for **self-expression**”*) e criarem um **sentimento de pertencimento** em sua comunidade (*“create a **sense of belonging** within their community”*). Essa combinação está expressa diretamente na alternativa **(A)**. Erros das demais: **(B)** o texto contrasta o grafite com formas *tradicionais* (*not possible through traditional forms*); **(C)** não associa o grafite a vandalismo; **(D)** fala em *resistance* (resistência), oposto de conformismo; **(E)** não menciona o Impressionismo.",
+      "tip": "Procure pares de palavras-chave no texto: *self-expression* = autoexpressão; *sense of belonging* = sentimento de pertencimento."
+    },
+    {
+      "id": "1sem24-q21",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 21,
+      "subject": "Inglês",
+      "topic": "Leitura de Imagem e Linguagem Não Verbal",
+      "subtopic": "Intervenção artística de Banksy",
+      "difficulty": "facil",
+      "statement": "Analise a intervenção artística de Banksy.\n\nA linguagem verbal e a não-verbal denotam que",
+      "images": [
+        {
+          "src": "images/exams/1sem24/q21-banksy.png",
+          "alt": "Intervenção urbana de Banksy em um muro: sobre a frase pichada \"FOLLOW YOUR DREAMS\" (Siga seus sonhos), há um carimbo retangular com a palavra \"CANCELLED\" (Cancelado). Ao lado direito, um trabalhador com expressão melancólica segura um pincel, um balde e rolos de papel.",
+          "caption": "<https://tinyurl.com/4z2wpr4u> Acesso em: 24.08.2023. Original colorido."
+        }
+      ],
+      "options": {
+        "A": "políticas inconstitucionais tramam contra a liberdade de imprensa.",
+        "B": "a expressão artística foi depredada pela polícia militar.",
+        "C": "a busca pelos sonhos deixou de ser uma opção.",
+        "D": "pessoas sonhadoras não têm iniciativa para efetivar conquistas.",
+        "E": "o cancelamento nas redes sociais impede a realização de sonhos."
+      },
+      "correctAnswer": "C",
+      "explanation": "Na famosa obra de rua de Banksy (feita em Boston, 2010), a mensagem motivacional *“FOLLOW YOUR DREAMS”* (“Siga seus sonhos”) aparece sobreposta por um carimbo *“CANCELLED”* (“Cancelado”), ao lado de um operário/pintor de semblante abatido com balde e pincel. A combinação da linguagem verbal com a não verbal transmite uma crítica irônica de que **a busca pelos sonhos foi cancelada / deixou de ser uma opção** diante das pressões da vida cotidiana — alternativa **(C)**. As demais inserem elementos totalmente ausentes da obra: liberdade de imprensa **(A)**, polícia militar **(B)**, falta de iniciativa dos sonhadores **(D)** e redes sociais **(E)** (pegadinha anacrônica com a palavra *cancelled*).",
+      "tip": "Em questões com obras visuais ou charges em Inglês, traduza exatamente o texto da imagem (*Follow your dreams* + *Cancelled*) e evite extrapolações externas como “redes sociais” ou “polícia”."
+    },
+    {
+      "id": "1sem24-q22",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 22,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto e Vocabulário",
+      "subtopic": "Antônimos e compreensão de citação filosófica",
+      "difficulty": "facil",
+      "statement": "> “The aim of art is to represent not the outward appearance of things, but their inward significance.” — Aristotle\n>\n> <https://tinyurl.com/mrh8t4wh> Acesso em: 22.08.2023.\n\nDe acordo com a citação do filósofo grego Aristóteles, o objetivo da arte é",
+      "options": {
+        "A": "fazer o corpo humano sucumbir diante da beleza aparente das coisas.",
+        "B": "reverenciar a beleza definida pela aparência física das coisas.",
+        "C": "enaltecer o significado de beleza observado nas coisas físicas.",
+        "D": "aprimorar a representação das pequenas coisas da natureza.",
+        "E": "exprimir a essência das coisas."
+      },
+      "correctAnswer": "E",
+      "explanation": "Traduzindo a citação de Aristóteles: *“O objetivo (*aim*) da arte não é representar a aparência exterior (*outward appearance*) das coisas, mas sim o seu significado interior (*inward significance*).”* O contraste ***not** ... **but** ...* descarta a aparência física/exterior (**A**, **B** e **C**) e afirma que a finalidade da arte é **exprimir o sentido profundo / a essência das coisas** — alternativa **(E)**.",
+      "tip": "Observe os prefixos direcionais em inglês: *outward* (para fora / exterior) $\\times$ *inward* (para dentro / interior / essência) e a estrutura contrastiva *not X, but Y*."
+    },
+    {
+      "id": "1sem24-q23",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 23,
+      "subject": "Português",
+      "topic": "Interpretação de Texto",
+      "subtopic": "Arte urbana, representatividade e engajamento socioambiental",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-06",
+        "instruction": "Leia o texto para responder às questões 23 e 24.",
+        "body": "Pintado com terra e cinzas das florestas, o professor e ativista indígena Ari Uru-Eu-Wau-Wau, que atuava como guardião da Terra Indígena Uru-Eu-Wau-Wau, agora tem a sua imagem gravada em um paredão, nos arredores da Catedral da Sé, na cidade de São Paulo.\n\nA pintura foi uma iniciativa do ativista e grafiteiro Thiago Mundano para os 469 anos de São Paulo. Ele, junto com outros artistas, fez a releitura da obra *Bananal*, de Lasar Segall, trazendo o ativista indígena como protagonista da intervenção.",
+        "source": "<https://tinyurl.com/2s4f37v6> Acesso em: 25.08.2023. Adaptado."
+      },
+      "statement": "Com base no texto, pode-se concluir corretamente que",
+      "options": {
+        "A": "o grafite é uma arte sacra de origem Barroca a qual reverencia artistas consagrados na História.",
+        "B": "o Muralismo, movimento que remonta ao Classicismo, ressurge para preservar a arte moderna.",
+        "C": "a arte urbana, quando desenvolvida coletivamente, é capaz de ressignificar matérias-primas descartáveis.",
+        "D": "a mistura entre tradição e modernidade reforça as diferenças entre natureza e cidade, distanciando-as.",
+        "E": "a arte é espaço de representatividade, sendo capaz de engajar a população em causas socioambientais."
+      },
+      "correctAnswer": "E",
+      "explanation": "O mural de Thiago Mundano retrata o professor e ativista indígena Ari Uru-Eu-Wau-Wau (guardião da floresta) usando terra e cinzas das florestas no centro de São Paulo, numa releitura de *Bananal* (de Lasar Segall). Isso evidencia que **a arte funciona como espaço de representatividade e mobilização para causas socioambientais** — alternativa **(E)**. Erros das demais: **(A)** grafite é arte urbana contemporânea, não arte sacra barroca (a menção à Catedral da Sé é só referência geográfica); **(B)** muralismo mexicano/contemporâneo não remonta ao Classicismo nem visa “preservar a arte moderna”; **(C)** terra e cinzas das florestas não são “matérias-primas descartáveis”; **(D)** a obra aproxima (não distancia) a causa florestal/indígena da cidade.",
+      "tip": "Note como a prova inteira de 1sem24 gira em torno do eixo temático “Arte e Sociedade” — tema que culminará na própria Redação!"
+    },
+    {
+      "id": "1sem24-q24",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 24,
+      "subject": "Português",
+      "topic": "Morfossintaxe e Semântica",
+      "subtopic": "Valores semânticos das preposições",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem24-ctx-06",
+        "instruction": "Leia o texto para responder às questões 23 e 24.",
+        "body": "Pintado com terra e cinzas das florestas, o professor e ativista indígena Ari Uru-Eu-Wau-Wau, que atuava como guardião da Terra Indígena Uru-Eu-Wau-Wau, agora tem a sua imagem gravada em um paredão, nos arredores da Catedral da Sé, na cidade de São Paulo.\n\nA pintura foi uma iniciativa do ativista e grafiteiro Thiago Mundano para os 469 anos de São Paulo. Ele, junto com outros artistas, fez a releitura da obra *Bananal*, de Lasar Segall, trazendo o ativista indígena como protagonista da intervenção.",
+        "source": "<https://tinyurl.com/2s4f37v6> Acesso em: 25.08.2023. Adaptado."
+      },
+      "statement": "As preposições assumem diferentes sentidos, dependendo do contexto em que são empregadas.\n\nIsso pode ser observado nas expressões “**com** terra e cinzas”, “**com** outros artistas” e “**em** um paredão”, cujas preposições denotam, respectivamente,",
+      "options": {
+        "A": "matéria, conformidade e valor.",
+        "B": "instrumento, comparação e modo.",
+        "C": "instrumento, companhia e matéria.",
+        "D": "matéria, companhia e lugar.",
+        "E": "modo, companhia e origem."
+      },
+      "correctAnswer": "D",
+      "explanation": "Analisando o valor semântico de cada preposição no contexto do texto:\n\n1. *“Pintado **com** terra e cinzas das florestas”*: indica a **matéria** (a substância/pigmento de que a pintura foi feita — e não o instrumento, que seria um pincel ou rolo).\n2. *“Ele, junto **com** outros artistas, fez a releitura”*: indica **companhia** (pessoas que realizaram a ação juntamente com ele).\n3. *“tem a sua imagem gravada **em** um paredão”*: indica **lugar** (onde a imagem foi gravada).\n\nPortanto, a sequência correta é **matéria, companhia e lugar** — alternativa **(D)**.",
+      "tip": "Cuidado com a distinção sutil entre **matéria** (do que é feito: pintado com terra/tinta) e **instrumento** (ferramenta usada: pintado com pincel) — e note que o 3º item (“em um paredão” = lugar) já matava a questão sozinho!"
+    },
+    {
+      "id": "1sem24-q25",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 25,
+      "subject": "Multidisciplinar",
+      "topic": "História Medieval e Saúde Pública",
+      "subtopic": "Medicina islâmica medieval e modelo salutogênico",
+      "difficulty": "facil",
+      "statement": "> A medicina ocidental herdou do islã medieval uma visão integrada da arte e da ciência. Uma lição de humanismo, a medicina islâmica medieval desenvolveu-se no seio de uma civilização cosmopolita, altamente sofisticada, com base no estudo e no aprofundamento da tradição greco-latina. À semelhança dos antigos, os médicos no islã medieval defendiam um modelo *salutogênico* de cidade, isto é, orientado para a promoção de estilos de vida saudáveis por meio da arte, da arquitetura, do ambiente e do planejamento urbano. Desse modo, o islã medieval tornou-se pioneiro de um movimento, atualmente designado como “cidades saudáveis”, que só adquiriu expressão global a partir da década de 1980.\n>\n> <https://tinyurl.com/2tj5ys2w> Acesso em: 14.09.2023. Adaptado.\n\nSegundo o texto,",
+      "options": {
+        "A": "recusando os saberes de outros povos, a medicina islâmica medieval desenvolveu uma visão de saúde considerada equivocada pelos estudiosos contemporâneos.",
+        "B": "aprofundando o estudo da tradição greco-latina, a medicina islâmica medieval desenvolveu o modelo de prescrição de remédios baseado na intuição e nas experiências prévias do médico.",
+        "C": "buscando evitar o desenvolvimento de doenças, a medicina islâmica medieval defendia a realização de exames periódicos e a prática regular de exercícios físicos.",
+        "D": "utilizando substâncias dos reinos vegetal, animal e mineral, a medicina islâmica medieval criou tratamentos baseados na dinamização dos agentes causadores de doenças.",
+        "E": "retomando conceitos desenvolvidos pelos povos da Antiguidade, a medicina islâmica medieval lançou as bases de uma concepção contemporânea de saúde."
+      },
+      "correctAnswer": "E",
+      "explanation": "O texto destaca dois pontos centrais: (1) a medicina islâmica medieval baseou-se no “estudo e no aprofundamento da tradição greco-latina” (povos da Antiguidade); e (2) foi pioneira do modelo de “cidades saudáveis”, concepção contemporânea de saúde que ganhou expressão global nos anos 1980. Isso corresponde perfeitamente à alternativa **(E)**. Erros: **(A)** contradiz o texto (não recusou saberes de outros povos, mas os estudou e aprofundou); **(B)**, **(C)** e **(D)** introduzem informações alheias ao texto (prescrição por intuição, exames periódicos e homeopatia/dinamização).",
+      "tip": "Em questões iniciadas por “Segundo o texto”, rejeite alternativas que tragam fatos externos não mencionados (como homeopatia ou exames periódicos) e atenha-se à paráfrase fiel."
+    },
+    {
+      "id": "1sem24-q26",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 26,
+      "subject": "Matemática",
+      "topic": "Análise Combinatória",
+      "subtopic": "Princípio Fundamental da Contagem aplicado à geometria",
+      "difficulty": "media",
+      "statement": "A mandala é uma representação circular com diferentes padrões geométricos. Comum em diversas tradições espirituais e religiosas, a mandala expressa a conexão entre o homem e o universo. Entre outras formas de utilização, a pintura de mandalas é comumente usada como passatempo.\n\nConsidere que, para pintar a mandala apresentada, uma pessoa tem, à sua disposição, somente as cores vermelho, azul, verde e amarelo. Cada espaço delimitado entre linhas, nessa mandala, será pintado com uma única cor, entre as disponíveis, e nenhum de seus espaços ficará sem ser colorido.\n\nAo fixar a mandala na posição indicada pela figura, assinale a alternativa que apresenta, corretamente, o número total de formas diferentes de pintá-la.",
+      "images": [
+        {
+          "src": "images/exams/1sem24/q26-mandala.png",
+          "alt": "Desenho geométrico de uma mandala circular fixa por um cordão no topo, com simetria rotacional de ordem 6, dividida em 36 espaços fechados delimitados por linhas curvas.",
+          "caption": "Mandala circular em posição fixa."
+        }
+      ],
+      "options": {
+        "A": "$4^1$",
+        "B": "$4^{12}$",
+        "C": "$4^{24}$",
+        "D": "$4^{36}$",
+        "E": "$4^{48}$"
+      },
+      "correctAnswer": "D",
+      "explanation": "Para encontrar o número total de formas de pintar a mandala (em posição fixa e **sem restrição** de cores iguais em regiões vizinhas), basta contar quantos espaços fechados existem e aplicar o **Princípio Fundamental da Contagem (PFC)**.\n\nAproveitando a **simetria rotacional de ordem $6$** da figura (6 setores idênticos de $60^\\circ$), contamos as regiões por camada, do centro para a borda:\n\n- **Anel 1 (pétalas centrais):** $6$ regiões\n- **Anel 2 (losangos intermediários entre as pétalas centrais):** $6$ regiões\n- **Anel 3 (pares de cunhas/arcos flanqueando o topo de cada losango):** $2 \\times 6 = 12$ regiões\n- **Anel 4 (faixas curvas/trapézios externos):** $6$ regiões\n- **Anel 5 (pétalas pontudas externas nos eixos alternados):** $6$ regiões\n\nTotal de espaços delimitados:\n$$6 + 6 + 12 + 6 + 6 = 36\\text{ espaços}$$\n\nComo cada um dos $36$ espaços pode ser colorido independentemente com qualquer uma das **$4$ cores** disponíveis (vermelho, azul, verde ou amarelo), o total de maneiras distintas de pintar a mandala é:\n$$\\underbrace{4 \\times 4 \\times \\dots \\times 4}_{36\\text{ fatores}} = 4^{36}$$\n\nAlternativa correta: **(D)**.",
+      "tip": "Em figuras simétricas na prova, NUNCA conte tudo espalhado — divida a figura em setores iguais (aqui $6$ setores de $6$ espaços cada: $6 \\times 6 = 36$) para não se perder!"
+    },
+    {
+      "id": "1sem24-q27",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 27,
+      "subject": "História",
+      "topic": "Brasil Colônia e Arte Barroca",
+      "subtopic": "Barroco mineiro e originalidade da obra de Aleijadinho",
+      "difficulty": "facil",
+      "statement": "Leia o excerto de um texto escrito por Mário de Andrade em 1928.\n\n> Esse tipo de igreja, fixado imortalmente nas duas São Francisco de Ouro Preto e São João d’El-Rei, não corresponde apenas ao gosto do tempo, refletindo as bases portuguesas da colônia, como já se distingue das soluções barrocas lusocoloniais, por uma tal ou qual denguice, por uma graça mais sensual e encantadora, por uma “delicadeza” tão suave, eminentemente brasileiras.\n>\n> As igrejas do Aleijadinho não se acomodam com o apelativo “belo”, próprio à São Pedro de Roma, à catedral de Reims, à Batalha ou à horrível São Marcos de Veneza. Mas são muito lindas, são bonitas como o quê. São dum sublime pequenino, dum equilíbrio, duma pureza tão bem arranjadinha e sossegada, que são feitas pra querer bem ou pra acarinhar, que nem na cantiga nordestina.\n>\n> ANDRADE, M. “O Aleijadinho”. In: MOURA, R. (ed.). *Imagens do Aleijadinho*. São Paulo: Museu de Arte de São Paulo Assis Chateaubriand (MASP), 2018. p. 181-197. Adaptado.\n\nSegundo o texto,",
+      "options": {
+        "A": "o trabalho de Aleijadinho evidencia a busca pelo belo, com inspiração em igrejas europeias de estilo gótico, como a basílica de São Pedro e a catedral de Reims.",
+        "B": "a obra de Aleijadinho se caracteriza por uma adaptação brasileira e original dos estilos artístico e arquitetônico trazidos da Europa pelos colonizadores portugueses.",
+        "C": "a construção das igrejas de Aleijadinho evitava a beleza, buscando aproximar-se da aridez estética representada na cantiga nordestina, crítica à política colonial portuguesa.",
+        "D": "o projeto de Aleijadinho para as igrejas de São Francisco, tanto de Ouro Preto quanto de São João d’El-Rei, corresponde à estética de seu tempo, marcada pelo estilo neoclássico.",
+        "E": "as igrejas de Aleijadinho apresentam características incompatíveis com a religiosidade cristã, embora valorizem a sensualidade em detrimento da castidade esperada dos fiéis."
+      },
+      "correctAnswer": "B",
+      "explanation": "Mário de Andrade ressalta que a arquitetura de Aleijadinho parte das bases barrocas portuguesas da colônia, mas **se distingue das soluções lusocoloniais** por características “eminentemente brasileiras” (graça, delicadeza, equilíbrio e pureza próprias). Isso fundamenta exatamente a alternativa **(B)**. Analisando os erros: **(A)** o texto diz que Aleijadinho *não se acomoda* ao apelativo “belo” monumental europeu (além de a Basílica de São Pedro ser renascentista/barroca, não gótica); **(C)** afirma o oposto do texto (“são muito lindas”, e a cantiga nordestina é associada a carinho, não aridez); **(D)** o estilo de Aleijadinho é o **Barroco/Rococó mineiro**, não o Neoclássico; **(E)** não há incompatibilidade alguma com a religiosidade cristã.",
+      "tip": "Os modernistas (como Mário de Andrade na viagem a Minas em 1924) redescobriram o Barroco de Aleijadinho como o primeiro grande momento de originalidade artística genuinamente brasileira."
+    },
+    {
+      "id": "1sem24-q28",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 28,
+      "subject": "Raciocínio Lógico",
+      "topic": "Teoria dos Conjuntos e Princípio da Casa dos Pombos",
+      "subtopic": "Inferência lógica a partir de tabelas de frequência",
+      "difficulty": "dificil",
+      "statement": "Não faltam opções de “rolês” na cidade de São Paulo, que está repleta de eventos culturais e artísticos durante o ano inteiro. São tantas opções que sites e jornais oferecem, semanalmente, dicas de passeios.\n\nSuponha que um site tenha realizado uma pesquisa da qual foram compilados os quadros que mostram as classificações obtidas por 40 “rolês” paulistanos. Cada um desses “rolês” foi classificado apenas uma vez em cada quadro.\n\n| Grau de Satisfação | N.º de “rolês” avaliados |\n| :--- | :---: |\n| ★★★★★ | 9 |\n| ★★★★ | 14 |\n| ★★★ | 10 |\n| ★★ | 5 |\n| ★ | 2 |\n\n| Custo por pessoa | N.º de “rolês” avaliados |\n| :--- | :---: |\n| \\$\\$\\$ (alto) | 3 |\n| \\$\\$ (mediano) | 16 |\n| \\$ (baixo) | 9 |\n| Gratuito | 12 |\n\nCom base nessas informações, é correto afirmar que",
+      "options": {
+        "A": "pelo menos um “rolê” foi classificado como gratuito, quando se tomam apenas aqueles com 3 ou mais estrelas.",
+        "B": "foram classificados como custo mediano todos os “rolês” com exatamente 4 estrelas.",
+        "C": "nenhum “rolê” é classificado como custo alto, ao considerar unicamente aqueles com 3 ou menos estrelas.",
+        "D": "foram classificados como custo baixo pelo menos dois “rolês” com exatamente 4 estrelas.",
+        "E": "existem “rolês” com exatamente 5 estrelas em todas as quatro categorias de custo por pessoa."
+      },
+      "correctAnswer": "A",
+      "explanation": "Para saber o que é **necessariamente** verdadeiro (sem conhecer o cruzamento individual entre as duas tabelas), usamos o raciocínio do **pior caso (Princípio da Casa dos Pombos / interseção mínima de conjuntos)** sobre os $40$ rolês:\n\n- **Testando (A):** Quantos rolês possuem **3 ou mais estrelas**? $9 + 14 + 10 = 33$ rolês. Logo, há apenas $40 - 33 = 7$ rolês com menos de 3 estrelas (1★ ou 2★). Como existem **$12$ rolês gratuitos**, mesmo no caso extremo em que todos os $7$ rolês de 1★ e 2★ fossem gratuitos, ainda sobrariam obrigatoriamente pelo menos $12 - 7 = 5$ rolês gratuitos entre os de 3 ou mais estrelas! Portanto, há com certeza **pelo menos um** gratuito com 3 ou mais estrelas — **(A) é verdadeira**.\n\nPor que as outras podem ser falsas?\n- **(B)** Os $14$ rolês de 4★ não precisam estar nos $16$ de custo mediano (poderiam ser, por exemplo, $12$ gratuitos e $2$ de custo baixo).\n- **(C)** Há $10 + 5 + 2 = 17$ rolês com 3 ou menos estrelas; os $3$ de custo alto poderiam perfeitamente estar nesse grupo.\n- **(D)** Os rolês que *não* são de custo baixo somam $40 - 9 = 31$. Como $31 \\ge 14$, todos os $14$ rolês de 4★ poderiam ter custo diferente de baixo (interseção mínima $= 0$).\n- **(E)** Os $9$ rolês de 5★ poderiam estar todos concentrados na categoria custo mediano ($16$), deixando $0$ nas demais.",
+      "tip": "Para testar se “pelo menos $k$ elementos pertencem a $X$ e $Y$”, calcule a interseção mínima: $|X \\cap Y|_{\\min} = |X| + |Y| - \\text{Total}$. Se der positivo, é garantido!"
+    },
+    {
+      "id": "1sem24-q29",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 29,
+      "subject": "História",
+      "topic": "Renascimento Cultural",
+      "subtopic": "Humanismo, antropocentrismo e racionalismo científico",
+      "difficulty": "facil",
+      "statement": "O Homem Vitruviano foi desenhado por Leonardo da Vinci em um de seus diários, conforme a imagem.\n\nA imagem é parte de um conjunto de estudos, chamado de Cânone das Proporções por alguns especialistas, e sobre ela é correto afirmar que",
+      "images": [
+        {
+          "src": "images/exams/1sem24/q29-vitruviano.png",
+          "alt": "Desenho do Homem Vitruviano de Leonardo da Vinci mostrando uma figura masculina nua em duas posições sobrepostas, com braços e pernas abertos, inscrita simultaneamente em um círculo e em um quadrado, acompanhada de anotações manuscritas.",
+          "caption": "O Homem Vitruviano, de Leonardo da Vinci (c. 1490)."
+        }
+      ],
+      "options": {
+        "A": "explora a dor, a angústia, a aflição e a tristeza, investigando a universalidade dos sentimentos humanos e antecipando ideias que, posteriormente, seriam exploradas pelas ciências da mente, como a psicologia e a psicanálise.",
+        "B": "apresenta estilo ousado, vanguardista e libertador que combina imagens bizarras, representações ilógicas e conjuntos irreais de composição da imagem com a destreza técnica acadêmica e tradicional.",
+        "C": "representa a emancipação do homem simples, empregando um estilo realista de fácil compreensão, evitando a abstração e o elitismo em favor da acessibilidade, em linguagem simples, para defender os valores do socialismo.",
+        "D": "faz referência ao fazer científico racional e, simultaneamente, indica como, na modernidade, o homem passa a se colocar no centro das medições e do próprio universo, apresentando a ideia do antropocentrismo.",
+        "E": "demonstra aversão aos conceitos de autoridade e de poder, fazendo críticas comportamentais e políticas, expressas em questões que atravessam a realidade social pelo uso de formas, cores e traços em suportes inusitados, como muros e paredes."
+      },
+      "correctAnswer": "D",
+      "explanation": "Desenhado por Leonardo da Vinci por volta de 1490 com base no tratado arquitetônico do romano Vitrúvio, o *Homem Vitruviano* é um dos maiores ícones do **Renascimento**: une anatomia, geometria (círculo e quadrado) e observação empírica (**racionalismo científico**), colocando a figura humana como medida de todas as coisas (**antropocentrismo**), em contraposição ao teocentrismo medieval. Isso confirma **(D)**. Repare que cada distrator descreve outro movimento artístico totalmente distinto: **(A)** Expressionismo (*O Grito*, de Edvard Munch); **(B)** Surrealismo (Salvador Dalí); **(C)** Realismo Socialista soviético; **(E)** Grafite / Arte Urbana contemporânea.",
+      "tip": "Associe imediatamente o Renascimento (sécs. XIV–XVI) às palavras-chave: **antropocentrismo, humanismo, racionalismo, empirismo, perspectiva e retomada greco-romana**."
+    },
+    {
+      "id": "1sem24-q30",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 30,
+      "subject": "Geografia",
+      "topic": "Conceitos Fundamentais da Geografia",
+      "subtopic": "Categorias geográficas: Lugar, Paisagem, Território e Região",
+      "difficulty": "facil",
+      "statement": "> A música, como expressão, forma e sentido da Arte, abre caminhos de estudo ao campo da Geografia, principalmente devido ao fato de estar ligada aos categoriais geográficos, como, por exemplo, ao conceito de Lugar, sobretudo quando compreendemos que os indivíduos, ao habitar os distintos ambientes, percebem os sons e as músicas dos lugares nos quais estão inseridos a partir das sensações que ali são vivenciadas e das percepções que são adquiridas em sua experiência.\n>\n> MARTINS, DANILO H. O diálogo entre a geografia e a arte: aproximações possíveis a partir de um categorial geográfico. *Revista Espaço Acadêmico*, n.º 192, (maio/2017). p. 98.\n\nSegundo o texto, podemos afirmar corretamente que",
+      "options": {
+        "A": "a música é uma expressão das relações de poder, portanto dissociada do conceito de Território.",
+        "B": "as músicas são expressões regionais, devendo ser analisadas pela categoria Região.",
+        "C": "a experiência humana aniquila a relação da música com o Espaço Geográfico.",
+        "D": "a experiência humana desvincula a música da categoria Paisagem.",
+        "E": "a música está conexa à conceituação de Lugar."
+      },
+      "correctAnswer": "E",
+      "explanation": "Na Geografia Humanista, **Lugar** é a porção do espaço dotada de significado afetivo, vivência cotidiana e pertencimento. O texto afirma explicitamente que a música está ligada ao conceito de **Lugar** porque os indivíduos percebem os sons e músicas a partir das sensações vivenciadas e experiências adquiridas nos ambientes que habitam — confirmando **(E)** (“conexa” = ligada, conectada). Erros: **(A)** relações de poder definem justamente o conceito de *Território* (não há dissociação); **(B)** o texto não restringe a análise à categoria Região; **(C)** e **(D)** usam termos extremos negativos (“aniquila”, “desvincula”) opostos à tese integradora do texto.",
+      "tip": "Revise as 4 grandes categorias da Geografia: **Espaço Geográfico** (natureza + ação humana), **Paisagem** (o que os sentidos percebem), **Território** (relações de poder/fronteiras) e **Lugar** (vivência, identidade e afeto)."
+    },
+    {
+      "id": "1sem24-q31",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 31,
+      "subject": "Geografia",
+      "topic": "Geografia da População",
+      "subtopic": "Migrações internas no Brasil",
+      "difficulty": "facil",
+      "statement": "Leia o trecho da canção *Fotografia 3x4*, composta por Belchior.\n\n> Eu me lembro muito bem do dia que eu cheguei\n>\n> Jovem que desce do norte pra cidade grande\n>\n> Os pés cansados e feridos de andar légua tirana\n>\n> De lágrimas nos olhos de ler o Pessoa\n>\n> E de ver o verde da cana\n>\n> Em cada esquina que eu passava, um guarda me parava\n>\n> Pedia os meus documentos e depois sorria\n>\n> Examinando o 3x4 da fotografia\n>\n> E estranhando o nome do lugar de onde eu vinha\n>\n> […]\n>\n> A minha história é talvez\n>\n> É talvez igual a tua, jovem que desceu do norte\n>\n> Que no sul viveu na rua.\n>\n> […]\n>\n> <https://tinyurl.com/54b3bvc8> Acesso em: 13.08.2023. Adaptado.\n\nO trecho da canção retrata a",
+      "options": {
+        "A": "questão da migração e as agruras vivenciadas pelos migrantes.",
+        "B": "fuga de cérebros brasileiros para algum país do exterior.",
+        "C": "migração pendular vivenciada por trabalhadores nas áreas rurais.",
+        "D": "migração de retorno de um brasileiro em Portugal.",
+        "E": "transumância realizada por refugiados brasileiros desempregados no Japão."
+      },
+      "correctAnswer": "A",
+      "explanation": "Os versos de Belchior retratam a clássica **migração interna inter-regional** brasileira (especialmente do Nordeste/Norte rumo às metrópoles do Centro-Sul, durante o intenso processo de urbanização e industrialização na segunda metade do século XX) e as dificuldades (**agruras**), o preconceito (“estranhando o nome do lugar de onde eu vinha”) e a vulnerabilidade social (“no sul viveu na rua”) enfrentados pelos migrantes — alternativa **(A)**. Revendo os conceitos dos distratores: **(B)** *fuga de cérebros* é a emigração de mão de obra altamente qualificada para o exterior; **(C)** *migração pendular* é o deslocamento diário casa–trabalho entre cidades vizinhas (regiões metropolitanas); **(D)** *migração de retorno* é a volta ao local de origem; **(E)** *transumância* é migração sazonal ligada às estações do ano (como safras ou pastagens).",
+      "tip": "Domine a tipologia das migrações (muito cobrada em Geografia): êxodo rural, inter-regional, pendular (diária), transumância (sazonal), de retorno e fuga de cérebros."
+    },
+    {
+      "id": "1sem24-q32",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 32,
+      "subject": "Física",
+      "topic": "Ondulatória e Acústica",
+      "subtopic": "Altura do som (grave/agudo), frequência e período",
+      "difficulty": "facil",
+      "statement": "As notas musicais são uma convenção, tal como as conhecemos, atribuídas ao monge italiano Guido D’Arezzo (992 – 1050).\n\nAntes de iniciar uma apresentação, uma orquestra precisa ter todos os instrumentos afinados em uma mesma nota. Quem comanda essa afinação é o *spalla* (ajudante do Maestro), geralmente o 1º violinista. Para isso, ele toca o seu instrumento na nota musical que “guia” a peça a ser apresentada.\n\nEm uma certa apresentação, o *spalla* tocou, como nota de referência de afinação, a mais aguda dentre as que estão representadas no gráfico.\n\nAssinale a alternativa que apresenta, corretamente, a nota tocada.",
+      "images": [
+        {
+          "src": "images/exams/1sem24/q32-grafico-frequencia.png",
+          "alt": "Gráfico de Frequência (Hz) no eixo vertical em função do Período (ms) no eixo horizontal, apresentando cinco pontos ligados por uma curva decrescente: Lá (~440 Hz, ~2,27 ms), Sol (~392 Hz, ~2,55 ms), Fá (~349 Hz, ~2,86 ms), Mi (~330 Hz, ~3,03 ms) e Ré (~294 Hz, ~3,40 ms).",
+          "caption": "Gráfico de Frequência (Hz) x Período (ms) das notas musicais."
+        }
+      ],
+      "options": {
+        "A": "Ré",
+        "B": "Mi",
+        "C": "Fá",
+        "D": "Sol",
+        "E": "Lá"
+      },
+      "correctAnswer": "E",
+      "explanation": "Na Acústica, a qualidade fisiológica do som que distingue um som **grave** de um som **agudo** é a **altura**, que depende diretamente da **frequência ($f$)** da onda sonora:\n\n- Quanto **maior a frequência** (e, portanto, menor o período $T = \\frac{1}{f}$), **mais agudo** (mais alto) é o som.\n- Quanto menor a frequência, mais grave (mais baixo) é o som.\n\nConsultando o gráfico *Frequência (Hz) $\\times$ Período (ms)*, a nota com a maior frequência (aproximadamente $440\\text{ Hz}$, padrão internacional de afinação de orquestras) é o **Lá** — alternativa **(E)**.",
+      "tip": "Não confunda as 3 qualidades do som: **Altura** = frequência (grave/agudo); **Intensidade** = amplitude/energia (forte/fraco); **Timbre** = formato da onda (diferencia instrumentos)."
+    },
+    {
+      "id": "1sem24-q33",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 33,
+      "subject": "Biologia",
+      "topic": "Programas de Saúde e Doenças Humanas",
+      "subtopic": "Agentes etiológicos e formas de transmissão (protozooses, viroses, bacterioses)",
+      "difficulty": "media",
+      "statement": "Leia o trecho da canção *O Pulso*, composta por Arnaldo Antunes, Marcelo Fromer e Tony Bellotto.\n\n1. O pulso ainda pulsa\n2. O pulso ainda pulsa\n3. Peste bubônica, câncer, pneumonia\n4. Raiva, rubéola, tuberculose, anemia\n5. Rancor, cisticercose, caxumba, difteria\n6. Encefalite, faringite, gripe, leucemia\n7. O pulso ainda pulsa\n8. O pulso ainda pulsa\n9. Hepatite, escarlatina, estupidez, paralisia\n10. Toxoplasmose, sarampo, esquizofrenia\n11. Úlcera, trombose, coqueluche, hipocondria\n12. Sífilis, ciúmes, asma, cleptomania\n13. O corpo ainda é pouco\n\n[...]\n\n<https://tinyurl.com/28dn845> Acesso em: 21.08.2023. Adaptado.\n\nSobre as doenças citadas no texto, é correto afirmar que",
+      "options": {
+        "A": "todas, no verso 3, podem se originar a partir do crescimento desordenado de células.",
+        "B": "todas, no verso 4, podem ser transmitidas pelas picadas de insetos parasitas contaminados.",
+        "C": "nenhuma, no verso 6, pode ser transmitida por meio de contato direto com pessoas infectadas.",
+        "D": "apenas uma, no verso 10, pode ser causada por um tipo de micro-organismo parasita presente na água e em alimentos contaminados.",
+        "E": "nenhuma, no verso 11, pode ser transmitida por pessoas doentes através de gotículas de saliva contaminada, expelidas ao tossir, espirrar ou falar."
+      },
+      "correctAnswer": "D",
+      "explanation": "Analisamos cuidadosamente cada verso mencionado nas alternativas:\n\n- **(A) Incorreta (verso 3 — peste bubônica, câncer, pneumonia):** Apenas o **câncer** origina-se do crescimento desordenado de células; a peste bubônica é bacteriana (*Yersinia pestis*) e a pneumonia é infecciosa/inflamatória.\n- **(B) Incorreta (verso 4 — raiva, rubéola, tuberculose, anemia):** Nenhuma delas é transmitida por picada de inseto (raiva = mordida de mamíferos infectados; rubéola e tuberculose = via respiratória; anemia = carência nutricional ou fator genético).\n- **(C) Incorreta (verso 6 — encefalite, faringite, gripe, leucemia):** A **gripe** (e várias faringites) é facilmente transmitida pelo contato direto/gotículas respiratórias de pessoas infectadas.\n- **(D) Correta (verso 10 — toxoplasmose, sarampo, esquizofrenia):** **Apenas a toxoplasmose** é causada por um micro-organismo parasita (o protozoário *Toxoplasma gondii*) adquirido via ingestão de água/alimentos contaminados com oocistos (fezes de felinos) ou carnes cruas/malpassadas com cistos. Já o sarampo é viral respiratório e a esquizofrenia é um transtorno psiquiátrico não infeccioso.\n- **(E) Incorreta (verso 11 — úlcera, trombose, coqueluche, hipocondria):** A **coqueluche** (bactéria *Bordetella pertussis*) é altamente contagiosa e transmitida exatamente por gotículas de saliva expelidas ao tossir, espirrar ou falar.",
+      "tip": "Em questões sobre doenças humanas, desconfie de absolutos (“todas”, “nenhuma”) e verifique o agente causador de cada enfermidade: toxoplasmose = protozoário (*Toxoplasma gondii*), ingestão de alimentos/água contaminados."
+    },
+    {
+      "id": "1sem24-q34",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 34,
+      "subject": "Raciocínio Lógico",
+      "topic": "Ordenação e Orientação Espacial",
+      "subtopic": "Contagem de elementos em disposição circular",
+      "difficulty": "facil",
+      "statement": "As brincadeiras passam de uma geração a outra, resgatando traços da cultura e da história de um povo. No Brasil, um exemplo seriam as brincadeiras de roda.\n\nSe, em uma brincadeira de roda, Letícia é a sexta à esquerda de Gustavo e a sétima à direita de Gustavo, assinale a alternativa que apresenta exatamente o número total de crianças nessa brincadeira de roda.",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14",
+        "E": "15"
+      },
+      "correctAnswer": "C",
+      "explanation": "Como as crianças estão dispostas em **círculo (roda)**, partindo de Gustavo podemos chegar até Letícia seguindo dois sentidos opostos:\n\n- Como Letícia é a **6ª à esquerda** de Gustavo, existem exatamente **$5$ crianças** entre eles pelo lado esquerdo.\n- Como Letícia é a **7ª à direita** de Gustavo, existem exatamente **$6$ crianças** entre eles pelo lado direito.\n\nSomando todos os participantes da roda sem contar ninguém duas vezes:\n$$\\text{Total} = \\underbrace{1}_{\\text{Gustavo}} + \\underbrace{1}_{\\text{Letícia}} + \\underbrace{5}_{\\text{à esquerda}} + \\underbrace{6}_{\\text{à direita}} = 13\\text{ crianças}$$\n\n*(Atalho prático: numa roda, somar a posição ordinal indo pela esquerda com a posição indo pela direita fornece diretamente o total de elementos: $6 + 7 = 13$, pois Letícia é contada nos dois trajetos e Gustavo em nenhum, compensando-se!)*\n\nAlternativa correta: **(C)**.",
+      "tip": "Em filas lineares, cuidado para subtrair 1 se alguém for contado duas vezes; em **rodas (círculos)**, entre duas pessoas $A$ e $B$, o total é simplesmente $\\text{posição à esquerda} + \\text{posição à direita}$."
+    },
+    {
+      "id": "1sem24-q35",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 35,
+      "subject": "Geografia",
+      "topic": "Geografia Regional do Brasil e Orientação Geográfica",
+      "subtopic": "Regiões Norte e Nordeste, Transamazônica e Bacia do São Francisco",
+      "difficulty": "media",
+      "statement": "> O filme brasileiro *Bye Bye Brasil*, de 1980, conta a história de uma trupe de artistas ambulantes que viaja pelo interior do Brasil. Um caminhão colorido carrega a Caravana Rolidei e suas atrações, fazendo espetáculos e fugindo da concorrência da televisão. Eles atravessam o Nordeste e o Norte do país, do vale do São Francisco até a rodovia Transamazônica.\n>\n> <https://tinyurl.com/2fyfh49k> Acesso em: 13.08.2023. Adaptado.\n\nCom base no texto, é correto afirmar que o filme",
+      "options": {
+        "A": "revela a intencionalidade da ditadura Varguista no Brasil de levar espetáculos de qualidade para as famílias assentadas ao longo da rodovia Transamazônica, construída na década de 1980.",
+        "B": "conta a história de um grupo de artistas mambembes que transita pela porção setentrional do território brasileiro numa época em que a televisão se massificava no Brasil.",
+        "C": "retrata um período da história brasileira em que os artistas, remunerados pelo Estado, deslocavam-se pela porção meridional do Brasil para proporcionar espetáculos gratuitos à população.",
+        "D": "narra a saga de uma trupe de artistas que resolve encenar espetáculos em todo o trajeto da Bacia do Rio São Francisco, cujo rio principal nasce na Bahia e deságua no rio Amazonas.",
+        "E": "descreve, com bom humor, a viagem de um grupo de comediantes que rouba um caminhão para poder se deslocar pelo interior do Brasil encenando espetáculos circenses."
+      },
+      "correctAnswer": "B",
+      "explanation": "O texto relata que a trupe de artistas ambulantes (*mambembes*) atravessa o Nordeste e o Norte — ou seja, a **porção setentrional** (norte) do território brasileiro — “fugindo da concorrência da televisão”, que se massificava rapidamente no país entre as décadas de 1970 e 1980. Isso confirma **(B)**. Conferindo os erros geográficos e históricos das demais:\n\n- **(A) Incorreta:** A rodovia Transamazônica (BR-230) foi construída durante a **Ditadura Militar** (governo Médici, iniciada em 1970 e inaugurada em 1972), e não na ditadura Varguista (1937–1945) nem na década de 1980.\n- **(C) Incorreta:** *Porção meridional* significa **Sul** (oposto de Norte/setentrional), e os artistas não eram remunerados pelo Estado.\n- **(D) Incorreta:** O Rio São Francisco nasce na **Serra da Canastra (Minas Gerais)** — e não na Bahia — e deságua no **Oceano Atlântico** (entre Alagoas e Sergipe) — e não no rio Amazonas!\n- **(E) Incorreta:** Não há qualquer menção a roubo de caminhão.",
+      "tip": "Decore os sinônimos dos pontos cardeais que a Geografia da FATEC cobra sempre: **Norte = Setentrional/Boreal**; **Sul = Meridional/Austral**; **Leste = Oriental**; **Oeste = Ocidental**."
+    },
+    {
+      "id": "1sem24-q36",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 36,
+      "subject": "História",
+      "topic": "História Cultural do Brasil Republicano",
+      "subtopic": "Cinema Novo e vanguardas culturais dos anos 1950–1960",
+      "difficulty": "facil",
+      "statement": "Na década de 1950, um grupo de jovens cineastas deu início a um movimento que pretendia combater a influência estadunidense na produção cultural brasileira. Esses jovens defendiam a produção, a baixo custo, de filmes que, simultaneamente, renovassem a estética do cinema nacional e abordassem os problemas do Brasil de forma crítica.\n\nEsse movimento ficou conhecido como",
+      "options": {
+        "A": "Bossa Nova.",
+        "B": "Chanchada.",
+        "C": "Cinema Cantado.",
+        "D": "Cinema Novo.",
+        "E": "Cinema Mudo."
+      },
+      "correctAnswer": "D",
+      "explanation": "O movimento descrito é o **Cinema Novo** (iniciado no final da década de 1950 e consolidado nos anos 1960), liderado por cineastas como Nelson Pereira dos Santos, Glauber Rocha, Cacá Diegues e Ruy Guerra. Sob o lema *“uma câmera na mão e uma ideia na cabeça”*, contrapunha-se ao modelo industrial de Hollywood e às chanchadas, produzindo filmes autorais, de baixo orçamento e forte engajamento social (como *Rio, 40 Graus*, *Vidas Secas* e *Deus e o Diabo na Terra do Sol*). Alternativa **(D)**. Os distratores: **(A)** Bossa Nova foi um movimento musical; **(B)** Chanchada caracterizava-se por comédias musicais populares de estúdio (como a Atlântida); **(C)** e **(E)** são denominações genéricas/inexistentes para esse movimento.",
+      "tip": "Anos 1950–60 na cultura brasileira: **Bossa Nova** (música), **Cinema Novo** (cinema crítico/baixo custo de Glauber Rocha e Nelson Pereira dos Santos) e, no fim dos anos 60, **Tropicália**."
+    },
+    {
+      "id": "1sem24-q37",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 37,
+      "subject": "Biologia",
+      "topic": "Genética Molecular e Biologia Aplicada",
+      "subtopic": "Extração de DNA antigo e parasitismo",
+      "difficulty": "facil",
+      "statement": "> Em uma cena do filme *Jurassic Park – Parque dos Dinossauros*, de Steven Spielberg, o personagem John Hammond explica a um grupo de cientistas que, dentro de um mosquito fossilizado em âmbar, foi encontrado sangue de dinossauros. Essa descoberta, no filme, permitiu a extração do DNA que originou clones de dinossauros.\n>\n> Em um comentário sobre o filme, a bióloga Maria Alejandra Perotti, da Universidade de Reading, na Inglaterra, afirmou que: “Não é possível extrair DNA preservado em âmbar, mas isso não significa que a técnica de extração do DNA não seja viável”.\n>\n> Em suas pesquisas, a bióloga coordenou, na América do Sul, um grupo de cientistas que, ao estudar múmias humanas de 2 000 anos, encontrou lêndeas (ovos) de piolhos (insetos parasitas), as quais permaneceram intactas e permitiram fornecer informações genéticas de boa qualidade sobre o DNA dos hospedeiros.\n>\n> Essas amostras conservaram-se por conta de uma espécie de “cimento”, usado pelas fêmeas dos piolhos para colar seus ovos (lêndeas) nos cabelos dos hospedeiros humanos.\n>\n> A partir das análises de amostras de DNA encontradas nesse “cimento”, os cientistas puderam descobrir mais informações sobre as populações antigas da América do Sul, como as rotas de migração no continente, o sexo das múmias e até as possíveis causas de morte dos seres humanos.\n>\n> <https://tinyurl.com/2dhr57s7> Acesso em: 21.08.2023. Adaptado.\n\nCom base no texto, é correto afirmar que",
+      "options": {
+        "A": "as amostras de DNA, encontradas nos insetos fossilizados em âmbar, forneceram informações valiosas sobre as populações antigas da América do Sul.",
+        "B": "as análises das lêndeas, encontradas nos cabelos dos seres humanos mumificados, evidenciaram a morte dos hospedeiros por malária transmitida pela picada da fêmea dos piolhos.",
+        "C": "as amostras do material genético, encontrado no “cimento” das lêndeas, forneceram informações sobre os minerais usados nos processos de mumificação.",
+        "D": "as análises realizadas no material genético do “cimento” produzido pelos próprios parasitas permitiram caracterizar os hospedeiros.",
+        "E": "as pesquisas realizadas nos cabelos das múmias evidenciaram a presença de substâncias tóxicas produzidas pelas lêndeas."
+      },
+      "correctAnswer": "D",
+      "explanation": "O texto explica que o “cimento” secretado pelas fêmeas dos piolhos (parasitas) para fixar seus ovos (lêndeas) aprisionou e preservou o DNA dos seres humanos mumificados (hospedeiros), possibilitando descobrir rotas de migração, sexo e possíveis causas de morte — o que confirma exatamente a alternativa **(D)**. Erros das demais: **(A)** a bióloga afirma justamente que *não* é possível extrair DNA preservado em âmbar; **(B)** malária é transmitida pelo mosquito *Anopheles*, não por piolhos, e o texto não cita malária; **(C)** o DNA informa características biológicas dos humanos, não os minerais usados na mumificação; **(E)** o texto não menciona substâncias tóxicas produzidas pelas lêndeas.",
+      "tip": "Identifique claramente os papéis ecológicos no enunciado: **parasita** = piolho (produz o “cimento”); **hospedeiro** = ser humano mumificado (cujo DNA foi preservado e analisado)."
+    },
+    {
+      "id": "1sem24-q38",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 38,
+      "subject": "História",
+      "topic": "Antiguidade Oriental",
+      "subtopic": "Egito Antigo: religiosidade, mumificação e ciência",
+      "difficulty": "facil",
+      "statement": "No Egito Antigo, a mumificação consistia em um conjunto de procedimentos químicos e físicos, incluindo a retirada de vísceras e órgãos, com a finalidade de preservar os corpos dos mortos.\n\nEsse processo",
+      "options": {
+        "A": "era realizado entre os escravizados e as pessoas de classes sociais baixas, já que o faraó e sua família eram cremados em rituais de purificação da alma.",
+        "B": "teve início após a grande epidemia de varíola como uma tentativa de frear a disseminação do vírus e de impedi-lo de continuar se multiplicando.",
+        "C": "estava relacionado à crença religiosa da vida após a morte, permitiu o acúmulo de conhecimentos sobre anatomia humana e o desenvolvimento de tratamentos de saúde.",
+        "D": "foi duramente criticado por sacerdotes e por pessoas comuns, pois eles acreditavam que a alma sairia do corpo aberto e se perderia para sempre.",
+        "E": "deveria obrigatoriamente ser feito pelos membros da família do morto, sob comando de uma liderança religiosa local."
+      },
+      "correctAnswer": "C",
+      "explanation": "Na religião do Egito Antigo, acreditava-se na imortalidade e na **vida após a morte**, para a qual o corpo precisava permanecer preservado a fim de abrigar o retorno da alma (*ka*/*ba*). A prática sistemática de retirar vísceras, desidratar tecidos (com natrão) e embalsamar cadáveres propiciou notável acúmulo empírico de **conhecimentos em anatomia humana, química e medicina** — alternativa **(C)**. Erros: **(A)** inverte a realidade histórica (faraós e elites recebiam as mumificações mais sofisticadas, nunca eram cremados); **(B)** a motivação era religiosa, não sanitária/viral; **(D)** os sacerdotes conduziam e legitimavam os rituais; **(E)** o embalsamamento era realizado por profissionais especializados (embalsamadores/sacerdotes), não obrigatoriamente pelos familiares.",
+      "tip": "No Egito Antigo, ciência e religião caminhavam juntas: a mumificação impulsionou a anatomia/química, e as cheias do Nilo impulsionaram a geometria e a astronomia."
+    },
+    {
+      "id": "1sem24-q39",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 39,
+      "subject": "Química",
+      "topic": "Concentração de Soluções e Química Ambiental",
+      "subtopic": "Razão massa/massa (microgramas por grama) e limite toxicológico",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-07",
+        "instruction": "Leia o texto para responder às questões 39 e 40.",
+        "body": "Os indígenas Yanomami desempenham um papel fundamental na constituição da sociedade brasileira, contribuindo de maneira significativa para a riqueza e a diversidade do panorama cultural do país. No entanto, a presença do garimpo na terra indígena Yanomami contaminou a água dos rios da região com mercúrio, o que representa uma ameaça à existência dessa cultura. Na extração do ouro, os garimpeiros utilizam bateia e água para separar pequenas partículas de ouro da areia e das outras partículas menores.\n\nPorém, para separar pequenas partículas de ouro de outros sedimentos, os garimpeiros utilizam outro processo que consiste em adicionar mercúrio à mistura coletada no garimpo. Após esse processo, o mercúrio é descartado nos rios, e a contaminação da água faz o mercúrio atingir quase que diretamente os indígenas, o que provoca impactos na saúde dessa população.\n\nA análise de amostras de 4,2 gramas de cabelo dos indígenas revelou a presença de 25,2 microgramas de mercúrio. Essa quantidade superou o limite de 2 microgramas de mercúrio por grama de cabelo tolerado pela Organização Mundial da Saúde (OMS). O índice é considerado altíssimo por especialistas, que preveem doenças graves a essa população em médio e longo prazo.",
+        "source": "<https://tinyurl.com/uyypkzjn> Acesso em: 23.08.2023. Adaptado."
+      },
+      "statement": "De acordo com o texto, a quantidade de mercúrio por grama de cabelo encontrada nos indígenas é $N$ vezes a quantidade tolerada pela OMS.\n\nAssinale a alternativa que contém o correto valor de $N$.",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "correctAnswer": "C",
+      "explanation": "Segundo o texto, em amostras de $4,2\\text{ g}$ de cabelo foram encontrados $25,2\\ \\mu\\text{g}$ (microgramas) de mercúrio. Calculamos primeiro a concentração encontrada por grama de cabelo:\n\n$$C_{\\text{encontrada}} = \\frac{25,2\\ \\mu\\text{g}}{4,2\\text{ g}} = \\frac{252}{42} = 6\\ \\mu\\text{g/g}$$\n\nComo o limite tolerado pela OMS é de $2\\ \\mu\\text{g/g}$, determinamos quantas vezes ($N$) o valor encontrado supera o limite:\n\n$$N = \\frac{6\\ \\mu\\text{g/g}}{2\\ \\mu\\text{g/g}} = 3$$\n\nLogo, $N = 3$ — alternativa **(C)**.",
+      "tip": "Para dividir decimais sem erro ($25,2 \\div 4,2$), multiplique numerador e denominador por $10$: $252 \\div 42 = 6$ (e depois divida pelo limite da OMS: $6 \\div 2 = 3$)."
+    },
+    {
+      "id": "1sem24-q40",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 40,
+      "subject": "Química",
+      "topic": "Separação de Misturas",
+      "subtopic": "Levigação no garimpo de ouro",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-07",
+        "instruction": "Leia o texto para responder às questões 39 e 40.",
+        "body": "Os indígenas Yanomami desempenham um papel fundamental na constituição da sociedade brasileira, contribuindo de maneira significativa para a riqueza e a diversidade do panorama cultural do país. No entanto, a presença do garimpo na terra indígena Yanomami contaminou a água dos rios da região com mercúrio, o que representa uma ameaça à existência dessa cultura. Na extração do ouro, os garimpeiros utilizam bateia e água para separar pequenas partículas de ouro da areia e das outras partículas menores.\n\nPorém, para separar pequenas partículas de ouro de outros sedimentos, os garimpeiros utilizam outro processo que consiste em adicionar mercúrio à mistura coletada no garimpo. Após esse processo, o mercúrio é descartado nos rios, e a contaminação da água faz o mercúrio atingir quase que diretamente os indígenas, o que provoca impactos na saúde dessa população.\n\nA análise de amostras de 4,2 gramas de cabelo dos indígenas revelou a presença de 25,2 microgramas de mercúrio. Essa quantidade superou o limite de 2 microgramas de mercúrio por grama de cabelo tolerado pela Organização Mundial da Saúde (OMS). O índice é considerado altíssimo por especialistas, que preveem doenças graves a essa população em médio e longo prazo.",
+        "source": "<https://tinyurl.com/uyypkzjn> Acesso em: 23.08.2023. Adaptado."
+      },
+      "statement": "Assinale a alternativa que apresenta o nome correto do processo de separação de misturas empregado para separar pequenas partículas de ouro da areia.",
+      "options": {
+        "A": "Levigação",
+        "B": "Dissolução fracionada",
+        "C": "Sublimação",
+        "D": "Decantação",
+        "E": "Filtração"
+      },
+      "correctAnswer": "A",
+      "explanation": "O texto relata que *“os garimpeiros utilizam bateia e água para separar pequenas partículas de ouro da areia e das outras partículas menores”*. Esse processo de separação de misturas heterogêneas sólido–sólido com densidades distintas por meio de uma **corrente de água** (que arrasta o componente menos denso, a areia, deixando no fundo da bateia o mais denso, o ouro) chama-se **levigação** — alternativa **(A)**. Revendo os distratores: **(B)** dissolução fracionada exige que um sólido se dissolva no solvente (nem ouro nem areia dissolvem em água); **(C)** sublimação envolve passagem direto de sólido para gás; **(D)** decantação separa fases imiscíveis (sólido–líquido ou líquido–líquido) por repouso/gravidade; **(E)** filtração usa meio poroso (filtro) para reter sólidos em fluidos.",
+      "tip": "Casamento clássico da Química de vestibulares: **garimpo / bateia + água + ouro e areia = Levigação** (diferença de densidade com fluxo de água)."
+    },
+    {
+      "id": "1sem24-q41",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 41,
+      "subject": "Física",
+      "topic": "Energia e Potência Elétrica",
+      "subtopic": "Relação entre kWh, hora e watts ($E = P \\cdot \\Delta t$)",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem24-ctx-08",
+        "instruction": "Leia o texto para responder às questões 41 e 42.",
+        "title": "NFT X Sustentabilidade",
+        "body": "Bens não fungíveis são aqueles cujo valor é variável e não é considerado fixo, como, por exemplo, obras de arte.\n\nNFT (*Non-Fungible Token* ou Token Não Fungível) é uma espécie de “certificação digital” que usa a tecnologia de entrelaçamento pela criptografia *blockchain* como elemento validador para bens não fungíveis. Essa tecnologia visa definir a originalidade, a autenticidade e a exclusividade de um bem digital, tais como obras de arte e seus certificados, imagens, pinturas, músicas, vídeos, documentos em geral etc.\n\nApesar do avanço que essa tecnologia representa, em 2021, a Universidade de Cambridge (Inglaterra) publicou um artigo alertando que, em virtude da constante mineração de dados executada por vários computadores potentes conectados simultaneamente à internet, o consumo de energia provocado pelo *blockchain*, em 1 ano, pode ser até maior do que o consumo anual de um país como a Argentina (cerca de $120 \\times 10^9\\text{ kWh}$). Por exemplo, em apenas uma hora, a principal operadora de NFT/*blockchain* atualmente chega a consumir $50\\text{ kWh}$ de energia por uma transação realizada. Além do mais, podem ocorrer milhares dessas transações por dia.\n\nPara manter essas operações em funcionamento, geralmente os equipamentos são conectados em rede de energia que gera impacto ambiental. É o caso da produção de energia por hidrelétricas, cujo movimento das turbinas aquece a água, que é dissipada, parcialmente, por evaporação, mas também é devolvida para os rios. O ponto crucial é que a liberação dessas águas mais quentes pode acabar com a vida próxima, podendo provocar problemas na flora e na fauna ao redor desses rios."
+      },
+      "statement": "De acordo com as informações apresentadas no texto, podemos afirmar corretamente que",
+      "options": {
+        "A": "a mineração de dados consome muita energia devido às jazidas de minério.",
+        "B": "a NFT é uma tecnologia que envolve apenas conceitos de eletrônica quântica.",
+        "C": "a Argentina consome, em kWh/ano, o equivalente a 120 milhões de kWh de energia.",
+        "D": "a principal operadora de *blockchain* citada consome muito menos energia do que a Argentina.",
+        "E": "a principal operadora de NFT pode usar, por cada transação, em 1 h, até 50 000 W de potência."
+      },
+      "correctAnswer": "E",
+      "explanation": "O texto informa que *“em apenas uma hora, a principal operadora de NFT/blockchain atualmente chega a consumir $50\\text{ kWh}$ de energia por uma transação realizada”*. Aplicando a relação entre energia elétrica ($E$), potência ($P$) e tempo ($\\Delta t$):\n\n$$E = P \\cdot \\Delta t \\implies P = \\frac{E}{\\Delta t} = \\frac{50\\text{ kWh}}{1\\text{ h}} = 50\\text{ kW} = 50\\,000\\text{ W}$$\n\nPortanto, a alternativa **(E)** está rigorosamente correta. Conferindo os erros das demais: **(A)** “mineração de dados” é processamento computacional em servidores, não extração mineral; **(B)** NFT/blockchain baseia-se em criptografia computacional clássica, não apenas eletrônica quântica; **(C)** $120 \\times 10^9\\text{ kWh}$ equivale a $120$ **bilhões** (e não milhões, que seria $10^6$) de kWh; **(D)** o texto afirma o oposto: o consumo do *blockchain* em 1 ano pode ser *até maior* que o da Argentina.",
+      "tip": "Lembre-se das potências de 10 e prefixos do SI: $\\text{k (quilo)} = 10^3$, $\\text{milhão} = 10^6$, $\\text{bilhão} = 10^9$. E $1\\text{ kWh}$ em $1\\text{ h}$ corresponde a $1\\text{ kW} = 1\\,000\\text{ W}$."
+    },
+    {
+      "id": "1sem24-q42",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 42,
+      "subject": "Química",
+      "topic": "Soluções e Curvas de Solubilidade",
+      "subtopic": "Solubilidade de gases em líquidos em função da temperatura",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-08",
+        "instruction": "Leia o texto para responder às questões 41 e 42.",
+        "title": "NFT X Sustentabilidade",
+        "body": "Bens não fungíveis são aqueles cujo valor é variável e não é considerado fixo, como, por exemplo, obras de arte.\n\nNFT (*Non-Fungible Token* ou Token Não Fungível) é uma espécie de “certificação digital” que usa a tecnologia de entrelaçamento pela criptografia *blockchain* como elemento validador para bens não fungíveis. Essa tecnologia visa definir a originalidade, a autenticidade e a exclusividade de um bem digital, tais como obras de arte e seus certificados, imagens, pinturas, músicas, vídeos, documentos em geral etc.\n\nApesar do avanço que essa tecnologia representa, em 2021, a Universidade de Cambridge (Inglaterra) publicou um artigo alertando que, em virtude da constante mineração de dados executada por vários computadores potentes conectados simultaneamente à internet, o consumo de energia provocado pelo *blockchain*, em 1 ano, pode ser até maior do que o consumo anual de um país como a Argentina (cerca de $120 \\times 10^9\\text{ kWh}$). Por exemplo, em apenas uma hora, a principal operadora de NFT/*blockchain* atualmente chega a consumir $50\\text{ kWh}$ de energia por uma transação realizada. Além do mais, podem ocorrer milhares dessas transações por dia.\n\nPara manter essas operações em funcionamento, geralmente os equipamentos são conectados em rede de energia que gera impacto ambiental. É o caso da produção de energia por hidrelétricas, cujo movimento das turbinas aquece a água, que é dissipada, parcialmente, por evaporação, mas também é devolvida para os rios. O ponto crucial é que a liberação dessas águas mais quentes pode acabar com a vida próxima, podendo provocar problemas na flora e na fauna ao redor desses rios."
+      },
+      "statement": "O problema gerado pela liberação da água quente nos rios e nos oceanos é a alteração na quantidade de oxigênio dissolvido na água, uma vez que a solubilidade do oxigênio na água é inversamente proporcional à temperatura.\n\nDiante disso, assinale a alternativa que apresenta corretamente o esboço do gráfico que mostra a solubilidade do oxigênio na água ($\\text{mg/L}$) em função da temperatura ($^\\circ\\text{C}$).",
+      "options": {
+        "A": "Gráfico (A)",
+        "B": "Gráfico (B)",
+        "C": "Gráfico (C)",
+        "D": "Gráfico (D)",
+        "E": "Gráfico (E)"
+      },
+      "optionImages": {
+        "A": "images/exams/1sem24/q42-a.png",
+        "B": "images/exams/1sem24/q42-b.png",
+        "C": "images/exams/1sem24/q42-c.png",
+        "D": "images/exams/1sem24/q42-d.png",
+        "E": "images/exams/1sem24/q42-e.png"
+      },
+      "correctAnswer": "D",
+      "explanation": "O enunciado indica que a solubilidade do gás oxigênio ($\\text{O}_2$) na água é **inversamente proporcional à temperatura**: quanto mais quente a água (maior $T$), maior a agitação térmica das moléculas do gás, facilitando seu escape para a atmosfera e **diminuindo** sua solubilidade em água (poluição térmica).\n\nMatematicamente, duas grandezas inversamente proporcionais ($S \\cdot T = k$, ou $S = \\frac{k}{T}$) são representadas graficamente por um **ramo de hipérbole continuamente decrescente** (com concavidade voltada para cima), que é exatamente o **Gráfico (D)**.\n\nAnalisando os demais esboços: **(A)** representa grandezas *diretamente* proporcionais (reta crescente); **(B)** sobe e depois cai em segmentos retos; **(C)** cai até zero e volta a subir; **(E)** mostra solubilidade constante (independente da temperatura).",
+      "tip": "Regra de ouro da Físico-Química: a solubilidade de **gases em líquidos** sempre **diminui** com o aumento da temperatura (pense no refrigerante quente perdendo o gás!). E grandezas inversamente proporcionais formam uma hipérbole decrescente."
+    },
+    {
+      "id": "1sem24-q43",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 43,
+      "subject": "Biologia",
+      "topic": "Fisiologia Humana — Sistema Digestório",
+      "subtopic": "Digestão enzimática de proteínas e desnaturação térmica",
+      "difficulty": "media",
+      "statement": "As Ciências e a Tecnologia têm um papel fundamental na evolução da sociedade. Elas estão presentes em todos os aspectos da vida, no compartilhamento de conhecimentos e na realização de experiências.\n\nCom o objetivo de estudar a digestão de proteínas no corpo humano, foi realizado um experimento, utilizando quatro tubos de ensaio numerados, os quais continham soluções diferentes.\n\nEm cada um desses tubos, foi adicionado um pedaço de carne, que contém moléculas inteiras de proteínas. Os tubos foram tampados e mantidos em banho-maria a $37\\ ^\\circ\\text{C}$, em agitação constante.\n\n- **Tubo 1:** carne + solução aquosa de $\\text{HCl}\\ 3,5\\%$ + pepsina.\n- **Tubo 2:** carne + suco gástrico.\n- **Tubo 3:** carne + suco pancreático.\n- **Tubo 4:** carne + suco gástrico fervido.\n\nApós o tempo necessário para a digestão enzimática da carne, fragmentos menores de proteínas dessa carne podem ser encontrados",
+      "options": {
+        "A": "apenas no tubo 4.",
+        "B": "apenas nos tubos 3 e 4.",
+        "C": "apenas nos tubos 1 e 2.",
+        "D": "apenas nos tubos 1, 2 e 3.",
+        "E": "apenas nos tubos 2, 3 e 4."
+      },
+      "correctAnswer": "D",
+      "explanation": "Todos os tubos foram incubados à temperatura corporal ótima ($37\\ ^\\circ\\text{C}$). Analisando a presença de enzimas proteolíticas ativas em cada tubo:\n\n- **Tubo 1 (carne + $\\text{HCl}$ + pepsina):** A pepsina é uma protease que atua em meio ácido ($\\text{pH} \\approx 2$), fornecido pelo $\\text{HCl}$. **Ocorre digestão** das proteínas em peptídeos menores.\n- **Tubo 2 (carne + suco gástrico):** O suco gástrico natural contém $\\text{HCl}$ e pepsina ativos. **Ocorre digestão**.\n- **Tubo 3 (carne + suco pancreático):** O suco pancreático (pH alcalino, $\\approx 8$) contém diversas proteases — como **tripsina**, **quimiotripsina** e **carboxipeptidases** — que quebram proteínas em fragmentos menores. **Ocorre digestão**.\n- **Tubo 4 (carne + suco gástrico fervido):** A fervura ($100\\ ^\\circ\\text{C}$) provoca a **desnaturação irreversível** da pepsina (que é uma proteína), alterando seu sítio ativo e destruindo sua atividade catalítica. **Não ocorre digestão enzimática**.\n\nPortanto, fragmentos menores de proteínas serão encontrados **apenas nos tubos 1, 2 e 3** — alternativa **(D)**.",
+      "tip": "Dois pontos clássicos de Bioquímica/Digestão juntos: (1) proteínas são digeridas tanto no estômago (**pepsina**) quanto no duodeno (**tripsina** do suco pancreático); (2) **enzima fervida = enzima desnaturada/inativa**."
+    },
+    {
+      "id": "1sem24-q44",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 44,
+      "subject": "Raciocínio Lógico",
+      "topic": "Lógica de Associação e Dedução",
+      "subtopic": "Eliminação por comparação de escalações",
+      "difficulty": "media",
+      "statement": "O futebol pode ser visto como uma arte que une a racionalidade com a emoção: um ponto de encontro para as multidões de praticantes e espectadores.\n\nSuponha que um técnico de time de futebol tenha fixado em um quadro a escalação das jogadoras para três jogos amistosos programados. Desse quadro, reproduz-se um trecho, no qual é possível ver que, em cada um dos amistosos, 4 jogadoras são escaladas, sendo 2 delas zagueiras e 2 atacantes.\n\nSabendo que Francisca é atacante, é necessariamente correto afirmar que",
+      "images": [
+        {
+          "src": "images/exams/1sem24/q44-escalacao.png",
+          "alt": "Quadro com escalação de três amistosos: 1º Amistoso (Lúcia, Carol, Maria, Alice); 2º Amistoso (Sônia, Carol, Maria, Francisca); 3º Amistoso (Maria, Lúcia, Alice, Sônia).",
+          "caption": "Escalação das jogadoras nos três jogos amistosos."
+        }
+      ],
+      "options": {
+        "A": "Alice é zagueira.",
+        "B": "Carol é zagueira.",
+        "C": "Maria é zagueira.",
+        "D": "Lúcia é atacante.",
+        "E": "Sônia é atacante."
+      },
+      "correctAnswer": "B",
+      "explanation": "Em cada amistoso são escaladas exatamente **$2$ zagueiras (Z)** e **$2$ atacantes (A)**. Observando as listas:\n\n- **1º Amistoso:** {Lúcia, Maria, Alice, **Carol**}\n- **2º Amistoso:** {Sônia, Carol, Maria, **Francisca**}\n- **3º Amistoso:** {Lúcia, Maria, Alice, **Sônia**}\n\n**Passo 1 — Comparando o 1º e o 3º Amistosos:**\nNote que ambos possuem exatamente as mesmas 3 jogadoras (*Lúcia, Maria e Alice*), diferindo apenas pela troca de **Carol** por **Sônia**. Para que ambos os jogos continuem tendo 2 Z e 2 A, **Carol e Sônia precisam obrigatoriamente ter a mesma posição** (ambas zagueiras ou ambas atacantes).\n\n**Passo 2 — Usando o 2º Amistoso e o dado “Francisca = A”:**\nNo 2º Amistoso jogam *Sônia, Carol, Maria e Francisca*. Se Carol e Sônia fossem ambas atacantes (A), somadas a Francisca (A) teríamos **$3$ atacantes** no mesmo jogo — o que é impossível! Logo:\n- **Carol = Zagueira** e **Sônia = Zagueira** (o que já confirma **B** e elimina **E**).\n- Por consequência, no 2º Amistoso, **Maria = Atacante** (eliminando **C**).\n- No 1º Amistoso, como Carol = Z e Maria = A, entre Lúcia e Alice há 1 Z e 1 A, mas não é possível determinar qual é qual (eliminando **A** e **D**).\n\nResposta necessariamente correta: **(B) Carol é zagueira**.",
+      "tip": "Em quebra-cabeças de tabelas com quantidades fixas por grupo, procure sempre duas colunas que compartilhem quase todos os elementos: os únicos elementos trocados entre elas têm obrigatoriamente a mesma categoria!"
+    },
+    {
+      "id": "1sem24-q45",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 45,
+      "subject": "Física",
+      "topic": "Energia Mecânica",
+      "subtopic": "Conservação de energia: cinética e potencial elástica",
+      "difficulty": "facil",
+      "statement": "Apesar de escasso, o circo com tenda, picadeiro, arquibancada e diversos artistas existe até hoje em várias partes do mundo, inclusive no Brasil.\n\nUm de seus espetáculos mais famosos é realizado por um malabarista andando por uma “corda bamba” (elástica) esticada sobre o picadeiro. Com o intuito de provocar comoção na plateia, ao chegar próximo ao ponto central da corda, o artista finge uma queda e cai sentado na corda, fazendo-a sofrer uma deflexão máxima em relação ao ponto de equilíbrio.\n\nNa cena descrita, após o artista simular a queda, no instante em que a corda atinge a deflexão máxima, podemos afirmar corretamente que",
+      "options": {
+        "A": "não há energia potencial envolvida no sistema.",
+        "B": "há apenas energia potencial gravitacional envolvida.",
+        "C": "as energias cinética e potencial elástica são máximas.",
+        "D": "a energia potencial elástica é máxima e a cinética é mínima.",
+        "E": "a energia potencial elástica e a energia potencial gravitacional são nulas."
+      },
+      "correctAnswer": "D",
+      "explanation": "No instante exato em que a corda elástica atinge sua **deflexão (deformação) máxima** ($x = x_{\\max}$):\n\n1. A **energia potencial elástica** ($E_{p,\\text{el}} = \\frac{k x^2}{2}$) é **máxima**, pois o esticamento da corda atingiu seu maior valor.\n2. Para inverter o sentido do movimento (parar de descer e começar a ser impulsionado para cima), o malabarista atinge **velocidade instantânea nula** ($v = 0$). Logo, sua **energia cinética** ($E_c = \\frac{m v^2}{2} = 0$) é **mínima**.\n\nAlém disso, como a corda ainda se encontra elevada sobre o picadeiro ($h > 0$), a energia potencial gravitacional não é nula (descartando **A** e **E**). Assim, a alternativa correta é **(D)**.",
+      "tip": "Em qualquer ponto de retorno (altura máxima de um projétil ou deformação máxima de uma mola/elástico), a velocidade zera ($E_c = 0$, mínima) e a energia potencial correspondente é máxima!"
+    },
+    {
+      "id": "1sem24-q46",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 46,
+      "subject": "Física",
+      "topic": "Cinemática e Dinâmica do Movimento Circular",
+      "subtopic": "Velocidade angular e movimento rotacional",
+      "difficulty": "media",
+      "statement": "Apesar de a estreia, em 1877, do balé “O Lago dos Cisnes”, do compositor russo P. I. Tchaikovsky, ter sido um fracasso, hoje ele é um dos mais aclamados no mundo das artes.\n\nNo terceiro ato do balé, o(a) bailarino(a) que interpreta o Cisne Negro realiza uma sequência de 32 *fouettés*. Um *fouetté* é um movimento circular em torno do próprio corpo do(a) bailarino(a), que funciona como um eixo central. Nesse movimento giratório, considerado um dos mais difíceis do balé, o(a) bailarino(a) mantém o corpo ereto com apenas a ponta de um dos pés no piso. A cada volta, o calcanhar do pé, que está no chão, sobe e desce à medida que mantém a energia envolvida no sistema. Enquanto isso, o(a) bailarino(a) dobra e estica a outra perna, mantendo-a no ar sem tocar o piso.\n\nAdotando-se um observador externo como referencial e baseando-se na descrição apresentada, é correto afirmar que uma das grandezas físicas observada para a manutenção desse movimento rotacional é",
+      "options": {
+        "A": "a massa vetorial do corpo.",
+        "B": "a força centrífuga da perna.",
+        "C": "a força elástica da perna.",
+        "D": "a velocidade angular do corpo.",
+        "E": "a temperatura do corpo."
+      },
+      "correctAnswer": "D",
+      "explanation": "O *fouetté* é um movimento de rotação em torno do próprio eixo, regido pela cinemática/dinâmica rotacional (em especial a conservação do momento angular $L = I \\cdot \\omega$, onde ao esticar e dobrar a perna o bailarino ajusta seu momento de inércia $I$ e modula sua **velocidade angular $\\omega$**, mantendo o giro contínuo). Logo, a alternativa correta é **(D)**.\n\nPor que os demais distratores estão fisicamente incorretos?\n- **(A)** **Massa** é uma grandeza **escalar**, jamais vetorial.\n- **(B)** Para um **observador externo** (referencial inercial), **não existe força centrífuga** (que é uma força fictícia/inercial usada apenas em referenciais não inerciais girantes).\n- **(C)** e **(E)** Não há mola/força elástica envolvida nem a temperatura explica a manutenção do movimento rotacional.",
+      "tip": "Atenção à frase-chave “Adotando-se um observador externo como referencial”: em referenciais inerciais externos, **elimine imediatamente “força centrífuga”** — ela é uma força fictícia!"
+    },
+    {
+      "id": "1sem24-q47",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 47,
+      "subject": "Matemática",
+      "topic": "Função Quadrática (2º Grau)",
+      "subtopic": "Determinação da lei de formação e domínio a partir do gráfico",
+      "difficulty": "media",
+      "statement": "*Emojis* são elementos visuais que representam conceitos, emoções e objetos em forma de ícones e estão intrinsecamente ligados à cultura digital por facilitarem a comunicação on-line.\n\nEquações matemáticas podem ser utilizadas para modelar fenômenos e situações.\n\nNa imagem, o plano cartesiano ilustra o uso de 4 curvas para modelar um *emoji*. Por exemplo, a curva 2 ($c2$) é descrita pela função $y = x^2 - 8x + 18$, definida no intervalo real $[2\\,;\\,6]$.\n\nAssinale a alternativa que apresenta, corretamente, a função correspondente à curva 4 ($c4$) e o intervalo real no qual ela deve ser definida.",
+      "images": [
+        {
+          "src": "images/exams/1sem24/q47-emoji-cartesiano.png",
+          "alt": "Plano cartesiano com um emoji modelado por quatro curvas: c1 (circunferência externa de raio 10), c3 (circunferência do olho esquerdo), c2 (parábola do olho direito) e c4 (parábola da boca sorridente com vértice em (0, -8) e extremidades em (-4, -4) e (4, -4)).",
+          "caption": "Modelagem de um emoji no plano cartesiano."
+        }
+      ],
+      "options": {
+        "A": "Função: $y = \\frac{x^2}{4} - 8$ | Intervalo: $[-4\\,;\\,4]$",
+        "B": "Função: $y = \\frac{x^2}{2} - 8$ | Intervalo: $[-4\\,;\\,4]$",
+        "C": "Função: $y = \\frac{x^2}{4} - 8$ | Intervalo: $[-6\\,;\\,-4]$",
+        "D": "Função: $y = \\frac{x^2}{2} - 8$ | Intervalo: $[-6\\,;\\,-4]$",
+        "E": "Função: $y = \\frac{x^2}{4} - 8$ | Intervalo: $[-4\\,;\\,6]$"
+      },
+      "correctAnswer": "A",
+      "explanation": "Lendo diretamente as coordenadas da curva $c4$ (a boca do *emoji*) no plano cartesiano:\n\n1. **Domínio (intervalo real em $x$):** A curva inicia-se em $x = -4$ e termina em $x = 4$, portanto está definida no intervalo **$[-4\\,;\\,4]$**. Isso já elimina as alternativas (C), (D) e (E).\n\n2. **Lei da função quadrática ($y = ax^2 + bx + c$):**\n   - O vértice da parábola está sobre o eixo $y$, no ponto $V = (0, -8)$. Como a parábola é simétrica em relação ao eixo $y$, temos $b = 0$ e $c = -8$, ou seja:\n     $$y = ax^2 - 8$$\n   - A curva passa pelos pontos extremos $(-4, -4)$ e $(4, -4)$. Substituindo $(4, -4)$ na equação:\n     $$-4 = a \\cdot 4^2 - 8 \\implies 16a = 4 \\implies a = \\frac{4}{16} = \\frac{1}{4}$$\n\nLogo, a curva $c4$ é dada por **$y = \\frac{x^2}{4} - 8$** no intervalo **$[-4\\,;\\,4]$** — alternativa **(A)**.\n*(Teste rápido com (B): para $x = 4$, $\\frac{4^2}{2} - 8 = 8 - 8 = 0 \\neq -4$, descartando B.)*",
+      "tip": "Em questões de gráfico de função, você nem precisa montar sistemas longos: pegue 1 ponto claro do gráfico — aqui $(4, -4)$ — e substitua nas fórmulas das alternativas para conferir em segundos!"
+    },
+    {
+      "id": "1sem24-q48",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 48,
+      "subject": "Multidisciplinar",
+      "topic": "Primeira República e Literatura Brasileira",
+      "subtopic": "Guerra de Canudos e Os Sertões (Euclides da Cunha)",
+      "difficulty": "facil",
+      "statement": "> A Guerra de Canudos aconteceu de novembro de 1896 a outubro de 1897 no sertão da Bahia, em uma fazenda improdutiva ocupada por Antônio Conselheiro e seus mais de 20 mil seguidores. Era um povo sem posses, que recusou a exploração senhorial e buscou uma terra para seu sustento.\n>\n> Teve caráter messiânico por conta das pregações do beato, mas envolvia a luta contra a fome, a miséria e a seca nordestina, região desassistida pelo governo federal. A destruição de Canudos aconteceu depois de quatro tentativas: duas do governo da Bahia junto à Igreja e aos coronéis; e as outras duas pelo exército brasileiro. O exército só conseguiu vencer na quarta tentativa, com o envio de canhões e 5 mil homens que mataram cerca de 25 mil pessoas, entre homens, mulheres e crianças.\n>\n> <https://tinyurl.com/2p392kzv> Acesso em: 21.08.2023. Adaptado.\n\nO jornalista Euclides da Cunha foi correspondente de um jornal de São Paulo na Guerra de Canudos. Com base na sua vivência, ele escreveu o livro *Os Sertões*, publicado pela primeira vez em 1902. Em uma passagem do livro, ele escreveu que\n\n> “Canudos não se rendeu. Exemplo único em toda a História, resistiu até o esgotamento completo. Expugnado palmo a palmo, na precisão integral do termo, caiu no dia 5, ao entardecer, quando caíram os seus últimos defensores, que todos morreram. Eram quatro apenas: um velho, dois homens feitos e uma criança, na frente dos quais rugiam raivosamente cinco mil soldados.”\n>\n> CUNHA, Euclides da. *Os Sertões*. Rio de Janeiro: Record, 1998.\n\nCom base nos textos, é correto afirmar que essa guerra ocorreu durante o",
+      "options": {
+        "A": "Brasil Império, e constata o poderio militar do exército brasileiro, que incorporou religiosos e coronéis às suas fileiras para acabar com um movimento revolucionário que atentava contra a segurança nacional.",
+        "B": "Brasil Império, e demonstra a capacidade técnica do exército brasileiro da época de preservar as vidas de mulheres e de crianças, combatendo apenas os jagunços contratados pelo beato Antônio Conselheiro.",
+        "C": "Brasil Império, e atesta a importância da Geopolítica no enfrentamento de conflitos internos que ameaçam a estabilidade do regime, não importando se eram homens, mulheres ou crianças, uma vez que eram inimigos da pátria, portanto, sujeitos a morrer em combate.",
+        "D": "Brasil República, e prova que o exército brasileiro, por ordem de Dom Pedro II, em uma demonstração de solidez tática, destruiu o povoado de Canudos em uma única tentativa, utilizando-se, para isso, de uma moderna arma de guerra para a época, o canhão.",
+        "E": "Brasil República, e mostra que não houve rendição de Canudos, mesmo com o exército assassinando milhares de pessoas pobres que buscavam sobreviver às adversidades que eram oriundas da seca, da fome e da falta de terras, e que assolavam suas existências."
+      },
+      "correctAnswer": "E",
+      "explanation": "A Guerra de Canudos (1896–1897) ocorreu durante a **Primeira República (República Velha)** — a República havia sido proclamada em 1889 e o presidente era Prudente de Morais. Só essa cronologia já elimina **(A)**, **(B)** e **(C)** (que citam “Brasil Império”). A alternativa **(D)** cai em dois erros graves: afirma que ocorreu “por ordem de Dom Pedro II” (deposto em 1889 e falecido em 1891) e “em uma única tentativa” (foram quatro expedições). Assim, resta corretamente **(E)**, que sintetiza os dois textos: resistência até o fim sem rendição e massacre de milhares de sertanejos pobres que lutavam contra a seca, a fome e a falta de terras.",
+      "tip": "Datas-chave da História do Brasil economizam muito tempo: **1822** (Independência/Império) e **1889** (Proclamação da República). Canudos (1896–1897) é um dos marcos da Primeira República!"
+    },
+    {
+      "id": "1sem24-q49",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 49,
+      "subject": "Multidisciplinar",
+      "topic": "Cinemática (Lançamento Oblíquo e MRU)",
+      "subtopic": "Componente horizontal da velocidade na Guerra de Canudos",
+      "difficulty": "media",
+      "statement": "“A Matadeira” era o apelido dado, pelos sertanejos conselheiristas, ao canhão modelo Withworth 32 de fabricação inglesa e pertencente à Marinha do Brasil. Com cerca de $1,8$ tonelada, era considerado impróprio para transporte em terrenos acidentados, como o local da batalha de Canudos, mas, mesmo com todas as dificuldades, foi utilizado pelo Exército Brasileiro à época. Seu tiro alcançava cerca de $3\\,800\\text{ m}$ em aproximadamente $10\\text{ s}$, na posição de alcance máximo.\n\nNas mesmas condições de alcance máximo, suponha que a bala do canhão responsável pela queda do Forte de Antônio Conselheiro atingiu seu alvo em $0,5\\text{ s}$ após o disparo.\n\nDesprezando quaisquer forças dissipativas, podemos afirmar corretamente que, em relação ao Forte, “a Matadeira” estava posicionada a aproximadamente",
+      "options": {
+        "A": "$190\\text{ m}.$",
+        "B": "$380\\text{ m}.$",
+        "C": "$760\\text{ m}.$",
+        "D": "$1,6\\text{ km}.$",
+        "E": "$3,8\\text{ km}.$"
+      },
+      "correctAnswer": "A",
+      "explanation": "Desprezando forças dissipativas (como a resistência do ar), em um lançamento oblíquo a componente **horizontal** do movimento é um **Movimento Retilíneo Uniforme (MRU)**, isto é, sua velocidade horizontal $v_x$ permanece constante durante todo o voo.\n\n1. **Velocidade horizontal da bala** nas condições de alcance máximo ($3\\,800\\text{ m}$ em $10\\text{ s}$):\n   $$v_x = \\frac{\\Delta x}{\\Delta t} = \\frac{3\\,800\\text{ m}}{10\\text{ s}} = 380\\text{ m/s}$$\n\n2. **Distância horizontal até o Forte** (atingido em $t = 0,5\\text{ s}$ nas mesmas condições de disparo):\n   $$d = v_x \\cdot t = 380\\text{ m/s} \\cdot 0,5\\text{ s} = 190\\text{ m}$$\n\n*(Ou diretamente por proporcionalidade: como $0,5\\text{ s}$ é $\\frac{1}{20}$ de $10\\text{ s}$, a distância percorrida é $\\frac{3\\,800}{20} = 190\\text{ m}$.)*\n\nAlternativa correta: **(A)**.",
+      "tip": "Em lançamentos sem resistência do ar, lembre-se do princípio de Galileu: na horizontal o movimento é sempre **uniforme** ($x = v_x \\cdot t$), portanto a distância horizontal é diretamente proporcional ao tempo de voo!"
+    },
+    {
+      "id": "1sem24-q50",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 50,
+      "subject": "Geografia",
+      "topic": "Climatologia e Domínios Morfoclimáticos do Brasil",
+      "subtopic": "Sertão nordestino: clima semiárido e vegetação da Caatinga",
+      "difficulty": "facil",
+      "statement": "> “Sabe o senhor: sertão é onde o pensamento da gente se forma mais forte do que o poder do lugar”.\n>\n> ROSA, Guimarães. *Grande Sertão: veredas*. 12ª edição. São Paulo: Livraria J. Olímpio Editora, 1978. 22 p.\n\nPara a Geografia, o Sertão também é o nome de uma sub-região do Nordeste brasileiro onde predomina o clima",
+      "options": {
+        "A": "subtropical, com predomínio de plantas halófitas.",
+        "B": "desértico, com predomínio de plantas caducifólias.",
+        "C": "desértico, com predomínio de plantas latifoliadas.",
+        "D": "semiárido, com predomínio de plantas ombrófilas.",
+        "E": "semiárido, com predomínio de plantas xeromórficas."
+      },
+      "correctAnswer": "E",
+      "explanation": "O **Sertão** é a maior das quatro sub-regiões do Nordeste brasileiro (Zona da Mata, Agreste, Sertão e Meio-Norte). Nele predomina o **clima semiárido** (temperaturas elevadas, baixos índices pluviométricos e chuvas irregulares — atenção: o Brasil **não** possui clima desértico, o que elimina **B** e **C**) e o bioma **Caatinga**, caracterizado por **plantas xeromórficas** (ou xerófitas), adaptadas à escassez hídrica (folhas transformadas em espinhos, raízes profundas e caules suculentos que armazenam água, como cactáceas). Alternativa correta: **(E)**.\n\nRevisão dos termos botânicos nos distratores:\n- **Halófitas (A):** adaptadas a ambientes salinos (como manguezais).\n- **Caducifólias (B):** perdem folhas na estação seca (ocorrem na Caatinga, mas o clima não é desértico).\n- **Latifoliadas (C):** folhas largas, típicas de florestas úmidas (Amazônia/Mata Atlântica).\n- **Ombrófilas (D):** “amigas das chuvas”, típicas de climas úmidos com elevada precipitação.",
+      "tip": "Decore os 4 termos botânicos queridinhos da Geografia: **xerófitas/xeromórficas** (seco/Caatinga), **latifoliadas** (folhas largas/floresta úmida), **ombrófilas** (muita chuva) e **halófitas** (sal/mangue)."
+    },
+    {
+      "id": "1sem24-q51",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 51,
+      "subject": "Português",
+      "topic": "Coesão Textual",
+      "subtopic": "Referenciação anafórica (pronomes relativos, oblíquos e demonstrativos)",
+      "difficulty": "dificil",
+      "sharedContext": {
+        "id": "1sem24-ctx-09",
+        "instruction": "Leia o texto para responder às questões de 51 a 53.",
+        "body": "**Se**$^{\\text{I}}$ fosse possível abstrair o sentido e pensar nas palavras como tijolos de uma construção, eu diria que esses tijolos representam um modo de organizar a matéria, e **que**$^{\\text{II}}$ enquanto organização eles exercem papel ordenador sobre a nossa mente. Quer percebamos claramente ou não, o caráter de coisa organizada da obra literária torna-se um fator **que**$^{\\text{III}}$ nos deixa mais capazes de ordenar a nossa própria mente e sentimentos; e, em consequência, mais capazes de organizar a visão que temos do mundo.\n\n**Por isso**$^{\\text{IV}}$, um poema hermético, de entendimento difícil, sem nenhuma alusão tangível à realidade do espírito ou do mundo, pode funcionar neste sentido, pelo fato de ser um tipo de ordem, sugerindo um modelo de superação do caos. A produção literária tira as palavras do nada e **as**$^{\\text{V}}$ dispõe como todo articulado. Este é o primeiro nível humanizador, ao contrário do que geralmente **se**$^{\\text{VI}}$ pensa. A organização da palavra comunica-se ao nosso espírito e **o**$^{\\text{VII}}$ leva, primeiro, **a**$^{\\text{VIII}}$ se organizar; em seguida, a organizar o mundo. Isto ocorre desde **as**$^{\\text{IX}}$ formas mais simples, como a quadrinha, o provérbio, a história de bichos, que sintetizam a experiência e a reduzem a sugestão, norma, conselho ou simples espetáculo mental.",
+        "source": "Antonio Candido, Direito à Literatura. In: *Vários Escritos*. Rio de Janeiro: Ouro sobre Azul, 2011, 179 p."
+      },
+      "statement": "Entre os elementos destacados em negrito no texto, exercem a função de retomar uma informação anteriormente enunciada",
+      "options": {
+        "A": "I, II e IX.",
+        "B": "I, IV e IX.",
+        "C": "II, III e VI.",
+        "D": "III, IV, V e VII.",
+        "E": "III, V, VII e VIII."
+      },
+      "correctAnswer": "D",
+      "explanation": "Um elemento exerce função **anafórica** quando retoma um termo ou ideia já mencionada anteriormente no texto. Analisando cada um dos nove itens destacados:\n\n- **I — “Se”** (*“Se fosse possível...”*): conjunção condicional (não retoma termo anterior).\n- **II — “que”** (*“eu diria que... e que enquanto organização...”*): conjunção integrante (não retoma termo anterior).\n- **III — “que”** (*“um fator que nos deixa mais capazes”*): **pronome relativo** — **retoma** *“um fator”*.\n- **IV — “Por isso”** (*“Por isso, um poema hermético...”*): locução com **pronome demonstrativo anafórico (“isso”)** — **retoma** toda a afirmação do 1º parágrafo.\n- **V — “as”** (*“tira as palavras do nada e as dispõe”*): **pronome pessoal oblíquo** — **retoma** *“as palavras”*.\n- **VI — “se”** (*“ao contrário do que geralmente se pensa”*): pronome apassivador/indeterminador do sujeito (não retoma termo anterior).\n- **VII — “o”** (*“comunica-se ao nosso espírito e o leva”*): **pronome pessoal oblíquo** — **retoma** *“o nosso espírito”*.\n- **VIII — “a”** (*“leva, primeiro, a se organizar”*): preposição (não retoma termo anterior).\n- **IX — “as”** (*“desde as formas mais simples”*): artigo definido que acompanha substantivo seguinte (não retoma termo anterior).\n\nRetomam informação anterior: **III, IV, V e VII** — alternativa **(D)**.",
+      "tip": "Não confunda classes homônimas! **“o / a / os / as”** antes de verbo = pronome oblíquo anafórico (retoma algo); antes de substantivo = artigo; antes de verbo no infinitivo (*a se organizar*) = preposição."
+    },
+    {
+      "id": "1sem24-q52",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 52,
+      "subject": "Português",
+      "topic": "Sintaxe do Período Composto",
+      "subtopic": "Contagem de períodos e classificação de orações coordenadas e subordinadas",
+      "difficulty": "dificil",
+      "sharedContext": {
+        "id": "1sem24-ctx-09",
+        "instruction": "Leia o texto para responder às questões de 51 a 53.",
+        "body": "**Se**$^{\\text{I}}$ fosse possível abstrair o sentido e pensar nas palavras como tijolos de uma construção, eu diria que esses tijolos representam um modo de organizar a matéria, e **que**$^{\\text{II}}$ enquanto organização eles exercem papel ordenador sobre a nossa mente. Quer percebamos claramente ou não, o caráter de coisa organizada da obra literária torna-se um fator **que**$^{\\text{III}}$ nos deixa mais capazes de ordenar a nossa própria mente e sentimentos; e, em consequência, mais capazes de organizar a visão que temos do mundo.\n\n**Por isso**$^{\\text{IV}}$, um poema hermético, de entendimento difícil, sem nenhuma alusão tangível à realidade do espírito ou do mundo, pode funcionar neste sentido, pelo fato de ser um tipo de ordem, sugerindo um modelo de superação do caos. A produção literária tira as palavras do nada e **as**$^{\\text{V}}$ dispõe como todo articulado. Este é o primeiro nível humanizador, ao contrário do que geralmente **se**$^{\\text{VI}}$ pensa. A organização da palavra comunica-se ao nosso espírito e **o**$^{\\text{VII}}$ leva, primeiro, **a**$^{\\text{VIII}}$ se organizar; em seguida, a organizar o mundo. Isto ocorre desde **as**$^{\\text{IX}}$ formas mais simples, como a quadrinha, o provérbio, a história de bichos, que sintetizam a experiência e a reduzem a sugestão, norma, conselho ou simples espetáculo mental.",
+        "source": "Antonio Candido, Direito à Literatura. In: *Vários Escritos*. Rio de Janeiro: Ouro sobre Azul, 2011, 179 p."
+      },
+      "statement": "Analisando a estrutura do texto, pode-se afirmar corretamente que há,",
+      "options": {
+        "A": "no primeiro parágrafo, quatro períodos, sendo o primeiro composto por cinco orações.",
+        "B": "no primeiro parágrafo, três períodos, sendo o segundo composto por quatro orações.",
+        "C": "no primeiro parágrafo, dois períodos, sendo o primeiro composto por uma oração concessiva.",
+        "D": "no segundo parágrafo, quatro períodos, sendo o quarto composto por uma oração consecutiva.",
+        "E": "no segundo parágrafo, cinco períodos, sendo o segundo composto por uma coordenada aditiva."
+      },
+      "correctAnswer": "E",
+      "explanation": "Lembre-se: cada **período** termina em ponto-final (ou ponto de interrogação/exclamação/reticências conclusivas) — **ponto e vírgula (`;`) NÃO encerra período**!\n\n- **1º parágrafo (possui apenas $2$ períodos):**\n  1. *“Se fosse possível abstrair o sentido... sobre a nossa mente.”* — tem oração subordinada **condicional** (*“Se fosse possível...”*), e **não concessiva** (eliminando **A**, **B** e **C**).\n  2. *“Quer percebamos claramente ou não... a visão que temos do mundo.”*\n\n- **2º parágrafo (possui exatamente $5$ períodos):**\n  1. *“Por isso, um poema hermético... superação do caos.”*\n  2. *“A produção literária tira as palavras do nada **e as dispõe como todo articulado**.”* — é composto por duas orações coordenadas, sendo a segunda uma **oração coordenada sindética aditiva**, ligada pela conjunção **“e”**!\n  3. *“Este é o primeiro nível humanizador, ao contrário do que geralmente se pensa.”*\n  4. *“A organização da palavra comunica-se ao nosso espírito e o leva, primeiro, a se organizar; em seguida, a organizar o mundo.”* (não há oração consecutiva, e o parágrafo tem 5 períodos, não 4 — eliminando **D**).\n  5. *“Isto ocorre desde as formas mais simples... simples espetáculo mental.”*\n\nPortanto, a alternativa correta é **(E)**.",
+      "tip": "Conte os pontos-finais primeiro! Só contar os períodos (2 no 1º parágrafo e 5 no 2º parágrafo) já elimina de cara as alternativas A, B e D."
+    },
+    {
+      "id": "1sem24-q53",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 53,
+      "subject": "Português",
+      "topic": "Interpretação de Texto",
+      "subtopic": "Função humanizadora e ordenadora da literatura (Antonio Candido)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem24-ctx-09",
+        "instruction": "Leia o texto para responder às questões de 51 a 53.",
+        "body": "**Se**$^{\\text{I}}$ fosse possível abstrair o sentido e pensar nas palavras como tijolos de uma construção, eu diria que esses tijolos representam um modo de organizar a matéria, e **que**$^{\\text{II}}$ enquanto organização eles exercem papel ordenador sobre a nossa mente. Quer percebamos claramente ou não, o caráter de coisa organizada da obra literária torna-se um fator **que**$^{\\text{III}}$ nos deixa mais capazes de ordenar a nossa própria mente e sentimentos; e, em consequência, mais capazes de organizar a visão que temos do mundo.\n\n**Por isso**$^{\\text{IV}}$, um poema hermético, de entendimento difícil, sem nenhuma alusão tangível à realidade do espírito ou do mundo, pode funcionar neste sentido, pelo fato de ser um tipo de ordem, sugerindo um modelo de superação do caos. A produção literária tira as palavras do nada e **as**$^{\\text{V}}$ dispõe como todo articulado. Este é o primeiro nível humanizador, ao contrário do que geralmente **se**$^{\\text{VI}}$ pensa. A organização da palavra comunica-se ao nosso espírito e **o**$^{\\text{VII}}$ leva, primeiro, **a**$^{\\text{VIII}}$ se organizar; em seguida, a organizar o mundo. Isto ocorre desde **as**$^{\\text{IX}}$ formas mais simples, como a quadrinha, o provérbio, a história de bichos, que sintetizam a experiência e a reduzem a sugestão, norma, conselho ou simples espetáculo mental.",
+        "source": "Antonio Candido, Direito à Literatura. In: *Vários Escritos*. Rio de Janeiro: Ouro sobre Azul, 2011, 179 p."
+      },
+      "statement": "Com base nas informações apresentadas no texto, pode-se inferir corretamente que",
+      "options": {
+        "A": "a linguagem é fruto de uma estrutura fixa e, portanto, imutável, que impõe uma visão única da realidade.",
+        "B": "a leitura disponibiliza ferramentas que tornam um indivíduo mais apto a entender sua realidade.",
+        "C": "a poesia acessível, com linguagem coloquial, é incompatível com análises mais complexas da realidade.",
+        "D": "a produção e o consumo de textos literários foram os passos iniciais para a formação da sociedade.",
+        "E": "a linguagem permite ao indivíduo entender inicialmente o outro para, posteriormente, entender a si mesmo."
+      },
+      "correctAnswer": "B",
+      "explanation": "No clássico ensaio *O Direito à Literatura*, Antonio Candido defende que a organização formal da palavra na obra literária exerce papel ordenador sobre nossa mente e sentimentos, tornando-nos “mais capazes de organizar a visão que temos do mundo”. Logo, **a leitura fornece ferramentas que tornam o indivíduo mais apto a compreender a sua realidade** — alternativa **(B)**.\n\nConferindo os erros das demais:\n- **(A)** A linguagem não é apresentada como fixa/imutável nem impõe visão única.\n- **(C)** O texto afirma que o papel ordenador ocorre desde as formas mais simples (quadrinha, provérbio, história de bichos), sem desqualificar a linguagem acessível.\n- **(D)** O texto chama isso de “primeiro nível humanizador” da literatura, não o passo inicial da formação histórica da sociedade.\n- **(E)** Inverte a ordem explícita do 2º parágrafo: a organização da palavra leva o espírito *“**primeiro**, a se organizar; **em seguida**, a organizar o mundo”* (primeiro a si mesmo, depois o mundo).",
+      "tip": "Preste atenção em inversões de ordem cronológica/lógica nos distratores (como na E, que trocou “primeiro a si mesmo, depois o mundo” por “inicialmente o outro, posteriormente a si mesmo”)."
+    },
+    {
+      "id": "1sem24-q54",
+      "source": "oficial",
+      "examId": "1sem24",
+      "examLabel": "FATEC 1º Sem/2024",
+      "number": 54,
+      "subject": "Multidisciplinar",
+      "topic": "Inglês e Figuras de Linguagem",
+      "subtopic": "Interpretação de tirinha e conceito de hipérbole",
+      "difficulty": "facil",
+      "statement": "Analise a tirinha de *Calvin e Haroldo* (*Calvin and Hobbes*) do cartunista Bill Watterson.\n\nO tigre aconselha o menino a",
+      "images": [
+        {
+          "src": "images/exams/1sem24/q54-calvin.png",
+          "alt": "Tirinha de Calvin e Haroldo em três quadrinhos. Quadrinho 1: Calvin entra em casa dizendo \"What a day. I feel like I’ve been run over by a train.\" Quadrinho 2: Haroldo dá um bote estrondoso em Calvin com a onomatopeia \"KAPOW!\". Quadrinho 3: Calvin caído no chão diz \"I mean, NOW I feel like that.\" e Haroldo responde \"See? You should always save hyperbole until you really need it.\"",
+          "caption": "<https://tinyurl.com/3zew9e7x> Acesso em: 22.08.2023."
+        }
+      ],
+      "options": {
+        "A": "exagerar nos adjetivos para que o ouvinte sinta compaixão pelo falante.",
+        "B": "utilizar hipérboles para mascarar o significado de uma expressão.",
+        "C": "poupar a figura de linguagem para o momento adequado.",
+        "D": "guardar certas hipérboles para não as desgastar no discurso denotativo.",
+        "E": "sempre recorrer às figuras de linguagem para um discurso mais linear."
+      },
+      "correctAnswer": "C",
+      "explanation": "Na tirinha:\n- **1º quadrinho:** Calvin entra cansado dizendo *“What a day. I feel like I’ve been run over by a train.”* (“Que dia. Sinto como se tivesse sido atropelado por um trem.”) — um exagero expressivo, ou seja, uma **hipérbole**.\n- **2º quadrinho:** Haroldo (o tigre) dá o clássico bote em Calvin (*“KAPOW!”*).\n- **3º quadrinho:** Calvin, agora realmente derrubado no chão, corrige: *“I mean, NOW I feel like that.”* (“Quer dizer, AGORA eu me sinto assim.”). Haroldo responde: ***“See? You should always save hyperbole until you really need it.”*** (“Viu? Você deveria sempre **guardar/poupar** a hipérbole até realmente precisar dela.”).\n\nIsso equivale diretamente à alternativa **(C)** (“poupar a figura de linguagem para o momento adequado”). Atenção à pegadinha sutil da **(D)**: a hipérbole pertence ao discurso **conotativo** (figurado), e não *denotativo* (sentido literal)!",
+      "tip": "Cuidado com a pegadinha clássica entre **denotativo** (sentido literal/dicionário) e **conotativo** (sentido figurado/figuras de linguagem como a hipérbole)."
+    }
+  ],
+  "essay": {
+    "id": "1sem24-redacao",
+    "source": "oficial",
+    "examId": "1sem24",
+    "examLabel": "Vestibular 1º Sem/2024 (07/01/2024)",
+    "theme": "A importância da representatividade na Arte para a sociedade.",
+    "genres": [
+      "Dissertativo-argumentativo",
+      "Narrativo"
+    ],
+    "texts": [
+      {
+        "label": "Texto I",
+        "body": "A representatividade tem como fator a construção de subjetividade e identidade de grupos e indivíduos que integram a sociedade.\n\nIsso significa que, por exemplo, quando uma mulher alcança o cargo mais alto do governo de um país, permite-se criar a subjetividade na identidade feminina de que outras mulheres também podem chegar lá. Da mesma forma, quando os programas televisivos alocam as atrizes negras como personagens com funções que servem às pessoas brancas, como trabalhadoras domésticas, também se cria – a partir de como são representadas – a subjetividade na população negra de que seu lugar é aquele.",
+        "source": "<https://tinyurl.com/5xpn7psr> Acesso em: 25.08.2023. Adaptado."
+      },
+      {
+        "label": "Texto II",
+        "body": "No Brasil, durante um longo tempo, manifestações da cultura afro-brasileira não faziam parte das imagens oficiais. Por isso, tenderam a permanecer invisíveis em suas histórias, tecnologias e personagens. A representação dominante foi sempre a de um país branco, em geral europeu, masculino e exoticamente negro ou mestiço.",
+        "source": "<https://tinyurl.com/3e2v6m5e> Acesso em: 25.08.2023. Adaptado."
+      },
+      {
+        "label": "Texto III",
+        "body": "“Desde 1500, com a chegada dos portugueses, há um preconceito enorme contra a gente, com os povos indígenas, falam que o indígena, quando usa o rap, ele perdeu a sua cultura. E, quando a gente mostra a nossa cultura, falam que o indígena é selvagem. Mas a gente vai continuar seguindo, mostrando nossa cultura, nossa arte e nossa tecnologia, que também é a nossa cultura!”, diz Owerá MC, rapper. São artistas como esse que lutam por representatividade no país e ainda encontram dificuldades ao adentrar na sociedade contemporânea. Mesmo com uma cultura rica em diversidades que compõem parte do Brasil, sua arte ainda é ignorada e, muitas vezes, silenciada.",
+        "source": "<https://tinyurl.com/48dftnrc> Acesso em: 12.09.2023. Adaptado."
+      },
+      {
+        "label": "Texto IV",
+        "body": "Em mais de 50 países ao redor do mundo, milhões de pessoas foram às salas de cinema para assistir à estreia de “A Pequena Sereia”. A produção do filme ganhou notoriedade quando foi anunciado que a atriz Halle Bailey viveria a protagonista Ariel: uma atriz negra emprestaria sua pele para viver uma princesa da Disney.\n\nAlém dos *haters*\\* preocupados em ter suas memórias da infância prejudicadas pela cor de um ser que não existe, as reações que realmente importam também viralizaram: crianças negras se reconhecendo na tela. A constatação de que a beleza não mora apenas em corpos brancos – mesmo que sejam corpos de sereia.\n\nOs efeitos da falta de representatividade podem ser duradouros para crianças negras: baixa autoestima, limitação de aspirações, desconexão cultural. Essa ausência também traz efeitos negativos nas vidas de crianças brancas. Não serem expostas à diversidade contribui para a perpetuação de estereótipos e preconceitos, além de privar essas crianças de oportunidades de aprendizado sobre a história. Sem exposição à diversidade racial, fica mais difícil compreender estruturas de poder e privilégio.\n\n*\\*Hater(s): palavra inglesa usada para designar aqueles que odeiam; o(s) detrator(es).*",
+        "source": "<https://tinyurl.com/3xvsbpd7> Acesso em: 25.08.2023. Adaptado."
+      }
+    ],
+    "instructions": [
+      "Narração – explore adequadamente os elementos desse gênero: fato(s), personagem(ns), tempo e lugar.",
+      "Dissertação – selecione, organize e relacione os argumentos, fatos e opiniões para sustentar suas ideias e pontos de vista.",
+      "Atribua um título para sua redação;",
+      "Não o redija em versos;",
+      "Organize-o em parágrafos;",
+      "Empregue apenas a norma culta da língua portuguesa;",
+      "Não copie os textos apresentados na coletânea e na prova;",
+      "Utilize apenas caneta de tinta azul ou preta para elaborar a versão definitiva;",
+      "Faça um rascunho antes de passar para a Folha de Redação.",
+      "Não assine ou se identifique na Folha de Redação."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "A pluralidade de vozes e corpos nas manifestações artísticas não é mero detalhe estético, mas condição indispensável para a construção da autoestima coletiva, o rompimento de estereótipos históricos e a consolidação da cidadania democrática.",
+        "Ao superar a hegemonia eurocêntrica que historicamente silenciou grupos negros, indígenas e femininos, a representatividade na Arte redefine o imaginário social e educa toda a população para a empatia e o respeito à diversidade.",
+        "A representatividade artística atua em dupla dimensão transformadora: emancipa sujeitos historicamente marginalizados — permitindo-lhes reconhecer-se como protagonistas — e desnaturaliza privilégios e preconceitos estruturais perante os grupos dominantes."
+      ],
+      "arguments": [
+        "Formação de subjetividade e pertencimento: ver-se representado com dignidade e protagonismo na literatura, no cinema, na música e nas artes visuais amplia horizontes de aspiração, especialmente na infância e na juventude.",
+        "Desconstrução do “perigo de uma história única”: quando apenas um grupo detém o monopólio das narrativas oficiais, perpetuam-se papéis subalternizados e exóticos que reforçam o racismo estrutural e o apagamento cultural.",
+        "Benefício universal para toda a sociedade: conforme aponta a coletânea, a diversidade artística não favorece apenas minorias, mas amplia o repertório histórico, crítico e humano também dos grupos majoritários.",
+        "Democratização cultural e valorização do patrimônio nacional: incorporar a arte afro-brasileira, indígena, periférica e feminina aos circuitos hegemônicos fortalece a identidade plural brasileira e estimula a economia criativa."
+      ],
+      "repertoire": [
+        "Chimamanda Ngozi Adichie — palestra “O perigo de uma história única” (2009): alerta como narrativas unilaterais criam estereótipos incompletos e roubam a dignidade de povos inteiros.",
+        "Abdias do Nascimento e o Teatro Experimental do Negro (TEN, 1944): marco histórico brasileiro na luta pela inserção de atores e dramaturgia negra em papéis protagonistas, rompendo o estereótipo subalterno.",
+        "Conceição Evaristo — conceito de “escrevivência”: a escrita nascida da vivência de mulheres negras como instrumento de memória, resistência e protagonismo literário.",
+        "Constituição Federal de 1988 (Art. 215 e Art. 216): assegura o pleno exercício dos direitos culturais e determina que o Estado proteja as manifestações das culturas populares, indígenas e afro-brasileiras.",
+        "Ailton Krenak (*Ideias para adiar o fim do mundo*): pensador e líder indígena que evidencia a potência contemporânea do pensamento e da arte dos povos originários na sociedade atual.",
+        "Leis nº 10.639/2003 e nº 11.645/2008: tornam obrigatório o ensino de História e Cultura Afro-Brasileira e Indígena nas escolas, articulando educação, arte e representatividade."
+      ],
+      "pitfalls": [
+        "Esquecer de atribuir um título à redação (na FATEC, o título é expressamente obrigatório nas orientações!).",
+        "Fugir do recorte “na Arte”, escrevendo apenas sobre representatividade na política ou no mercado de trabalho sem conectar o debate às produções artísticas e culturais.",
+        "Copiar trechos ou repetir literalmente os exemplos da coletânea (como “A Pequena Sereia” ou Owerá MC) sem trazer repertório e reflexão autoral.",
+        "Misturar os gêneros narrativo e dissertativo-argumentativo: escolha apenas UM gênero e cumpra integralmente sua estrutura.",
+        "Usar clichês vazios (“desde os primórdios da humanidade”, “a arte é muito importante para todos”) ou ferir a norma culta com gírias e períodos fragmentados."
+      ],
+      "sampleTitle": "Espelhos plurais: a representatividade na Arte como alicerce democrático",
+      "sampleEssay": "Na célebre conferência “O perigo de uma história única”, a escritora nigeriana Chimamanda Ngozi Adichie adverte que o poder não consiste apenas em contar a história de outro povo, mas em torná-la a narrativa definitiva sobre ele. No contexto brasileiro, a hegemonia histórica de padrões eurocêntricos na produção cultural silenciou saberes afro-brasileiros, indígenas e femininos, restringindo-os frequentemente a papéis caricatos ou subalternos. Diante desse cenário, assegurar a representatividade na Arte revela-se fundamental para a sociedade, uma vez que fortalece a construção de identidades plurais e desnaturaliza preconceitos estruturais.\n\nEm primeiro plano, a presença diversa nas linguagens artísticas desempenha papel decisivo na formação da subjetividade e do pertencimento social. Quando crianças e jovens pertencentes a grupos historicamente marginalizados contemplam seus traços, histórias e cosmovisões ocupando lugares de protagonismo no cinema, na literatura ou na música, rompe-se o ciclo de invisibilidade que limita aspirações e corrói a autoestima. Exemplo emblemático dessa potência transformadora foi a criação do Teatro Experimental do Negro, fundado por Abdias do Nascimento em 1944, que desafiou o apagamento racial nos palcos brasileiros ao formar atores e dramaturgos negros como sujeitos ativos da cena cultural, e não como meros figurantes.\n\nAdemais, a democratização das narrativas artísticas beneficia a sociedade em sua totalidade ao ampliar a consciência histórica e a empatia coletiva. A exposição a expressões culturais diversas — como a “escrevivência” literária de Conceição Evaristo ou a produção musical e visual contemporânea de artistas indígenas — confronta estereótipos arraigados e permite que mesmo os grupos historicamente privilegiados compreendam a complexidade das relações sociais. Desse modo, a Arte deixa de operar como espelho restrito de uma parcela dominante e passa a cumprir o princípio previsto no artigo 215 da Constituição Federal de 1988, que garante a valorização e a difusão de todas as manifestações culturais formadoras do país.\n\nConclui-se, portanto, que a representatividade na Arte transcende questões estéticas e configura-se como verdadeiro instrumento de emancipação e justiça social. Promovê-la por meio do fomento público descentralizado à cultura, da efetiva aplicação das leis de ensino das culturas afro-brasileira e indígena nas escolas e da abertura de espaços editoriais e audiovisuais plurais é indispensável para superar séculos de silenciamento. Somente quando todas as identidades puderem se reconhecer e criar livremente na esfera artística a sociedade alcançará uma cidadania efetivamente democrática."
+    }
+  }
+}

@@ -1,0 +1,964 @@
+[
+  {
+    "id": "orig-mat-01",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Porcentagem e Matemática Financeira",
+    "subtopic": "Descontos sucessivos",
+    "difficulty": "facil",
+    "statement": "Durante uma campanha promocional de equipamentos de informática, uma loja anunciou um notebook cujo preço de tabela era R$ 4.000,00 com $20\\%$ de desconto. Para clientes que optarem pelo pagamento à vista via Pix, a loja concede um desconto adicional de $10\\%$ aplicado sobre o valor já promocional.\n\nO valor final pago por um cliente que adquirir esse notebook via Pix e a taxa única de desconto equivalente acumulada são, respectivamente,",
+    "options": {
+      "A": "R$ 2.800,00 e $30\\%$.",
+      "B": "R$ 2.880,00 e $30\\%$.",
+      "C": "R$ 2.880,00 e $28\\%$.",
+      "D": "R$ 2.800,00 e $28\\%$.",
+      "E": "R$ 2.920,00 e $27\\%$."
+    },
+    "correctAnswer": "C",
+    "explanation": "Descontos sucessivos são aplicados de forma multiplicativa (por meio de fatores de redução), e **nunca** por soma direta das porcentagens.\n\n1. **Primeiro desconto ($20\\%$):** multiplica-se por $1 - 0,20 = 0,80$:\n$$V_1 = 4\\,000 \\times 0,80 = 3\\,200$$\n\n2. **Segundo desconto ($10\\%$ sobre o novo valor):** multiplica-se por $1 - 0,10 = 0,90$:\n$$V_{\\text{final}} = 3\\,200 \\times 0,90 = 2\\,880$$\nLogo, o valor pago via Pix é **R$ 2.880,00**.\n\n3. **Desconto equivalente acumulado:** o fator total é $0,80 \\times 0,90 = 0,72$, o que corresponde a uma redução total de:\n$$1 - 0,72 = 0,28 = 28\\%$$\n\n**Por que as outras falham:** (A) e (B) caem na pegadinha clássica de somar $20\\% + 10\\% = 30\\%$; (D) calcula o preço errado (usando $30\\%$); (E) erra a multiplicação dos fatores.",
+    "tip": "Em aumentos ou descontos sucessivos, multiplique os fatores $(1 \\pm i_1)(1 \\pm i_2)$ — jamais some as taxas diretamente."
+  },
+  {
+    "id": "orig-mat-02",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Porcentagem e Matemática Financeira",
+    "subtopic": "Reversão de aumento percentual",
+    "difficulty": "media",
+    "statement": "Em razão do acionamento da bandeira tarifária vermelha, a tarifa do quilowatt-hora ($\\text{kWh}$) de energia elétrica paga por uma pequena gráfica sofreu um aumento de $25\\%$. Para manter o orçamento equilibrado, a gestão pretende reduzir o consumo mensal de energia elétrica (em $\\text{kWh}$) de modo que o valor total da fatura — diretamente proporcional ao consumo — permaneça exatamente igual ao que era pago antes do reajuste.\n\nPara atingir essa meta, o consumo mensal de energia elétrica da gráfica deverá ser reduzido em",
+    "options": {
+      "A": "$20\\%$.",
+      "B": "$25\\%$.",
+      "C": "$15\\%$.",
+      "D": "$22,5\\%$.",
+      "E": "$18\\%$."
+    },
+    "correctAnswer": "A",
+    "explanation": "Sejam $P$ a tarifa inicial por $\\text{kWh}$ e $C$ o consumo mensal inicial. O gasto inicial é $G = P \\cdot C$.\n\nCom o reajuste de $25\\%$, a nova tarifa passa a ser:\n$$P' = 1,25 \\cdot P = \\frac{5}{4}P$$\n\nPara que o gasto continue igual a $P \\cdot C$, o novo consumo $C'$ deve satisfazer:\n$$P' \\cdot C' = P \\cdot C \\implies \\frac{5}{4}P \\cdot C' = P \\cdot C \\implies C' = \\frac{4}{5}C = 0,80\\,C$$\n\nPortanto, o consumo deve cair para $80\\%$ do original, o que representa uma **redução de $20\\%$**.\n\n**Por que as outras falham:** (B) é a pegadinha mais comum da Fundação FAT — acreditar que um aumento de $25\\%$ é compensado por uma queda de $25\\%$ (na verdade, $1,25 \\times 0,75 = 0,9375$, gerando redução de $6,25\\%$ na conta); (C), (D) e (E) não preservam o produto $P \\cdot C$.",
+    "tip": "Um aumento de $25\\%$ ($\\times \\frac{5}{4}$) é exatamente anulado por uma redução de $20\\%$ ($\\times \\frac{4}{5}$), pois o novo valor serve de base."
+  },
+  {
+    "id": "orig-mat-03",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Razão, Proporção e Regra de Três",
+    "subtopic": "Regra de três composta",
+    "difficulty": "media",
+    "statement": "Um laboratório de prototipagem dispõe de $6$ impressoras 3D idênticas que, operando $8$ horas por dia, fabricam $480$ peças técnicas em $5$ dias. Para atender a uma encomenda emergencial de $840$ peças idênticas em um prazo máximo de $4$ dias, o laboratório colocará $10$ dessas impressoras em operação simultânea.\n\nMantendo-se o mesmo ritmo produtivo por impressora, quantas horas por dia cada máquina precisará trabalhar?",
+    "options": {
+      "A": "$9\\text{ h }30\\text{ min}$",
+      "B": "$10\\text{ h }00\\text{ min}$",
+      "C": "$11\\text{ h }00\\text{ min}$",
+      "D": "$10\\text{ h }30\\text{ min}$",
+      "E": "$12\\text{ h }00\\text{ min}$"
+    },
+    "correctAnswer": "D",
+    "explanation": "Podemos resolver pelo método da **produtividade unitária** (mais seguro contra inversões de grandezas) ou por regra de três composta.\n\n**Método 1 — Produtividade unitária:**\nNo cenário inicial, o total de horas-máquina utilizadas foi:\n$$6 \\times 8 \\times 5 = 240\\text{ horas-máquina}$$\nComo foram produzidas $480$ peças, cada impressora produz:\n$$\\frac{480}{240} = 2\\text{ peças por hora}$$\n\nPara produzir $840$ peças, serão necessárias $\\frac{840}{2} = 420\\text{ horas-máquina}$. Com $10$ impressoras durante $4$ dias, chamando de $h$ a jornada diária:\n$$10 \\times 4 \\times h = 420 \\implies 40h = 420 \\implies h = 10,5\\text{ h}$$\nComo $0,5\\text{ h} = 30\\text{ min}$, cada máquina precisa operar **$10\\text{ h }30\\text{ min}$** por dia.\n\n**Método 2 — Regra de três composta:**\nHoras/dia é **inversamente proporcional** ao número de impressoras e ao número de dias, e **diretamente proporcional** ao número de peças:\n$$\\frac{8}{h} = \\frac{10}{6} \\cdot \\frac{4}{5} \\cdot \\frac{480}{840} = \\frac{4}{3} \\cdot \\frac{4}{7} = \\frac{16}{21} \\implies h = \\frac{8 \\times 21}{16} = 10,5\\text{ h}$$\n\n**Por que as outras falham:** (A), (B), (C) e (E) resultam de inverter indevidamente uma das razões ou confundir $10,5\\text{ h}$ com $10\\text{ h }50\\text{ min}$.",
+    "tip": "Em problemas de produção/máquinas, calcular primeiro a taxa de $1$ máquina em $1$ hora elimina o risco de inverter frações na regra de três composta."
+  },
+  {
+    "id": "orig-mat-04",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Razão, Proporção e Regra de Três",
+    "subtopic": "Escala cartográfica e razão de áreas",
+    "difficulty": "media",
+    "statement": "A maquete arquitetônica de um parque tecnológico foi construída na escala $1 : 200$. Nessa maquete, o terreno retangular destinado à instalação de uma usina solar fotovoltaica mede $15\\text{ cm}$ de largura por $25\\text{ cm}$ de comprimento.\n\nQual é a área real, em metros quadrados, reservada para essa usina solar?",
+    "options": {
+      "A": "$7,5\\text{ m}^2$",
+      "B": "$1\\,500\\text{ m}^2$",
+      "C": "$750\\text{ m}^2$",
+      "D": "$3\\,000\\text{ m}^2$",
+      "E": "$15\\,000\\text{ m}^2$"
+    },
+    "correctAnswer": "B",
+    "explanation": "A escala $1 : 200$ indica que cada $1\\text{ cm}$ na maquete equivale a $200\\text{ cm} = 2\\text{ m}$ na realidade.\n\n**Caminho 1 — Converter cada dimensão linear primeiro (mais seguro!):**\n- Largura real: $15 \\times 2\\text{ m} = 30\\text{ m}$\n- Comprimento real: $25 \\times 2\\text{ m} = 50\\text{ m}$\n\nLogo, a área real do terreno é:\n$$A_{\\text{real}} = 30 \\times 50 = 1\\,500\\text{ m}^2$$\n\n**Caminho 2 — Usar o quadrado da escala:**\nA área na maquete é $15 \\times 25 = 375\\text{ cm}^2$. Como a área varia com o **quadrado** da escala linear:\n$$A_{\\text{real}} = 375 \\times 200^2\\text{ cm}^2 = 375 \\times 40\\,000\\text{ cm}^2 = 15\\,000\\,000\\text{ cm}^2$$\nSabendo que $1\\text{ m}^2 = 10\\,000\\text{ cm}^2$, dividimos por $10^4$ e obtemos **$1\\,500\\text{ m}^2$**.\n\n**Por que as outras falham:** (A) multiplica a área da maquete por $200$ em vez de $200^2$ ($375 \\times 200\\text{ cm}^2 = 75\\,000\\text{ cm}^2 = 7,5\\text{ m}^2$); (C) divide por $2$ erroneamente; (D) e (E) erram na conversão de $\\text{cm}^2$ para $\\text{m}^2$.",
+    "tip": "Em questões de escala com área, converta as medidas lineares para metros **antes** de multiplicar — ou lembre-se de elevar a escala ao quadrado."
+  },
+  {
+    "id": "orig-mat-05",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Porcentagem e Matemática Financeira",
+    "subtopic": "Juros compostos e juros simples",
+    "difficulty": "media",
+    "statement": "Uma startup aplicou um capital de R$ 10.000,00 em um título de renda fixa que rende **juros compostos** à taxa de $10\\%$ ao ano, mantendo o investimento por exatos $3$ anos sem aportes nem resgates. Suponha agora que esse mesmo capital tivesse sido aplicado sob o regime de **juros simples**, à mesma taxa anual e pelo mesmo período.\n\nA diferença positiva entre o montante obtido no regime de juros compostos e o montante obtido no regime de juros simples é de",
+    "options": {
+      "A": "R$ 100,00.",
+      "B": "R$ 110,00.",
+      "C": "R$ 210,00.",
+      "D": "R$ 300,00.",
+      "E": "R$ 310,00."
+    },
+    "correctAnswer": "E",
+    "explanation": "Calculamos separadamente o montante nos dois regimes para $C = 10\\,000$, $i = 10\\% = 0,10$ ao ano e $t = 3$ anos:\n\n1. **Juros compostos:**\n$$M_c = C(1 + i)^t = 10\\,000 \\cdot (1,10)^3$$\nComo $1,1^2 = 1,21$ e $1,21 \\times 1,1 = 1,331$:\n$$M_c = 10\\,000 \\times 1,331 = 13\\,310$$\nOu seja, **R$ 13.310,00**.\n\n2. **Juros simples:**\n$$M_s = C(1 + i \\cdot t) = 10\\,000 \\cdot (1 + 0,10 \\times 3) = 10\\,000 \\times 1,30 = 13\\,000$$\nOu seja, **R$ 13.000,00**.\n\n3. **Diferença entre os montantes:**\n$$\\Delta M = 13\\,310 - 13\\,000 = 310$$\nPortanto, a diferença é de **R$ 310,00**.\n\n**Por que as outras falham:** (A) corresponde à diferença em apenas $2$ anos ($12\\,100 - 12\\,000 = 100$); (B) e (C) calculam apenas a diferença no último ano ($210$ é o excedente do 3º ano somado incorretamente); (D) é erro de arredondamento.",
+    "tip": "Memorize $(1,1)^2 = 1,21$ e $(1,1)^3 = 1,331$: a taxa de $10\\%$ em $2$ ou $3$ períodos aparece com altíssima frequência em vestibulares."
+  },
+  {
+    "id": "orig-mat-06",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Razão, Proporção e Regra de Três",
+    "subtopic": "Divisão diretamente e inversamente proporcional",
+    "difficulty": "dificil",
+    "statement": "Três estudantes de Análise e Desenvolvimento de Sistemas — Ana, Bruno e Carla — venceram um *hackathon* e decidiram repartir o prêmio total de R$ 7.400,00 de modo **diretamente proporcional** às horas dedicadas ao projeto e **inversamente proporcional** ao número de falhas críticas (*bugs*) registradas no código entregue por cada um, conforme os dados da tabela:\n\n| Estudante | Horas dedicadas | Falhas críticas |\n| :--- | :---: | :---: |\n| Ana | 20 | 2 |\n| Bruno | 36 | 3 |\n| Carla | 30 | 2 |\n\nDe acordo com esse critério, quanto Carla recebeu **a mais** do que Ana?",
+    "options": {
+      "A": "R$ 400,00",
+      "B": "R$ 600,00",
+      "C": "R$ 1.000,00",
+      "D": "R$ 2.000,00",
+      "E": "R$ 3.000,00"
+    },
+    "correctAnswer": "C",
+    "explanation": "Quando uma partilha é diretamente proporcional à grandeza $H$ (horas) e inversamente proporcional à grandeza $F$ (falhas), a parcela de cada pessoa é proporcional à razão $\\dfrac{H}{F}$.\n\nCalculando o índice proporcional de cada estudante:\n- **Ana:** $\\dfrac{20}{2} = 10$\n- **Bruno:** $\\dfrac{36}{3} = 12$\n- **Carla:** $\\dfrac{30}{2} = 15$\n\nSeja $k$ a constante de proporcionalidade. A soma das partes deve igualar o prêmio total:\n$$10k + 12k + 15k = 7\\,400 \\implies 37k = 7\\,400 \\implies k = \\frac{7\\,400}{37} = 200$$\n\nAssim, cada estudante recebe:\n- Ana: $10 \\times 200 =$ R$ 2.000,00\n- Bruno: $12 \\times 200 =$ R$ 2.400,00\n- Carla: $15 \\times 200 =$ R$ 3.000,00\n\nA diferença entre o que Carla recebeu e o que Ana recebeu é:\n$$3\\,000 - 2\\,000 = 1\\,000$$\nou seja, **R$ 1.000,00**.\n\n**Por que as outras falham:** (A) é a diferença entre Bruno e Ana; (B) é a diferença entre Carla e Bruno; (D) e (E) apresentam os valores individuais de Ana e Carla, respectivamente, ignorando que a pergunta pede a diferença.",
+    "tip": "Na divisão composta (direta a $A$ e inversa a $B$), basta montar a fração $A/B$ para cada participante e usar uma única constante $k$."
+  },
+  {
+    "id": "orig-mat-07",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Funções",
+    "subtopic": "Função afim e ponto de interseção",
+    "difficulty": "facil",
+    "statement": "Uma empresa de entregas sustentáveis avalia dois planos mensais para locação de uma van elétrica:\n\n- **Plano A:** taxa fixa mensal de R$ 1.800,00 mais R$ 1,50 por quilômetro rodado;\n- **Plano B:** taxa fixa mensal de R$ 1.200,00 mais R$ 2,30 por quilômetro rodado.\n\nO gráfico a seguir representa o custo mensal $y$, em reais, em função da distância percorrida $x$, em quilômetros, destacando o ponto de equilíbrio $P(x_0, y_0)$ em que os dois planos apresentam exatamente o mesmo custo.\n\nOs valores de $x_0$ e $y_0$ são, respectivamente,",
+    "svgDiagram": "<svg viewBox=\"0 0 400 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Gráfico comparativo dos custos mensais dos Planos A e B\">\n  <defs>\n    <marker id=\"arr-m07\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n    </marker>\n  </defs>\n  <!-- Grid lines -->\n  <line x1=\"65\" y1=\"136\" x2=\"365\" y2=\"136\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"65\" y1=\"109\" x2=\"365\" y2=\"109\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <!-- Axes -->\n  <line x1=\"65\" y1=\"195\" x2=\"375\" y2=\"195\" stroke=\"#334155\" stroke-width=\"1.8\" marker-end=\"url(#arr-m07)\"/>\n  <line x1=\"65\" y1=\"195\" x2=\"65\" y2=\"20\" stroke=\"#334155\" stroke-width=\"1.8\" marker-end=\"url(#arr-m07)\"/>\n  <!-- Dashed projections for intersection P(750, 2925) -> x=275, y=63.4 -->\n  <line x1=\"275\" y1=\"63\" x2=\"275\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,4\"/>\n  <line x1=\"65\" y1=\"63\" x2=\"275\" y2=\"63\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,4\"/>\n  <!-- Plan A: (0,1800)->(65,114) to (1000,3300)->(345,46.5) -->\n  <line x1=\"65\" y1=\"114\" x2=\"352\" y2=\"44.8\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n  <!-- Plan B: (0,1200)->(65,141) to (1000,3500)->(345,37.5) -->\n  <line x1=\"65\" y1=\"141\" x2=\"352\" y2=\"34.9\" stroke=\"#b20000\" stroke-width=\"2.5\"/>\n  <!-- Key dots -->\n  <circle cx=\"65\" cy=\"114\" r=\"3.5\" fill=\"#1d4ed8\"/>\n  <circle cx=\"65\" cy=\"141\" r=\"3.5\" fill=\"#b20000\"/>\n  <circle cx=\"275\" cy=\"63\" r=\"4.5\" fill=\"#0f172a\"/>\n  <!-- Labels -->\n  <text x=\"58\" y=\"118\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#1d4ed8\">1.800</text>\n  <text x=\"58\" y=\"145\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#b20000\">1.200</text>\n  <text x=\"58\" y=\"67\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">y₀</text>\n  <text x=\"275\" y=\"211\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">x₀</text>\n  <text x=\"56\" y=\"209\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" fill=\"#475569\">0</text>\n  <text x=\"272\" y=\"51\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">P(x₀, y₀)</text>\n  <text x=\"358\" y=\"28\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b20000\">Plano B</text>\n  <text x=\"378\" y=\"55\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Plano A</text>\n  <text x=\"368\" y=\"226\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\">Distância mensal x (km)</text>\n  <text x=\"72\" y=\"18\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\">Custo y (R$)</text>\n</svg>",
+    "options": {
+      "A": "$600\\text{ km}$ e R$ 2.700,00.",
+      "B": "$750\\text{ km}$ e R$ 2.925,00.",
+      "C": "$750\\text{ km}$ e R$ 2.850,00.",
+      "D": "$800\\text{ km}$ e R$ 3.000,00.",
+      "E": "$900\\text{ km}$ e R$ 3.150,00."
+    },
+    "correctAnswer": "B",
+    "explanation": "As funções afins que modelam o custo mensal de cada plano são:\n$$y_A(x) = 1\\,800 + 1,50x$$\n$$y_B(x) = 1\\,200 + 2,30x$$\n\nNo ponto de interseção $P(x_0, y_0)$, os custos são iguais:\n$$1\\,800 + 1,50x_0 = 1\\,200 + 2,30x_0$$\n$$1\\,800 - 1\\,200 = (2,30 - 1,50)x_0 \\implies 600 = 0,80x_0 \\implies x_0 = \\frac{600}{0,80} = 750\\text{ km}$$\n\nSubstituindo $x_0 = 750$ em qualquer uma das funções:\n$$y_0 = 1\\,800 + 1,50 \\times 750 = 1\\,800 + 1\\,125 = 2\\,925$$\nConferindo no Plano B: $1\\,200 + 2,30 \\times 750 = 1\\,200 + 1\\,725 = 2\\,925$.\n\nLogo, $x_0 = 750\\text{ km}$ e $y_0 =$ R$ 2.925,00.\n\n**Por que as outras falham:** (A), (D) e (E) erram a divisão $600 / 0,8$; (C) encontra corretamente $x_0 = 750$, mas erra a aritmética ao calcular $y_0$.",
+    "tip": "Em problemas de comparação de planos (tarifa fixa + variável), o ponto de equilíbrio ocorre quando a diferença das taxas fixas dividida pela diferença das taxas variáveis define $x_0$."
+  },
+  {
+    "id": "orig-mat-08",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Funções",
+    "subtopic": "Função quadrática e valor máximo",
+    "difficulty": "media",
+    "statement": "Um centro cultural promove oficinas de robótica educacional em um auditório com capacidade máxima para $120$ participantes. Cobrando uma taxa de inscrição de R$ 80,00 por pessoa, a oficina costuma receber $60$ inscritos. Uma pesquisa com o público revelou que, para cada R$ 5,00 de desconto concedido na inscrição, o número de participantes aumenta em $10$ pessoas.\n\nPara obter a **arrecadação total máxima** respeitando a capacidade do auditório, o valor cobrado por inscrição e a arrecadação máxima obtida deverão ser, respectivamente,",
+    "options": {
+      "A": "R$ 50,00 e R$ 6.000,00.",
+      "B": "R$ 60,00 e R$ 6.000,00.",
+      "C": "R$ 55,00 e R$ 5.500,00.",
+      "D": "R$ 65,00 e R$ 5.850,00.",
+      "E": "R$ 55,00 e R$ 6.050,00."
+    },
+    "correctAnswer": "E",
+    "explanation": "Seja $n$ a quantidade de descontos de R$ 5,00 aplicados sobre a taxa inicial. Então:\n- **Preço por inscrição:** $p(n) = 80 - 5n$\n- **Número de inscritos:** $q(n) = 60 + 10n$\n\nA arrecadação total $R(n)$ é dada pelo produto $p(n) \\cdot q(n)$:\n$$R(n) = (80 - 5n)(60 + 10n) = 4\\,800 + 800n - 300n - 50n^2$$\n$$R(n) = -50n^2 + 500n + 4\\,800$$\n\nComo o coeficiente $a = -50 < 0$, a parábola tem concavidade voltada para baixo e atinge o máximo no vértice:\n$$n_v = -\\frac{b}{2a} = -\\frac{500}{2(-50)} = 5$$\n\nVerificando a restrição de capacidade do auditório para $n = 5$:\n$$q(5) = 60 + 10(5) = 110 \\le 120\\text{ (válido!)}$$\n\nPortanto:\n- **Preço ótimo:** $p(5) = 80 - 5(5) = 55$, isto é, **R$ 55,00**\n- **Arrecadação máxima:** $R(5) = 55 \\times 110 = 6\\,050$, isto é, **R$ 6.050,00**\n\n**Por que as outras falham:** (A) e (B) testam $n = 6$ (lotação máxima, $120 \\times 50 = 6\\,000$) ou $n = 4$ ($100 \\times 60 = 6\\,000$), ambos inferiores ao vértice; (C) erra a multiplicação $55 \\times 110$; (D) corresponde a $n = 3$.",
+    "tip": "Em problemas de receita máxima $(p_0 - \\Delta p \\cdot n)(q_0 + \\Delta q \\cdot n)$, você também pode achar $n_v$ como a média aritmética das duas raízes ($n_1 = 16$ e $n_2 = -6 \\implies n_v = 5$) sem nem expandir o polinômio!"
+  },
+  {
+    "id": "orig-mat-09",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Funções",
+    "subtopic": "Função quadrática — forma fatorada e gráfico",
+    "difficulty": "media",
+    "statement": "Em testes de desempenho de uma microturbina eólica urbana, observou-se que a potência elétrica gerada $P(x)$, em quilowatts ($\\text{kW}$), em função da velocidade do vento $x$, em $\\text{m/s}$, pode ser modelada no intervalo $2 \\le x \\le 12$ por uma função polinomial do 2º grau cujo gráfico parabólico tem raízes em $x = 2$ e $x = 12$ e vértice no ponto $(7, 50)$, conforme ilustrado.\n\nDe acordo com esse modelo, quando a velocidade do vento for de $5\\text{ m/s}$, a potência gerada pela microturbina será igual a",
+    "svgDiagram": "<svg viewBox=\"0 0 390 225\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Gráfico parabólico da potência líquida de uma microturbina eólica em função da velocidade do vento\">\n  <defs>\n    <marker id=\"arr-m09\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n    </marker>\n  </defs>\n  <!-- Axes -->\n  <line x1=\"55\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#334155\" stroke-width=\"1.8\" marker-end=\"url(#arr-m09)\"/>\n  <line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"20\" stroke=\"#334155\" stroke-width=\"1.8\" marker-end=\"url(#arr-m09)\"/>\n  <!-- Filled region under parabola -->\n  <path d=\"M 99,185 Q 209,-65 319,185 Z\" fill=\"#dbeafe\" fill-opacity=\"0.45\"/>\n  <!-- Dashed vertex guides -->\n  <line x1=\"209\" y1=\"60\" x2=\"209\" y2=\"185\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,4\"/>\n  <line x1=\"55\" y1=\"60\" x2=\"209\" y2=\"60\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,4\"/>\n  <!-- Exact parabola from (2,0) to (12,0) with vertex (7,50) -->\n  <path d=\"M 99,185 Q 209,-65 319,185\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/>\n  <!-- Key points -->\n  <circle cx=\"99\" cy=\"185\" r=\"4\" fill=\"#1d4ed8\"/>\n  <circle cx=\"319\" cy=\"185\" r=\"4\" fill=\"#1d4ed8\"/>\n  <circle cx=\"209\" cy=\"60\" r=\"4.5\" fill=\"#b20000\"/>\n  <!-- Labels -->\n  <text x=\"47\" y=\"64\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b20000\">50</text>\n  <text x=\"47\" y=\"189\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" fill=\"#475569\">0</text>\n  <text x=\"99\" y=\"202\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">2</text>\n  <text x=\"209\" y=\"202\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b20000\">7</text>\n  <text x=\"319\" y=\"202\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">12</text>\n  <text x=\"209\" y=\"48\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b20000\">Vértice (7, 50)</text>\n  <text x=\"365\" y=\"218\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\">Velocidade do vento x (m/s)</text>\n  <text x=\"64\" y=\"20\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\">Potência P(x) (kW)</text>\n</svg>",
+    "options": {
+      "A": "$42\\text{ kW}$.",
+      "B": "$36\\text{ kW}$.",
+      "C": "$40\\text{ kW}$.",
+      "D": "$45\\text{ kW}$.",
+      "E": "$48\\text{ kW}$."
+    },
+    "correctAnswer": "A",
+    "explanation": "Conhecendo as duas raízes $x_1 = 2$ e $x_2 = 12$ da função quadrática, escrevemos sua **forma fatorada**:\n$$P(x) = a(x - 2)(x - 12)$$\n\nComo o vértice pertence ao gráfico, temos $P(7) = 50$. Substituindo $x = 7$:\n$$50 = a(7 - 2)(7 - 12) \\implies 50 = a(5)(-5) \\implies -25a = 50 \\implies a = -2$$\n\nLogo, a lei da função é:\n$$P(x) = -2(x - 2)(x - 12)$$\n\nPara $x = 5\\text{ m/s}$:\n$$P(5) = -2(5 - 2)(5 - 12) = -2(3)(-7) = 42\\text{ kW}$$\n\n**Por que as outras falham:** (B) calcula uma interpolação linear equivocada ou erra o valor de $a$; (C) supõe crescimento linear de $(2,0)$ a $(7,50)$ ($\\frac{3}{5} \\times 50 = 30$, ou confunde proporção); (D) e (E) erram os sinais ou o coeficiente $a$.",
+    "tip": "Sempre que o gráfico der as duas raízes $x_1$ e $x_2$ de uma parábola, use a forma fatorada $f(x) = a(x - x_1)(x - x_2)$ — ela poupa sistemas lineares inteiros!"
+  },
+  {
+    "id": "orig-mat-10",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Funções",
+    "subtopic": "Função exponencial e decaimento",
+    "difficulty": "media",
+    "statement": "Uma empresa de tecnologia adota um modelo contábil de depreciação acelerada para estimar o valor de revenda $V(t)$, em **milhares de reais**, de um lote de servidores após $t$ anos de operação:\n\n$$V(t) = 320 \\cdot (0,5)^{t/3}$$\n\nSegundo esse modelo, após quantos anos de operação o valor de revenda desse lote de servidores será exatamente R$ 20.000,00?",
+    "options": {
+      "A": "$4$ anos",
+      "B": "$6$ anos",
+      "C": "$9$ anos",
+      "D": "$12$ anos",
+      "E": "$15$ anos"
+    },
+    "correctAnswer": "D",
+    "explanation": "Como $V(t)$ está expresso em **milhares de reais**, R$ 20.000,00 corresponde a $V(t) = 20$. Substituindo na equação:\n$$320 \\cdot (0,5)^{t/3} = 20$$\n\nDividindo ambos os membros por $320$:\n$$(0,5)^{t/3} = \\frac{20}{320} = \\frac{1}{16}$$\n\nReescrevendo $\\frac{1}{16}$ na base $0,5 = \\frac{1}{2}$, temos $\\frac{1}{16} = \\left(\\frac{1}{2}\\right)^4 = (0,5)^4$. Igualando os expoentes:\n$$\\frac{t}{3} = 4 \\implies t = 12\\text{ anos}$$\n\n**Conferência por meias-vidas (a cada $3$ anos cai pela metade):**\n$t=0 \\to 320$; $t=3 \\to 160$; $t=6 \\to 80$; $t=9 \\to 40$; $t=12 \\to 20$ mil reais.\n\n**Por que as outras falham:** (A) encontra o número de meias-vidas ($4$) e esquece de multiplicar por $3$; (B), (C) e (E) correspondem a $2$, $3$ e $5$ meias-vidas, resultando em R$ 80 mil, R$ 40 mil e R$ 10 mil.",
+    "tip": "Em funções do tipo $V_0 \\cdot (0,5)^{t/T}$, o valor cai pela metade a cada $T$ unidades de tempo — contar quantas divisões por $2$ levam de $V_0$ ao valor final resolve a questão em segundos!"
+  },
+  {
+    "id": "orig-mat-11",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Funções",
+    "subtopic": "Função logarítmica e propriedades dos logaritmos",
+    "difficulty": "dificil",
+    "statement": "O nível de intensidade sonora $\\beta$, medido em decibéis ($\\text{dB}$), relaciona-se à intensidade física da onda sonora $I$ (em $\\text{W/m}^2$) pela expressão:\n\n$$\\beta = 10 \\cdot \\log_{10}\\!\\left(\\frac{I}{I_0}\\right)$$\n\nem que $I_0 = 10^{-12}\\text{ W/m}^2$ é o limiar de audição humana. Em um galpão industrial, a instalação de painéis acústicos reduziu a intensidade sonora de $I_1 = 8 \\times 10^{-4}\\text{ W/m}^2$ para $I_2 = 2 \\times 10^{-6}\\text{ W/m}^2$.\n\nAdotando $\\log_{10} 2 \\approx 0,3$, qual foi a redução obtida no nível de intensidade sonora, em decibéis?",
+    "options": {
+      "A": "$20\\text{ dB}$",
+      "B": "$23\\text{ dB}$",
+      "C": "$26\\text{ dB}$",
+      "D": "$29\\text{ dB}$",
+      "E": "$32\\text{ dB}$"
+    },
+    "correctAnswer": "C",
+    "explanation": "Podemos calcular a diferença $\\Delta\\beta = \\beta_1 - \\beta_2$ diretamente pelas propriedades dos logaritmos:\n$$\\Delta\\beta = 10\\log_{10}\\!\\left(\\frac{I_1}{I_0}\\right) - 10\\log_{10}\\!\\left(\\frac{I_2}{I_0}\\right) = 10\\log_{10}\\!\\left(\\frac{I_1}{I_2}\\right)$$\n\nSubstituindo $I_1 = 8 \\times 10^{-4}$ e $I_2 = 2 \\times 10^{-6}$:\n$$\\frac{I_1}{I_2} = \\frac{8 \\times 10^{-4}}{2 \\times 10^{-6}} = 4 \\times 10^2 = 400$$\n\nLogo:\n$$\\Delta\\beta = 10 \\cdot \\log_{10}(4 \\times 10^2) = 10 \\cdot \\left(\\log_{10} 2^2 + \\log_{10} 10^2\\right)$$\n$$\\Delta\\beta = 10 \\cdot (2 \\cdot \\log_{10} 2 + 2) = 10 \\cdot (2 \\times 0,3 + 2) = 10 \\cdot 2,6 = 26\\text{ dB}$$\n\n**Conferência individual:** $\\beta_1 = 10\\log(8 \\times 10^8) = 10(0,9 + 8) = 89\\text{ dB}$ e $\\beta_2 = 10\\log(2 \\times 10^6) = 10(0,3 + 6) = 63\\text{ dB}$; diferença $= 89 - 63 = 26\\text{ dB}$.\n\n**Por que as outras falham:** (A) desconsidera o fator $4$ ($10\\log 100 = 20$); (B) usa $\\log 4 \\approx 0,3$ em vez de $2\\log 2 = 0,6$; (D) e (E) somam $\\log 8$ sem subtrair $\\log 2$.",
+    "tip": "Em escalas logarítmicas (pH, decibéis, escala Richter), a diferença entre dois níveis depende apenas da razão $I_1/I_2$ — o valor de referência $I_0$ se cancela!"
+  },
+  {
+    "id": "orig-mat-12",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Funções",
+    "subtopic": "Equação exponencial resolvida por logaritmos",
+    "difficulty": "dificil",
+    "statement": "Uma plataforma de cursos preparatórios iniciou suas operações com $5\\,000$ usuários ativos e projeta um crescimento mensal de $20\\%$, modelado pela função $U(t) = 5\\,000 \\cdot (1,2)^t$, em que $t$ representa o número de meses transcorridos.\n\nAdotando $\\log_{10} 2 \\approx 0,30$ e $\\log_{10} 3 \\approx 0,48$, qual é o menor número **inteiro** de meses necessário para que a plataforma ultrapasse a marca de $25\\,000$ usuários ativos?",
+    "options": {
+      "A": "$8$ meses",
+      "B": "$9$ meses",
+      "C": "$10$ meses",
+      "D": "$7$ meses",
+      "E": "$11$ meses"
+    },
+    "correctAnswer": "B",
+    "explanation": "Queremos determinar o menor inteiro $t$ tal que $U(t) > 25\\,000$:\n$$5\\,000 \\cdot (1,2)^t > 25\\,000 \\implies (1,2)^t > 5$$\n\nAplicando $\\log_{10}$ em ambos os membros (função estritamente crescente):\n$$t \\cdot \\log_{10}(1,2) > \\log_{10}(5)$$\n\nCalculando cada logaritmo com os dados fornecidos:\n- $\\log_{10}(1,2) = \\log_{10}\\!\\left(\\dfrac{12}{10}\\right) = \\log_{10}(2^2 \\cdot 3) - \\log_{10}(10) = 2(0,30) + 0,48 - 1 = 0,08$\n- $\\log_{10}(5) = \\log_{10}\\!\\left(\\dfrac{10}{2}\\right) = \\log_{10}(10) - \\log_{10}(2) = 1 - 0,30 = 0,70$\n\nSubstituindo na inequação:\n$$0,08\\,t > 0,70 \\implies t > \\frac{70}{8} = 8,75$$\n\nPortanto, o menor número inteiro de meses é **$9$ meses** (de fato, $1,2^8 \\approx 4,30 < 5$ e $1,2^9 \\approx 5,16 > 5$).\n\n**Por que as outras falham:** (A) trunca $8,75$ para baixo em vez de arredondar para o próximo inteiro que **ultrapassa** a meta; (C), (D) e (E) decorrem de erros em $\\log 5$ ou $\\log 1,2$.",
+    "tip": "Guarde o truque de ouro do vestibular: $\\log_{10} 5 = \\log_{10}(10/2) = 1 - \\log_{10} 2$ — a banca quase nunca fornece $\\log 5$ de propósito!"
+  },
+  {
+    "id": "orig-mat-13",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Plana",
+    "subtopic": "Teorema de Pitágoras e perímetro",
+    "difficulty": "facil",
+    "statement": "A prefeitura de um município paulista vai construir uma pista de caminhada contornando exatamente o perímetro de uma praça em formato de trapézio retângulo $ABCD$, com bases paralelas $\\overline{AB} = 40\\text{ m}$ e $\\overline{CD} = 64\\text{ m}$ e altura $\\overline{AD} = 18\\text{ m}$, conforme a figura.\n\nO comprimento total dessa pista de caminhada, em metros, será igual a",
+    "svgDiagram": "<svg viewBox=\"0 0 365 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trapézio retângulo ABCD com bases 40 m e 64 m e altura 18 m\">\n  <!-- Trapezoid fill -->\n  <polygon points=\"58,56 218,56 314,136 58,136\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n  <!-- Right angle markers at A and D -->\n  <polyline points=\"58,68 70,68 70,56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <polyline points=\"58,124 70,124 70,136\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <!-- Vertices -->\n  <text x=\"48\" y=\"52\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n  <text x=\"224\" y=\"50\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n  <text x=\"322\" y=\"142\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n  <text x=\"48\" y=\"146\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n  <!-- Measurements -->\n  <text x=\"138\" y=\"46\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">40 m</text>\n  <text x=\"186\" y=\"158\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">64 m</text>\n  <text x=\"46\" y=\"100\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b20000\">18 m</text>\n</svg>",
+    "options": {
+      "A": "$122\\text{ m}$.",
+      "B": "$140\\text{ m}$.",
+      "C": "$146\\text{ m}$.",
+      "D": "$152\\text{ m}$.",
+      "E": "$164\\text{ m}$."
+    },
+    "correctAnswer": "D",
+    "explanation": "Traçando a altura $\\overline{BH}$ perpendicular à base $\\overline{CD}$, dividimos o trapézio em um retângulo $ABHD$ e um triângulo retângulo $BHC$.\n\nNo triângulo retângulo $BHC$, os catetos medem:\n- $BH = AD = 18\\text{ m}$\n- $HC = CD - AB = 64 - 40 = 24\\text{ m}$\n\nAplicando o Teorema de Pitágoras para achar o lado oblíquo $BC$:\n$$BC^2 = 18^2 + 24^2 = 324 + 576 = 900 \\implies BC = 30\\text{ m}$$\n*(Note também que $18 = 6 \\times 3$ e $24 = 6 \\times 4$, logo é o famoso triângulo pitagórico $3\\text{-}4\\text{-}5$ multiplicado por $6$, dando hipotenusa $6 \\times 5 = 30\\text{ m}$!)*\n\nSomando todos os quatro lados para obter o perímetro:\n$$P = 40 + 64 + 18 + 30 = 152\\text{ m}$$\n\n**Por que as outras falham:** (A) soma apenas os três lados dados ($40 + 64 + 18 = 122$); (B) estima $BC = 18$ igual à altura; (C) usa $BC = 24$; (E) erra a soma ou a raiz quadrada.",
+    "tip": "Reconhecer múltiplos do triângulo pitagórico $(3, 4, 5)$ — como $(18, 24, 30)$ — evita contas longas de quadrados e raízes na hora da prova."
+  },
+  {
+    "id": "orig-mat-14",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Plana",
+    "subtopic": "Área de figuras planas compostas",
+    "difficulty": "media",
+    "statement": "Um centro de pesquisa de veículos autônomos construirá uma pista de testes plana composta por um retângulo central de $80\\text{ m}$ por $40\\text{ m}$ acoplado a dois semicírculos idênticos em suas extremidades menores, como ilustra a figura.\n\nConsiderando $\\pi = 3,14$, a área total da superfície dessa pista que precisará ser pavimentada é igual a",
+    "svgDiagram": "<svg viewBox=\"0 0 385 185\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pista de testes formada por um retângulo de 80 m por 40 m e dois semicírculos laterais\">\n  <!-- Stadium shape -->\n  <path d=\"M 104,46 L 280,46 A 44,44 0 0,1 280,134 L 104,134 A 44,44 0 0,1 104,46 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <!-- Internal dashed dividers -->\n  <line x1=\"104\" y1=\"46\" x2=\"104\" y2=\"134\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"280\" y1=\"46\" x2=\"280\" y2=\"134\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/>\n  <!-- Dimension line 80 m -->\n  <line x1=\"104\" y1=\"154\" x2=\"280\" y2=\"154\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/>\n  <line x1=\"104\" y1=\"149\" x2=\"104\" y2=\"159\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/>\n  <line x1=\"280\" y1=\"149\" x2=\"280\" y2=\"159\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/>\n  <text x=\"192\" y=\"172\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">80 m</text>\n  <!-- Dimension 40 m inside -->\n  <line x1=\"192\" y1=\"46\" x2=\"192\" y2=\"134\" stroke=\"#b20000\" stroke-width=\"1.4\" stroke-dasharray=\"3,3\"/>\n  <rect x=\"171\" y=\"80\" width=\"42\" height=\"20\" rx=\"4\" fill=\"#ffffff\" stroke=\"#fecaca\"/>\n  <text x=\"192\" y=\"94\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b20000\">40 m</text>\n  <!-- Semicircle hint labels -->\n  <text x=\"80\" y=\"94\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"10\" fill=\"#475569\">semi-</text>\n  <text x=\"80\" y=\"106\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"10\" fill=\"#475569\">círculo</text>\n  <text x=\"304\" y=\"94\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"10\" fill=\"#475569\">semi-</text>\n  <text x=\"304\" y=\"106\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"10\" fill=\"#475569\">círculo</text>\n</svg>",
+    "options": {
+      "A": "$4\\,456\\text{ m}^2$.",
+      "B": "$3\\,828\\text{ m}^2$.",
+      "C": "$4\\,142\\text{ m}^2$.",
+      "D": "$5\\,712\\text{ m}^2$.",
+      "E": "$8\\,224\\text{ m}^2$."
+    },
+    "correctAnswer": "A",
+    "explanation": "A pista é formada pela união de um retângulo central e dois semicírculos idênticos, que juntos equivalem a **um círculo completo**.\n\n1. **Área do retângulo:**\n$$A_{\\text{ret}} = 80 \\times 40 = 3\\,200\\text{ m}^2$$\n\n2. **Área dos dois semicírculos (= 1 círculo):**\nO diâmetro de cada semicírculo é igual à largura do retângulo ($d = 40\\text{ m}$), portanto o raio é $r = \\dfrac{40}{2} = 20\\text{ m}$:\n$$A_{\\text{circ}} = \\pi r^2 = 3,14 \\times 20^2 = 3,14 \\times 400 = 1\\,256\\text{ m}^2$$\n\n3. **Área total:**\n$$A_{\\text{total}} = 3\\,200 + 1\\,256 = 4\\,456\\text{ m}^2$$\n\n**Por que as outras falham:** (B) soma apenas **um** semicírculo ($3\\,200 + 628 = 3\\,828$); (E) é a pegadinha clássica de usar o diâmetro $40$ no lugar do raio ($3\\,200 + 3,14 \\times 1\\,600 = 8\\,224$); (C) e (D) decorrem de erros aritméticos.",
+    "tip": "Sempre verifique se a medida indicada na figura circular é o **diâmetro** ou o **raio** antes de aplicar $\\pi r^2$: errar esse fator multiplica a área por $4$!"
+  },
+  {
+    "id": "orig-mat-15",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Plana",
+    "subtopic": "Semelhança de triângulos",
+    "difficulty": "media",
+    "statement": "Para determinar a altura $H$ de uma torre de transmissão 5G instalada em terreno plano, um técnico fincou verticalmente uma haste de $2,4\\text{ m}$ de altura de modo que a extremidade da sombra da haste coincidisse com a extremidade da sombra da torre no ponto $P$, conforme o esquema.\n\nSabendo que a distância da haste ao ponto $P$ mede $3,6\\text{ m}$ e que a distância entre a base da torre e a base da haste é de $26,4\\text{ m}$, a altura $H$ dessa torre é de",
+    "svgDiagram": "<svg viewBox=\"0 0 390 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triângulos retângulos semelhantes formados por uma torre 5G, uma haste de 2,4 m e suas sombras alinhadas no ponto P\">\n  <!-- Shaded triangles -->\n  <polygon points=\"62,168 62,34 347,168\" fill=\"#eff6ff\" fill-opacity=\"0.65\"/>\n  <polygon points=\"267,168 267,130.4 347,168\" fill=\"#dbeafe\" fill-opacity=\"0.9\"/>\n  <!-- Ground -->\n  <line x1=\"25\" y1=\"168\" x2=\"370\" y2=\"168\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <!-- Tower -->\n  <line x1=\"62\" y1=\"168\" x2=\"62\" y2=\"34\" stroke=\"#b20000\" stroke-width=\"3.2\"/>\n  <circle cx=\"62\" cy=\"31\" r=\"4\" fill=\"#b20000\"/>\n  <!-- Haste -->\n  <line x1=\"267\" y1=\"168\" x2=\"267\" y2=\"130.4\" stroke=\"#1d4ed8\" stroke-width=\"3\"/>\n  <!-- Ray of light -->\n  <line x1=\"62\" y1=\"34\" x2=\"347\" y2=\"168\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n  <!-- Right-angle markers -->\n  <polyline points=\"62,156 74,156 74,168\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n  <polyline points=\"267,158 277,158 277,168\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n  <!-- Point P -->\n  <circle cx=\"347\" cy=\"168\" r=\"3.5\" fill=\"#0f172a\"/>\n  <text x=\"355\" y=\"164\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n  <!-- Labels -->\n  <text x=\"50\" y=\"105\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#b20000\">H</text>\n  <text x=\"260\" y=\"148\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">2,4 m</text>\n  <!-- Dimension brackets below -->\n  <line x1=\"62\" y1=\"184\" x2=\"265\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n  <line x1=\"62\" y1=\"179\" x2=\"62\" y2=\"189\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n  <line x1=\"265\" y1=\"179\" x2=\"265\" y2=\"189\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"200\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">26,4 m</text>\n  <line x1=\"269\" y1=\"184\" x2=\"347\" y2=\"184\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/>\n  <line x1=\"269\" y1=\"179\" x2=\"269\" y2=\"189\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/>\n  <line x1=\"347\" y1=\"179\" x2=\"347\" y2=\"189\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/>\n  <text x=\"308\" y=\"200\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">3,6 m</text>\n  <text x=\"372\" y=\"24\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"10\" font-style=\"italic\" fill=\"#64748b\">Figura fora de escala</text>\n</svg>",
+    "options": {
+      "A": "$15,0\\text{ m}$.",
+      "B": "$17,6\\text{ m}$.",
+      "C": "$18,0\\text{ m}$.",
+      "D": "$24,0\\text{ m}$.",
+      "E": "$20,0\\text{ m}$."
+    },
+    "correctAnswer": "E",
+    "explanation": "Os dois triângulos retângulos (o maior, formado pela torre e sua sombra até $P$, e o menor, formado pela haste e sua sombra até $P$) são **semelhantes** pelo caso AA (ambos possuem ângulo reto e compartilham o ângulo agudo em $P$).\n\n**Atenção ao comprimento total da sombra da torre:** ela vai da base da torre até o ponto $P$, somando os dois segmentos do solo:\n$$S_{\\text{torre}} = 26,4 + 3,6 = 30,0\\text{ m}$$\n\nMontando a proporção entre lados correspondentes:\n$$\\frac{H}{30,0} = \\frac{2,4}{3,6}$$\n\nSimplificando a fração $\\dfrac{2,4}{3,6} = \\dfrac{24}{36} = \\dfrac{2}{3}$:\n$$\\frac{H}{30} = \\frac{2}{3} \\implies H = \\frac{60}{3} = 20,0\\text{ m}$$\n\n**Por que as outras falham:** (B) cai na pegadinha clássica de usar $26,4\\text{ m}$ como base do triângulo grande sem somar os $3,6\\text{ m}$ ($26,4 \\times \\frac{2}{3} = 17,6\\text{ m}$); (A), (C) e (D) resultam de simplificações ou proporções incorretas.",
+    "tip": "Em triângulos semelhantes encaixados, a base do triângulo maior é a **soma** dos segmentos parciais — nunca use apenas o trecho entre as bases!"
+  },
+  {
+    "id": "orig-mat-16",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Plana",
+    "subtopic": "Trigonometria no triângulo retângulo",
+    "difficulty": "media",
+    "statement": "Um painel solar retangular de $2,0\\text{ m}$ de comprimento por $1,5\\text{ m}$ de largura foi instalado sobre uma laje horizontal plana, inclinado a $30^\\circ$ em relação à laje, conforme o corte lateral ilustrado. Em determinado instante do dia, os raios solares incidem perpendicularmente à laje, projetando uma sombra retangular do painel sobre ela.\n\nAdotando $\\sqrt{3} \\approx 1,7$, qual é a área aproximada da sombra projetada por esse painel sobre a laje?",
+    "svgDiagram": "<svg viewBox=\"0 0 360 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Corte lateral de painel solar de 2,0 m inclinado a 30 graus sob raios solares verticais\">\n  <defs>\n    <marker id=\"sun-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#d97706\"/>\n    </marker>\n  </defs>\n  <!-- Sun rays -->\n  <line x1=\"115\" y1=\"18\" x2=\"115\" y2=\"62\" stroke=\"#f59e0b\" stroke-width=\"1.8\" marker-end=\"url(#sun-arr)\"/>\n  <line x1=\"165\" y1=\"18\" x2=\"165\" y2=\"62\" stroke=\"#f59e0b\" stroke-width=\"1.8\" marker-end=\"url(#sun-arr)\"/>\n  <line x1=\"215\" y1=\"18\" x2=\"215\" y2=\"62\" stroke=\"#f59e0b\" stroke-width=\"1.8\" marker-end=\"url(#sun-arr)\"/>\n  <text x=\"235\" y=\"34\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#b45309\">Raios solares</text>\n  <text x=\"235\" y=\"48\" font-family=\"Inter, sans-serif\" font-size=\"10\" fill=\"#b45309\">(perpendiculares à laje)</text>\n  <!-- Triangle fill -->\n  <polygon points=\"88,162 227,82 227,162\" fill=\"#f8fafc\"/>\n  <!-- Slab (laje) -->\n  <line x1=\"35\" y1=\"162\" x2=\"325\" y2=\"162\" stroke=\"#334155\" stroke-width=\"2.2\"/>\n  <!-- Highlighted shadow -->\n  <line x1=\"88\" y1=\"162\" x2=\"227\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"5\"/>\n  <!-- Vertical support -->\n  <line x1=\"227\" y1=\"82\" x2=\"227\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2.2\"/>\n  <!-- Right angle -->\n  <polyline points=\"215,162 215,150 227,150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/>\n  <!-- Solar panel (length 2.0m) -->\n  <line x1=\"88\" y1=\"162\" x2=\"227\" y2=\"82\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <!-- Angle 30 deg arc -->\n  <path d=\"M 124,162 A 36,36 0 0,0 119,144\" fill=\"none\" stroke=\"#b20000\" stroke-width=\"1.8\"/>\n  <text x=\"130\" y=\"155\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b20000\">30°</text>\n  <!-- Labels -->\n  <text x=\"148\" y=\"114\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" transform=\"rotate(-30 148 114)\">Painel (2,0 m)</text>\n  <text x=\"236\" y=\"126\" font-family=\"Inter, sans-serif\" font-size=\"11\" fill=\"#475569\">Suporte (h)</text>\n  <text x=\"157\" y=\"184\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Comprimento da sombra (d)</text>\n  <text x=\"320\" y=\"178\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"10\" fill=\"#64748b\">Laje</text>\n</svg>",
+    "options": {
+      "A": "$1,50\\text{ m}^2$",
+      "B": "$1,70\\text{ m}^2$",
+      "C": "$2,55\\text{ m}^2$",
+      "D": "$3,00\\text{ m}^2$",
+      "E": "$2,10\\text{ m}^2$"
+    },
+    "correctAnswer": "C",
+    "explanation": "Como os raios solares incidem verticalmente (perpendiculares à laje), o comprimento $d$ da sombra na laje é o **cateto adjacente** ao ângulo de $30^\\circ$ no triângulo retângulo cuja hipotenusa é o comprimento do painel ($L = 2,0\\text{ m}$).\n\nUsando o cosseno de $30^\\circ$ ($\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}$):\n$$\\cos 30^\\circ = \\frac{d}{2,0} \\implies d = 2,0 \\cdot \\frac{\\sqrt{3}}{2} = \\sqrt{3} \\approx 1,7\\text{ m}$$\n\nA largura de $1,5\\text{ m}$ (perpendicular ao plano do desenho) não sofre encurtamento na projeção. Logo, a área da sombra retangular é:\n$$A_{\\text{sombra}} = d \\times 1,5 = 1,7 \\times 1,5 = 2,55\\text{ m}^2$$\n\n**Por que as outras falham:** (A) troca cosseno por seno ($2,0 \\times 0,5 \\times 1,5 = 1,50\\text{ m}^2$), calculando com a altura $h$ do suporte em vez da sombra $d$; (B) encontra apenas o comprimento $d = 1,7\\text{ m}$ e esquece de multiplicar pela largura; (D) calcula a área real do painel ($2,0 \\times 1,5 = 3,00\\text{ m}^2$) sem projetar; (E) erra a multiplicação.",
+    "tip": "Lembre-se do SOH-CAH-TOA: projeção horizontal junto ao ângulo $\\theta$ usa **cosseno** ($L\\cos\\theta$), enquanto a altura oposta usa **seno** ($L\\operatorname{sen}\\theta$)."
+  },
+  {
+    "id": "orig-mat-17",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Plana",
+    "subtopic": "Área de região hachurada",
+    "difficulty": "dificil",
+    "statement": "O logotipo de uma cooperativa de energia limpa é composto por um quadrado $ABCD$ de lado $8\\text{ cm}$, dentro do qual são traçados dois semicírculos brancos cujos diâmetros coincidem com os lados opostos $\\overline{AB}$ e $\\overline{CD}$, tocando-se no centro do quadrado. A região interna ao quadrado e externa aos dois semicírculos é colorida em verde, conforme a figura.\n\nUtilizando $\\pi = 3,14$, a área da região pintada em verde é igual a",
+    "svgDiagram": "<svg viewBox=\"0 0 265 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Quadrado ABCD de lado 8 cm com dois semicírculos brancos tangentes no centro e região restante hachurada em verde\">\n  <!-- Green square -->\n  <rect x=\"62\" y=\"34\" width=\"140\" height=\"140\" fill=\"#86efac\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <!-- Top semicircle curving DOWN into center (132, 104) -->\n  <path d=\"M 62,34 A 70,70 0 0,0 202,34 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <!-- Bottom semicircle curving UP into center (132, 104) -->\n  <path d=\"M 62,174 A 70,70 0 0,1 202,174 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <!-- Tangent center dot -->\n  <circle cx=\"132\" cy=\"104\" r=\"3\" fill=\"#0f172a\"/>\n  <!-- Vertices -->\n  <text x=\"53\" y=\"30\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n  <text x=\"211\" y=\"30\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n  <text x=\"211\" y=\"186\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n  <text x=\"53\" y=\"186\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n  <!-- Dimensions -->\n  <text x=\"132\" y=\"23\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">8 cm</text>\n  <text x=\"216\" y=\"108\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">8 cm</text>\n</svg>",
+    "options": {
+      "A": "$12,56\\text{ cm}^2$.",
+      "B": "$13,76\\text{ cm}^2$.",
+      "C": "$16,00\\text{ cm}^2$.",
+      "D": "$25,12\\text{ cm}^2$.",
+      "E": "$38,88\\text{ cm}^2$."
+    },
+    "correctAnswer": "B",
+    "explanation": "Para encontrar a área da região verde, subtraímos a área dos dois semicírculos brancos da área total do quadrado.\n\n1. **Área do quadrado $ABCD$:**\n$$A_{\\text{quad}} = 8^2 = 64\\text{ cm}^2$$\n\n2. **Área dos dois semicírculos brancos:**\nCada semicírculo tem diâmetro $8\\text{ cm}$, logo raio $r = 4\\text{ cm}$. Como eles não se sobrepõem (a soma dos raios é $4 + 4 = 8\\text{ cm}$, exatamente o lado do quadrado), juntos formam um círculo completo de raio $4\\text{ cm}$:\n$$A_{\\text{branca}} = \\pi r^2 = 3,14 \\times 4^2 = 3,14 \\times 16 = 50,24\\text{ cm}^2$$\n\n3. **Área da região verde:**\n$$A_{\\text{verde}} = 64 - 50,24 = 13,76\\text{ cm}^2$$\n\n**Por que as outras falham:** (A) calcula apenas $4\\pi = 12,56$; (D) calcula a área de apenas um semicírculo ($25,12\\text{ cm}^2$); (E) subtrai apenas um semicírculo do quadrado ($64 - 25,12 = 38,88\\text{ cm}^2$); (C) usa $\\pi = 3$ ($64 - 48 = 16$).",
+    "tip": "Em áreas hachuradas complexas, raramente é preciso integrar ou quebrar a figura em partes curvas: subtraia a área das peças brancas conhecidas da área do contorno total."
+  },
+  {
+    "id": "orig-mat-18",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Plana",
+    "subtopic": "Trigonometria — dois ângulos de elevação",
+    "difficulty": "dificil",
+    "statement": "Um topógrafo mede o ângulo de elevação do topo $T$ de um edifício vertical a partir de dois pontos $A$ e $B$ situados em solo horizontal e alinhados com a base $C$ do prédio, desprezando a altura do aparelho. Do ponto $A$, o ângulo de elevação mede $30^\\circ$; caminhando $40\\text{ m}$ em linha reta na direção do edifício até o ponto $B$, o ângulo de elevação passa a medir $60^\\circ$, conforme a figura.\n\nA altura $h$ desse edifício, em metros, é igual a",
+    "svgDiagram": "<svg viewBox=\"0 0 385 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Observação do topo de um edifício de altura h sob ângulos de 30 graus no ponto A e 60 graus no ponto B, distantes 40 m\">\n  <!-- Building silhouette -->\n  <rect x=\"305\" y=\"45\" width=\"42\" height=\"130\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <!-- Windows -->\n  <rect x=\"313\" y=\"57\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"329\" y=\"57\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"313\" y=\"81\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"329\" y=\"81\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"313\" y=\"105\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"329\" y=\"105\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"313\" y=\"129\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"329\" y=\"129\" width=\"10\" height=\"14\" fill=\"#94a3b8\"/>\n  <!-- Ground -->\n  <line x1=\"40\" y1=\"175\" x2=\"365\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <!-- Sightlines (true to scale: h=130, BC=75, AC=225 -> B=230, A=80) -->\n  <line x1=\"80\" y1=\"175\" x2=\"305\" y2=\"45\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"230\" y1=\"175\" x2=\"305\" y2=\"45\" stroke=\"#b20000\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <!-- Right angle at C -->\n  <polyline points=\"293,175 293,163 305,163\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n  <!-- Angle arcs -->\n  <path d=\"M 116,175 A 36,36 0 0,0 111,157\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <text x=\"122\" y=\"168\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">30°</text>\n  <path d=\"M 256,175 A 26,26 0 0,0 243,152.5\" fill=\"none\" stroke=\"#b20000\" stroke-width=\"1.8\"/>\n  <text x=\"260\" y=\"164\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b20000\">60°</text>\n  <!-- Points -->\n  <circle cx=\"80\" cy=\"175\" r=\"3.5\" fill=\"#0f172a\"/>\n  <circle cx=\"230\" cy=\"175\" r=\"3.5\" fill=\"#0f172a\"/>\n  <circle cx=\"305\" cy=\"175\" r=\"3.5\" fill=\"#0f172a\"/>\n  <circle cx=\"305\" cy=\"45\" r=\"3.5\" fill=\"#0f172a\"/>\n  <!-- Labels -->\n  <text x=\"80\" y=\"193\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n  <text x=\"230\" y=\"193\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n  <text x=\"305\" y=\"193\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n  <text x=\"300\" y=\"37\" text-anchor=\"end\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">T</text>\n  <!-- 40 m bracket -->\n  <line x1=\"80\" y1=\"201\" x2=\"230\" y2=\"201\" stroke=\"#0f172a\" stroke-width=\"1.3\"/>\n  <text x=\"155\" y=\"197\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">40 m</text>\n  <!-- Height label h -->\n  <text x=\"357\" y=\"114\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#b20000\">h</text>\n</svg>",
+    "options": {
+      "A": "$10\\sqrt{3}$",
+      "B": "$20$",
+      "C": "$15\\sqrt{3}$",
+      "D": "$40\\sqrt{3}$",
+      "E": "$20\\sqrt{3}$"
+    },
+    "correctAnswer": "E",
+    "explanation": "Há dois caminhos elegantes para resolver este clássico da trigonometria:\n\n**Método 1 — Ângulo externo e triângulo isósceles (muito rápido!):**\nNo triângulo $ABT$, o ângulo $\\angle TBC = 60^\\circ$ é ângulo externo ao vértice $B$, portanto igual à soma dos dois ângulos internos não adjacentes:\n$$60^\\circ = 30^\\circ + \\angle ATB \\implies \\angle ATB = 30^\\circ$$\nComo $\\angle TAB = \\angle ATB = 30^\\circ$, o triângulo $ABT$ é **isósceles**, logo $BT = AB = 40\\text{ m}$.\n\nAgora, no triângulo retângulo $BCT$:\n$$\\operatorname{sen} 60^\\circ = \\frac{h}{BT} \\implies \\frac{\\sqrt{3}}{2} = \\frac{h}{40} \\implies h = 20\\sqrt{3}\\text{ m}$$\n\n**Método 2 — Tangentes:**\nChamando $BC = x$, temos $\\operatorname{tg} 60^\\circ = \\frac{h}{x} \\implies x = \\frac{h}{\\sqrt{3}}$ e $\\operatorname{tg} 30^\\circ = \\frac{h}{x + 40}$. Substituindo:\n$$\\frac{1}{\\sqrt{3}} = \\frac{h}{\\frac{h}{\\sqrt{3}} + 40} \\implies \\frac{h}{\\sqrt{3}} + 40 = h\\sqrt{3} \\implies 40 = \\frac{2h}{\\sqrt{3}} \\implies h = 20\\sqrt{3}\\text{ m}$$\n\n**Por que as outras falham:** (B) calcula $BC = 40\\cos 60^\\circ = 20\\text{ m}$ em vez de $h$; (D) esquece de dividir por $2$ no $\\operatorname{sen} 60^\\circ$; (A) e (C) erram a racionalização.",
+    "tip": "Sempre que os dois ângulos de elevação forem um o dobro do outro ($30^\\circ$ e $60^\\circ$, ou $15^\\circ$ e $30^\\circ$), forma-se um triângulo isósceles que dá a hipotenusa interna de graça!"
+  },
+  {
+    "id": "orig-mat-19",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Espacial",
+    "subtopic": "Volume de prisma e conversão de unidades",
+    "difficulty": "facil",
+    "statement": "Para reaproveitar água pluvial na irrigação de jardins, uma escola técnica instalou uma cisterna subterrânea com formato interno de paralelepípedo reto-retângulo medindo $4,0\\text{ m}$ de comprimento, $2,5\\text{ m}$ de largura e $2,0\\text{ m}$ de profundidade. Após um período de chuvas intensas, o sensor de nível indicou que a água atingiu $75\\%$ da profundidade total da cisterna.\n\nQuantos **litros** de água estavam armazenados na cisterna nesse momento?",
+    "options": {
+      "A": "$15\\,000\\text{ L}$",
+      "B": "$1\\,500\\text{ L}$",
+      "C": "$20\\,000\\text{ L}$",
+      "D": "$12\\,500\\text{ L}$",
+      "E": "$150\\,000\\text{ L}$"
+    },
+    "correctAnswer": "A",
+    "explanation": "1. **Volume total da cisterna (em $\\text{m}^3$):**\n$$V_{\\text{total}} = 4,0 \\times 2,5 \\times 2,0 = 20\\text{ m}^3$$\n\n2. **Volume de água armazenada ($75\\%$ da capacidade):**\n$$V_{\\text{água}} = 0,75 \\times 20 = 15\\text{ m}^3$$\n\n3. **Conversão de metros cúbicos para litros:**\nSabendo que $1\\text{ m}^3 = 1\\,000\\text{ dm}^3 = 1\\,000\\text{ L}$:\n$$V_{\\text{água}} = 15 \\times 1\\,000 = 15\\,000\\text{ L}$$\n\n**Por que as outras falham:** (B) erra a potência de 10 na conversão ($1\\text{ m}^3 = 100\\text{ L}$ — erro muito comum); (C) calcula a capacidade total sem aplicar os $75\\%$; (D) calcula $62,5\\%$ por engano; (E) acrescenta um zero a mais.",
+    "tip": "Fixe na memória as três conversões vitais de volume: $1\\text{ m}^3 = 1\\,000\\text{ L}$, $1\\text{ dm}^3 = 1\\text{ L}$ e $1\\text{ cm}^3 = 1\\text{ mL}$."
+  },
+  {
+    "id": "orig-mat-20",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Espacial",
+    "subtopic": "Volume do cilindro e capacidade em litros",
+    "difficulty": "media",
+    "statement": "Uma propriedade agroindustrial utiliza um biodigestor em formato de cilindro circular reto para gerar biogás a partir de resíduos orgânicos. As dimensões internas do tanque são $2,0\\text{ m}$ de diâmetro e $3,5\\text{ m}$ de altura, conforme representado na figura.\n\nAdotando $\\pi = 3,14$, a capacidade máxima de armazenamento desse biodigestor, em litros, é de",
+    "svgDiagram": "<svg viewBox=\"0 0 280 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Biodigestor cilíndrico reto com diâmetro interno de 2,0 m e altura de 3,5 m\">\n  <!-- Cylinder body fill -->\n  <path d=\"M 65,48 L 65,162 A 58,17 0 0,0 181,162 L 181,48 Z\" fill=\"#eff6ff\"/>\n  <!-- Back dashed bottom arc -->\n  <path d=\"M 65,162 A 58,17 0 0,1 181,162\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/>\n  <!-- Front solid bottom arc -->\n  <path d=\"M 65,162 A 58,17 0 0,0 181,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <!-- Vertical sides -->\n  <line x1=\"65\" y1=\"48\" x2=\"65\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <line x1=\"181\" y1=\"48\" x2=\"181\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <!-- Top ellipse -->\n  <ellipse cx=\"123\" cy=\"48\" rx=\"58\" ry=\"17\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <!-- Diameter indicator -->\n  <line x1=\"65\" y1=\"48\" x2=\"181\" y2=\"48\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n  <circle cx=\"123\" cy=\"48\" r=\"3\" fill=\"#1d4ed8\"/>\n  <text x=\"123\" y=\"23\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">Diâmetro = 2,0 m</text>\n  <!-- Height dimension -->\n  <line x1=\"202\" y1=\"48\" x2=\"202\" y2=\"162\" stroke=\"#b20000\" stroke-width=\"1.6\"/>\n  <line x1=\"196\" y1=\"48\" x2=\"208\" y2=\"48\" stroke=\"#b20000\" stroke-width=\"1.6\"/>\n  <line x1=\"196\" y1=\"162\" x2=\"208\" y2=\"162\" stroke=\"#b20000\" stroke-width=\"1.6\"/>\n  <text x=\"213\" y=\"109\" text-anchor=\"start\" font-family=\"Inter, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b20000\">3,5 m</text>\n</svg>",
+    "options": {
+      "A": "$1\\,099\\text{ L}$.",
+      "B": "$10\\,500\\text{ L}$.",
+      "C": "$21\\,980\\text{ L}$.",
+      "D": "$10\\,990\\text{ L}$.",
+      "E": "$43\\,960\\text{ L}$."
+    },
+    "correctAnswer": "D",
+    "explanation": "Como o **diâmetro** interno mede $2,0\\text{ m}$, o **raio** da base é $r = \\dfrac{2,0}{2} = 1,0\\text{ m}$.\n\nO volume de um cilindro circular reto é $V = \\pi r^2 h$:\n$$V = 3,14 \\times (1,0)^2 \\times 3,5 = 3,14 \\times 3,5 = 10,99\\text{ m}^3$$\n\nConvertendo para litros ($1\\text{ m}^3 = 1\\,000\\text{ L}$):\n$$V = 10,99 \\times 1\\,000 = 10\\,990\\text{ L}$$\n\n**Por que as outras falham:** (A) multiplica por $100$ em vez de $1\\,000$ na conversão; (B) adota $\\pi = 3$ mesmo com o enunciado pedindo $\\pi = 3,14$; (C) calcula $2\\pi r h$ (área lateral) e converte erroneamente; (E) usa o diâmetro $2,0\\text{ m}$ no lugar do raio ($3,14 \\times 4 \\times 3,5 \\times 1\\,000 = 43\\,960\\text{ L}$).",
+    "tip": "Ao ler \"diâmetro\" no enunciado, circule a palavra imediatamente e escreva $r = d/2$ no rascunho antes de montar a fórmula do volume."
+  },
+  {
+    "id": "orig-mat-21",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Espacial",
+    "subtopic": "Volume do cone e comparação de sólidos",
+    "difficulty": "media",
+    "statement": "Em um laboratório de controle de qualidade, uma amostra líquida preenche completamente um frasco em formato de cilindro circular reto com $6\\text{ cm}$ de raio da base e $10\\text{ cm}$ de altura. Todo esse líquido será transferido, sem desperdício, para recipientes idênticos em formato de cone circular reto, cada um com $3\\text{ cm}$ de raio da base e $8\\text{ cm}$ de altura.\n\nO número exato de recipientes cônicos completamente cheios necessários para acomodar toda a amostra é",
+    "options": {
+      "A": "$5$.",
+      "B": "$10$.",
+      "C": "$15$.",
+      "D": "$12$.",
+      "E": "$20$."
+    },
+    "correctAnswer": "C",
+    "explanation": "Não é necessário substituir $\\pi$ por um valor aproximado, pois ele se cancelará na razão entre os volumes!\n\n1. **Volume do frasco cilíndrico:**\n$$V_{\\text{cil}} = \\pi R^2 H = \\pi \\cdot 6^2 \\cdot 10 = 360\\pi\\text{ cm}^3$$\n\n2. **Volume de um recipiente cônico:**\n$$V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\cdot \\pi \\cdot 3^2 \\cdot 8 = \\frac{1}{3} \\cdot 72\\pi = 24\\pi\\text{ cm}^3$$\n\n3. **Quantidade de cones necessários:**\n$$N = \\frac{V_{\\text{cil}}}{V_{\\text{cone}}} = \\frac{360\\pi}{24\\pi} = 15$$\n\n**Por que as outras falham:** (A) esquece o fator $\\frac{1}{3}$ na fórmula do cone ($360 / 72 = 5$) — pegadinha clássica!; (B), (D) e (E) decorrem de erros ao elevar os raios ao quadrado ou na divisão final.",
+    "tip": "Sempre que comparar volumes de sólidos de revolução (cilindro, cone, esfera), deixe $\\pi$ indicado: ele quase sempre se cancela, economizando tempo e evitando erros decimais."
+  },
+  {
+    "id": "orig-mat-22",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Geometria Espacial",
+    "subtopic": "Volume da esfera e deslocamento de líquido",
+    "difficulty": "dificil",
+    "statement": "Um reservatório cilíndrico circular reto, com raio interno de $6\\text{ cm}$ e altura total de $25\\text{ cm}$, contém água até a marca de $15\\text{ cm}$ de altura. Três esferas metálicas maciças idênticas, cada uma de raio $3\\text{ cm}$, são mergulhadas cuidadosamente até ficarem totalmente submersas no fundo do cilindro.\n\nDesprezando-se eventuais respingos, de quantos centímetros o nível da água **subirá** após a imersão das três esferas?",
+    "options": {
+      "A": "$1\\text{ cm}$",
+      "B": "$3\\text{ cm}$",
+      "C": "$4\\text{ cm}$",
+      "D": "$6\\text{ cm}$",
+      "E": "$18\\text{ cm}$"
+    },
+    "correctAnswer": "B",
+    "explanation": "Pelo Princípio de Arquimedes, o volume de água deslocado para cima (uma fatia cilíndrica de raio $R = 6\\text{ cm}$ e altura $\\Delta h$) é igual à soma dos volumes das três esferas submersas.\n\n1. **Volume das $3$ esferas ($V_{\\text{esf}} = \\frac{4}{3}\\pi r^3$):**\n$$V_{\\text{3 esf}} = 3 \\cdot \\left(\\frac{4}{3}\\pi \\cdot 3^3\\right) = 4\\pi \\cdot 27 = 108\\pi\\text{ cm}^3$$\n\n2. **Volume da coluna de água elevada no cilindro:**\n$$V_{\\text{desl}} = \\pi R^2 \\cdot \\Delta h = \\pi \\cdot 6^2 \\cdot \\Delta h = 36\\pi \\cdot \\Delta h$$\n\n3. **Igualando os volumes:**\n$$36\\pi \\cdot \\Delta h = 108\\pi \\implies \\Delta h = \\frac{108}{36} = 3\\text{ cm}$$\n\nComo a nova altura será $15 + 3 = 18\\text{ cm} < 25\\text{ cm}$, não há transbordamento. Portanto, o nível subirá **$3\\text{ cm}$**.\n\n**Por que as outras falham:** (A) calcula o deslocamento de apenas $1$ esfera em vez de $3$; (E) responde a altura **final** ($18\\text{ cm}$) em vez da **variação** ($3\\text{ cm}$) pedida pelo enunciado; (C) e (D) erram a fórmula da esfera ($\\frac{4}{3}\\pi r^3$).",
+    "tip": "Leia com atenção o verbo final em questões de deslocamento de líquido: \"qual será a **nova altura**\" ($h_0 + \\Delta h$) é diferente de \"de quanto **subirá**\" ($\\Delta h$)."
+  },
+  {
+    "id": "orig-mat-23",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Estatística",
+    "subtopic": "Média ponderada e mediana em tabela de frequências",
+    "difficulty": "facil",
+    "statement": "Uma equipe de $20$ estagiários de tecnologia realizou uma prova prática de banco de dados (com notas inteiras de $6$ a $10$), cujos resultados foram consolidados na tabela de frequências a seguir:\n\n| Nota | Número de estagiários |\n| :---: | :---: |\n| 6 | 3 |\n| 7 | 5 |\n| 8 | 6 |\n| 9 | 4 |\n| 10 | 2 |\n\nA média aritmética e a mediana das notas obtidas por essa equipe são, respectivamente,",
+    "options": {
+      "A": "$8,00$ e $8,0$.",
+      "B": "$7,85$ e $7,5$.",
+      "C": "$7,50$ e $8,0$.",
+      "D": "$8,00$ e $7,85$.",
+      "E": "$7,85$ e $8,0$."
+    },
+    "correctAnswer": "E",
+    "explanation": "1. **Média aritmética ponderada** (pelas frequências):\n$$\\bar{x} = \\frac{6(3) + 7(5) + 8(6) + 9(4) + 10(2)}{3 + 5 + 6 + 4 + 2} = \\frac{18 + 35 + 48 + 36 + 20}{20} = \\frac{157}{20} = 7,85$$\n\n2. **Mediana:**\nComo há $N = 20$ dados (número par), a mediana é a média aritmética entre o **10º** e o **11º** valores em ordem crescente. Observando as frequências acumuladas:\n- Posições $1$ a $3$: nota $6$\n- Posições $4$ a $8$: nota $7$ ($3 + 5 = 8$)\n- Posições $9$ a $14$: nota $8$ ($8 + 6 = 14$)\n\nTanto o 10º quanto o 11º estagiário tiraram nota $8$. Logo:\n$$\\text{Mediana} = \\frac{8 + 8}{2} = 8,0$$\n\n**Por que as outras falham:** (A) calcula a média simples das 5 notas distintas $\\frac{6+7+8+9+10}{5} = 8,0$ ignorando os pesos; (B) e (C) erram a soma ou a posição central; (D) inverte a ordem solicitada.",
+    "tip": "Em tabelas de frequência, use sempre a **frequência acumulada** para localizar a posição $\\frac{N}{2}$ (e $\\frac{N}{2}+1$ se $N$ for par) sem precisar listar todos os números."
+  },
+  {
+    "id": "orig-mat-24",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Análise Combinatória",
+    "subtopic": "Princípio Fundamental da Contagem com restrições",
+    "difficulty": "media",
+    "statement": "Para reforçar a segurança de um laboratório de redes, o administrador configurou um gerador de códigos de acesso de $5$ caracteres compostos por **$2$ letras distintas** escolhidas apenas entre as $5$ vogais do alfabeto (A, E, I, O, U), seguidas por **$3$ algarismos distintos** escolhidos de $0$ a $9$, com a exigência de que o **último algarismo seja par** ($0, 2, 4, 6$ ou $8$).\n\nQuantos códigos de acesso diferentes podem ser gerados seguindo todas essas regras?",
+    "options": {
+      "A": "$7\\,200$",
+      "B": "$3\\,600$",
+      "C": "$9\\,000$",
+      "D": "$12\\,500$",
+      "E": "$14\\,400$"
+    },
+    "correctAnswer": "A",
+    "explanation": "Aplicamos o Princípio Fundamental da Contagem (PFC), **sempre começando pelas posições com restrição**:\n\n1. **Escolha das $2$ vogais distintas:**\n- 1ª letra: $5$ opções\n- 2ª letra: $4$ opções (não pode repetir a 1ª)\nTotal para as letras: $5 \\times 4 = 20$.\n\n2. **Escolha dos $3$ algarismos distintos (terminando em par):**\n- **Último algarismo** (restrição — deve ser par: $0, 2, 4, 6, 8$): $5$ opções\n- **1º algarismo** (qualquer dos $10$, exceto o já usado no final): $9$ opções\n- **2º algarismo** (qualquer dos $10$, exceto os $2$ já usados): $8$ opções\nTotal para os algarismos: $9 \\times 8 \\times 5 = 360$.\n\n3. **Total de códigos:**\n$$20 \\times 360 = 7\\,200$$\n\n**Por que as outras falham:** (C) permite vogais repetidas ($25 \\times 360 = 9\\,000$); (D) permite repetições em letras e algarismos ($25 \\times 10 \\times 10 \\times 5 = 12\\,500$); (E) esquece a restrição de o último algarismo ser par ($20 \\times 720 = 14\\,400$); (B) divide indevidamente por $2$.",
+    "tip": "No PFC com elementos distintos e restrições, preencha **primeiro** a casa restrita (aqui, o último dígito par) e só depois complete as demais casas."
+  },
+  {
+    "id": "orig-mat-25",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Análise Combinatória",
+    "subtopic": "Combinação simples e formação de comissões",
+    "difficulty": "media",
+    "statement": "A coordenação de uma unidade da FATEC precisa formar uma comissão organizadora com $4$ integrantes para a Semana de Tecnologia, selecionando candidatos dentre $5$ professores e $4$ estudantes voluntários. Para garantir representatividade paritária, a comissão deverá conter **exatamente $2$ professores e $2$ estudantes**.\n\nDe quantas maneiras distintas essa comissão pode ser formada?",
+    "options": {
+      "A": "$16$",
+      "B": "$40$",
+      "C": "$126$",
+      "D": "$60$",
+      "E": "$240$"
+    },
+    "correctAnswer": "D",
+    "explanation": "Como não há cargos distintos dentro da comissão, a ordem de escolha dos membros não importa — trata-se de **Combinação Simples**.\n\n1. **Escolha de $2$ professores dentre $5$:**\n$$C_{5,2} = \\binom{5}{2} = \\frac{5 \\times 4}{2 \\times 1} = 10$$\n\n2. **Escolha de $2$ estudantes dentre $4$:**\n$$C_{4,2} = \\binom{4}{2} = \\frac{4 \\times 3}{2 \\times 1} = 6$$\n\n3. **Combinando as duas escolhas independentes (conectivo \"e\" $\\implies$ multiplicação):**\n$$\\text{Total} = 10 \\times 6 = 60$$\n\n**Por que as outras falham:** (A) soma $10 + 6 = 16$ em vez de multiplicar (erro clássico entre princípio aditivo e multiplicativo!); (C) calcula $\\binom{9}{4} = 126$, ignorando a restrição de paridade; (E) usa arranjo em vez de combinação ($20 \\times 12 = 240$); (B) erra a fórmula binomial.",
+    "tip": "Comissão sem cargos diferenciados = **Combinação** ($C_{n,p}$); escolhas simultâneas (\"2 professores **e** 2 estudantes\") sempre se **multiplicam**."
+  },
+  {
+    "id": "orig-mat-26",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "subtopic": "Probabilidade condicional em tabela de contingência",
+    "difficulty": "dificil",
+    "statement": "Uma montadora automotiva submeteu $200$ sensores de estacionamento provenientes de duas fornecedoras (Fábrica X e Fábrica Y) a um rigoroso teste de bancada, obtendo o relatório a seguir:\n\n| Origem | Aprovados | Defeituosos | Total |\n| :--- | :---: | :---: | :---: |\n| Fábrica X | 114 | 6 | 120 |\n| Fábrica Y | 70 | 10 | 80 |\n| **Total** | **184** | **16** | **200** |\n\nSorteando-se aleatoriamente um sensor **dentre aqueles que apresentaram defeito**, qual é a probabilidade de que ele tenha sido produzido pela Fábrica Y?",
+    "options": {
+      "A": "$5,0\\%$",
+      "B": "$12,5\\%$",
+      "C": "$62,5\\%$",
+      "D": "$37,5\\%$",
+      "E": "$40,0\\%$"
+    },
+    "correctAnswer": "C",
+    "explanation": "A expressão **\"dentre aqueles que apresentaram defeito\"** reduz o espaço amostral exclusivamente à coluna dos sensores defeituosos — trata-se de **probabilidade condicional** $P(Y \\mid \\text{Defeito})$.\n\n- **Total de sensores defeituosos (novo universo):** $6 + 10 = 16$\n- **Sensores defeituosos vindos da Fábrica Y (casos favoráveis):** $10$\n\nLogo:\n$$P(Y \\mid \\text{Defeito}) = \\frac{10}{16} = \\frac{5}{8} = 0,625 = 62,5\\%$$\n\n**Por que as outras falham:** (A) calcula a probabilidade conjunta sobre todos os $200$ sensores ($10/200 = 5\\%$); (B) inverte a condição e calcula $P(\\text{Defeito} \\mid Y) = 10/80 = 12,5\\%$ — pegadinha muito frequente!; (D) calcula a probabilidade complementar de ser da Fábrica X ($6/16 = 37,5\\%$); (E) calcula apenas a participação da Fábrica Y no lote ($80/200 = 40\\%$).",
+    "tip": "Em tabelas de contingência, sublinhe a restrição (\"sabendo que...\", \"dentre os...\"): ela define exatamente qual linha ou coluna vira o seu denominador!"
+  },
+  {
+    "id": "orig-mat-27",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Progressões (PA e PG)",
+    "subtopic": "Progressão aritmética — soma dos termos",
+    "difficulty": "facil",
+    "statement": "Um programa municipal de arborização urbana plantou $120$ mudas nativas no primeiro mês de execução e estabeleceu a meta de plantar, a cada mês seguinte, $30$ mudas a mais do que no mês imediatamente anterior (isto é, $150$ mudas no 2º mês, $180$ no 3º mês, e assim sucessivamente).\n\nCumprindo-se rigorosamente essa meta, qual será o número **total acumulado** de mudas plantadas ao final dos primeiros $12$ meses do programa?",
+    "options": {
+      "A": "$450$",
+      "B": "$3\\,420$",
+      "C": "$3\\,060$",
+      "D": "$3\\,600$",
+      "E": "$3\\,780$"
+    },
+    "correctAnswer": "B",
+    "explanation": "A quantidade mensal de mudas forma uma **Progressão Aritmética (PA)** com primeiro termo $a_1 = 120$, razão $r = 30$ e número de termos $n = 12$.\n\n1. **Quantidade plantada no 12º mês ($a_{12}$):**\n$$a_{12} = a_1 + (12 - 1)r = 120 + 11 \\times 30 = 120 + 330 = 450\\text{ mudas}$$\n\n2. **Soma total acumulada nos $12$ meses ($S_{12}$):**\n$$S_{12} = \\frac{(a_1 + a_{12}) \\cdot n}{2} = \\frac{(120 + 450) \\times 12}{2} = 570 \\times 6 = 3\\,420\\text{ mudas}$$\n\n**Por que as outras falham:** (A) fornece apenas $a_{12} = 450$ (pegadinha de quem não lê \"total acumulado\"); (C) erra usando $n = 11$ ou $a_{12} = 390$; (D) calcula $a_{12} = 120 + 12 \\times 30 = 480$ em vez de $11 \\times 30$ ($\\frac{600 \\times 12}{2} = 3\\,600$); (E) erra a fórmula da soma.",
+    "tip": "Atenção redobrada ao final de questões de PA: confirme se a banca pediu o valor **no** $n$-ésimo período ($a_n$) ou o **total acumulado** até o $n$-ésimo período ($S_n$)."
+  },
+  {
+    "id": "orig-mat-28",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Progressões (PA e PG)",
+    "subtopic": "Progressão geométrica — soma finita",
+    "difficulty": "media",
+    "statement": "Para divulgar uma feira de estágios, a comissão estudantil lançou uma corrente digital: no 1º dia, $4$ estudantes receberam e compartilharam o convite oficial. A partir do 2º dia, cada estudante alcançado no dia anterior indicou exatamente $3$ novos colegas (sem repetições), de modo que o número de novos estudantes alcançados a cada dia seguiu uma progressão geométrica ($4, 12, 36, \\dots$).\n\nMantendo-se esse padrão sem sobreposições, qual foi o número **total acumulado** de estudantes alcançados ao final do 5º dia?",
+    "options": {
+      "A": "$484$",
+      "B": "$324$",
+      "C": "$480$",
+      "D": "$488$",
+      "E": "$972$"
+    },
+    "correctAnswer": "A",
+    "explanation": "Temos uma **Progressão Geométrica (PG)** com $a_1 = 4$, razão $q = 3$ e $n = 5$ dias.\n\n**Método 1 — Fórmula da soma de PG finita:**\n$$S_n = a_1 \\cdot \\frac{q^n - 1}{q - 1}$$\n$$S_5 = 4 \\cdot \\frac{3^5 - 1}{3 - 1} = 4 \\cdot \\frac{243 - 1}{2} = 2 \\times 242 = 484$$\n\n**Método 2 — Soma direta dos $5$ dias (ótima conferência!):**\n- Dia 1: $4$\n- Dia 2: $12$\n- Dia 3: $36$\n- Dia 4: $108$\n- Dia 5: $324$\n$$S_5 = 4 + 12 + 36 + 108 + 324 = 484$$\n\n**Por que as outras falham:** (B) calcula apenas os novos alcançados no 5º dia ($a_5 = 324$); (C) esquece de somar os $4$ estudantes iniciais do 1º dia ($484 - 4 = 480$); (D) soma $+1$ em vez de $-1$ no numerador ($4 \\cdot \\frac{244}{2} = 488$); (E) esquece de dividir por $q - 1 = 2$ (ou calcula $a_6$).",
+    "tip": "Quando o número de termos da PG é pequeno ($n \\le 6$), listar e somar os termos no rascunho leva 15 segundos e serve como prova real infalível da fórmula $S_n$."
+  },
+  {
+    "id": "orig-mat-29",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Equações e Sistemas Lineares",
+    "subtopic": "Sistema linear 2×2 contextualizado",
+    "difficulty": "facil",
+    "statement": "Na abertura de um congresso regional de inovação tecnológica, foram vendidos exatamente $350$ ingressos, divididos apenas entre as categorias *Estudante* (vendido a R$ 20,00) e *Profissional* (vendido a R$ 50,00). Ao encerrar a bilheteria, a organização contabilizou uma arrecadação total de R$ 11.200,00.\n\nQuantos ingressos da categoria **Profissional** foram vendidos nesse evento?",
+    "options": {
+      "A": "$120$",
+      "B": "$175$",
+      "C": "$210$",
+      "D": "$140$",
+      "E": "$224$"
+    },
+    "correctAnswer": "D",
+    "explanation": "Sejam $E$ a quantidade de ingressos *Estudante* e $P$ a quantidade de ingressos *Profissional*. Montamos o sistema linear:\n$$\\begin{cases} E + P = 350 \\\\ 20E + 50P = 11\\,200 \\end{cases}$$\n\nSimplificando a segunda equação dividindo-a por $10$:\n$$2E + 5P = 1\\,120$$\n\nIsolando $E = 350 - P$ na primeira equação e substituindo na segunda:\n$$2(350 - P) + 5P = 1\\,120$$\n$$700 - 2P + 5P = 1\\,120 \\implies 3P = 420 \\implies P = 140$$\n\n**Prova real:** $E = 350 - 140 = 210$; receita $= 210 \\times 20 + 140 \\times 50 = 4\\,200 + 7\\,000 = 11\\,200$ (exato!).\n\n**Por que as outras falham:** (C) responde o número de ingressos *Estudante* ($210$) — pegadinha clássica de trocar a incógnita final!; (B) divide $350$ igualmente por $2$; (E) divide $11\\,200 / 50 = 224$ como se todos fossem profissionais; (A) erra na subtração.",
+    "tip": "Após resolver um sistema linear, releia a última frase para conferir **qual** das duas variáveis ($E$ ou $P$) foi pedida — a banca quase sempre coloca a outra variável como distrator!"
+  },
+  {
+    "id": "orig-mat-30",
+    "source": "inedita",
+    "subject": "Matemática",
+    "topic": "Equações e Sistemas Lineares",
+    "subtopic": "Problemas de mistura e concentração",
+    "difficulty": "dificil",
+    "statement": "Um laboratório precisa preparar exatamente $40\\text{ L}$ de uma solução higienizadora contendo $35\\%$ de álcool em volume. Para isso, o técnico dispõe de dois estoques: a **Solução A**, com concentração de $20\\%$ de álcool, e a **Solução B**, com concentração de $60\\%$ de álcool.\n\nMisturando apenas essas duas soluções, sem perdas de volume, quantos litros da **Solução B** deverão ser utilizados?",
+    "options": {
+      "A": "$10\\text{ L}$",
+      "B": "$16\\text{ L}$",
+      "C": "$20\\text{ L}$",
+      "D": "$25\\text{ L}$",
+      "E": "$15\\text{ L}$"
+    },
+    "correctAnswer": "E",
+    "explanation": "Sejam $x$ o volume (em litros) da Solução A e $y$ o volume (em litros) da Solução B.\n\n1. **Conservação do volume total:**\n$$x + y = 40 \\implies x = 40 - y$$\n\n2. **Conservação do volume de álcool puro:**\nA mistura final de $40\\text{ L}$ a $35\\%$ conterá $0,35 \\times 40 = 14\\text{ L}$ de álcool puro. Logo:\n$$0,20x + 0,60y = 14$$\n\nSubstituindo $x = 40 - y$:\n$$0,20(40 - y) + 0,60y = 14$$\n$$8 - 0,20y + 0,60y = 14 \\implies 0,40y = 6 \\implies y = \\frac{6}{0,40} = 15\\text{ L}$$\n\n**Prova real:** $x = 25\\text{ L}$ e $y = 15\\text{ L}$. Álcool total $= 0,20(25) + 0,60(15) = 5 + 9 = 14\\text{ L}$, e $\\dfrac{14}{40} = 0,35 = 35\\%$.\n\n**Por que as outras falham:** (D) informa o volume da **Solução A** ($25\\text{ L}$) em vez da Solução B; (C) pressupõe mistura em partes iguais (o que daria média $40\\%$, não $35\\%$); (A) e (B) resultam de erros algébricos.",
+    "tip": "Em problemas de mistura, monte sempre duas equações: uma para a **quantidade total** ($x + y = V$) e outra para a **substância pura** ($c_1 x + c_2 y = c_f V$)."
+  },
+  {
+    "id": "orig-log-01",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Equivalências Lógicas",
+    "subtopic": "Contrapositiva da condicional",
+    "difficulty": "facil",
+    "statement": "A política de segurança da informação de uma empresa estabelece a seguinte regra condicional:\n\n> *\"Se o colaborador ativar a autenticação em dois fatores, então sua conta estará protegida contra acessos indevidos.\"*\n\nUma afirmação **logicamente equivalente** à regra apresentada é:",
+    "options": {
+      "A": "Se a conta do colaborador estiver protegida contra acessos indevidos, então ele ativou a autenticação em dois fatores.",
+      "B": "Se o colaborador não ativar a autenticação em dois fatores, então sua conta não estará protegida contra acessos indevidos.",
+      "C": "Se a conta do colaborador não estiver protegida contra acessos indevidos, então ele não ativou a autenticação em dois fatores.",
+      "D": "O colaborador ativou a autenticação em dois fatores e sua conta não está protegida contra acessos indevidos.",
+      "E": "O colaborador ativa a autenticação em dois fatores e sua conta está protegida contra acessos indevidos."
+    },
+    "correctAnswer": "C",
+    "explanation": "Seja $P$: \"o colaborador ativar a autenticação em dois fatores\" e $Q$: \"sua conta estará protegida contra acessos indevidos\". A proposição original tem a forma condicional $P \\to Q$.\n\nPela **equivalência contrapositiva**, uma condicional é logicamente equivalente a inverter a ordem das proposições e negar ambas:\n$$P \\to Q \\;\\equiv\\; \\neg Q \\to \\neg P$$\n\nTraduzindo $\\neg Q \\to \\neg P$ para o português:\n*\"Se a conta do colaborador **não** estiver protegida contra acessos indevidos, então ele **não** ativou a autenticação em dois fatores.\"* — exatamente a alternativa **(C)**.\n\n**Por que as outras falham:** (A) é a **recíproca** ($Q \\to P$), que NÃO é equivalente; (B) é a **inversa** ($\\neg P \\to \\neg Q$), também NÃO equivalente (apenas nega sem inverter!); (D) é a **negação** ($P \\land \\neg Q$), de valor lógico oposto; (E) é uma conjunção ($P \\land Q$), mais restritiva.",
+    "tip": "Para a equivalência contrapositiva de $P \\to Q$, lembre-se da dupla ação: **inverte e nega** ($\\neg Q \\to \\neg P$). Só inverter ou só negar **nunca** gera equivalência!"
+  },
+  {
+    "id": "orig-log-02",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Equivalências Lógicas",
+    "subtopic": "Equivalência entre condicional e disjunção",
+    "difficulty": "media",
+    "statement": "No regulamento de um programa de bolsas de iniciação tecnológica, consta a seguinte cláusula:\n\n> *\"Se o bolsista não entregar o relatório parcial no prazo, então a bolsa será suspensa.\"*\n\nAssinale a alternativa que apresenta uma proposição **logicamente equivalente** a essa cláusula.",
+    "options": {
+      "A": "O bolsista entrega o relatório parcial no prazo ou a bolsa será suspensa.",
+      "B": "O bolsista não entrega o relatório parcial no prazo ou a bolsa não será suspensa.",
+      "C": "O bolsista entrega o relatório parcial no prazo e a bolsa não será suspensa.",
+      "D": "Se a bolsa for suspensa, então o bolsista não entregou o relatório parcial no prazo.",
+      "E": "Se o bolsista entregar o relatório parcial no prazo, então a bolsa não será suspensa."
+    },
+    "correctAnswer": "A",
+    "explanation": "Considere as proposições simples:\n- $E$: \"o bolsista entrega o relatório parcial no prazo\"\n- $S$: \"a bolsa será suspensa\"\n\nA cláusula original é escrita simbolicamente como:\n$$\\neg E \\to S$$\n\nUsando a equivalência fundamental da condicional em forma de disjunção ($A \\to B \\equiv \\neg A \\lor B$ — conhecida no mnemônico **\"NEyMAr\"**: **NE**ga a primeira, troca por **ou**, **MA**ntém a segunda):\n$$\\neg E \\to S \\;\\equiv\\; \\neg(\\neg E) \\lor S \\;\\equiv\\; E \\lor S$$\n\nEm linguagem natural: *\"O bolsista entrega o relatório parcial no prazo **ou** a bolsa será suspensa.\"* — alternativa **(A)**.\n\n**Por que as outras falham:** (B) mantém a primeira e nega a segunda ($\\neg E \\lor \\neg S$); (C) usa conectivo \"e\" ($E \\land \\neg S$); (D) é a recíproca ($S \\to \\neg E$); (E) é a inversa ($E \\to \\neg S$).",
+    "tip": "Quando não houver contrapositiva entre as alternativas de uma condicional $A \\to B$, aplique imediatamente o truque $\\neg A \\lor B$ (\"nega a 1ª, troca por OU, mantém a 2ª\")!"
+  },
+  {
+    "id": "orig-log-03",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Negação de Proposições",
+    "subtopic": "Negação da condicional",
+    "difficulty": "media",
+    "statement": "Durante uma reunião de planejamento, o líder técnico afirmou à equipe:\n\n> *\"Se todos os testes automatizados forem aprovados, então publicaremos a atualização na sexta-feira.\"*\n\nPassada a semana, verificou-se que a afirmação do líder técnico foi **falsa**. Diante disso, pode-se concluir com certeza que",
+    "options": {
+      "A": "se nem todos os testes automatizados forem aprovados, então não publicaremos a atualização na sexta-feira.",
+      "B": "nem todos os testes automatizados foram aprovados e a atualização não foi publicada na sexta-feira.",
+      "C": "todos os testes automatizados foram aprovados ou a atualização não foi publicada na sexta-feira.",
+      "D": "todos os testes automatizados foram aprovados e a atualização não foi publicada na sexta-feira.",
+      "E": "a atualização não foi publicada na sexta-feira, portanto algum teste automatizado falhou."
+    },
+    "correctAnswer": "D",
+    "explanation": "Uma proposição condicional $P \\to Q$ só é **falsa** em um único caso da tabela-verdade: quando o antecedente $P$ é **verdadeiro** e o consequente $Q$ é **falso** (regra \"Vera Fischer é Falsa\").\n\nPortanto, a negação lógica da condicional é uma **conjunção** (mnemônico **\"MANÉ\"**: **MA**ntém a primeira **E** **NE**ga a segunda):\n$$\\neg(P \\to Q) \\;\\equiv\\; P \\land \\neg Q$$\n\nAplicando à fala do líder técnico:\n- $P$ mantida: *\"todos os testes automatizados foram aprovados\"*\n- Conectivo: **\"e\"**\n- $\\neg Q$: *\"a atualização não foi publicada na sexta-feira\"*\n\nLogo, a alternativa **(D)** é a única necessariamente verdadeira.\n\n**Por que as outras falham:** (A) e (E) mantêm estrutura condicional (\"se... então\" / \"portanto\"), mas a negação de uma condicional **nunca** é outra condicional!; (B) nega ambas as partes; (C) troca o conectivo \"e\" por \"ou\".",
+    "tip": "A negação de \"Se $P$, então $Q$\" **jamais** usa \"Se... então\"! Ela vira sempre \"$P$ **e** não $Q$\" (a quebra da promessa)."
+  },
+  {
+    "id": "orig-log-04",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Negação de Proposições",
+    "subtopic": "Negação de quantificadores e Leis de De Morgan",
+    "difficulty": "facil",
+    "statement": "Ao finalizar a inspeção de equipamentos eletrônicos, um engenheiro de qualidade emitiu o seguinte parecer:\n\n> *\"Todo sensor aprovado no lote passou pelo teste térmico e possui certificado digital.\"*\n\nA negação lógica correta desse parecer é:",
+    "options": {
+      "A": "Nenhum sensor aprovado no lote passou pelo teste térmico ou possui certificado digital.",
+      "B": "Existe pelo menos um sensor aprovado no lote que não passou pelo teste térmico ou não possui certificado digital.",
+      "C": "Existe pelo menos um sensor aprovado no lote que não passou pelo teste térmico e não possui certificado digital.",
+      "D": "Todo sensor aprovado no lote não passou pelo teste térmico ou não possui certificado digital.",
+      "E": "Existe pelo menos um sensor reprovado no lote que não passou pelo teste térmico nem possui certificado digital."
+    },
+    "correctAnswer": "B",
+    "explanation": "Precisamos aplicar duas regras fundamentais em cadeia:\n\n1. **Negação do quantificador universal (\"Todo\"):** troca-se $\\forall$ por $\\exists$ (*\"Existe pelo menos um...\"* / *\"Algum...\"*) e nega-se o predicado:\n$$\\neg\\big(\\forall x,\\, (T(x) \\land C(x))\\big) \\;\\equiv\\; \\exists x,\\, \\neg\\big(T(x) \\land C(x)\\big)$$\n\n2. **Lei de De Morgan para a conjunção (\"e\"):** nega-se cada parte e troca-se **\"e\"** ($\\land$) por **\"ou\"** ($\\lor$):\n$$\\neg(T(x) \\land C(x)) \\;\\equiv\\; \\neg T(x) \\lor \\neg C(x)$$\n\nJuntando os dois passos, obtemos:\n*\"Existe pelo menos um sensor aprovado no lote que **não** passou pelo teste térmico **ou** **não** possui certificado digital.\"* — alternativa **(B)**.\n\n**Por que as outras falham:** (A) e (D) cometem o erro clássico de negar \"Todo\" usando \"Nenhum\" ou \"Todo... não\"; (C) nega o quantificador corretamente, mas esquece de aplicar De Morgan no conectivo \"e\"; (E) altera indevidamente o conjunto de referência (\"aprovado\" para \"reprovado\").",
+    "tip": "Para derrubar a afirmação \"Todo $X$ tem $A$ e $B$\", basta exibir **um único** $X$ que falhe em $A$ **ou** falhe em $B$ (não precisa falhar nos dois!)."
+  },
+  {
+    "id": "orig-log-05",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Tabela-Verdade e Valoração Lógica",
+    "subtopic": "Dedução por proposições compostas",
+    "difficulty": "dificil",
+    "statement": "Em um sistema de automação industrial, o estado (ligado ou desligado) de três dispositivos — **Alerta ($A$)**, **Bomba ($B$)** e **Caldeira ($C$)** — obedece simultaneamente às seguintes três regras de segurança, todas verdadeiras:\n\n- **I.** Se a Caldeira está ligada, então a Bomba está ligada.\n- **II.** Ou o Alerta está ligado ou a Bomba está ligada, mas não ambos.\n- **III.** O Alerta está desligado se, e somente se, a Caldeira está desligada.\n\nCom base exclusivamente nessas regras, conclui-se necessariamente que, em funcionamento normal,",
+    "options": {
+      "A": "o Alerta está ligado, a Bomba está desligada e a Caldeira está ligada.",
+      "B": "o Alerta está ligado, a Bomba está ligada e a Caldeira está desligada.",
+      "C": "o Alerta está desligado, a Bomba está desligada e a Caldeira está desligada.",
+      "D": "o Alerta está ligado, a Bomba está desligada e a Caldeira está desligada.",
+      "E": "o Alerta está desligado, a Bomba está ligada e a Caldeira está desligada."
+    },
+    "correctAnswer": "E",
+    "explanation": "Representando \"ligado\" por $V$ e \"desligado\" por $F$, as três regras correspondem a:\n- **I.** $C \\to B$\n- **II.** $A \\veebar B$ (disjunção exclusiva: $A$ e $B$ devem ter estados **opostos**)\n- **III.** $\\neg A \\leftrightarrow \\neg C$ (equivalente a $A \\leftrightarrow C$: $A$ e $C$ devem ter estados **iguais**)\n\nVamos testar as duas possibilidades para a Caldeira ($C$):\n\n- **Hipótese 1: $C = V$ (Caldeira ligada).**\n  - Pela regra **I** ($V \\to B$), obrigatoriamente $B = V$ (Bomba ligada).\n  - Pela regra **III** ($A$ e $C$ iguais), obrigatoriamente $A = V$ (Alerta ligado).\n  - Porém, com $A = V$ e $B = V$, a regra **II** ($A \\veebar B$) fica **FALSA**! Contradição.\n\n- **Hipótese 2: $C = F$ (Caldeira desligada).**\n  - Pela regra **III**, como $C = F$, temos $A = F$ (Alerta desligado).\n  - Pela regra **II**, como $A = F$ e exatamente um entre $A$ e $B$ deve estar ligado, temos $B = V$ (Bomba ligada).\n  - Conferindo a regra **I** ($C \\to B$): $F \\to V$ é **VERDADEIRA**!\n\nPortanto, a única configuração compatível é: **Alerta desligado, Bomba ligada e Caldeira desligada** — alternativa **(E)**.\n\n**Por que as outras falham:** (A) viola a regra I ($C=V, B=F$); (B) viola II e III; (C) viola II ($A=F, B=F$); (D) viola III ($A=V, C=F$).",
+    "tip": "Em sistemas de regras lógicas no estilo FATEC, teste uma hipótese binária ($C = V$ ou $C = F$) e propague as consequências até eliminar a contradição!"
+  },
+  {
+    "id": "orig-log-06",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Silogismos e Diagramas Lógicos",
+    "subtopic": "Quantificadores universais (Todo / Nenhum)",
+    "difficulty": "facil",
+    "statement": "Considere verdadeiras as duas premissas abaixo:\n\n- **Premissa 1:** Todos os desenvolvedores da equipe Alfa dominam Python.\n- **Premissa 2:** Nenhum estagiário recém-contratado domina Python.\n\nA partir exclusivamente dessas premissas, é logicamente correto concluir que",
+    "options": {
+      "A": "nenhum estagiário recém-contratado faz parte da equipe Alfa.",
+      "B": "todo profissional que domina Python faz parte da equipe Alfa.",
+      "C": "algum desenvolvedor da equipe Alfa é estagiário recém-contratado.",
+      "D": "nenhum profissional fora da equipe Alfa domina Python.",
+      "E": "existe pelo menos um estagiário recém-contratado que faz parte da equipe Alfa."
+    },
+    "correctAnswer": "A",
+    "explanation": "Representando os conjuntos por Diagramas de Euler-Venn:\n- **Premissa 1:** o conjunto $\\text{Alfa}$ está totalmente **contido** no conjunto $\\text{Python}$ ($\\text{Alfa} \\subseteq \\text{Python}$).\n- **Premissa 2:** o conjunto $\\text{Estagiários}$ é totalmente **disjunto** do conjunto $\\text{Python}$ ($\\text{Estagiários} \\cap \\text{Python} = \\emptyset$).\n\nComo o conjunto $\\text{Estagiários}$ está completamente fora de $\\text{Python}$, e $\\text{Alfa}$ está totalmente dentro de $\\text{Python}$, não pode existir nenhum elemento em comum entre $\\text{Estagiários}$ e $\\text{Alfa}$ ($\\text{Estagiários} \\cap \\text{Alfa} = \\emptyset$).\n\nLogo, **nenhum estagiário recém-contratado faz parte da equipe Alfa** — alternativa **(A)**.\n\n**Por que as outras falham:** (B) e (D) invertem a relação de inclusão (\"Todo $A$ é $B$\" **não** significa \"Todo $B$ é $A$\"); (C) e (E) contradizem diretamente a disjunção demonstrada.",
+    "tip": "Desenhe sempre os círculos mentais: \"Todo $A$ é $B$\" põe $A$ dentro de $B$, e \"Nenhum $C$ é $B$\" deixa $C$ fora de $B$ — logo $C$ também fica 100% fora de $A$."
+  },
+  {
+    "id": "orig-log-07",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Silogismos e Diagramas Lógicos",
+    "subtopic": "Quantificadores universal e existencial (Todo / Algum)",
+    "difficulty": "media",
+    "statement": "Admita como verdadeiras as duas proposições seguintes:\n\n- **I.** Todo projeto incubado no Parque Tecnológico recebe mentoria especializada.\n- **II.** Algumas startups de energia limpa são projetos incubados no Parque Tecnológico.\n\nAssinale a alternativa que apresenta uma conclusão que decorre **necessariamente** dessas duas premissas.",
+    "options": {
+      "A": "Todas as startups de energia limpa recebem mentoria especializada.",
+      "B": "Todo projeto que recebe mentoria especializada é uma startup de energia limpa.",
+      "C": "Pelo menos uma startup de energia limpa recebe mentoria especializada.",
+      "D": "Alguma startup de energia limpa não recebe mentoria especializada.",
+      "E": "Nenhum projeto fora do Parque Tecnológico recebe mentoria especializada."
+    },
+    "correctAnswer": "C",
+    "explanation": "Analisando as premissas em termos de conjuntos ($I =$ incubados, $M =$ recebem mentoria, $E =$ startups de energia limpa):\n- De **I**: $I \\subseteq M$ (todo elemento de $I$ pertence obrigatoriamente a $M$).\n- De **II**: existe pelo menos um elemento $x$ pertencente à interseção $E \\cap I$.\n\nComo esse elemento $x$ está em $I$ e todo elemento de $I$ está em $M$, concluímos obrigatoriamente que $x \\in E$ e $x \\in M$ — ou seja, **pelo menos uma startup de energia limpa recebe mentoria especializada**, exatamente a alternativa **(C)**.\n\n**Por que as outras falham:** (A) extrapola indevidamente \"algumas\" para \"todas\"; (B) e (E) invertem o sentido de inclusão de $I \\subseteq M$; **(D) é a maior pegadinha de lógica:** em lógica formal, *\"algum $X$ é $Y$\"* significa *\"pelo menos um\"* e **não** impede que todos sejam — portanto, **não** podemos garantir que exista alguma startup sem mentoria!",
+    "tip": "Cuidado extremo na FATEC: em lógica formal, \"Algum $A$ é $B$\" **nunca** autoriza concluir \"Algum $A$ não é $B$\" — \"algum\" significa apenas \"pelo menos um\"."
+  },
+  {
+    "id": "orig-log-08",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Argumentação Lógica",
+    "subtopic": "Encadeamento condicional e Modus Tollens",
+    "difficulty": "media",
+    "statement": "Em uma planta industrial automatizada, são verdadeiras todas as afirmações a seguir:\n\n1. Se a linha de montagem 1 parar, então o pedido sofrerá atraso.\n2. Se o pedido sofrer atraso, então a empresa pagará multa contratual.\n3. Se o estoque de reserva estiver completo, então a empresa não pagará multa contratual.\n4. Hoje, a linha de montagem 1 parou.\n\nConsiderando apenas essas quatro premissas, conclui-se necessariamente que",
+    "options": {
+      "A": "o estoque de reserva está completo e o pedido não sofrerá atraso.",
+      "B": "o estoque de reserva está completo, mas a empresa pagará multa contratual.",
+      "C": "o pedido sofrerá atraso, porém a empresa não pagará multa contratual.",
+      "D": "o estoque de reserva não está completo e a empresa não pagará multa contratual.",
+      "E": "o estoque de reserva não está completo e a empresa pagará multa contratual."
+    },
+    "correctAnswer": "E",
+    "explanation": "Vamos simbolizar as proposições:\n- $L$: a linha de montagem 1 parou\n- $A$: o pedido sofrerá atraso\n- $M$: a empresa pagará multa contratual\n- $E$: o estoque de reserva está completo\n\nAs premissas são: (1) $L \\to A$, (2) $A \\to M$, (3) $E \\to \\neg M$, e (4) $L$ é verdadeira.\n\nEncadeando as deduções passo a passo:\n1. De $L$ e $L \\to A$ (*Modus Ponens*): concluímos **$A$** (*o pedido sofrerá atraso*).\n2. De $A$ e $A \\to M$ (*Modus Ponens*): concluímos **$M$** (*a empresa pagará multa contratual*).\n3. Pela contrapositiva da premissa (3), $E \\to \\neg M$ equivale a $M \\to \\neg E$. Como sabemos que $M$ é verdadeira (*Modus Tollens*), concluímos **$\\neg E$** (*o estoque de reserva não está completo*).\n\nLogo, **o estoque de reserva não está completo e a empresa pagará multa contratual** — alternativa **(E)**.\n\n**Por que as outras falham:** (A), (B), (C) e (D) contradizem pelo menos uma das conclusões obrigatórias ($A$, $M$ e $\\neg E$).",
+    "tip": "Em cadeias de condicionais, comece sempre pela **premissa simples garantida** (aqui, a afirmação 4) e vá \"derrubando o dominó\" com *Modus Ponens* e contrapositiva."
+  },
+  {
+    "id": "orig-log-09",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Argumentação Lógica",
+    "subtopic": "Validade de argumentos e falácias formais",
+    "difficulty": "dificil",
+    "statement": "Um argumento dedutivo é dito **logicamente válido** quando a verdade de todas as suas premissas garante, de forma obrigatória, a verdade da sua conclusão — independentemente do conteúdo empírico.\n\nAssinale a alternativa que apresenta o único argumento **logicamente válido**.",
+    "options": {
+      "A": "Se chove forte, o trânsito fica lento. O trânsito está lento. Logo, choveu forte.",
+      "B": "Se o servidor superaquece, o alarme dispara. O alarme não disparou. Logo, o servidor não superaqueceu.",
+      "C": "Se o candidato pratica simulados, ele é aprovado. Rafael não praticou simulados. Logo, Rafael não foi aprovado.",
+      "D": "Todos os drones agrícolas são elétricos. Alguns robôs industriais são elétricos. Logo, alguns robôs industriais são drones agrícolas.",
+      "E": "O relatório está salvo na nuvem ou no servidor local (disjunção inclusiva). O relatório está salvo na nuvem. Logo, não está no servidor local."
+    },
+    "correctAnswer": "B",
+    "explanation": "Analisando a forma lógica de cada alternativa:\n\n- **(B) VÁLIDO — *Modus Tollens*:** tem estrutura $P \\to Q$, $\\neg Q \\vdash \\neg P$. Como o alarme dispara sempre que o servidor superaquece, a ausência de alarme garante necessariamente que o servidor não superaqueceu!\n\n**Por que todas as outras são falácias (inválidas):**\n- **(A) Falácia da afirmação do consequente** ($P \\to Q, Q \\nvdash P$): o trânsito pode estar lento por outro motivo (ex.: acidente), sem chuva.\n- **(C) Falácia da negação do antecedente** ($P \\to Q, \\neg P \\nvdash \\neg Q$): praticar simulados é condição suficiente, mas não única, para a aprovação.\n- **(D) Falácia do termo médio não distribuído:** $D \\subseteq E$ e $R \\cap E \\neq \\emptyset$ não impedem que $D$ e $R$ sejam conjuntos disjuntos dentro de $E$.\n- **(E) Falácia da disjunção inclusiva:** o \"ou\" inclusivo ($P \\lor Q$) permite que ambas sejam verdadeiras simultaneamente (o arquivo pode estar nos dois lugares!).",
+    "tip": "Só existem duas inferências condicionais válidas de 1 passo: **Modus Ponens** ($P \\to Q, P \\vdash Q$) e **Modus Tollens** ($P \\to Q, \\neg Q \\vdash \\neg P$). Qualquer outra combinação é falácia!"
+  },
+  {
+    "id": "orig-log-10",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Sequências e Padrões",
+    "subtopic": "Sequência numérica de segunda ordem",
+    "difficulty": "facil",
+    "statement": "Um software de monitoramento de tráfego registra o número acumulado de pacotes analisados em sucessivos ciclos de verificação, formando a seguinte sequência numérica:\n\n$$3, \\; 7, \\; 13, \\; 21, \\; 31, \\; 43, \\; \\dots$$\n\nMantendo-se a mesma regularidade lógica, qual será o **9º termo** dessa sequência?",
+    "options": {
+      "A": "$57$",
+      "B": "$73$",
+      "C": "$89$",
+      "D": "$91$",
+      "E": "$111$"
+    },
+    "correctAnswer": "D",
+    "explanation": "Observando as diferenças entre termos consecutivos:\n- $7 - 3 = 4$\n- $13 - 7 = 6$\n- $21 - 13 = 8$\n- $31 - 21 = 10$\n- $43 - 31 = 12$\n\nAs diferenças crescem de $2$ em $2$ (números pares consecutivos a partir de $4$). Continuando o padrão até o 9º termo:\n- **7º termo:** $43 + 14 = 57$\n- **8º termo:** $57 + 16 = 73$\n- **9º termo:** $73 + 18 = 91$\n\n*(Nota: o termo geral exato também pode ser escrito como $a_n = n^2 + n + 1$, dando $a_9 = 9^2 + 9 + 1 = 91$.)*\n\n**Por que as outras falham:** (A) é o 7º termo (pegadinha de parar logo no próximo termo!); (B) é o 8º termo; (E) é o 10º termo ($91 + 20 = 111$); (C) decorre de erro de soma.",
+    "tip": "Quando uma sequência não for PA nem PG direta, escreva imediatamente a linha das **diferenças entre termos vizinhos** — o padrão quase sempre aparece ali!"
+  },
+  {
+    "id": "orig-log-11",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Sequências e Padrões",
+    "subtopic": "Sequência alfanumérica",
+    "difficulty": "media",
+    "statement": "Um sistema automatizado de logística gera etiquetas de identificação combinando uma letra do alfabeto de $26$ letras (A, B, C, ..., Z) e um número inteiro, formando a sequência abaixo:\n\n$$\\text{B}2, \\; \\text{E}6, \\; \\text{H}12, \\; \\text{K}20, \\; \\text{N}30, \\; \\dots$$\n\nSeguindo rigorosamente o mesmo padrão lógico, qual será o **7º código** dessa sequência?",
+    "options": {
+      "A": "Q42",
+      "B": "T56",
+      "C": "S56",
+      "D": "T54",
+      "E": "U56"
+    },
+    "correctAnswer": "B",
+    "explanation": "Separamos a sequência em duas componentes independentes (letras e números):\n\n1. **Sequência das letras** (posições no alfabeto de $26$ letras):\n- 1º: B ($2$)\n- 2º: E ($5$)\n- 3º: H ($8$)\n- 4º: K ($11$)\n- 5º: N ($14$)\nO passo é constante e igual a $+3$ posições:\n- 6º: $14 + 3 = 17 \\to$ **Q** (O=15, P=16, Q=17)\n- 7º: $17 + 3 = 20 \\to$ **T** (R=18, S=19, T=20)\n\n2. **Sequência dos números:**\n$2, 6, 12, 20, 30, \\dots$ — diferenças consecutivas $+4, +6, +8, +10$ (ou fórmula $n(n+1)$):\n- 6º: $30 + 12 = 42$ ($6 \\times 7$)\n- 7º: $42 + 14 = 56$ ($7 \\times 8$)\n\nUnindo as duas partes, o 7º código é **T56**.\n\n**Por que as outras falham:** (A) Q42 é o **6º** código — pegadinha para quem esquece de avançar até o 7º!; (C) e (E) erram a contagem das letras no alfabeto; (D) erra a soma $42 + 14$.",
+    "tip": "Em sequências alfanuméricas, analise letras e números separadamente e escreva o trecho do alfabeto no rascunho para nunca errar a letra por $\\pm 1$ posição."
+  },
+  {
+    "id": "orig-log-12",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Sequências e Padrões",
+    "subtopic": "Padrão matricial numérico",
+    "difficulty": "media",
+    "statement": "Na grade numérica $4 \\times 3$ a seguir, em cada linha horizontal o número da terceira coluna (destacada em azul) é obtido a partir dos dois primeiros números da mesma linha por meio de uma **única regra matemática fixa**.\n\nDescobrindo essa regra, qual número deve substituir corretamente o ponto de interrogação (`?`) na quarta linha?",
+    "svgDiagram": "<svg viewBox=\"0 0 300 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Matriz numérica 4 por 3 com incógnita na quarta linha e terceira coluna\">\n  <!-- Outer frame -->\n  <rect x=\"35\" y=\"16\" width=\"230\" height=\"168\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <!-- Column 3 tint -->\n  <rect x=\"188\" y=\"17\" width=\"76\" height=\"166\" rx=\"0\" fill=\"#eff6ff\"/>\n  <!-- Highlight ? cell -->\n  <rect x=\"188\" y=\"142\" width=\"76\" height=\"41\" fill=\"#fee2e2\"/>\n  <!-- Horizontal grid -->\n  <line x1=\"35\" y1=\"58\" x2=\"265\" y2=\"58\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <line x1=\"35\" y1=\"100\" x2=\"265\" y2=\"100\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <line x1=\"35\" y1=\"142\" x2=\"265\" y2=\"142\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <!-- Vertical grid -->\n  <line x1=\"112\" y1=\"16\" x2=\"112\" y2=\"184\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <line x1=\"188\" y1=\"16\" x2=\"188\" y2=\"184\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <!-- Row 1: 2, 3, 7 -->\n  <text x=\"73\" y=\"43\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">2</text>\n  <text x=\"150\" y=\"43\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">3</text>\n  <text x=\"226\" y=\"43\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1d4ed8\">7</text>\n  <!-- Row 2: 3, 5, 14 -->\n  <text x=\"73\" y=\"85\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">3</text>\n  <text x=\"150\" y=\"85\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">5</text>\n  <text x=\"226\" y=\"85\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1d4ed8\">14</text>\n  <!-- Row 3: 4, 9, 25 -->\n  <text x=\"73\" y=\"127\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">4</text>\n  <text x=\"150\" y=\"127\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">9</text>\n  <text x=\"226\" y=\"127\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1d4ed8\">25</text>\n  <!-- Row 4: 6, 8, ? -->\n  <text x=\"73\" y=\"169\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">6</text>\n  <text x=\"150\" y=\"169\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#0f172a\">8</text>\n  <text x=\"226\" y=\"169\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#b20000\">?</text>\n</svg>",
+    "options": {
+      "A": "$44$",
+      "B": "$48$",
+      "C": "$54$",
+      "D": "$38$",
+      "E": "$70$"
+    },
+    "correctAnswer": "A",
+    "explanation": "Testando operações entre a 1ª coluna ($a$) e a 2ª coluna ($b$) para gerar a 3ª coluna ($c$), observe o padrão $c = a^2 + b$:\n\n- **Linha 1:** $2^2 + 3 = 4 + 3 = 7$ ✓\n- **Linha 2:** $3^2 + 5 = 9 + 5 = 14$ ✓\n- **Linha 3:** $4^2 + 9 = 16 + 9 = 25$ ✓\n\nAplicando exatamente a mesma lei à **Linha 4** ($a = 6$, $b = 8$):\n$$? = 6^2 + 8 = 36 + 8 = 44$$\n\n**Por que as outras falham:** (B) calcula apenas o produto $6 \\times 8 = 48$ (que falha nas linhas anteriores, pois $2 \\times 3 = 6 \\neq 7$); (C) calcula $6 \\times 8 + 6 = 54$ (também falha na linha 1: $6 + 2 = 8 \\neq 7$); (E) calcula $8^2 + 6 = 70$ invertendo as colunas; (D) decorre de erro aritmético.",
+    "tip": "Em matrizes lógicas, nunca confie numa regra que funciona apenas na primeira linha — valide a hipótese obrigatoriamente em **todas** as linhas conhecidas."
+  },
+  {
+    "id": "orig-log-13",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Sequências e Padrões",
+    "subtopic": "Padrão visual geométrico",
+    "difficulty": "dificil",
+    "statement": "Um arquiteto projeta uma sequência de mosaicos quadrados formados por ladrilhos quadrados idênticos: os ladrilhos da borda externa são **cinzas** e todos os ladrilhos do interior são **brancos**, conforme mostram as três primeiras figuras da sequência.\n\nMantendo-se exatamente esse padrão construtivo, uma figura avançada dessa sequência utilizou exatamente **$64$ ladrilhos cinzas** em sua borda. Quantos **ladrilhos brancos** compõem o interior dessa mesma figura?",
+    "svgDiagram": "<svg viewBox=\"0 0 390 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sequência de três mosaicos quadrados com borda cinza e miolo branco\">\n  <rect x=\"24\" y=\"42\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"42\" y=\"42\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"60\" y=\"42\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"24\" y=\"60\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"42\" y=\"60\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"60\" y=\"60\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"24\" y=\"78\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"42\" y=\"78\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"60\" y=\"78\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"51\" y=\"136\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Figura 1</text>\n  <rect x=\"122\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"140\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"158\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"176\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"122\" y=\"51\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"140\" y=\"51\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"158\" y=\"51\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"176\" y=\"51\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"122\" y=\"69\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"140\" y=\"69\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"158\" y=\"69\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"176\" y=\"69\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"122\" y=\"87\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"140\" y=\"87\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"158\" y=\"87\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"176\" y=\"87\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"158\" y=\"136\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Figura 2</text>\n  <rect x=\"238\" y=\"24\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"256\" y=\"24\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"274\" y=\"24\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"292\" y=\"24\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"310\" y=\"24\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"238\" y=\"42\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"256\" y=\"42\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"274\" y=\"42\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"292\" y=\"42\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"310\" y=\"42\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"238\" y=\"60\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"256\" y=\"60\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"274\" y=\"60\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"292\" y=\"60\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"310\" y=\"60\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"238\" y=\"78\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"256\" y=\"78\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"274\" y=\"78\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"292\" y=\"78\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"310\" y=\"78\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"238\" y=\"96\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"256\" y=\"96\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"274\" y=\"96\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"292\" y=\"96\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"310\" y=\"96\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"283\" y=\"136\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Figura 3</text>\n  <text x=\"360\" y=\"75\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#475569\">…</text>\n</svg>",
+    "options": {
+      "A": "$169$",
+      "B": "$196$",
+      "C": "$225$",
+      "D": "$256$",
+      "E": "$289$"
+    },
+    "correctAnswer": "C",
+    "explanation": "Analisando o padrão de crescimento em função do índice $n$ da figura:\n\n| Figura ($n$) | Lado total | Ladrilhos brancos | Ladrilhos cinzas (borda) |\n| :---: | :---: | :---: | :---: |\n| $1$ | $3$ | $1^2 = 1$ | $3^2 - 1^2 = 8$ |\n| $2$ | $4$ | $2^2 = 4$ | $4^2 - 2^2 = 12$ |\n| $3$ | $5$ | $3^2 = 9$ | $5^2 - 3^2 = 16$ |\n| $n$ | $n + 2$ | $n^2$ | $(n+2)^2 - n^2 = 4n + 4$ |\n\nNote que a borda cinza é formada pelos $4$ lados de comprimento $n$ encostados no miolo branco **mais os $4$ ladrilhos dos cantos**, totalizando $4n + 4$.\n\nIgualando a quantidade de ladrilhos cinzas a $64$:\n$$4n + 4 = 64 \\implies 4n = 60 \\implies n = 15$$\n\nPortanto, trata-se da **Figura 15** (quadrado total $17 \\times 17$), cujo miolo branco possui:\n$$n^2 = 15^2 = 225\\text{ ladrilhos brancos}$$\n\n**Prova real:** total $= 17^2 = 289$; brancos $= 225$; cinzas $= 289 - 225 = 64$.\n\n**Por que as outras falham:** (D) cai na armadilha clássica de fazer $64 / 4 = 16$ e elevar ao quadrado ($16^2 = 256$), esquecendo os $4$ cantos da borda!; (E) informa o total de ladrilhos ($17^2 = 289$); (A) e (B) erram o valor de $n$.",
+    "tip": "Em padrões de molduras quadradas, sempre desconte os **$4$ cantos** antes de dividir o número de peças da borda por $4$!"
+  },
+  {
+    "id": "orig-log-14",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Verdades e Mentiras",
+    "subtopic": "Identificação por contradição entre declarações",
+    "difficulty": "media",
+    "statement": "Quatro técnicos de suporte — Daniel, Eduarda, Fábio e Gabriela — estavam na sala de servidores quando exatamente **um deles** apagou por engano um arquivo de configuração. Ao serem ouvidos pelo supervisor, fizeram as seguintes declarações:\n\n- **Daniel:** *\"Foi o Fábio.\"*\n- **Eduarda:** *\"Não fui eu.\"*\n- **Fábio:** *\"Foi a Gabriela.\"*\n- **Gabriela:** *\"O Fábio está mentindo.\"*\n\nSabendo que **apenas um** dos quatro técnicos disse a verdade (e os outros três mentiram), conclui-se corretamente que quem apagou o arquivo e quem disse a verdade foram, respectivamente,",
+    "options": {
+      "A": "Daniel e Gabriela.",
+      "B": "Fábio e Daniel.",
+      "C": "Gabriela e Fábio.",
+      "D": "Eduarda e Daniel.",
+      "E": "Eduarda e Gabriela."
+    },
+    "correctAnswer": "E",
+    "explanation": "A chave mais rápida para questões de Verdades e Mentiras é procurar um **par de declarações contraditórias**!\n\nObserve as falas de **Fábio** (*\"Foi a Gabriela\"*) e **Gabriela** (*\"O Fábio está mentindo\"*): elas são diretamente opostas, logo **exatamente uma** delas é verdadeira e a outra é falsa.\n\nComo o enunciado informa que há **apenas $1$ verdade** dentre os quatro técnicos, essa única verdade já está obrigatoriamente entre Fábio e Gabriela! Consequentemente, **Daniel e Eduarda estão mentindo**:\n- Como **Eduarda mente** ao dizer *\"Não fui eu\"*, concluímos imediatamente que **foi Eduarda quem apagou o arquivo**!\n- Sabendo que a culpada é Eduarda, verificamos o par contraditório: Fábio disse *\"Foi a Gabriela\"* (MENTIRA), logo **Gabriela** disse a **VERDADE** ao afirmar que Fábio está mentindo!\n\nConferência geral (culpada = Eduarda): Daniel (F), Eduarda (F), Fábio (F), Gabriela (V) — exatamente $1$ verdade!\n\n**Por que as outras falham:** se Daniel fosse o culpado, Eduarda e Gabriela diriam a verdade ($2$ verdades); se Fábio fosse o culpado, Daniel, Eduarda e Gabriela diriam a verdade ($3$ verdades); se Gabriela fosse a culpada, Eduarda e Fábio diriam a verdade ($2$ verdades).",
+    "tip": "Em problemas de Verdades e Mentiras com apenas 1 verdade, encontre o **par contraditório**: a verdade está presa nele, o que torna todas as declarações fora do par automaticamente falsas!"
+  },
+  {
+    "id": "orig-log-15",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Associação Lógica",
+    "subtopic": "Correspondência entre pessoas, cursos e locais",
+    "difficulty": "media",
+    "statement": "Três estudantes da FATEC — **Bruno**, **Camila** e **Rafael** — estão matriculados em cursos distintos (*Ciência de Dados*, *Logística* e *Mecatrônica*) e estudam em unidades de cidades diferentes (*Campinas*, *Santos* e *Sorocaba*). Sobre eles, sabe-se que:\n\n1. Quem estuda na unidade de Santos cursa Logística.\n2. Bruno não cursa Logística e não estuda em Sorocaba.\n3. O estudante de Mecatrônica não é Bruno.\n4. Rafael não estuda em Santos.\n\nCom base exclusivamente nessas informações, assinale a associação correta.",
+    "options": {
+      "A": "Bruno cursa Ciência de Dados em Sorocaba.",
+      "B": "Camila cursa Mecatrônica em Santos.",
+      "C": "Rafael cursa Mecatrônica em Sorocaba.",
+      "D": "Camila cursa Logística em Campinas.",
+      "E": "Rafael cursa Ciência de Dados em Campinas."
+    },
+    "correctAnswer": "C",
+    "explanation": "Organizando as pistas por eliminação passo a passo:\n\n1. **Curso de Bruno:** pela pista 2, Bruno não cursa Logística; pela pista 3, não cursa Mecatrônica. Logo, **Bruno cursa Ciência de Dados**.\n2. **Cidade de Bruno:** como quem estuda em Santos cursa Logística (pista 1) e Bruno cursa Ciência de Dados, Bruno não estuda em Santos. Pela pista 2, ele também não estuda em Sorocaba. Logo, **Bruno estuda em Campinas**.\n3. **Cidades de Camila e Rafael:** restam as cidades *Santos* e *Sorocaba*. Pela pista 4, Rafael não estuda em Santos; portanto, **Rafael estuda em Sorocaba** e **Camila estuda em Santos**.\n4. **Cursos de Camila e Rafael:** como Camila estuda em Santos, pela pista 1 **Camila cursa Logística**. Por exclusão, **Rafael cursa Mecatrônica**.\n\nResumo completo:\n\n| Estudante | Curso | Unidade |\n| :--- | :--- | :--- |\n| Bruno | Ciência de Dados | Campinas |\n| Camila | Logística | Santos |\n| Rafael | Mecatrônica | Sorocaba |\n\nPortanto, apenas a alternativa **(C)** está correta.\n\n**Por que as outras falham:** todas trocam pelo menos um atributo em relação à única tabela compatível com as quatro pistas.",
+    "tip": "Em questões de associação lógica, comece pela pessoa com o maior número de restrições negativas (aqui, Bruno) — ela quase sempre destrava toda a tabela!"
+  },
+  {
+    "id": "orig-log-16",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Princípio da Casa dos Pombos",
+    "subtopic": "Garantia mínima em caso simétrico",
+    "difficulty": "facil",
+    "statement": "Em uma gaveta escura de manutenção de TI estão misturados, sem identificação tátil diferenciada, $12$ cabos HDMI, $9$ cabos USB-C, $7$ cabos DisplayPort e $5$ cabos Ethernet.\n\nQual é o número **mínimo** de cabos que um técnico deve retirar da gaveta, às cegas e sem reposição, para ter **certeza absoluta** de obter pelo menos **$4$ cabos de um mesmo tipo**?",
+    "options": {
+      "A": "$5$",
+      "B": "$12$",
+      "C": "$16$",
+      "D": "$13$",
+      "E": "$22$"
+    },
+    "correctAnswer": "D",
+    "explanation": "Para obter **certeza absoluta**, aplicamos o **Princípio da Casa dos Pombos** (análise do pior caso possível, ou \"má sorte extrema\").\n\nComo todos os $4$ tipos de cabo possuem pelo menos $5$ unidades disponíveis (ou seja, mais do que $3$), o pior cenário possível sem alcançar $4$ cabos de nenhum tipo ocorre quando o técnico retira exatamente **$3$ cabos de cada tipo**:\n$$3\\text{ HDMI} + 3\\text{ USB-C} + 3\\text{ DisplayPort} + 3\\text{ Ethernet} = 12\\text{ cabos}$$\n\nNesse instante, ainda não há $4$ cabos iguais. Porém, ao retirar apenas **$1$ cabo adicional** (o 13º), seja qual for o tipo sorteado, ele completará obrigatoriamente o 4º cabo daquele tipo!\n$$\\text{Mínimo} = 12 + 1 = 13\\text{ cabos}$$\n\n**Por que as outras falham:** (A) garante apenas $2$ cabos do mesmo tipo ($4 + 1 = 5$); (B) esquece de somar $+1$ após o pior caso; (C) multiplica $4 \\times 4 = 16$ erroneamente; (E) soma quantidades parciais sem aplicar o pior caso.",
+    "tip": "Na Casa dos Pombos, pense sempre como um \"azarado perfeito\": chegue o mais perto possível do objetivo sem atingi-lo, e então some **$+1$**."
+  },
+  {
+    "id": "orig-log-17",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Princípio da Casa dos Pombos",
+    "subtopic": "Pior caso assimétrico (grupos menores que a meta)",
+    "difficulty": "dificil",
+    "statement": "Uma caixa de peças eletrônicas contém $10$ resistores, $8$ capacitores, $5$ transistores e $3$ diodos, todos acondicionados em cápsulas opacas idênticas.\n\nQual é o número **mínimo** de cápsulas que devem ser retiradas aleatoriamente, sem reposição, para garantir com certeza a retirada de pelo menos **$6$ componentes do mesmo tipo**?",
+    "options": {
+      "A": "$19$",
+      "B": "$16$",
+      "C": "$18$",
+      "D": "$21$",
+      "E": "$20$"
+    },
+    "correctAnswer": "A",
+    "explanation": "**Atenção à pegadinha clássica:** nem todos os tipos de componente têm $6$ unidades na caixa! Os transistores ($5$) e os diodos ($3$) nunca poderão alcançar $6$ unidades, mas podem ser retirados **todos** no cenário de pior sorte.\n\nMontando o pior caso possível sem atingir $6$ de nenhum tipo:\n- Retiram-se **todos os $3$ diodos** (impossível chegar a $6$);\n- Retiram-se **todos os $5$ transistores** (impossível chegar a $6$);\n- Retiram-se **$5$ resistores** (um a menos que a meta);\n- Retiram-se **$5$ capacitores** (um a menos que a meta).\n\nTotal retirado no pior caso sem atingir a meta:\n$$3 + 5 + 5 + 5 = 18\\text{ cápsulas}$$\n\nA partir daqui, só restam resistores e capacitores na caixa. Portanto, a próxima cápsula retirada (a **19ª**) garantidamente completará **$6$** componentes de um mesmo tipo:\n$$18 + 1 = 19$$\n\n**Por que as outras falham:** (D) aplica cegamente a fórmula $4 \\times 5 + 1 = 21$ sem perceber que só existem $3$ diodos na caixa!; (C) esquece o $+1$ final; (B) e (E) desconsideram corretamente um dos tipos pequenos.",
+    "tip": "Nunca aplique $k(m-1)+1$ no piloto automático na Casa dos Pombos! Se algum grupo tiver **menos** que $m-1$ itens, some a quantidade total real desse grupo."
+  },
+  {
+    "id": "orig-log-18",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Teoria dos Conjuntos",
+    "subtopic": "Diagrama de Venn com 3 conjuntos",
+    "difficulty": "media",
+    "statement": "Em um levantamento com $100$ estudantes de uma FATEC sobre o domínio de três ferramentas de análise de dados — **Excel ($E$)**, **Python ($P$)** e **SQL ($S$)** —, obtiveram-se os seguintes dados:\n\n- $52$ dominam Excel, $46$ dominam Python e $38$ dominam SQL;\n- $20$ dominam Excel e Python;\n- $16$ dominam Excel e SQL;\n- $14$ dominam Python e SQL;\n- $8$ dominam as três ferramentas simultaneamente.\n\nCom base nesses dados, o número de estudantes que dominam **exatamente uma** dessas três ferramentas e o número dos que **não dominam nenhuma** delas são, respectivamente,",
+    "svgDiagram": "<svg viewBox=\"0 0 350 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagrama de Venn com três conjuntos: Excel, Python e SQL dentro do universo de 100 estudantes\">\n  <!-- Universe -->\n  <rect x=\"14\" y=\"14\" width=\"322\" height=\"207\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/>\n  <text x=\"26\" y=\"34\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">U = 100</text>\n  <!-- Sets -->\n  <circle cx=\"143\" cy=\"98\" r=\"56\" fill=\"#3b82f6\" fill-opacity=\"0.14\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <circle cx=\"207\" cy=\"98\" r=\"56\" fill=\"#10b981\" fill-opacity=\"0.14\" stroke=\"#047857\" stroke-width=\"2\"/>\n  <circle cx=\"175\" cy=\"150\" r=\"56\" fill=\"#ef4444\" fill-opacity=\"0.12\" stroke=\"#b20000\" stroke-width=\"2\"/>\n  <!-- Center value -->\n  <text x=\"175\" y=\"121\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">8</text>\n  <!-- Labels -->\n  <text x=\"72\" y=\"56\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">Excel (52)</text>\n  <text x=\"278\" y=\"56\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#047857\">Python (46)</text>\n  <text x=\"272\" y=\"196\" text-anchor=\"middle\" font-family=\"Inter, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b20000\">SQL (38)</text>\n</svg>",
+    "options": {
+      "A": "$60$ e $8$.",
+      "B": "$60$ e $6$.",
+      "C": "$54$ e $6$.",
+      "D": "$68$ e $6$.",
+      "E": "$94$ e $6$."
+    },
+    "correctAnswer": "B",
+    "explanation": "Em diagramas de Venn com $3$ conjuntos, preenchemos sempre **de dentro para fora**, começando pela interseção tripla ($8$):\n\n1. **Interseções de exatamente $2$ conjuntos** (descontando os $8$ do centro):\n- Somente Excel e Python: $20 - 8 = 12$\n- Somente Excel e SQL: $16 - 8 = 8$\n- Somente Python e SQL: $14 - 8 = 6$\n\n2. **Regiões exclusivas (exatamente $1$ ferramenta):**\n- Somente Excel: $52 - (12 + 8 + 8) = 52 - 28 = 24$\n- Somente Python: $46 - (12 + 6 + 8) = 46 - 26 = 20$\n- Somente SQL: $38 - (8 + 6 + 8) = 38 - 22 = 16$\n\nLogo, o total de estudantes que dominam **exatamente uma** ferramenta é:\n$$24 + 20 + 16 = 60$$\n\n3. **Estudantes que dominam pelo menos uma ferramenta (união):**\n$$|E \\cup P \\cup S| = (24 + 20 + 16) + (12 + 8 + 6) + 8 = 60 + 26 + 8 = 94$$\n*(Conferência pela Inclusão-Exclusão: $52 + 46 + 38 - 20 - 16 - 14 + 8 = 94$.)*\n\n4. **Não dominam nenhuma das três:**\n$$100 - 94 = 6$$\n\nResposta: **$60$ e $6$** — alternativa **(B)**.\n\n**Por que as outras falham:** (A) confunde o valor de \"nenhuma\" com a interseção central ($8$); (C) e (D) erram ao esquecer de descontar $8$ nas interseções duplas; (E) informa a união ($94$) no lugar de \"exatamente uma\".",
+    "tip": "Em Diagrama de Venn de 3 conjuntos, **sempre** comece pelo miolo ($A \\cap B \\cap C$) e subtraia esse valor de cada interseção dupla antes de achar as regiões exclusivas."
+  },
+  {
+    "id": "orig-log-19",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Ciclos e Calendários",
+    "subtopic": "Sequências periódicas e resto da divisão",
+    "difficulty": "facil",
+    "statement": "Um servidor de backup realiza exatamente **uma execução por dia**, seguindo indefinidamente um ciclo fixo de $6$ tarefas na ordem:\n\n$$\\text{DADOS} \\to \\text{LOGS} \\to \\text{EMAIL} \\to \\text{FOTOS} \\to \\text{CODIGO} \\to \\text{BANCO}$$\n\nDesse modo, a 1ª execução é `DADOS`, a 2ª é `LOGS`, ..., a 6ª é `BANCO`, a 7ª volta a ser `DADOS`, e assim sucessivamente.\n\nSabendo que a **1ª execução** ocorreu em uma **quarta-feira**, qual tarefa será realizada na **200ª execução** e em que dia da semana ela ocorrerá?",
+    "options": {
+      "A": "`LOGS` e domingo.",
+      "B": "`EMAIL` e sábado.",
+      "C": "`DADOS` e sexta-feira.",
+      "D": "`LOGS` e sábado.",
+      "E": "`LOGS` e sexta-feira."
+    },
+    "correctAnswer": "D",
+    "explanation": "Resolvemos cada periodicidade usando o **resto da divisão euclidiana**:\n\n1. **Qual tarefa ocorre na 200ª execução (ciclo de $6$)?**\nDividindo $200$ por $6$:\n$$200 = 6 \\times 33 + 2 \\quad (\\text{resto } 2)$$\nApós $33$ ciclos completos (que terminam em `BANCO` na 198ª execução), avançamos $2$ posições: 199ª = `DADOS`, **200ª = `LOGS`**.\n\n2. **Em que dia da semana ocorre a 200ª execução (ciclo de $7$)?**\nDa 1ª execução até a 200ª execução transcorrem exatamente $200 - 1 = 199$ dias (atenção: não são $200$ dias!). Dividindo $199$ por $7$:\n$$199 = 7 \\times 28 + 3 \\quad (\\text{resto } 3)$$\nPartindo de **quarta-feira** e avançando $3$ dias:\nquarta $+ 1 =$ quinta; $+ 2 =$ sexta; $+ 3 =$ **sábado**.\n\n*(Conferência alternativa numerando a semana a partir da 1ª execução: 1=Qua, 2=Qui, 3=Sex, 4=Sáb, 5=Dom, 6=Seg, 0=Ter. Como $200 = 7 \\times 28 + 4$, o resto $4$ corresponde a **sábado**!)*\n\n**Por que as outras falham:** (A) cai na pegadinha clássica de somar $4$ dias (resto de $200 / 7$) a quarta-feira, obtendo domingo em vez de sábado!; (B), (C) e (E) erram um dos restos.",
+    "tip": "Em problemas de calendário partindo do dia $1$, o número de dias **avançados** até o dia $N$ é $N - 1$: verifique sempre com um caso pequeno ($N=2$ avança $1$ dia, não $2$!)."
+  },
+  {
+    "id": "orig-log-20",
+    "source": "inedita",
+    "subject": "Raciocínio Lógico",
+    "topic": "Lógica Quantitativa",
+    "subtopic": "Equilíbrio de estoques e otimização de custo",
+    "difficulty": "dificil",
+    "statement": "Cinco depósitos regionais ($D_1, D_2, D_3, D_4$ e $D_5$) de uma rede de autopeças possuem, respectivamente, $180$, $260$, $140$, $320$ e $200$ caixas em estoque. Para padronizar o atendimento, a diretoria determinou que sejam feitas transferências internas entre os depósitos até que **todos fiquem com exatamente a mesma quantidade de caixas**.\n\nSabendo que cada transferência de um lote de $10$ caixas entre quaisquer dois depósitos tem custo fixo de R$ 45,00 (não sendo permitidas transferências fracionadas), qual é o **custo mínimo total**, em reais, para equalizar os cinco estoques?",
+    "options": {
+      "A": "R$ 450,00",
+      "B": "R$ 540,00",
+      "C": "R$ 720,00",
+      "D": "R$ 1.260,00",
+      "E": "R$ 630,00"
+    },
+    "correctAnswer": "E",
+    "explanation": "1. **Estoque final de cada depósito (média aritmética):**\nSomando todas as caixas existentes:\n$$180 + 260 + 140 + 320 + 200 = 1\\,100\\text{ caixas}$$\nDividindo igualmente entre os $5$ depósitos:\n$$\\frac{1\\,100}{5} = 220\\text{ caixas por depósito}$$\n\n2. **Análise de excedentes e déficits em relação à meta de $220$ caixas:**\n- **Precisam doar (excedentes):**\n  - $D_2$: $260 - 220 = 40$ caixas\n  - $D_4$: $320 - 220 = 100$ caixas\n  - **Total a sair:** $40 + 100 = 140$ caixas\n- **Precisam receber (déficits):**\n  - $D_1$: $220 - 180 = 40$ caixas\n  - $D_3$: $220 - 140 = 80$ caixas\n  - $D_5$: $220 - 200 = 20$ caixas\n  - **Total a entrar:** $40 + 80 + 20 = 140$ caixas\n\n3. **Custo mínimo:**\nPara minimizar o frete, basta transferir diretamente dos depósitos com excesso para os depósitos com falta (sem intermediários): por exemplo, $40$ de $D_2 \\to D_1$, $80$ de $D_4 \\to D_3$ e $20$ de $D_4 \\to D_5$. Todos os valores são múltiplos exatos de $10$ caixas, totalizando $140$ caixas $= 14$ lotes de $10$ caixas:\n$$\\text{Custo mínimo} = 14 \\times 45 = 630$$\nPortanto, o custo mínimo total é **R$ 630,00**.\n\n**Por que as outras falham:** (D) cai na armadilha clássica de somar as caixas que saem com as que entram ($140 + 140 = 280$ caixas $\\to$ R$ 1.260,00), contando cada transferência em dobro!; (A) considera apenas as $100$ caixas de $D_4$; (B) e (C) erram a média ou o número de lotes.",
+    "tip": "Em problemas de equalização de estoques (como os clássicos da FATEC), o total mínimo transferido é igual **apenas** à soma dos excedentes acima da média — nunca some excedentes com déficits!"
+  }
+]

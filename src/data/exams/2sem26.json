@@ -1,0 +1,1617 @@
+{
+  "id": "2sem26",
+  "title": "Vestibular FATEC 2º Sem/2026",
+  "shortTitle": "2SEM26",
+  "date": "28/06/2026",
+  "durationMinutes": 300,
+  "totalQuestions": 60,
+  "formatNote": "Prova mais recente (28/06/2026), novo formato vigente de 60 questões agrupadas por disciplina (8 Português, 8 Matemática, 5 das demais + 9 Multidisciplinares) + Redação.",
+  "questions": [
+    {
+      "id": "2sem26-q01",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 1,
+      "subject": "Biologia",
+      "topic": "Metabolismo Energético",
+      "subtopic": "Fermentação Lática e Respiração Celular",
+      "difficulty": "facil",
+      "statement": "Em atletas que realizam atividades físicas muito intensas e prolongadas, o gás oxigênio ($\\text{O}_2$) que chega aos músculos pode ser insuficiente para realizar o processo de respiração aeróbica e liberar a energia química (ATP) necessária à contração das fibras musculares. Quando o $\\text{O}_2$ é insuficiente, essas fibras podem também obter ATP por meio da fermentação lática, um processo anaeróbico que, embora produza menos energia do que o processo aeróbico, garante a continuidade da contração muscular.\n\nSobre a insuficiência mencionada no texto, assinale a alternativa correta.",
+      "options": {
+        "A": "Uma quantidade maior de ATP é liberada em relação à que ocorre no processo aeróbico.",
+        "B": "O gás carbônico ($\\text{CO}_2$) é liberado no interior dos ribossomos, ocasionando aumento do pH celular.",
+        "C": "A produção de ácido acético é estimulada para garantir a contração eficiente dos músculos e prevenir cãibras.",
+        "D": "O lactato é produzido como produto da quebra da glicose, o que permite continuar gerando energia química (ATP) rapidamente.",
+        "E": "Uma quantidade de moléculas inorgânicas e de etanol, ricos em energia necessária para a contração muscular, é produzida durante exercícios intensos."
+      },
+      "correctAnswer": "D",
+      "explanation": "Na ausência ou insuficiência de $\\text{O}_2$, as fibras musculares recorrem à **fermentação lática** no citosol: a glicose sofre glicólise (gerando saldo de $2\\text{ ATP}$ e $2$ piruvatos) e o piruvato é reduzido a **ácido lático / lactato**, regenerando o $\\text{NAD}^+$ para que a glicólise continue fornecendo ATP rapidamente. As demais estão incorretas: **(A)** o rendimento da fermentação ($2\\text{ ATP}$) é muito menor que o da respiração aeróbica (cerca de $30$ a $32\\text{ ATP}$); **(B)** a fermentação lática não libera $\\text{CO}_2$, ribossomos atuam na síntese proteica e o acúmulo de ácidos reduz (não aumenta) o pH; **(C)** o produto é ácido lático, não ácido acético; **(E)** etanol é produto da fermentação alcoólica (realizada por leveduras), não pelas células musculares humanas.",
+      "tip": "Fermentação lática em músculos humanos gera lactato + 2 ATP rapidamente e NÃO libera $\\text{CO}_2$ nem etanol."
+    },
+    {
+      "id": "2sem26-q02",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 2,
+      "subject": "Biologia",
+      "topic": "Saúde Pública e Doenças",
+      "subtopic": "Bacterioses (Tuberculose) e Profilaxia",
+      "difficulty": "facil",
+      "statement": "Em 2023, segundo relatório da Organização Mundial da Saúde (OMS), a tuberculose voltou a ser uma das principais causas de morte por um único agente infeccioso no mundo.\n\nOs atletas profissionais estão expostos a um risco elevado de contrair doenças infecciosas, incluindo a tuberculose, devido a fatores ocupacionais específicos como viagens internacionais frequentes, a convivência em ambientes de treinamento fechados etc.\n\nEntre as medidas preventivas que devem ser adotadas para não se contrair essa doença, destaca-se",
+      "options": {
+        "A": "a prática regular de atividades físicas que proporcionem uma vida saudável, com fortalecimento muscular e saúde cardiovascular, a fim de adquirir imunidade contra as formas virais mais graves da doença.",
+        "B": "o consumo de água tratada, que passou por processos de purificação em estações de tratamento a fim de remover impurezas, microrganismos patogênicos e substâncias nocivas.",
+        "C": "o uso de máscaras, ao se ter contato com um doente, a fim de evitar a inalação de gotículas contaminadas e exaladas pela tosse, fala ou espirro do paciente.",
+        "D": "o consumo de frutas e verduras cruas higienizadas a fim de eliminar o risco de contaminação pelos microrganismos parasitas causadores da doença.",
+        "E": "a ingestão preventiva de antibióticos a fim de impedir a propagação, nas vias respiratórias, dos vírus causadores dessa patologia."
+      },
+      "correctAnswer": "C",
+      "explanation": "A tuberculose é uma doença infecciosa causada pela bactéria *Mycobacterium tuberculosis* (bacilo de Koch) e transmitida principalmente por via aérea, por meio da inalação de gotículas e aerossóis eliminados pela tosse, fala ou espirro de pessoas infectadas. Assim, o **uso de máscaras** (além da vacina BCG e de ambientes ventilados) é medida preventiva fundamental **(C)**. Erros das demais: **(A)** e **(E)** afirmam erroneamente que a tuberculose é causada por vírus (e o uso profilático indiscriminado de antibióticos é contraindicado); **(B)** e **(D)** descrevem medidas contra doenças de veiculação hídrica ou alimentar (como cólera, amebíase ou ascaridíase).",
+      "tip": "Tuberculose é BACTERIOSE (bacilo de Koch) de transmissão respiratória: previne-se com vacina BCG, ventilação e máscaras."
+    },
+    {
+      "id": "2sem26-q03",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 3,
+      "subject": "Biologia",
+      "topic": "Fisiologia Humana",
+      "subtopic": "Sistema Endócrino e Hematopoiese (Eritropoietina)",
+      "difficulty": "facil",
+      "statement": "A eritropoietina (EPO) é um hormônio natural do corpo humano produzido principalmente pelos rins e fígado. Esse hormônio estimula a medula óssea a produzir glóbulos vermelhos (hemácias), aumentando o transporte de oxigênio para todo o corpo.\n\nUma consequência direta da baixa oxigenação tecidual causada pela falta de EPO é",
+      "options": {
+        "A": "a icterícia (pele amarelada) por acúmulo de bilirrubina.",
+        "B": "a intolerância ao esforço físico e fadiga extrema.",
+        "C": "a hipertensão arterial imediata severa.",
+        "D": "o aumento súbito da densidade óssea.",
+        "E": "a hipersensibilidade à luz (fotofobia)."
+      },
+      "correctAnswer": "B",
+      "explanation": "A falta de eritropoietina (EPO) reduz o estímulo à medula óssea para produzir hemácias, ocasionando anemia e consequente redução no transporte de $\\text{O}_2$ aos tecidos. Com menos oxigênio disponível para a respiração celular aeróbica, há queda na produção de ATP nos músculos e demais órgãos, provocando **intolerância ao esforço físico e fadiga extrema (B)**. **(A)** Icterícia relaciona-se à hemólise excessiva ou disfunção hepática/biliar; **(C)**, **(D)** e **(E)** não decorrem diretamente da hipóxia por deficiência de EPO.",
+      "tip": "Menos EPO = menos hemácias = menos $\\text{O}_2$ nos músculos = menos ATP = fadiga extrema."
+    },
+    {
+      "id": "2sem26-q04",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 4,
+      "subject": "Biologia",
+      "topic": "Ecologia e Saneamento Ambiental",
+      "subtopic": "Saneamento Básico e Tratamento Biológico de Esgoto",
+      "difficulty": "facil",
+      "statement": "Em eventos internacionais, como a Copa do Mundo de Futebol, com alto fluxo de atletas e turistas, há sempre a preocupação quanto à falta de acesso à água tratada e à ausência de serviços de coleta e tratamento de esgoto.\n\nPara minimizar esses problemas, as comunidades em geral devem",
+      "options": {
+        "A": "implementar compostagem comunitária para reduzir o volume de lixo inorgânico, tratar as doenças e garantir a insalubridade do meio urbano.",
+        "B": "impedir as construções de cisternas, usadas para captação da água das chuvas dos telhados, devido ao risco de contaminação com os poluentes atmosféricos.",
+        "C": "lançar o esgoto doméstico nos rios e represas a fim de provocar o fenômeno da eutrofização, que é importante no crescimento de plantas aquáticas e na nutrição dos peixes.",
+        "D": "priorizar a construção de hospitais especializados no tratamento de infecções gastrointestinais relacionadas ao esgoto a céu aberto e à água contaminada, independentemente da expansão da infraestrutura de saneamento.",
+        "E": "construir banheiros secos ou fossas sépticas, pois funcionam à base de processos biológicos de compostagem ou de biodigestão, em vez de tratamento químico, economizando, assim, água potável."
+      },
+      "correctAnswer": "E",
+      "explanation": "Em locais sem rede convencional de coleta e tratamento de esgoto, soluções de saneamento ecológico como **banheiros secos** (que utilizam compostagem sem gasto de água) e **fossas sépticas / biodigestoras** (que decompõem biologicamente a matéria orgânica) reduzem a contaminação do solo e dos recursos hídricos enquanto economizam água potável **(E)**. Erros das demais: **(A)** compostagem trata resíduos *orgânicos* (não inorgânicos) e visa à *salubridade* (não insalubridade); **(B)** cisternas são tecnologia sustentável recomendada para ampliar acesso à água; **(C)** a eutrofização causa proliferação excessiva de algas e consumo de $\\text{O}_2$ por decompositores, provocando a **morte** dos peixes; **(D)** tratar apenas doentes sem expandir o saneamento não resolve a causa do problema.",
+      "tip": "Na FATEC, desconfie de palavras que invertem o sentido (\"insalubridade\", \"lixo inorgânico\" na compostagem, \"eutrofização benéfica\")."
+    },
+    {
+      "id": "2sem26-q05",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 5,
+      "subject": "Biologia",
+      "topic": "Ecologia",
+      "subtopic": "Espécies Exóticas Invasoras e Desequilíbrio Ecológico",
+      "difficulty": "facil",
+      "statement": "O javali simboliza um animal bravo, resistente e difícil de ser vencido, sendo por esse motivo escolhido como símbolo para representar diversos times de futebol de várzea e de alguns times profissionais.\n\nÉ uma espécie exótica invasora introduzida no Brasil a partir da década de 1960 para a exploração comercial da sua carne. Entretanto, a produção não se desenvolveu, o que resultou na soltura dos animais para a natureza e seu retorno ao estado selvagem. Sua agressividade e facilidade de adaptação são características que, associadas à reprodução descontrolada e à ausência de predadores naturais, resultam no crescimento populacional e em diversos impactos ao meio ambiente.\n\nSobre esses animais, é correto afirmar que",
+      "options": {
+        "A": "reduzem o risco de erosão do solo em áreas de várzea.",
+        "B": "auxiliam na criação de bovinos em confinamentos.",
+        "C": "atuam no controle biológico das lagartas, responsáveis pelas piores pragas agrícolas.",
+        "D": "facilitam a dispersão de sementes de árvores nativas raras e em risco de extinção.",
+        "E": "possuem alta taxa reprodutiva e grande adaptabilidade a diferentes climas."
+      },
+      "correctAnswer": "E",
+      "explanation": "O javali (*Sus scrofa*) tornou-se uma grave espécie exótica invasora no Brasil justamente porque possui **alta taxa reprodutiva** (vários filhotes por ninhada e múltiplas gestações) e **grande adaptabilidade a diferentes climas e biomas**, além da ausência de predadores naturais suficientes **(E)**, o que dialoga diretamente com o enunciado. As demais alternativas atribuem benefícios inexistentes: javalis revolvem o solo agravando a erosão e assoreamento de nascentes **(A)**, transmitem doenças e atacam rebanhos **(B)**, destroem lavouras **(C)** e predam fauna e flora nativas **(D)**.",
+      "tip": "Espécies exóticas invasoras têm sucesso por três fatores-chave: alta reprodução, alta adaptabilidade e ausência de predadores naturais."
+    },
+    {
+      "id": "2sem26-q06",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 6,
+      "subject": "Multidisciplinar",
+      "topic": "Bioquímica e Matemática Aplicada",
+      "subtopic": "Valor Energético de Macronutrientes e Interpretação de Tabelas",
+      "difficulty": "media",
+      "statement": "O café da manhã de um jogador de futebol foi composto, entre outros itens, por:\n\n| Itens | Proteínas (g) | Carboidratos (g) | Lipídios (g) |\n| --- | :---: | :---: | :---: |\n| Ovos mexidos | 30 | 4 | 17 |\n| Abacate | 2 | 9 | 15 |\n| Iogurte Grego | 30 | 10 | 14 |\n| Granola | 3 | 20 | 3 |\n| Suco de laranja | 1,5 | 21 | 0,2 |\n\nConsiderando as proteínas e os carboidratos, que têm o mesmo valor energético (4 kcal/g), assinale a alternativa que apresenta corretamente o item mais energético do café da manhã.",
+      "options": {
+        "A": "Ovos",
+        "B": "Abacate",
+        "C": "Iogurte",
+        "D": "Granola",
+        "E": "Suco de laranja"
+      },
+      "correctAnswer": "C",
+      "explanation": "Atenção rigorosa ao comando do enunciado: pede-se para calcular o valor energético **considerando apenas as proteínas e os carboidratos** (ambos com $4\\text{ kcal/g}$; note que o valor calórico dos lipídios não foi fornecido). Como ambos fornecem a mesma energia por grama, basta somar as massas de proteínas e carboidratos de cada alimento e multiplicar por $4\\text{ kcal/g}$:\n\n- **Ovos mexidos**: $(30 + 4) \\times 4 = 34 \\times 4 = 136\\text{ kcal}$\n- **Abacate**: $(2 + 9) \\times 4 = 11 \\times 4 = 44\\text{ kcal}$\n- **Iogurte Grego**: $(30 + 10) \\times 4 = 40 \\times 4 = 160\\text{ kcal}$ *(maior valor)*\n- **Granola**: $(3 + 20) \\times 4 = 23 \\times 4 = 92\\text{ kcal}$\n- **Suco de laranja**: $(1{,}5 + 21) \\times 4 = 22{,}5 \\times 4 = 90\\text{ kcal}$\n\nPortanto, o item mais energético segundo o critério estabelecido é o **Iogurte (C)**.",
+      "tip": "Siga estritamente os dados delimitados pelo enunciado: aqui foram considerados apenas proteínas e carboidratos ($4\\text{ kcal/g}$), sem incluir os lipídios."
+    },
+    {
+      "id": "2sem26-q07",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 7,
+      "subject": "Matemática",
+      "topic": "Estatística e Gráficos",
+      "subtopic": "Interpretação de Gráfico de Radar",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-01",
+        "instruction": "Leia o texto para responder às questões de 07 a 10.",
+        "body": "Uma franquia de jogos eletrônicos de futebol, em 2018, utilizava gráficos de radar para mensurar as habilidades dos personagens. Nesse tipo de gráfico, cada eixo é igualmente espaçado e corresponde a uma habilidade diferente do personagem analisado, de forma que valores mais altos são representados por pontos mais distantes do centro do gráfico. Isso permite identificar e comparar os pontos fortes e fracos de cada personagem. Veja os gráficos.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx01.png",
+            "alt": "Gráficos de radar comparando as seis habilidades (Agilidade, Força, Equilíbrio, Precisão, Resistência e Técnica, numa escala de 0 a 5) do Personagem 1 e do Personagem 2.",
+            "caption": "Gráficos de radar — Personagem 1 e Personagem 2"
+          }
+        ]
+      },
+      "statement": "A partir das informações apresentadas no gráfico, é correto afirmar que",
+      "options": {
+        "A": "o Personagem 2 possui menor resistência que o Personagem 1, mas maior equilíbrio.",
+        "B": "o Personagem 2 é superior ao Personagem 1 em todas as características avaliadas.",
+        "C": "ambos os personagens apresentam exatamente o mesmo desempenho em equilíbrio e em força.",
+        "D": "o Personagem 1 possui a força como maior estatística; enquanto o Personagem 2, o equilíbrio.",
+        "E": "o Personagem 1 apresenta maior desempenho em agilidade, resistência e precisão em relação às mesmas características do Personagem 2."
+      },
+      "correctAnswer": "D",
+      "explanation": "Lendo cada eixo a partir do centro ($0$) até a borda externa ($5$):\n\n- **Personagem 1**: Agilidade $= 4$, **Força $= 5$**, Equilíbrio $= 4$, Precisão $= 3$, Resistência $= 2$, Técnica $= 4$.\n- **Personagem 2**: Agilidade $= 4$, Força $= 3$, **Equilíbrio $= 5$**, Precisão $= 4$, Resistência $= 4$, Técnica $= 1$.\n\nAnalisando as alternativas:\n- **(A) Falsa**: o Personagem 2 tem *maior* resistência ($4 > 2$).\n- **(B) Falsa**: o Personagem 1 supera o 2 em Força ($5 > 3$) e Técnica ($4 > 1$).\n- **(C) Falsa**: em Equilíbrio ($4$ vs. $5$) e Força ($5$ vs. $3$) eles diferem.\n- **(D) Verdadeira**: a maior estatística do Personagem 1 é **Força ($5$)**, e a do Personagem 2 é **Equilíbrio ($5$)**.\n- **(E) Falsa**: em Agilidade eles empatam ($4 = 4$), e em Resistência ($2 < 4$) e Precisão ($3 < 4$) o Personagem 1 é inferior.",
+      "tip": "Em questões com gráfico compartilhado por vários itens, anote logo a tabela com os valores exatos de cada eixo — isso acelera todas as questões seguintes."
+    },
+    {
+      "id": "2sem26-q08",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 8,
+      "subject": "Matemática",
+      "topic": "Probabilidade",
+      "subtopic": "Probabilidade Simples e Leitura de Gráficos",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-01",
+        "instruction": "Leia o texto para responder às questões de 07 a 10.",
+        "body": "Uma franquia de jogos eletrônicos de futebol, em 2018, utilizava gráficos de radar para mensurar as habilidades dos personagens. Nesse tipo de gráfico, cada eixo é igualmente espaçado e corresponde a uma habilidade diferente do personagem analisado, de forma que valores mais altos são representados por pontos mais distantes do centro do gráfico. Isso permite identificar e comparar os pontos fortes e fracos de cada personagem. Veja os gráficos.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx01.png",
+            "alt": "Gráficos de radar comparando as seis habilidades (Agilidade, Força, Equilíbrio, Precisão, Resistência e Técnica, numa escala de 0 a 5) do Personagem 1 e do Personagem 2.",
+            "caption": "Gráficos de radar — Personagem 1 e Personagem 2"
+          }
+        ]
+      },
+      "statement": "Sorteando-se ao acaso uma das habilidades de qualquer um dos dois personagens, a probabilidade de ela ser menor ou igual a 3 é",
+      "options": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$\\frac{1}{6}$",
+        "D": "$\\frac{5}{6}$",
+        "E": "$\\frac{5}{12}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Cada personagem tem $6$ habilidades medidas, totalizando $n(\\Omega) = 6 + 6 = 12$ valores possíveis no espaço amostral:\n\n- **Personagem 1**: $\\{4, 5, 4, \\mathbf{3}, \\mathbf{2}, 4\\} \\Rightarrow 2$ valores $\\le 3$ (Precisão $= 3$ e Resistência $= 2$).\n- **Personagem 2**: $\\{4, \\mathbf{3}, 5, 4, 4, \\mathbf{1}\\} \\Rightarrow 2$ valores $\\le 3$ (Força $= 3$ e Técnica $= 1$).\n\nLogo, há $2 + 2 = 4$ casos favoráveis entre $12$ possíveis:\n$$P = \\frac{4}{12} = \\frac{1}{3}$$\n\nAlternativa correta: **(B)**.",
+      "tip": "Atenção ao \"menor ou igual a 3\": o próprio valor 3 entra na contagem (esquecer os dois valores iguais a 3 levaria à alternativa C)."
+    },
+    {
+      "id": "2sem26-q09",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 9,
+      "subject": "Matemática",
+      "topic": "Estatística",
+      "subtopic": "Média Aritmética e Intervalos Reais",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-01",
+        "instruction": "Leia o texto para responder às questões de 07 a 10.",
+        "body": "Uma franquia de jogos eletrônicos de futebol, em 2018, utilizava gráficos de radar para mensurar as habilidades dos personagens. Nesse tipo de gráfico, cada eixo é igualmente espaçado e corresponde a uma habilidade diferente do personagem analisado, de forma que valores mais altos são representados por pontos mais distantes do centro do gráfico. Isso permite identificar e comparar os pontos fortes e fracos de cada personagem. Veja os gráficos.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx01.png",
+            "alt": "Gráficos de radar comparando as seis habilidades (Agilidade, Força, Equilíbrio, Precisão, Resistência e Técnica, numa escala de 0 a 5) do Personagem 1 e do Personagem 2.",
+            "caption": "Gráficos de radar — Personagem 1 e Personagem 2"
+          }
+        ]
+      },
+      "statement": "A média aritmética das estatísticas das habilidades do Personagem 1 pertence a qual intervalo real?",
+      "options": {
+        "A": "$[-1\\ ;\\ 1[$",
+        "B": "$[1\\ ;\\ 2[$",
+        "C": "$[2\\ ;\\ 3[$",
+        "D": "$[3\\ ;\\ 4[$",
+        "E": "$[4\\ ;\\ 5[$"
+      },
+      "correctAnswer": "D",
+      "explanation": "As $6$ estatísticas do Personagem 1 são: Agilidade $= 4$, Força $= 5$, Equilíbrio $= 4$, Precisão $= 3$, Resistência $= 2$ e Técnica $= 4$.\n\nCalculando a média aritmética:\n$$\\bar{x} = \\frac{4 + 5 + 4 + 3 + 2 + 4}{6} = \\frac{22}{6} = \\frac{11}{3} \\approx 3{,}67$$\n\nComo $3 \\le 3{,}67 < 4$, a média pertence ao intervalo **$[3\\ ;\\ 4[$**, alternativa **(D)**.",
+      "tip": "Em intervalos semiabertos $[a\\ ;\\ b[$, o colchete voltado para dentro inclui o extremo $a$ e o voltado para fora exclui $b$."
+    },
+    {
+      "id": "2sem26-q10",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 10,
+      "subject": "Matemática",
+      "topic": "Geometria Plana",
+      "subtopic": "Área de Triângulos via Trigonometria",
+      "difficulty": "dificil",
+      "sharedContext": {
+        "id": "2sem26-ctx-01",
+        "instruction": "Leia o texto para responder às questões de 07 a 10.",
+        "body": "Uma franquia de jogos eletrônicos de futebol, em 2018, utilizava gráficos de radar para mensurar as habilidades dos personagens. Nesse tipo de gráfico, cada eixo é igualmente espaçado e corresponde a uma habilidade diferente do personagem analisado, de forma que valores mais altos são representados por pontos mais distantes do centro do gráfico. Isso permite identificar e comparar os pontos fortes e fracos de cada personagem. Veja os gráficos.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx01.png",
+            "alt": "Gráficos de radar comparando as seis habilidades (Agilidade, Força, Equilíbrio, Precisão, Resistência e Técnica, numa escala de 0 a 5) do Personagem 1 e do Personagem 2.",
+            "caption": "Gráficos de radar — Personagem 1 e Personagem 2"
+          }
+        ]
+      },
+      "statement": "Assinale a alternativa que apresenta a área aproximada do polígono cinza, formado pela ligação das estatísticas das habilidades do Personagem 2 no gráfico de radar. Lembre-se de que a área de um triângulo pode ser calculada utilizando a fórmula $A = \\frac{\\ell_1 \\cdot \\ell_2 \\cdot \\operatorname{sen}\\theta}{2}$, em que $\\theta$ é o ângulo formado entre dois lados consecutivos do triângulo ($\\ell_1$ e $\\ell_2$), e de que $\\sqrt{3} \\approx 1{,}7$.",
+      "options": {
+        "A": "30,2",
+        "B": "29,4",
+        "C": "27,5",
+        "D": "25,7",
+        "E": "23,8"
+      },
+      "correctAnswer": "A",
+      "explanation": "O gráfico de radar divide a volta completa ($360^\\circ$) em $6$ ângulos centrais iguais:\n$$\\theta = \\frac{360^\\circ}{6} = 60^\\circ \\implies \\operatorname{sen} 60^\\circ = \\frac{\\sqrt{3}}{2}$$\n\nO polígono cinza do Personagem 2 é formado por $6$ triângulos com vértice comum no centro $0$. Seguindo os eixos no sentido horário, seus comprimentos são: Agilidade $= 4$, Força $= 3$, Equilíbrio $= 5$, Precisão $= 4$, Resistência $= 4$ e Técnica $= 1$.\n\nColocando $\\frac{\\operatorname{sen} 60^\\circ}{2} = \\frac{\\sqrt{3}}{4}$ em evidência, a soma das áreas dos $6$ triângulos é:\n$$A_{\\text{total}} = \\frac{\\sqrt{3}}{4} \\cdot (4\\cdot 3 + 3\\cdot 5 + 5\\cdot 4 + 4\\cdot 4 + 4\\cdot 1 + 1\\cdot 4)$$\n$$A_{\\text{total}} = \\frac{\\sqrt{3}}{4} \\cdot (12 + 15 + 20 + 16 + 4 + 4) = \\frac{\\sqrt{3}}{4} \\cdot 71$$\n\nUsando $\\sqrt{3} \\approx 1{,}7$:\n$$A_{\\text{total}} \\approx \\frac{1{,}7 \\cdot 71}{4} = \\frac{120{,}7}{4} = 30{,}175 \\approx 30{,}2$$\n\nAlternativa correta: **(A)**.",
+      "tip": "Coloque o fator constante $\\frac{\\operatorname{sen} 60^\\circ}{2} = \\frac{\\sqrt{3}}{4}$ em evidência antes de multiplicar — isso reduz seis contas decimais a uma só!"
+    },
+    {
+      "id": "2sem26-q11",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 11,
+      "subject": "Matemática",
+      "topic": "Geometria Espacial",
+      "subtopic": "Poliedros Regulares (Tetraedro) e Superfícies",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-02",
+        "instruction": "Leia o texto para responder às questões de 11 a 13.",
+        "body": "A Trionda, a bola da Copa de 2026, é baseada no tetraedro regular: um sólido formado por quatro faces triangulares iguais. Desta forma, a bola é composta por apenas 4 painéis (o menor número já usado).\n\nO truque para obter o formato esférico foi transformar os lados retos dos triângulos em curvas, obtendo o formato base para o painel que compõe a bola, conforme a figura. O modelo Pro, que será usado nos campos, tem cerca de 69 cm de circunferência e custo estimado em R$ 1.300,00, contudo existe um modelo Mini, mais barato.",
+        "source": "<https://tinyurl.com/yt3feud6> Acesso em: 21.03.2026. Traduzido e adaptado. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx02.png",
+            "alt": "Ilustração mostrando um tetraedro regular transformando-se na bola Trionda e a deformação de um triângulo com lados retos em um painel de bordas curvas.",
+            "caption": "Tetraedro e Bola Trionda — Os lados do triângulo se transformam em curvas."
+          }
+        ]
+      },
+      "statement": "De acordo com o texto, apesar do truque utilizado para obter o formato esférico da Trionda, pode-se afirmar que, após esse processo, a característica do tetraedro que permanece preservada é",
+      "options": {
+        "A": "a medida dos ângulos entre as bordas das regiões da superfície.",
+        "B": "o volume do sólido geométrico obtido.",
+        "C": "o comprimento das curvas que delimitam cada região da superfície.",
+        "D": "o caráter plano das regiões da superfície.",
+        "E": "a quantidade de regiões que compõem a superfície do sólido geométrico."
+      },
+      "correctAnswer": "E",
+      "explanation": "Ao deformar as faces triangulares planas de um tetraedro regular em painéis curvos para gerar a esfera da bola Trionda, alteram-se o caráter plano das faces **(D)**, os ângulos entre as bordas **(A)**, o comprimento das bordas agora sinuosas **(C)** e o volume do sólido **(B)**. O único invariante topológico preservado e destacado explicitamente no texto é a **quantidade de regiões (4 faces/painéis)** que compõem a superfície **(E)**.",
+      "tip": "Na deformação de um poliedro em esfera mantendo a divisão de painéis, propriedades métricas (ângulos, comprimentos, volume) mudam, mas o número de faces (4) se conserva."
+    },
+    {
+      "id": "2sem26-q12",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 12,
+      "subject": "Matemática",
+      "topic": "Geometria Espacial",
+      "subtopic": "Volume da Esfera e Comprimento da Circunferência",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem26-ctx-02",
+        "instruction": "Leia o texto para responder às questões de 11 a 13.",
+        "body": "A Trionda, a bola da Copa de 2026, é baseada no tetraedro regular: um sólido formado por quatro faces triangulares iguais. Desta forma, a bola é composta por apenas 4 painéis (o menor número já usado).\n\nO truque para obter o formato esférico foi transformar os lados retos dos triângulos em curvas, obtendo o formato base para o painel que compõe a bola, conforme a figura. O modelo Pro, que será usado nos campos, tem cerca de 69 cm de circunferência e custo estimado em R$ 1.300,00, contudo existe um modelo Mini, mais barato.",
+        "source": "<https://tinyurl.com/yt3feud6> Acesso em: 21.03.2026. Traduzido e adaptado. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx02.png",
+            "alt": "Ilustração mostrando um tetraedro regular transformando-se na bola Trionda e a deformação de um triângulo com lados retos em um painel de bordas curvas.",
+            "caption": "Tetraedro e Bola Trionda — Os lados do triângulo se transformam em curvas."
+          }
+        ]
+      },
+      "statement": "Lembrando que o volume de uma esfera é dado por $V = \\frac{4}{3} \\cdot \\pi \\cdot r^3$, assinale a alternativa que apresenta o volume aproximado do modelo Pro da bola Trionda (adote $\\pi = 3$).",
+      "options": {
+        "A": "$3\\,571\\text{ cm}^3$",
+        "B": "$6\\,084\\text{ cm}^3$",
+        "C": "$13\\,140\\text{ cm}^3$",
+        "D": "$14\\,283\\text{ cm}^3$",
+        "E": "$16\\,425\\text{ cm}^3$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Segundo o texto, o modelo Pro possui circunferência máxima $C = 69\\text{ cm}$. Usando $C = 2\\pi r$ com $\\pi = 3$:\n$$2 \\cdot 3 \\cdot r = 69 \\implies 6r = 69 \\implies r = 11{,}5\\text{ cm}$$\n\nSubstituindo $r = 11{,}5\\text{ cm}$ e $\\pi = 3$ na fórmula do volume da esfera:\n$$V = \\frac{4}{3} \\cdot 3 \\cdot (11{,}5)^3 = 4 \\cdot (11{,}5)^3$$\n\nCalculando $(11{,}5)^3$:\n$$11{,}5^2 = 132{,}25 \\implies 132{,}25 \\cdot 11{,}5 = 1\\,520{,}875$$\n$$V = 4 \\cdot 1\\,520{,}875 = 6\\,083{,}5\\text{ cm}^3 \\approx 6\\,084\\text{ cm}^3$$\n\nAlternativa correta: **(B)**.",
+      "tip": "Quando a banca pede $\\pi = 3$ no volume da esfera, o $3$ do numerador simplifica direto com o $3$ do denominador: $V = 4r^3$!"
+    },
+    {
+      "id": "2sem26-q13",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 13,
+      "subject": "Matemática",
+      "topic": "Porcentagem",
+      "subtopic": "Razão Percentual e Aproximação",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-02",
+        "instruction": "Leia o texto para responder às questões de 11 a 13.",
+        "body": "A Trionda, a bola da Copa de 2026, é baseada no tetraedro regular: um sólido formado por quatro faces triangulares iguais. Desta forma, a bola é composta por apenas 4 painéis (o menor número já usado).\n\nO truque para obter o formato esférico foi transformar os lados retos dos triângulos em curvas, obtendo o formato base para o painel que compõe a bola, conforme a figura. O modelo Pro, que será usado nos campos, tem cerca de 69 cm de circunferência e custo estimado em R$ 1.300,00, contudo existe um modelo Mini, mais barato.",
+        "source": "<https://tinyurl.com/yt3feud6> Acesso em: 21.03.2026. Traduzido e adaptado. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx02.png",
+            "alt": "Ilustração mostrando um tetraedro regular transformando-se na bola Trionda e a deformação de um triângulo com lados retos em um painel de bordas curvas.",
+            "caption": "Tetraedro e Bola Trionda — Os lados do triângulo se transformam em curvas."
+          }
+        ]
+      },
+      "statement": "Suponha que o modelo Mini da bola Trionda custe R$ 100,00. Assinale a alternativa que apresenta, aproximadamente, a porcentagem que esse valor representa em relação ao preço do modelo Pro.",
+      "options": {
+        "A": "5%",
+        "B": "8%",
+        "C": "10%",
+        "D": "13%",
+        "E": "20%"
+      },
+      "correctAnswer": "B",
+      "explanation": "Do texto compartilhado, o modelo Pro custa R$ 1.300,00. A razão percentual entre o modelo Mini (R$ 100,00) e o modelo Pro (R$ 1.300,00) é:\n$$\\frac{100}{1\\,300} \\cdot 100\\% = \\frac{100}{13}\\% \\approx 7{,}69\\% \\approx 8\\%$$\n\nAlternativa correta: **(B)**.",
+      "tip": "Para estimar $\\frac{100}{13}$ rapidamente sem errar: $13 \\times 8 = 104$ (muito perto de $100$), logo vale pouco menos de $8\\%$."
+    },
+    {
+      "id": "2sem26-q14",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 14,
+      "subject": "Matemática",
+      "topic": "Funções",
+      "subtopic": "Função Quadrática (2º Grau) e Modelagem",
+      "difficulty": "media",
+      "statement": "O Método de Tracking, ou rastreamento da bola, é usado, por exemplo, para desenvolver câmeras com a função de seguir a bola durante os jogos. *(<https://tinyurl.com/4e9584y5> Acesso em: 21.03.2026. Adaptado.)*\n\nSuponha que uma câmera, usando essa tecnologia, tenha mapeado a trajetória de uma bola e registrado na tabela alguns dados, sendo que $t$ é o tempo em segundos e $A$ é a altura em metros em relação ao solo.\n\n| $t$ | $0$ | $1$ | $5$ |\n| :---: | :---: | :---: | :---: |\n| $A$ | $0$ | $8$ | $20$ |\n\nLogo, sabendo que a bola descreveu uma trajetória que pode ser modelada por uma função de 2º grau, assinale a alternativa na qual essa função está indicada corretamente.",
+      "options": {
+        "A": "$A(t) = -t^2 + 9t$",
+        "B": "$A(t) = -t^2 + 5t$",
+        "C": "$A(t) = -t^2 + 13t$",
+        "D": "$A(t) = 3t^2 + 5t$",
+        "E": "$A(t) = 3t^2 + 9t$"
+      },
+      "correctAnswer": "A",
+      "explanation": "Uma função do 2º grau tem forma geral $A(t) = at^2 + bt + c$. Substituindo os pontos da tabela:\n\n1. Para $(0,\\ 0)$: $A(0) = c = 0$.\n2. Para $(1,\\ 8)$: $a(1)^2 + b(1) = 8 \\implies a + b = 8$.\n3. Para $(5,\\ 20)$: $a(5)^2 + b(5) = 20 \\implies 25a + 5b = 20 \\implies 5a + b = 4$.\n\nSubtraindo a equação (2) da (3):\n$$(5a + b) - (a + b) = 4 - 8 \\implies 4a = -4 \\implies a = -1$$\n\nSubstituindo em $a + b = 8$: $-1 + b = 8 \\implies b = 9$.\n\nLogo, $A(t) = -t^2 + 9t$, alternativa **(A)**. *(Obs.: também é possível testar diretamente $t=1$ e $t=5$ nas alternativas: apenas a letra A fornece $A(1) = -1+9 = 8$ e $A(5) = -25+45 = 20$.)*",
+      "tip": "Em questões objetivas de função, testar os pontos da tabela nas alternativas ($t = 1$ e $t = 5$) resolve em segundos e elimina erro de sinal!"
+    },
+    {
+      "id": "2sem26-q15",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 15,
+      "subject": "Multidisciplinar",
+      "topic": "Saúde Pública e Matemática Aplicada",
+      "subtopic": "Viroses (Sarampo), Imunidade de Rebanho e Porcentagem",
+      "difficulty": "media",
+      "statement": "Leia o texto e assinale a alternativa que completa corretamente as lacunas.\n\n> Nas Américas, a transmissão endêmica de sarampo foi interrompida em 2002. Considerando o risco de importação desse vírus, diante da realização da Copa do Mundo de 2014 no Brasil, a Organização Pan-Americana em Saúde publicou, antes do evento, suas recomendações à população.\n>\n> O sarampo é uma doença causada por **\\_\\_\\_\\_ (I) \\_\\_\\_\\_**, altamente contagiosa, que pode provocar surtos e exigir rápida ação de vigilância epidemiológica e vacinação massiva. No caso de vacinação massiva, o limiar de imunidade de rebanho é calculado usando a seguinte fórmula: $p = \\left(1 - \\frac{1}{R_0}\\right) \\cdot 100\\%$, em que $p$ é a proporção da população que deve ser vacinada para interromper a transmissão da doença e $R_0$ é o número médio de novos casos gerados a partir de um caso inicial de sarampo em uma população totalmente suscetível (estimado entre 12 e 18).\n>\n> Logo, no caso de uma epidemia de sarampo, a proporção mínima da população que deve ser vacinada para interromper a transmissão da doença é **\\_\\_\\_\\_ (II) \\_\\_\\_\\_**.",
+      "options": {
+        "A": "(I) uma bactéria — (II) 94,4%",
+        "B": "(I) um vírus — (II) 94,4%",
+        "C": "(I) um protozoário — (II) 93,3%",
+        "D": "(I) um vírus — (II) 91,7%",
+        "E": "(I) uma bactéria — (II) 91,7%"
+      },
+      "correctAnswer": "D",
+      "explanation": "**Lacuna (I)**: o sarampo é uma doença causada por **um vírus** (o próprio primeiro parágrafo já indica \"risco de importação desse vírus\"). Isso elimina A, C e E.\n\n**Lacuna (II)**: na fórmula $p = \\left(1 - \\frac{1}{R_0}\\right) \\cdot 100\\%$, quanto menor $R_0$, maior é $\\frac{1}{R_0}$ e, portanto, **menor** é o valor de $p$. Como $R_0$ varia entre $12$ e $18$, a **proporção mínima** ocorre para $R_0 = 12$:\n$$p_{\\min} = \\left(1 - \\frac{1}{12}\\right) \\cdot 100\\% = \\frac{11}{12} \\cdot 100\\% \\approx 91{,}67\\% \\approx 91{,}7\\%$$\n\n*(Cuidado: usar $R_0 = 18$ leva a $\\frac{17}{18} \\approx 94{,}4\\%$, que corresponde ao limite superior da faixa, pegadinha da alternativa B.)*\n\nPortanto, a resposta correta é **(D)**.",
+      "tip": "Observe sempre o extremo pedido no enunciado: proporção MÍNIMA em $1 - \\frac{1}{R_0}$ exige o MENOR valor de $R_0$ ($12$, e não $18$)."
+    },
+    {
+      "id": "2sem26-q16",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 16,
+      "subject": "Geografia",
+      "topic": "Geografia Humana e Cultural",
+      "subtopic": "Imigração em São Paulo e Integração Sociocultural",
+      "difficulty": "facil",
+      "statement": "A Sociedade Esportiva Palestra Itália, hoje mais conhecida como Palmeiras, foi fundada em 1914. A maioria dos palestrinos era de origem italiana. No entanto, pessoas que escapavam desse padrão também se apresentavam na torcida. É o caso da Maria das Dores, a emblemática “Vovó do Pito”, mulher negra, ex-escravizada que se declarava profundamente Palestrina. Falecida aos 111 anos, em 1934, era considerada a “maior palestrina do país” e a torcedora mais inflamada do time.\n\nDurante a década de 1920, a progressiva introdução de atletas brasileiros na equipe palestrina de futebol também seria complementada pela presença de atletas negros em outras modalidades praticadas no interior da agremiação, como o atletismo. *(<https://tinyurl.com/3djz269p> Acesso em: 28.03.2026. Adaptado.)*\n\nEsse relato evidencia que",
+      "options": {
+        "A": "o clube foi fundado inteiramente por europeus, o que inviabilizava a presença de negros em seu quadro de atletas.",
+        "B": "o Palestra Itália teve como primeira presidente uma mulher negra, mesmo sendo um clube fundado por maioria italiana.",
+        "C": "o clube, por possuir origens italianas, rechaçava a presença de pessoas de outras nacionalidades em suas fileiras de torcedores.",
+        "D": "a Itália, por ser um país africano, atraia a simpatia de muitos ex-escravizados que se viam representados pelo Palestra Itália.",
+        "E": "o clube, ao invés de adotar uma postura de segregação, abraçava e aprofundava sua relação com a sociedade na qual se inseria."
+      },
+      "correctAnswer": "E",
+      "explanation": "O texto mostra que, embora o Palestra Itália tenha sido fundado majoritariamente por imigrantes italianos, acolheu torcedores fora desse perfil (como Maria das Dores, mulher negra e ex-escravizada) e integrou progressivamente atletas brasileiros e negros em diversas modalidades — evidenciando uma postura de **integração com a sociedade paulistana/brasileira, em vez de segregação (E)**. As demais distorcem fatos elementares ou contradizem o texto: **(A)** e **(C)** afirmam o oposto do relato; **(B)** inventa que ela foi presidente do clube; **(D)** comete erro geográfico grosseiro ao chamar a Itália de \"país africano\".",
+      "tip": "Em questões interpretativas de Geografia/História, confronte cada alternativa diretamente com as evidências literais do texto-base."
+    },
+    {
+      "id": "2sem26-q17",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 17,
+      "subject": "Geografia",
+      "topic": "Geopolítica",
+      "subtopic": "Conflitos nos Bálcãs (Questão do Kosovo)",
+      "difficulty": "media",
+      "statement": "No dia 14 de outubro de 2014, as seleções da Sérvia e da Albânia disputaram em Belgrado uma partida das eliminatórias da Eurocopa de 2016. Aos 41 minutos de jogo, um drone que carregava a bandeira da Albânia com a palavra autonomia causou uma reação negativa entre os jogadores da Sérvia, que foram retirar a bandeira, causando uma briga generalizada. *(<https://tinyurl.com/yb7xk75a> Acesso em: 26.03.2026. Adaptado.)*\n\nAs tensões entre Sérvia e Albânia têm raízes profundas, ligadas a questões históricas e étnicas na região dos Bálcãs. O conflito mais proeminente envolve a disputa territorial sobre",
+      "options": {
+        "A": "a Palestina, de maioria albanesa, que luta pela sua independência da Sérvia.",
+        "B": "o Kosovo, de maioria albanesa, que declarou independência da Sérvia.",
+        "C": "a Cachemira, de maioria sérvia, que luta por sua independência da Albânia.",
+        "D": "a Catalunha, de maioria sérvia, que luta pela anexação de seu território à Albânia.",
+        "E": "o Nagorno-Karabakh, de maioria albanesa, que declarou sua independência da Sérvia."
+      },
+      "correctAnswer": "B",
+      "explanation": "A principal disputa geopolítica e étnica entre Sérvia e Albânia na Península Balcânica envolve o **Kosovo**, território de maioria étnica albanesa (muçulmana) que declarou independência unilateral da Sérvia em 2008 — independência ainda não reconhecida pelo governo sérvio **(B)**. Os demais territórios pertencem a outros contextos geopolíticos: **Palestina** (Oriente Médio, Israel/Palestina), **Cachemira** (Ásia, Índia/Paquistão), **Catalunha** (Espanha) e **Nagorno-Karabakh** (Cáucaso, Armênia/Azerbaijão).",
+      "tip": "Associe cada foco separatista ao seu mapa: Bálcãs/Sérvia = Kosovo; Espanha = Catalunha/País Basco; Índia-Paquistão = Cachemira; Cáucaso = Nagorno-Karabakh."
+    },
+    {
+      "id": "2sem26-q18",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 18,
+      "subject": "Geografia",
+      "topic": "Geografia do Brasil e de São Paulo",
+      "subtopic": "Cafeicultura e Expansão Ferroviária Paulista",
+      "difficulty": "facil",
+      "statement": "No estado de São Paulo, muitos times de futebol nasceram da união de funcionários das companhias de estradas de ferro, como o Noroeste de Bauru, fundado em 1910; o Nacional da capital, fundado em 1919; o Bragantino, em 1928, entre outros.\n\nEssa ligação entre o estado de São Paulo e o desenvolvimento ferroviário do final do século XIX e início do século XX ocorreu devido à",
+      "options": {
+        "A": "interiorização da indústria ferroviária, que construiu fábricas nas cidades médias do interior paulista.",
+        "B": "utilização do território paulista para o escoamento da soja plantada no Centro-Oeste pelos portos do estado.",
+        "C": "introdução do cultivo da cana de açúcar no interior de São Paulo, incentivado por benefícios fiscais do programa Proálcool.",
+        "D": "expansão, no estado, da cultura do café, que fez surgir diversas ferrovias ligando as áreas produtoras ao porto de Santos.",
+        "E": "existência de campos de futebol, construídos pelo governo estadual, como opção de lazer aos moradores das cidades interioranas."
+      },
+      "correctAnswer": "D",
+      "explanation": "Entre o final do século XIX e o início do século XX, o grande motor da construção da malha ferroviária paulista (como a São Paulo Railway, Companhia Paulista, Mogiana, Sorocabana e Estrada de Ferro Noroeste do Brasil) foi a **expansão da cafeicultura para o oeste paulista**, exigindo transporte rápido e eficiente da produção agrícola até o **porto de Santos** para exportação **(D)**. Erros cronológicos das demais: o escoamento de soja do Centro-Oeste **(B)** e o Proálcool **(C)** são fenômenos da segunda metade do século XX (década de 1970 em diante); **(A)** e **(E)** invertem causa e consequência.",
+      "tip": "Malha ferroviária paulista (final séc. XIX / início séc. XX) = expansão do CAFÉ rumo ao Porto de Santos."
+    },
+    {
+      "id": "2sem26-q19",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 19,
+      "subject": "Geografia",
+      "topic": "Geografia Urbana e Hidrografia",
+      "subtopic": "Impermeabilização do Solo e Enchentes Urbanas",
+      "difficulty": "facil",
+      "statement": "No final do século XIX e início do XX, enquanto a elite jogava em clubes fechados, as classes populares ocupavam os terrenos abertos e planos nas margens dos rios para jogar futebol. Por serem áreas de várzea, o esporte praticado ali passou a ser chamado de “futebol de várzea”. Esses espaços eram públicos ou de difícil uso para construção civil imediata, servindo como campos improvisados onde trabalhadores e comunidades periféricas podiam praticar o esporte sem as restrições dos clubes de elite. Nos dias atuais, muitas dessas áreas foram impermeabilizadas.\n\nUma das consequências desse processo, para o meio urbano, é",
+      "options": {
+        "A": "aumento da infiltração das águas pluviais no solo.",
+        "B": "aumento do volume de água dos lençóis freáticos.",
+        "C": "aumento na frequência das enchentes e das inundações.",
+        "D": "diminuição da quantidade de chuvas nas margens dos rios.",
+        "E": "diminuição da velocidade de escoamento das águas pluviais."
+      },
+      "correctAnswer": "C",
+      "explanation": "As áreas de várzea (planícies de inundação) funcionam naturalmente como esponjas que absorvem o excesso de água durante chuvas intensas. Quando são **impermeabilizadas** por asfalto, concreto e edificações, ocorre *redução* da infiltração (eliminando A), *menor* recarga dos lençóis freáticos (eliminando B) e *aumento* da velocidade e do volume do escoamento superficial (eliminando E), provocando **aumento na frequência das enchentes e inundações (C)**.",
+      "tip": "Impermeabilização de várzeas = menos infiltração + escoamento superficial mais rápido = mais enchentes e inundações."
+    },
+    {
+      "id": "2sem26-q20",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 20,
+      "subject": "Geografia",
+      "topic": "Cartografia",
+      "subtopic": "Linhas Imaginárias e Hemisférios Terrestres",
+      "difficulty": "facil",
+      "statement": "O Estádio Estadual Milton de Souza Corrêa, em Macapá (AP), conhecido como “Zerão”, possui a fama de coincidir a linha de meio de campo do gramado com a linha imaginária do Equador. Porém, com o advento de tecnologias de satélite mais precisas, verificou-se que a linha imaginária do Equador está, na verdade, deslocada alguns metros ao sul do centro do gramado. Apesar dessa diferença, o governo do Amapá e os órgãos de turismo mantêm o valor simbólico do estádio como o único no mundo onde cada time defende um hemisfério.\n\nOs hemisférios a que o texto se refere são corretamente denominados",
+      "options": {
+        "A": "Setentrional e Meridional.",
+        "B": "Greenwich e Equador.",
+        "C": "Austral e Ocidental.",
+        "D": "Boreal e Oriental.",
+        "E": "Oeste e Leste."
+      },
+      "correctAnswer": "A",
+      "explanation": "A **Linha do Equador** (paralelo de $0^\\circ$) divide a Terra nos hemisférios **Norte** (também chamado **Setentrional** ou **Boreal**) e **Sul** (também chamado **Meridional** ou **Austral**). Portanto, a única alternativa que nomeia corretamente os dois hemisférios separados pelo Equador é **(A) Setentrional e Meridional**. *(Já o Meridiano de Greenwich divide a Terra nos hemisférios Ocidental/Oeste e Oriental/Leste — eliminando C, D e E; e B cita nomes de linhas, não de hemisférios.)*",
+      "tip": "Memorize os sinônimos cartográficos: Norte = Setentrional/Boreal; Sul = Meridional/Austral; Leste = Oriental; Oeste = Ocidental."
+    },
+    {
+      "id": "2sem26-q21",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 21,
+      "subject": "Multidisciplinar",
+      "topic": "Cartografia e Matemática Aplicada",
+      "subtopic": "Fusos Horários (UTC)",
+      "difficulty": "facil",
+      "statement": "No dia 19 de fevereiro de 2026, no estádio Arena da Floresta, em Rio Branco, no estado do Acre, foi realizada uma partida de futebol entre a equipe local do Vasco e o Velo Clube, da cidade de Rio Claro, do estado de São Paulo. Essa partida ocorreu às 19 horas, no horário local.\n\nSabendo que o estado do Acre está no fuso horário UTC–5 e que o estado de São Paulo está no fuso horário UTC–3, os torcedores do Velo Clube, no estado de São Paulo, acompanharam o início da partida",
+      "options": {
+        "A": "às 11 horas.",
+        "B": "às 17 horas.",
+        "C": "às 19 horas.",
+        "D": "às 21 horas.",
+        "E": "à 1 hora."
+      },
+      "correctAnswer": "D",
+      "explanation": "Calculando a diferença entre os fusos horários de São Paulo ($\\text{UTC}-3$) e do Acre ($\\text{UTC}-5$):\n$$\\Delta t = (-3) - (-5) = +2\\text{ horas}$$\n\nComo São Paulo está mais a **leste** do que o Acre (seu fuso $-3$ é maior que $-5$), seu relógio está **$2$ horas adiantado**:\n$$19\\text{ h} + 2\\text{ h} = 21\\text{ horas}$$\n\nAlternativa correta: **(D)**.",
+      "tip": "Para leste, as horas AUMENTAM; para oeste, DIMINUEM. De UTC–5 (Acre) para UTC–3 (São Paulo), some 2 horas!"
+    },
+    {
+      "id": "2sem26-q22",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 22,
+      "subject": "Química",
+      "topic": "Funções Inorgânicas",
+      "subtopic": "Classificação de Óxidos (Óxidos Neutros)",
+      "difficulty": "facil",
+      "statement": "Durante uma partida de futebol, ocorre liberação de diversos compostos químicos no corpo dos atletas, sendo o óxido nítrico (NO) um dos mais importantes. Esse composto não reage com substâncias presentes no organismo como água, ácidos e bases. No entanto, ele atua como um vasodilatador, contribuindo para aumentar o fluxo sanguíneo no corpo. Isso facilita a chegada de oxigênio e de nutrientes para os músculos, o que é essencial para o atleta durante o jogo.\n\nO composto químico liberado no corpo dos atletas, mencionado no texto, é classificado corretamente como um",
+      "options": {
+        "A": "hidrácido.",
+        "B": "hidróxido.",
+        "C": "óxido ácido.",
+        "D": "óxido neutro.",
+        "E": "sal oxigenado."
+      },
+      "correctAnswer": "D",
+      "explanation": "O composto $\\text{NO}$ é um composto binário em que o oxigênio é o elemento mais eletronegativo, caracterizando um **óxido**. Além disso, o texto fornece a definição exata de **óxido neutro** (ou indiferente): óxidos moleculares que **não reagem com água, ácidos nem bases**. Os três óxidos neutros clássicos cobrados nos vestibulares são $\\text{CO}$, $\\text{NO}$ e $\\text{N}_2\\text{O}$. Portanto, a alternativa correta é **(D)**.",
+      "tip": "Os três óxidos neutros (indiferentes) que não reagem com água, ácido nem base são: $\\text{CO}$, $\\text{NO}$ e $\\text{N}_2\\text{O}$."
+    },
+    {
+      "id": "2sem26-q23",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 23,
+      "subject": "Química",
+      "topic": "Química Orgânica",
+      "subtopic": "Funções Orgânicas (Fenol vs. Álcool)",
+      "difficulty": "media",
+      "statement": "No futebol, quando o juiz marca um pênalti ou quando um time marca um gol, moléculas como a adrenalina e a dopamina são produzidas pelo organismo de torcedores e atletas. Essas substâncias apresentam em comum um conjunto específico de átomos, denominado grupo funcional. O grupo funcional é responsável por algumas propriedades químicas das substâncias.\n\nA figura ilustra as fórmulas estruturais da adrenalina e da dopamina.\n\nConsiderando as fórmulas estruturais, podemos afirmar corretamente que um grupo funcional comum às duas moléculas é o grupo",
+      "images": [
+        {
+          "src": "images/exams/2sem26/q23.png",
+          "alt": "Fórmulas estruturais da adrenalina e da dopamina, ambas apresentando um anel benzênico ligado a duas hidroxilas (–OH) e uma cadeia lateral com grupo amina.",
+          "caption": "Fórmulas estruturais da adrenalina e da dopamina"
+        }
+      ],
+      "options": {
+        "A": "hidroxila ($-\\text{OH}$), ligado ao carbono saturado, característico da função álcool.",
+        "B": "hidroxila ($-\\text{OH}$), ligado ao anel aromático, característico da função fenol.",
+        "C": "amídico ($-\\text{CONH}-$), ligado ao carbono saturado, característico da função amida.",
+        "D": "carboxila ($-\\text{COOH}$), ligado ao carbono insaturado, característico da função ácido carboxílico.",
+        "E": "carbonila ($-\\text{CO}-$), ligado ao carbono insaturado, característico da função cetona."
+      },
+      "correctAnswer": "B",
+      "explanation": "Observando as estruturas fornecidas:\n\n- **Adrenalina**: possui duas hidroxilas ($-\\text{OH}$) ligadas diretamente ao anel benzênico (**fenol**), uma hidroxila ligada a carbono saturado (**álcool**) e um grupo $-\\text{NH}-$ (**amina** secundária).\n- **Dopamina**: possui duas hidroxilas ($-\\text{OH}$) ligadas diretamente ao anel benzênico (**fenol**) e um grupo $-\\text{NH}_2$ (**amina** primária).\n\nLogo, entre as opções apresentadas, o grupo funcional **comum às duas moléculas** é a **hidroxila ligada ao anel aromático, característico da função fenol (B)**. *(Atenção à pegadinha A: a função álcool existe na adrenalina, mas NÃO existe na dopamina! E C, D, E citam grupos com carbonila $\\text{C}=\\text{O}$, inexistente em ambas as moléculas.)*",
+      "tip": "Hidroxila ($-\\text{OH}$) ligada a carbono saturado = ÁLCOOL; ligada diretamente ao anel aromático = FENOL!"
+    },
+    {
+      "id": "2sem26-q24",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 24,
+      "subject": "Química",
+      "topic": "Funções Inorgânicas",
+      "subtopic": "Nomenclatura de Sais e Teste de Chama",
+      "difficulty": "facil",
+      "statement": "No final dos torneios de futebol, no Brasil, os fogos de artifício são os responsáveis por um espetáculo de cores e de luzes vistas no céu. Os materiais que compõem os rojões são sais de diversos elementos químicos que, ao receberem energia, emitem luz de diferentes cores. Cada cor observada no espetáculo é produzida por compostos distintos, sendo que os rojões são disparados em diferentes regiões do céu, não ocorrendo mistura entre as cores. O quadro relaciona compostos químicos com as cores fornecidas nos fogos de artifício.\n\n| Sais | Cor |\n| :---: | :---: |\n| $\\text{NaCl}$ | Amarela |\n| $\\text{CuCl}_2$ | Verde |\n| $\\text{KNO}_3$ | Lilás |\n| $\\text{SrCl}_2$ | Vermelho |\n| $\\text{Ca(NO}_3)_2$ | Laranja |\n\nConsidere que o time campeão da última copa do mundo tenha, em sua bandeira, as cores lilás e verde. Para homenagear o time campeão, suponha que os organizadores da competição promovam um espetáculo com fogos de artifício que, ao serem disparados, produzam as cores correspondentes à bandeira do time campeão.\n\nDesse modo, os sais que estarão na composição dos fogos de artifício serão, respectivamente,",
+      "options": {
+        "A": "cloreto de sódio e cloreto de cobalto(II).",
+        "B": "nitrato de potássio e cloreto de cobre(II).",
+        "C": "cloreto de estrôncio e nitrato de cálcio.",
+        "D": "cloreto de sódio e cloreto de estrôncio.",
+        "E": "nitreto de potássio e cloreto de cobre(II)."
+      },
+      "correctAnswer": "B",
+      "explanation": "Consultando o quadro na ordem pedida (**lilás** e **verde**, respectivamente):\n\n- **Lilás**: $\\text{KNO}_3$ $\\rightarrow$ cátion potássio ($\\text{K}^+$) + ânion nitrato ($\\text{NO}_3^-$) = **nitrato de potássio**.\n- **Verde**: $\\text{CuCl}_2$ $\\rightarrow$ cátion cobre(II) ($\\text{Cu}^{2+}$) + ânion cloreto ($\\text{Cl}^-$) = **cloreto de cobre(II)**.\n\nPortanto, alternativa **(B)**. *(Atenção à pegadinha E: \"nitr**eto**\" refere-se ao ânion $\\text{N}^{3-}$, sem oxigênio, enquanto $\\text{NO}_3^-$ é o ânion nitr**ato**!)*",
+      "tip": "Cuidado com a terminação dos ânions: $-\\text{eto}$ não tem oxigênio (nitreto = $\\text{N}^{3-}$), enquanto $-\\text{ato}$ é oxigenado (nitrato = $\\text{NO}_3^-$)."
+    },
+    {
+      "id": "2sem26-q25",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 25,
+      "subject": "Química",
+      "topic": "Soluções",
+      "subtopic": "Concentração Comum e Conversão de Unidades",
+      "difficulty": "facil",
+      "statement": "As bebidas isotônicas, usadas pelos atletas para reidratação, contêm, aproximadamente, a mesma concentração de íons sódio, potássio e cloreto que o sangue humano. Suponha que um jogador de futebol, durante o intervalo de uma partida, tenha ingerido 0,042 g de íons sódio, contidos em uma dose de bebida isotônica.\n\nAssinale a alternativa que contém o valor correto do volume, em mL, da dose de bebida isotônica ingerida pelo atleta.\n\nDados: Concentração de íons sódio no sangue $= 140\\text{ mg/L}$\n\n$$\\text{Concentração} = \\frac{\\text{massa do soluto}}{\\text{volume da solução}}$$",
+      "options": {
+        "A": "100",
+        "B": "200",
+        "C": "300",
+        "D": "400",
+        "E": "500"
+      },
+      "correctAnswer": "C",
+      "explanation": "Primeiro, compatibilizamos as unidades de massa convertendo $0{,}042\\text{ g}$ para miligramas ($1\\text{ g} = 1\\,000\\text{ mg}$):\n$$m = 0{,}042\\text{ g} \\times 1\\,000 = 42\\text{ mg}$$\n\nComo a bebida é isotônica, sua concentração de íons sódio é $C = 140\\text{ mg/L}$. Isolando o volume $V$:\n$$V = \\frac{m}{C} = \\frac{42\\text{ mg}}{140\\text{ mg/L}} = \\frac{3}{10}\\text{ L} = 0{,}3\\text{ L}$$\n\nConvertendo para mililitros ($1\\text{ L} = 1\\,000\\text{ mL}$):\n$$V = 0{,}3 \\times 1\\,000 = 300\\text{ mL}$$\n\nAlternativa correta: **(C)**.",
+      "tip": "Sempre iguale as unidades antes de dividir: transforme $g$ em $mg$ (multiplique por $1\\,000$) e depois $L$ em $mL$ (multiplique por $1\\,000$)."
+    },
+    {
+      "id": "2sem26-q26",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 26,
+      "subject": "Química",
+      "topic": "Química Orgânica e Interações Intermoleculares",
+      "subtopic": "Polaridade de Polímeros e Ligações de Hidrogênio",
+      "difficulty": "media",
+      "statement": "O futebol começou a se popularizar no final do século XIX, ocasionando o surgimento dos primeiros uniformes confeccionados de tecidos de algodão. No século XX, os tecidos de algodão passaram a ser substituídos por materiais sintéticos, mais leves, resistentes e de secagem rápida (Dry fit), proporcionando inclusive maior conforto ao atleta.\n\nO quadro contém algumas características de dois materiais usados na confecção de uniformes. No quadro, a polaridade e a absorção de água de cada tecido, características que podem ser alta ou baixa, estão representadas por (I), (II), (III) e (IV).\n\nAssinale a alternativa que corresponde corretamente às características (I), (II), (III) e (IV).",
+      "images": [
+        {
+          "src": "images/exams/2sem26/q26.png",
+          "alt": "Quadro comparando Algodão (fórmula estrutural da celulose com vários grupos –OH) e Dry fit (fórmula estrutural do poliéster/PET com anel aromático e ligações éster), indicando Polaridade (I e II), Absorção de água (III e IV) e Suor (retém / espalha).",
+          "caption": "Características estruturais e propriedades dos tecidos Algodão e Dry fit"
+        }
+      ],
+      "options": {
+        "A": "(I) alta; (II) alta; (III) baixa; (IV) baixa.",
+        "B": "(I) alta; (II) baixa; (III) alta; (IV) baixa.",
+        "C": "(I) baixa; (II) alta; (III) baixa; (IV) alta.",
+        "D": "(I) baixa; (II) baixa; (III) alta; (IV) alta.",
+        "E": "(I) alta; (II) alta; (III) alta; (IV) baixa."
+      },
+      "correctAnswer": "B",
+      "explanation": "Analisando as fórmulas estruturais dos polímeros no quadro:\n\n- **Algodão (celulose)**: apresenta grande quantidade de grupos hidroxila ($-\\text{OH}$), que conferem **alta polaridade (I)** e permitem formar intensas **ligações de hidrogênio** com as moléculas de água (que também são fortemente polares). Consequentemente, possui **alta absorção de água (III)**, retendo o suor no tecido.\n- **Dry fit (poliéster/PET)**: possui anel aromático e cadeia carbônica sem grupos $-\\text{OH}$ livres, conferindo **baixa polaridade (II)** e pouca afinidade química pela água (hidrofóbico). Assim, apresenta **baixa absorção de água (IV)**, espalhando o suor pela superfície externa para facilitar a evaporação rápida.\n\nLogo: **(I) alta; (II) baixa; (III) alta; (IV) baixa** — alternativa **(B)**.",
+      "tip": "\"Semelhante interage com semelhante\": muitos grupos $-\\text{OH}$ (celulose/algodão) = alta polaridade = alta absorção de água (ligações de hidrogênio)."
+    },
+    {
+      "id": "2sem26-q27",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 27,
+      "subject": "Multidisciplinar",
+      "topic": "Termologia e Fisiologia",
+      "subtopic": "Evaporação, Umidade Relativa e Termorregulação",
+      "difficulty": "media",
+      "statement": "A primeira parada técnica para hidratação na história das Copas do Mundo masculinas da FIFA ocorreu durante a Copa do Mundo de 2014, no jogo entre Holanda e México.\n\nNo momento da partida, em Fortaleza, a temperatura estava em torno de $32\\,^\\circ\\text{C}$ e a umidade relativa do ar estava próxima de 70%. Essas condições foram determinantes para a ocorrência dessas pausas durante os dois tempos do jogo.\n\nDo ponto de vista fisiológico, sabe-se que o corpo humano regula sua temperatura principalmente por meio da sudorese.\n\nNo entanto, em ambientes úmidos, esse mecanismo pode se tornar menos eficiente, pois",
+      "options": {
+        "A": "a alta umidade relativa do ar promove a desnaturação de diversas enzimas responsáveis pela sudorese, dificultando a redução da temperatura corporal.",
+        "B": "o calor específico da água diminui em ambientes úmidos, reduzindo a capacidade de absorção de energia do suor.",
+        "C": "a elevada pressão parcial de vapor de água no ar dificulta a evaporação do suor, reduzindo a perda de calor da pele.",
+        "D": "a pressão atmosférica aumenta com a diminuição da umidade, impedindo a perda de calor do corpo para o ambiente.",
+        "E": "o suor passa diretamente do estado sólido para o gasoso, sem absorver energia, reduzindo o resfriamento corporal."
+      },
+      "correctAnswer": "C",
+      "explanation": "A sudorese resfria o corpo porque o suor, ao **evaporar** (passagem do estado líquido para o gasoso), absorve calor latente da pele. Em ambientes com alta umidade relativa do ar, a **pressão parcial de vapor de água no ar já é elevada** (próxima à pressão de saturação), o que dificulta a evaporação do suor e reduz a taxa de perda de calor corporal **(C)**. Erros das demais: **(A)** a desnaturação enzimática relaciona-se à temperatura/pH extremos, não à umidade externa; **(B)** o calor específico da água é propriedade física intrínseca da substância; **(D)** a afirmativa fala em *diminuição* da umidade e relaciona erroneamente pressão atmosférica à perda de calor; **(E)** o suor é líquido, não sólido (sublimação), e mudanças para o estado gasoso são sempre endotérmicas.",
+      "tip": "Suor só resfria o corpo quando EVAPORA; se o ar já está muito úmido (alta pressão de vapor), o suor escorre sem evaporar e o corpo aquece mais."
+    },
+    {
+      "id": "2sem26-q28",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 28,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto em Inglês",
+      "subtopic": "Vocabulário e Falsos Cognatos",
+      "difficulty": "media",
+      "statement": "> **Zayu™ the Jaguar**\n>\n> Zayu the Jaguar, from the jungles of southern Mexico, embodies the rich heritage and vibrant spirit of the country. With a name inspired by unity, strength and joy, Zayu transforms on the pitch as a striker, showcasing exceptional ingenuity and agility that intimidates defenders. Off the pitch, Zayu embraces Mexican culture through dance, food and tradition, uniting people across borders with passion and pride. More than an athlete, Zayu is a symbol of cultural celebration and connection, carrying the heart of Mexico with pride.\n>\n> *<https://tinyurl.com/5cpfvyr4> Acesso em: 08.04.2026.*\n\nZayu é um dos mascotes da Copa do Mundo de Futebol 2026. Representando o México, o jaguar Zayu retrata",
+      "options": {
+        "A": "ingenuidade, pureza e paixão.",
+        "B": "força, agilidade e criatividade.",
+        "C": "vibração, inspiração e inocência.",
+        "D": "união, regionalismo e exceção.",
+        "E": "espírito, religião e fraternidade."
+      },
+      "correctAnswer": "B",
+      "explanation": "O texto afirma que Zayu tem nome inspirado em *unity, **strength** and joy* (união, **força** e alegria) e demonstra em campo *exceptional **ingenuity** and **agility*** (**engenhosidade/criatividade** e **agilidade** excepcionais). Logo, a alternativa correta é **(B) força, agilidade e criatividade**.\n\n**Atenção ao falso cognato clássico da FATEC**: em inglês, *ingenuity* **não** significa \"ingenuidade\" (que seria *naivety*), mas sim **engenhosidade / criatividade / inventividade** — exatamente a armadilha das alternativas **(A)** (\"ingenuidade\") e **(C)** (\"inocência\"). Além disso, o texto fala em unir pessoas *across borders* (não \"regionalismo\" — D) e não menciona \"religião\" (E).",
+      "tip": "Falso cognato clássico: \"ingenuity\" = engenhosidade/criatividade (NÃO é ingenuidade!)."
+    },
+    {
+      "id": "2sem26-q29",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 29,
+      "subject": "Inglês",
+      "topic": "Gramática e Semântica em Inglês",
+      "subtopic": "Polissemia e Valor Preposicional de \"like\"",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-03",
+        "instruction": "Leia a charge para responder às questões 29 e 30.",
+        "body": "",
+        "source": "<https://tinyurl.com/ywr9da5v> Acesso em: 10.04.2026. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx03.png",
+            "alt": "Charge de Mike Thompson mostrando torcedores estadunidenses animados na Copa do Mundo segurando um grande cartaz com a frase \"YOU PLAY LIKE A GIRL!\", enquanto um torcedor comenta no balão de fala: \"REMEMBER WHEN THAT WAS AN INSULT?\"."
+          }
+        ]
+      },
+      "statement": "A palavra \"like\", na sentença “You play like a girl”, indica",
+      "options": {
+        "A": "afeto.",
+        "B": "oposição.",
+        "C": "comparação.",
+        "D": "exemplificação.",
+        "E": "distanciamento."
+      },
+      "correctAnswer": "C",
+      "explanation": "Na frase *“You play **like** a girl”* (“Você joga **como** uma garota”), o verbo principal é *play* e a palavra *like* atua como **preposição de comparação** (equivalente a “como / à maneira de”), estabelecendo semelhança entre a forma de jogar e o estilo das jogadoras **(C)**. A alternativa **(A)** é a pegadinha clássica de confundir *like* preposição (“como”) com o verbo *to like* (“gostar”).",
+      "tip": "Antes de traduzir \"like\" como \"gostar\", veja se já existe outro verbo na oração: em \"You play like a girl\", \"like\" é preposição comparativa (\"como\")."
+    },
+    {
+      "id": "2sem26-q30",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 30,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto em Inglês",
+      "subtopic": "Leitura de Charge e Ironia",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-03",
+        "instruction": "Leia a charge para responder às questões 29 e 30.",
+        "body": "",
+        "source": "<https://tinyurl.com/ywr9da5v> Acesso em: 10.04.2026. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/2sem26/ctx03.png",
+            "alt": "Charge de Mike Thompson mostrando torcedores estadunidenses animados na Copa do Mundo segurando um grande cartaz com a frase \"YOU PLAY LIKE A GIRL!\", enquanto um torcedor comenta no balão de fala: \"REMEMBER WHEN THAT WAS AN INSULT?\"."
+          }
+        ]
+      },
+      "statement": "A partir da charge, conclui-se corretamente que",
+      "options": {
+        "A": "as mulheres não são tão boas jogadoras quanto os homens.",
+        "B": "a fala do personagem na torcida insulta as jogadoras de futebol.",
+        "C": "a torcida hostiliza os jogadores de futebol estadunidenses, comparando-os a crianças.",
+        "D": "a torcida mostra-se orgulhosa pela maneira como jogadoras de futebol estadunidenses jogam.",
+        "E": "o cartaz na torcida ridiculariza as jogadoras de futebol estadunidenses."
+      },
+      "correctAnswer": "D",
+      "explanation": "A charge retrata torcedores estadunidenses sorridentes e entusiasmados (com bandeiras dos EUA e pinturas faciais \"USA\") erguendo o cartaz *“YOU PLAY LIKE A GIRL!”*, enquanto um espectador comenta: *“REMEMBER WHEN THAT WAS AN INSULT?”* (“Lembra quando isso era um insulto?”). O humor e a crítica estão justamente na **ressignificação positiva** da expressão: graças ao alto nível e sucesso das jogadoras dos EUA na Copa do Mundo, “jogar como uma garota” deixou de ser ofensa e passou a expressar **orgulho e admiração (D)**.",
+      "tip": "Em charges, una texto e expressão visual: os sorrisos da torcida e o tempo passado em \"was an insult\" revelam que a frase agora é elogio, não ofensa."
+    },
+    {
+      "id": "2sem26-q31",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 31,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto em Inglês",
+      "subtopic": "Compreensão Global de Texto Acadêmico",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-04",
+        "instruction": "Leia o texto para responder às questões 31 e 32.",
+        "title": "The Sociology of Football",
+        "body": "The Sociology of Football is the study of the social dynamics, cultural significance, and institutional structures surrounding football (soccer) as a global phenomenon. **It** examines how football influences and reflects social identities, community relations, and power dynamics, as well as **its** role in shaping societal values and norms.",
+        "source": "<https://tinyurl.com/2sbb5a7a> Acesso em: 10.04.2026."
+      },
+      "statement": "De acordo com o texto, a Sociologia do Futebol estuda",
+      "options": {
+        "A": "o poder envolvido no esporte e as desigualdades geradas por ele.",
+        "B": "os desequilíbrios sociais e os fenômenos globalizados.",
+        "C": "a influência do jogo na violência e nos valores sociais.",
+        "D": "as relações sociais e culturais em torno do futebol.",
+        "E": "as relações políticas na classificação esportiva."
+      },
+      "correctAnswer": "D",
+      "explanation": "Logo na primeira frase, o texto define: *\"The Sociology of Football is the study of the **social dynamics, cultural significance**, and institutional structures **surrounding football** (soccer) as a global phenomenon\"* — isto é, o estudo das **relações sociais e culturais em torno do futebol (D)**, complementado depois por *social identities* e *community relations*. As demais extrapolam o texto ao introduzir ideias não mencionadas: \"desigualdades\" **(A)**, \"desequilíbrios sociais\" **(B)**, \"violência\" **(C)** e \"classificação esportiva\" **(E)**.",
+      "tip": "Na prova de Inglês da FATEC, elimine alternativas que inserem palavras alarmistas ou específicas não presentes no texto (como \"violência\", \"desigualdades\" ou \"classificação\")."
+    },
+    {
+      "id": "2sem26-q32",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 32,
+      "subject": "Inglês",
+      "topic": "Coesão e Referenciação em Inglês",
+      "subtopic": "Pronomes Pessoais e Possessivos (it / its)",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem26-ctx-04",
+        "instruction": "Leia o texto para responder às questões 31 e 32.",
+        "title": "The Sociology of Football",
+        "body": "The Sociology of Football is the study of the social dynamics, cultural significance, and institutional structures surrounding football (soccer) as a global phenomenon. **It** examines how football influences and reflects social identities, community relations, and power dynamics, as well as **its** role in shaping societal values and norms.",
+        "source": "<https://tinyurl.com/2sbb5a7a> Acesso em: 10.04.2026."
+      },
+      "statement": "As palavras em destaque, “it” e “its”, referem-se, respectivamente, a",
+      "options": {
+        "A": "“football” e “football”.",
+        "B": "“a global phenomenon” e “power dynamics”.",
+        "C": "“institutional structures” e “social identities”.",
+        "D": "“cultural significance” e “community relations”.",
+        "E": "“the Sociology of Football” e “football”."
+      },
+      "correctAnswer": "E",
+      "explanation": "Releia o trecho com atenção ao sujeito de cada ação:\n\n1. **“It examines how football influences...”**: quem *examina* (estuda) como o futebol influencia a sociedade é a disciplina **“the Sociology of Football”** (e não o próprio futebol).\n2. **“...as well as its role in shaping societal values and norms”**: o que possui o *papel de moldar valores e normas sociais* (paralelamente a *how football influences and reflects...*) é o **“football”**.\n\nLogo, referem-se, respectivamente, a **“the Sociology of Football” e “football” (E)**.",
+      "tip": "Em questões de referência pronominal, substitua o pronome pelo termo candidato e verifique se o verbo faz sentido lógico (\"a Sociologia examina...\"; \"o papel do futebol...\")."
+    },
+    {
+      "id": "2sem26-q33",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 33,
+      "subject": "Multidisciplinar",
+      "topic": "Interpretação de Texto em Inglês e História",
+      "subtopic": "Resenha Crítica, Conectivos Adversativos e Luta de Classes",
+      "difficulty": "facil",
+      "statement": "> **The English Game Review**\n> *Hannah Parker*\n>\n> Period dramas aren’t to everyone’s taste, and the story of class wars in Britain has been told over and over again. Sometimes, it’s been told extremely well, but often the theme can be repetitive, insensitive and glamorised. Perhaps the same could be said about the FA Cup — some love it, but nowadays more seem to dislike it. Bringing the two together could be a disaster.\n>\n> The new drama series about the early days of the FA Cup in the late 1800’s however, is an example of this theme being done well. The show is a perfect example of telling a class war story in a sensitive and realistic manner.\n>\n> *Glossário: FA – Football Association*\n> *<https://tinyurl.com/2zvwpt8c> Acesso em: 08.04.2026.*\n\nA resenha a respeito da série “The English Game” é",
+      "options": {
+        "A": "positiva e dá destaque à sensibilidade na abordagem do tema a respeito da luta de classes.",
+        "B": "positiva e mostra romantismo em tempos dramáticos de uma forma bastante glamourizada.",
+        "C": "negativa, pois são poucas as pessoas que se interessam por acompanhar histórias de época.",
+        "D": "negativa, pois essa série é repetitiva, insensível e excessivamente romantizada.",
+        "E": "negativa, pois a combinação dos temas futebol e drama de época mostrou-se desastrosa."
+      },
+      "correctAnswer": "A",
+      "explanation": "No 1º parágrafo, a autora contextualiza os riscos gerais de dramas de época sobre luta de classes (*repetitive, insensitive and glamorised* / *could be a disaster*). No 2º parágrafo, o conectivo adversativo ***however*** (“no entanto”) introduz sua avaliação efetiva sobre a série *The English Game*: ela é *“an example of this theme **being done well**”* e *“a **perfect example** of telling a **class war** story in a **sensitive and realistic manner**”* — ou seja, a resenha é **positiva e destaca a sensibilidade na abordagem da luta de classes (A)**. As alternativas B, C, D e E confundem as críticas gerais do 1º parágrafo com o julgamento sobre a série.",
+      "tip": "Conectivos adversativos como \"however\", \"but\" e \"yet\" sinalizam onde está a tese real do autor — leia sempre o que vem DEPOIS deles!"
+    },
+    {
+      "id": "2sem26-q34",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 34,
+      "subject": "Física",
+      "topic": "Mecânica e Atmosfera",
+      "subtopic": "Resistência do Ar e Pressão Atmosférica na Altitude",
+      "difficulty": "facil",
+      "statement": "Ao jogar em altitude elevada, como em alguns estádios na Bolívia e no Peru, os jogadores reclamam de falta de ar e os comentaristas falam que a bola chutada é “mais rápida”, dificultando o acerto dos passes.\n\nCom base nessas informações, é correto afirmar que essa fala dos comentaristas ocorre porque",
+      "options": {
+        "A": "os jogadores são mais rápidos devido a alta altitude proporcionar mais oxigênio.",
+        "B": "os atletas têm maior potência nas pernas pelo ar ser mais rarefeito.",
+        "C": "a resistência do ar é menor por este ser mais rarefeito.",
+        "D": "o ar comprimido da bola a torna mais leve que o ar.",
+        "E": "a bola possui menor volume em alta altitude."
+      },
+      "correctAnswer": "C",
+      "explanation": "Em altitudes elevadas, a pressão atmosférica e a densidade do ar são menores — isto é, o **ar é mais rarefeito**. Como a força de arrasto aerodinâmico (resistência do ar) é diretamente proporcional à densidade do ar ($F_{\\text{ar}} \\propto \\rho_{\\text{ar}} \\cdot v^2$), a bola sofre **menor resistência do ar** e desacelera menos ao longo da trajetória, parecendo “mais rápida” **(C)**. Erros das demais: **(A)** em alta altitude há *menos* oxigênio disponível; **(B)** o ar rarefeito não aumenta a potência muscular; **(D)** a bola continua mais densa/pesada que o ar; **(E)** com menor pressão externa, a tendência seria a bola expandir ligeiramente, não diminuir de volume.",
+      "tip": "Maior altitude = menor pressão atmosférica = ar mais rarefeito = menor resistência do ar (bola desacelera menos)."
+    },
+    {
+      "id": "2sem26-q35",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 35,
+      "subject": "Física",
+      "topic": "Cinemática",
+      "subtopic": "Lançamento Oblíquo",
+      "difficulty": "media",
+      "statement": "Em janeiro de 2021, o goleiro inglês Tom King, então do Newport County, marcou um gol histórico que entrou para o Guinness World Records. Ele bateu um tiro de meta, fazendo a bola traçar uma trajetória parabólica e percorrer aproximadamente 96 m na horizontal em cerca de 6 s.\n\nConsiderando a situação ideal e desprezando a resistência do ar, podemos afirmar, em relação à bola, que",
+      "options": {
+        "A": "sua velocidade horizontal foi 576 m/s no final da trajetória.",
+        "B": "sua velocidade vertical foi 16 m/s no ponto mais alto da trajetória.",
+        "C": "sua velocidade oblíqua foi nula quando estava bem próxima de atingir o chão.",
+        "D": "suas velocidades vertical e horizontal foram de 16 m/s no ponto mais alto da trajetória.",
+        "E": "sua velocidade vertical foi nula e a horizontal foi 16 m/s no ponto mais alto da trajetória."
+      },
+      "correctAnswer": "E",
+      "explanation": "No lançamento oblíquo ideal (sem resistência do ar), o movimento decompõe-se em:\n\n1. **Eixo horizontal (MRU)**: velocidade horizontal constante durante todo o percurso:\n$$v_x = \\frac{\\Delta x}{\\Delta t} = \\frac{96\\text{ m}}{6\\text{ s}} = 16\\text{ m/s}$$\n\n2. **Eixo vertical (MRUV sob gravidade)**: a componente vertical $v_y$ diminui na subida, **anula-se ($v_y = 0$) exatamente no ponto mais alto da trajetória** e volta a aumentar em módulo na descida.\n\nPortanto, no ponto mais alto da trajetória, $v_y = 0$ e $v_x = 16\\text{ m/s}$ — alternativa **(E)**. *(Obs.: A multiplicou $96 \\times 6 = 576$ em vez de dividir; B e D erram ao não zerar $v_y$ no topo; C erra pois a bola chega ao solo com velocidade máxima, não nula.)*",
+      "tip": "No ponto mais alto do lançamento oblíquo: $v_y = 0$, mas a velocidade total NÃO é zero porque $v_x$ permanece constante!"
+    },
+    {
+      "id": "2sem26-q36",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 36,
+      "subject": "Física",
+      "topic": "Eletromagnetismo",
+      "subtopic": "Indução Eletromagnética (Lei de Faraday)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-05",
+        "instruction": "Leia o texto para responder às questões 36 e 37.",
+        "body": "Para resolver a polêmica questão no futebol “a bola entrou ou não?”, em 2012, a IFAB (International Football Association Board) colocou em teste dois sistemas de GLT (Goal-Line Technology) que enviam, em menos de 1 segundo, um sinal de rádio criptografado aos oficiais da partida e ao relógio do árbitro com a mensagem “GOAL”."
+      },
+      "statement": "Um desses sistema é o GoalRef, que se baseia em indução eletromagnética. Para funcionar, ao redor da estrutura de cada baliza (conjunto traves e travessão), são instalados cabos de cobre que funcionam como antenas de baixa frequência. A bola, por sua vez, é fabricada com três bobinas de cobre finas, posicionadas de forma adequada.\n\nQuando a bola entra na zona do campo magnético gerado pela baliza, o fluxo magnético ($\\phi$) que atravessa essas bobinas varia. Essa variação ($\\Delta$) no fluxo magnético, num determinado intervalo de tempo ($t$), induz uma força eletromotriz ($\\varepsilon$). Quanto maior a variação do fluxo magnético no tempo ou menor o tempo de interação com o campo, maior será a força eletromotriz induzida. Assim, quando a bola cruza completamente a linha, gera uma “perturbação” no campo magnético da baliza e o sistema envia o sinal de rádio criptografado aos oficiais da partida.\n\nCom base nessa descrição, assinale a alternativa que representa corretamente a equação física envolvida nesse processo.",
+      "options": {
+        "A": "$\\varepsilon = \\frac{|\\Delta\\phi|}{\\Delta t}$",
+        "B": "$t = \\frac{|\\Delta\\varepsilon|}{\\Delta\\phi}$",
+        "C": "$\\Delta\\phi = \\frac{|\\Delta t|}{\\Delta\\varepsilon}$",
+        "D": "$\\varepsilon = \\frac{|\\Delta t|}{\\Delta\\phi}$",
+        "E": "$\\phi = \\frac{|\\Delta\\varepsilon|}{\\Delta t}$"
+      },
+      "correctAnswer": "A",
+      "explanation": "O enunciado descreve qualitativamente a **Lei de Faraday-Neumann** da indução eletromagnética: quanto **maior** a variação do fluxo magnético ($|\\Delta\\phi|$) — diretamente proporcional, logo no numerador — ou quanto **menor** o intervalo de tempo ($\\Delta t$) — inversamente proporcional, logo no denominador — maior será a força eletromotriz induzida ($\\varepsilon$):\n$$\\varepsilon = \\frac{|\\Delta\\phi|}{\\Delta t}$$\n\nAlternativa correta: **(A)**.",
+      "tip": "Mesmo sem decorar a fórmula, leia a proporcionalidade dada no texto: \"maior $\\Delta\\phi$\" (numerador) e \"menor $\\Delta t$\" (denominador) = maior $\\varepsilon$."
+    },
+    {
+      "id": "2sem26-q37",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 37,
+      "subject": "Física",
+      "topic": "Ondulatória e Movimento Periódico",
+      "subtopic": "Relação entre Período e Frequência",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-05",
+        "instruction": "Leia o texto para responder às questões 36 e 37.",
+        "body": "Para resolver a polêmica questão no futebol “a bola entrou ou não?”, em 2012, a IFAB (International Football Association Board) colocou em teste dois sistemas de GLT (Goal-Line Technology) que enviam, em menos de 1 segundo, um sinal de rádio criptografado aos oficiais da partida e ao relógio do árbitro com a mensagem “GOAL”."
+      },
+      "statement": "O outro sistema, Hawk-Eye, utiliza 14 câmeras de alta resolução posicionadas ao redor do estádio (7 para cada baliza). Cada câmera filma o movimento da bola a uma frequência de 500 quadros por segundo, e, depois, um sistema de visão computacional determina a velocidade e a posição da bola. Comprovado o cruzamento da linha, o sistema envia um sinal de rádio criptografado aos oficiais da partida.\n\nCom base nessa descrição, é correto afirmar que o período, em segundos, entre cada disparo de cada câmera é de",
+      "options": {
+        "A": "$2{,}0 \\times 10^{6}$.",
+        "B": "$2{,}0 \\times 10^{3}$.",
+        "C": "$2{,}0 \\times 10^{0}$.",
+        "D": "$2{,}0 \\times 10^{-3}$.",
+        "E": "$2{,}0 \\times 10^{-6}$."
+      },
+      "correctAnswer": "D",
+      "explanation": "Cada câmera opera com frequência $f = 500\\text{ quadros/s} = 500\\text{ Hz}$. Como o período $T$ é o inverso da frequência ($T = \\frac{1}{f}$):\n$$T = \\frac{1}{500} = \\frac{2}{1\\,000} = 0{,}002\\text{ s} = 2{,}0 \\times 10^{-3}\\text{ s}$$\n\nAlternativa correta: **(D)**.",
+      "tip": "Truque rápido de fração para notação científica: $\\frac{1}{500} = \\frac{2}{1000} = 2 \\times 10^{-3}$ (multiplique em cima e embaixo por 2!)."
+    },
+    {
+      "id": "2sem26-q38",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 38,
+      "subject": "Física",
+      "topic": "Termodinâmica",
+      "subtopic": "Gases Ideais e Transformação Isocórica",
+      "difficulty": "media",
+      "statement": "Pelas regras do futebol, a bola oficial deve estar calibrada com uma pressão entre $0{,}60\\text{ atm}$ e $1{,}10\\text{ atm}$ ao nível do mar.\n\nEm um jogo numa cidade litorânea, os oficiais da partida calibraram uma bola a $0{,}90\\text{ atm}$ a uma temperatura de $27\\,^\\circ\\text{C}$. Durante uma parada técnica, a bola ficou exposta ao Sol e sua temperatura subiu para $57\\,^\\circ\\text{C}$, porém o seu volume permaneceu constante. Antes de reiniciar a partida, o árbitro pediu nova checagem da calibração.\n\nLembrando que: $T_K = T_C + 273$ e $\\frac{P_0 \\cdot V_0}{T_0} = \\frac{P_1 \\cdot V_1}{T_1}$\n\nAdmitindo que o ar no interior da bola se comporte como gás ideal, podemos afirmar corretamente que a bola",
+      "options": {
+        "A": "foi mantida, pois a pressão abaixou para aproximadamente 0,80 atm.",
+        "B": "foi trocada, pois a pressão se manteve em aproximadamente 0,90 atm.",
+        "C": "foi mantida, pois a pressão chegou a aproximadamente 1,00 atm.",
+        "D": "foi trocada, pois a pressão aumentou para aproximadamente 1,20 atm.",
+        "E": "foi mantida, pois a pressão alcançou aproximadamente 1,90 atm."
+      },
+      "correctAnswer": "C",
+      "explanation": "Primeiro, convertemos obrigatoriamente as temperaturas para a escala absoluta (Kelvin):\n$$T_0 = 27 + 273 = 300\\text{ K}$$\n$$T_1 = 57 + 273 = 330\\text{ K}$$\n\nComo o volume permaneceu constante ($V_1 = V_0$, transformação isocórica), a lei geral dos gases reduz-se a:\n$$\\frac{P_0}{T_0} = \\frac{P_1}{T_1} \\implies \\frac{0{,}90}{300} = \\frac{P_1}{330}$$\n$$P_1 = 0{,}90 \\cdot \\frac{330}{300} = 0{,}90 \\cdot 1{,}1 = 0{,}99\\text{ atm} \\approx 1{,}00\\text{ atm}$$\n\nComo $1{,}00\\text{ atm}$ está dentro da faixa oficial permitida ($0{,}60\\text{ atm}$ a $1{,}10\\text{ atm}$), a bola **foi mantida (C)**. *(Pegadinha: quem usa Celsius diretamente calcula $0{,}90 \\times \\frac{57}{27} = 1{,}90\\text{ atm}$ e erra marcando E.)*",
+      "tip": "Em TODA equação de gases ideais ($PV/T$), a temperatura precisa estar em KELVIN ($+273$); usar Celsius gera sempre uma alternativa-pegadinha!"
+    },
+    {
+      "id": "2sem26-q39",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 39,
+      "subject": "Multidisciplinar",
+      "topic": "Mecânica e Língua Inglesa",
+      "subtopic": "Teorema Trabalho-Energia Cinética",
+      "difficulty": "media",
+      "statement": "> **Speed, angle and confidence: science behind Chloe Kelly’s powerful penalty**\n>\n> Lioness’s penalty against Nigeria makes Women’s World Cup record and beats fastest strike of Premier League last season. (…) According to data from the official match ball, the shot on Monday reached 110.79 km/h ($\\approx 31\\text{ m/s}$).\n>\n> Multiple factors contribute to the power of a kick, for example, the speed of the ball is determined by the speed of the kicking foot when it makes contact with the ball and how efficient the foot-ball collision is in transferring the energy. Also, the harder the collision, the faster the ball speed afterwards.\n>\n> *<https://tinyurl.com/348rsf3h> Acesso em: 08.04.2026. Adaptado.*\n\nO texto destaca que a técnica empregada pela atleta determina “quão eficiente é a colisão de pé-bola na transferência de energia\", em outras palavras, o trabalho executado pela força aplicada pelo pé na bola.\n\nConsiderando a massa da bola aproximadamente $0{,}42\\text{ kg}$, podemos afirmar corretamente que o valor aproximado do trabalho da força resultante aplicada por Chloe Kelly, em joules, é de",
+      "options": {
+        "A": "2 580.",
+        "B": "202.",
+        "C": "23.",
+        "D": "13.",
+        "E": "7."
+      },
+      "correctAnswer": "B",
+      "explanation": "Na cobrança de um pênalti (*penalty*), a bola parte do repouso ($v_0 = 0$) e atinge velocidade final $v \\approx 31\\text{ m/s}$ (valor em unidade do SI já fornecido no texto em inglês!). Pelo **Teorema da Energia Cinética**, o trabalho da força resultante equivale à variação da energia cinética:\n$$\\tau = \\Delta E_c = \\frac{m \\cdot v^2}{2} - 0 = \\frac{0{,}42 \\cdot 31^2}{2} = 0{,}21 \\cdot 961 = 201{,}81\\text{ J} \\approx 202\\text{ J}$$\n\nAlternativa correta: **(B)**. *(Pegadinhas: A usou $110{,}79\\text{ km/h}$ sem converter para m/s; D calculou $m \\cdot v \\approx 13$ esquecendo o quadrado e a divisão por 2; E calculou $\\frac{m \\cdot v}{2} \\approx 6{,}5 \\approx 7$ esquecendo de elevar $v$ ao quadrado.)*",
+      "tip": "Pelo Teorema da Energia Cinética, $\\tau = \\Delta E_c = \\frac{mv^2}{2}$ — use sempre a velocidade em $\\text{m/s}$ ($31\\text{ m/s}$, nunca $\\text{km/h}$)!"
+    },
+    {
+      "id": "2sem26-q40",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 40,
+      "subject": "História",
+      "topic": "História Antiga",
+      "subtopic": "Cultura Material e Socialização nas Civilizações Antigas",
+      "difficulty": "facil",
+      "statement": "> O hábito de se divertir usando bolas feitas à mão existe há pelo menos 4,5 mil anos: no Egito Antigo, as mais comuns eram de linho, mas, como mostra o túmulo de uma criança egípcia de 2,5 mil anos a.C., também havia versões feitas com trapos e lã. Na China, foram descobertas bolas feitas de couro e de pele de carneiro, com idade estimada entre 2,9 mil e 3,2 mil anos. Sendo atividades coletivas, os jogos com bola exigem o desenvolvimento de regras compartilhadas, a capacidade de antecipar movimentos alheios e a cooperação entre os membros de um grupo, habilidades que também foram úteis na caça e na defesa de territórios.\n>\n> *<https://tinyurl.com/2tb5x4ww> Acesso em: 05.04.2026. Adaptado.*\n\nA partir das informações apresentadas no texto, conclui-se corretamente que os jogos de bola",
+      "options": {
+        "A": "substituíram as atividades de caça e de coleta, permitindo que os grupos se fixassem em aldeias permanentes.",
+        "B": "surgiram após a invenção da escrita, pois as regras precisavam ser registradas para serem transmitidas.",
+        "C": "eram praticados individualmente, sem interação ou cooperação entre os membros do grupo.",
+        "D": "contribuíram para o desenvolvimento de habilidades sociais e cognitivas úteis para a vida em sociedade.",
+        "E": "eram praticados por adultos, com bolas confeccionadas pelas crianças a partir de diferentes matérias-primas."
+      },
+      "correctAnswer": "D",
+      "explanation": "O texto afirma expressamente que os jogos com bola são atividades coletivas que exigem “o desenvolvimento de regras compartilhadas, a capacidade de antecipar movimentos alheios e a cooperação entre os membros de um grupo, habilidades que também foram úteis na caça e na defesa de territórios”. Isso corresponde diretamente à alternativa **(D)**: desenvolvimento de habilidades sociais (regras, cooperação) e cognitivas (antecipação de movimentos) úteis à vida em sociedade. As demais contradizem ou extrapolam o texto: **(A)** a sedentarização decorreu da Revolução Neolítica (agricultura), não de jogos de bola; **(B)** regras compartilhadas não exigem escrita; **(C)** eram atividades *coletivas*; **(E)** o texto menciona uma bola encontrada no túmulo de uma criança, não que crianças fabricavam bolas para adultos.",
+      "tip": "Regras compartilhadas + cooperação = habilidades sociais; antecipar movimentos alheios = habilidade cognitiva."
+    },
+    {
+      "id": "2sem26-q41",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 41,
+      "subject": "História",
+      "topic": "Antiguidade Clássica",
+      "subtopic": "Cultura Grega e Romana",
+      "difficulty": "facil",
+      "statement": "> Os fundadores da Associação de Futebol Inglesa consideravam o *epískyros*, um jogo com bola praticado na Grécia Antiga, como um precursor do futebol moderno. O *epískyros* era um jogo coletivo que exigia agilidade, precisão e resistência. Era apreciado por melhorar o condicionamento físico e fortalecer o espírito de equipe, mas não era considerado adequado para competições atléticas sérias. Inspirados pelo jogo grego, os romanos desenvolveram o *harpastum*, descrito como um exercício violento, com imobilizações no pescoço, golpes de luta livre, empurrões e puxões. A versão mais enérgica do *harpastum* era considerada benéfica para o treinamento militar por promover o condicionamento físico e mental, exercitar o corpo todo e poder ser praticado em diferentes intensidades.\n>\n> *<https://tinyurl.com/nhatdzy7> Acesso em: 02.04.2026. Traduzido e adaptado.*\n\nComparando as informações presentes no texto, é correto afirmar que a diferença entre o *epískyros* gregos e o *harpastum* romano revela",
+      "options": {
+        "A": "o desprezo dos romanos pela cultura grega, o que os levou a criar uma modalidade inédita, sem semelhança com o *epískyros*.",
+        "B": "que o *epískyros* preparava os gregos para guerras, enquanto o *harpastum* era um espetáculo público sem função militar.",
+        "C": "a inferioridade cultural dos gregos, que não atribuíam utilidade aos seus jogos, ao contrário dos romanos, que buscavam eficiência militar.",
+        "D": "que o *epískyros* era um jogo exclusivamente feminino, enquanto o *harpastum* era praticado apenas por homens que não podiam mais servir ao exército.",
+        "E": "a distinção entre os gregos, que valorizavam movimento e cooperação, e os romanos, que enfatizavam utilidade militar e competição violenta."
+      },
+      "correctAnswer": "E",
+      "explanation": "O contraste descrito no texto é nítido: os gregos praticavam o *epískyros* valorizando agilidade, precisão, condicionamento físico e **espírito de equipe (movimento e cooperação)**; já os romanos, inspirando-se no jogo grego, adaptaram-no ao *harpastum*, focado em **combate violento e treinamento militar (E)**. Erros das demais: **(A)** os romanos *inspiraram-se* na cultura grega, não a desprezaram; **(B)** inverte exatamente os papéis dos dois jogos; **(C)** traz juízo preconceituoso (\"inferioridade cultural\") e ignora que os gregos atribuíam utilidade física e coletiva ao jogo; **(D)** cria recortes de gênero/idade ausentes do texto.",
+      "tip": "Roma frequentemente apropriava-se de elementos culturais gregos (helenização), adaptando-os ao seu perfil prático e militarista."
+    },
+    {
+      "id": "2sem26-q42",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 42,
+      "subject": "História",
+      "topic": "América Pré-Colombiana",
+      "subtopic": "Civilizações Mesoamericanas (Maias e Astecas)",
+      "difficulty": "facil",
+      "statement": "> O jogo de bola (*pok-ta-pok* entre maias, *ullamaliztli* entre astecas) foi um esporte ritualístico das antigas civilizações da Mesoamérica. Bolas de borracha datadas de 1600–1400 a.C. foram encontradas junto a oferendas religiosas, indicando conotações rituais. O jogo era disputado em campos em formato de “I”, com uma bola de borracha de 3 a 4 kg, sendo proibido usar mãos e pés. Após as partidas, sacrifícios humanos eram comuns: crônicas astecas indicam que os vencedores eram sacrificados em honra ao Sol. Para os astecas, o jogo representava a batalha entre as forças noturnas (Lua e estrelas) e o Sol, personificado pelo deus Huitzilopochtli, e os sacrifícios tinham a função de manter o Sol iluminando a Terra. Na fundação de uma cidade, os astecas primeiro construíam o templo ao deus e, logo em seguida, o campo do jogo de bola.\n>\n> *<https://tinyurl.com/2zeyfd3b> Acesso em: 08.04.2026. Adaptado.*\n\nA partir do texto, é correto afirmar que o caráter sagrado dessa prática, para os astecas, se evidenciava pelo fato de que",
+      "options": {
+        "A": "as bolas de borracha eram oferendas religiosas, e os campos tinham formato de “I” para imitar a forma dos templos.",
+        "B": "os sacrifícios humanos visavam manter o Sol iluminando a Terra, e o jogo representava a batalha entre o Sol e as forças noturnas.",
+        "C": "os campos eram construídos antes do templo na fundação das cidades, e os perdedores eram sacrificados como oferenda à Lua.",
+        "D": "o jogo representava a batalha entre o Sol e as forças noturnas, e os perdedores eram sacrificados para o Sol descansar durante a noite.",
+        "E": "as bolas pesavam de 3 a 4 kg e eram tocadas com quadris, braços e pernas para imitar os movimentos dos deuses durante a criação do mundo."
+      },
+      "correctAnswer": "B",
+      "explanation": "Segundo o texto, o caráter sagrado do *ullamaliztli* para os astecas se expressava porque o jogo simbolizava a **batalha cósmica entre o Sol (Huitzilopochtli) e as forças noturnas (Lua e estrelas)** e os **sacrifícios humanos tinham a função de manter o Sol iluminando a Terra (B)**. Erros sutis das demais: **(A)** o texto não diz que o formato “I” imitava templos; **(C)** primeiro construía-se o *templo* e depois o campo, e sacrificavam-se os *vencedores* ao Sol (não perdedores à Lua); **(D)** erra novamente ao citar \"perdedores\" e \"Sol descansar\"; **(E)** inventa que imitava movimentos da criação do mundo.",
+      "tip": "Atenção aos detalhes invertidos pela banca: no texto asteca, eram sacrificados os VENCEDORES (não perdedores), e o TEMPLO vinha antes do campo!"
+    },
+    {
+      "id": "2sem26-q43",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 43,
+      "subject": "História",
+      "topic": "História do Brasil",
+      "subtopic": "Ditadura Civil-Militar (1964–1985) e Resistência",
+      "difficulty": "facil",
+      "statement": "> Reinaldo, ídolo do Atlético Mineiro, também se tornou símbolo de resistência em um momento político da história do Brasil. Quando ele fez o primeiro gol da seleção brasileira contra a Suécia, na Copa do Mundo de 1978, comemorou com o punho cerrado, e depois disso quase não jogou mais pela seleção. Ele afirmou que foi retaliado pelo técnico Cláudio Coutinho, capitão do Exército, que recebia ordens diretas do regime para não o escalar.\n>\n> *<https://tinyurl.com/58kpnjju> Acesso em: 02.04.2026. Adaptado.*\n\nAssinale a alternativa que identifica, corretamente, o regime ao qual o relato se refere.",
+      "options": {
+        "A": "Era Vargas",
+        "B": "Pacto Colonial",
+        "C": "Ditadura civil-militar",
+        "D": "República Velha",
+        "E": "Primeiro Reinado"
+      },
+      "correctAnswer": "C",
+      "explanation": "A Copa do Mundo de **1978** ocorreu durante o governo do general Ernesto Geisel, no período da **Ditadura civil-militar brasileira (1964–1985)** — alternativa **(C)**. O gesto do punho cerrado (associado aos Panteras Negras e à resistência democrática) contrariava a instrumentalização ufanista do futebol pelo regime militar. Os demais períodos pertencem a épocas distintas: Pacto Colonial (1500–1808), Primeiro Reinado (1822–1831), República Velha (1889–1930) e Era Vargas (1930–1945).",
+      "tip": "Linha do tempo essencial do Brasil: 1930–1945 = Era Vargas; 1964–1985 = Ditadura civil-militar (Copas de 1966, 1970, 1974, 1978 e 1982)."
+    },
+    {
+      "id": "2sem26-q44",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 44,
+      "subject": "História",
+      "topic": "História do Brasil",
+      "subtopic": "Era Vargas (Estado Novo) e Mito da Democracia Racial",
+      "difficulty": "facil",
+      "statement": "> Antes da viagem da seleção brasileira para a França a fim de disputar a Copa do Mundo de 1938, Getúlio Vargas recebeu os atletas, destacou a importância do título para o futuro do país e deu uma declaração prometendo “casa própria para os craques”. Durante o torneio, Vargas associou o desempenho da seleção à grandeza do regime do Estado Novo e o sociólogo Gilberto Freyre, à ideia de “democracia racial”. Entretanto, jogadores negros e de origem pobre, como Leônidas da Silva, enfrentaram racismo explícito na imprensa. Após o que foi considerado uma falha da arbitragem e a consequente derrota brasileira por 2 a 1 na final contra a Itália, os craques foram recepcionados como heróis em Recife, Salvador e Rio de Janeiro e, mesmo assim, muitos dos jogadores negros retornaram ao anonimato e a subempregos.\n>\n> *<https://tinyurl.com/3sf4cskb> Acesso em: 04.04.2026. Adaptado.*\n\nSegundo o texto,",
+      "options": {
+        "A": "a ideia de “democracia racial” correspondia à realidade brasileira da época, pois jogadores negros eram tratados como heróis nacionais.",
+        "B": "a derrota na Copa de 1938 provocou uma crise que levou o presidente Vargas a abandonar o incentivo ao esporte.",
+        "C": "a derrota na final de 1938 prejudicou a imagem internacional do Brasil e levou à proibição do futebol no país.",
+        "D": "a propaganda política do Estado Novo contrastava com o racismo e com a situação social de jogadores negros.",
+        "E": "Vargas ignorou a Copa do Mundo de 1938 e concentrou os esforços de propaganda em outros eventos, como as corridas de automóvel."
+      },
+      "correctAnswer": "D",
+      "explanation": "O conectivo **“Entretanto”** marca a contradição central do relato: enquanto a propaganda do **Estado Novo** de Vargas (1937–1945) e o discurso da “democracia racial” exaltavam a seleção como símbolo de grandeza nacional e harmonia, na prática os **jogadores negros e pobres sofriam racismo explícito na imprensa e acabaram retornando ao anonimato e a subempregos (D)**. As alternativas A, B, C e E negam ou distorcem diretamente o texto.",
+      "tip": "O Estado Novo (1937–1945) usou amplamente o futebol e o samba como instrumentos de propaganda nacionalista, mascarando desigualdades e racismo estruturais."
+    },
+    {
+      "id": "2sem26-q45",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 45,
+      "subject": "Multidisciplinar",
+      "topic": "Globalização e História Contemporânea",
+      "subtopic": "Divisão Internacional do Trabalho (DIT) e Fluxos Migratórios",
+      "difficulty": "facil",
+      "statement": "> Jogadores de origem africana nascidos ou formados nas antigas metrópoles europeias vivem um paradoxo: defendem seleções africanas por questões familiares ou identitárias, mas o dinheiro de suas transferências não beneficia os clubes do continente. Segundo relatório da FIFA de 2021, jogadores africanos são a segunda mão de obra estrangeira mais procurada por clubes europeus e também a que custa menos. Uma exceção é o egípcio Mohamed Salah, formado no El Mokawloon, que rendeu US$ 5 milhões ao seu time de origem, o mesmo valor que todos os clubes do Egito arrecadaram juntos em 2021.\n>\n> *<https://tinyurl.com/5dyhty72> Acesso em: 04.04.2026. Adaptado.*\n\nConsiderando o texto e os conceitos de globalização e divisão internacional do trabalho, assinale a alternativa correta.",
+      "options": {
+        "A": "O movimento de jogadores entre países reproduz padrões históricos semelhantes aos das migrações em outras áreas da economia global.",
+        "B": "A migração de jogadores reverteu a lógica histórica da divisão internacional do trabalho, com atletas europeus indo, em maior número, à África.",
+        "C": "A migração de jogadores ocorre entre países ricos do hemisfério Norte, não havendo registro histórico de atletas africanos atuando na Europa.",
+        "D": "A migração de jogadores não encontra paralelos com outras formas de migração, pois o futebol não se insere no capitalismo globalizado.",
+        "E": "Os países africanos proíbem a saída de seus jogadores, retendo os atletas em ligas nacionais para fortalecer o futebol local."
+      },
+      "correctAnswer": "A",
+      "explanation": "O mercado global do futebol reflete a **Divisão Internacional do Trabalho (DIT)** herdada do período colonial e aprofundada na globalização: países periféricos (como os africanos e sul-americanos) fornecem **mão de obra talentosa e mais barata** aos centros econômicos (clubes europeus das antigas metrópoles), que concentram o capital e o retorno financeiro das transferências **(A)**. As demais alternativas afirmam exatamente o contrário da realidade descrita no texto e dos conceitos geoeconômicos.",
+      "tip": "Na Divisão Internacional do Trabalho (DIT), o fluxo Sul $\\to$ Norte de mão de obra barata e a concentração de lucro nos países centrais se repetem também no futebol globalizado."
+    },
+    {
+      "id": "2sem26-q46",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 46,
+      "subject": "Raciocínio Lógico",
+      "topic": "Raciocínio Espacial",
+      "subtopic": "Rotações e Simetrias de Figuras Planas",
+      "difficulty": "media",
+      "statement": "Considere a imagem, gerada por IA, baseada na bola Trionda e um ponto $P$ no centro dessa imagem.\n\nCaso se efetue, na imagem, uma rotação de $90^\\circ$ no sentido horário em torno do ponto $P$ e, em seguida, retirar-se o ponto $P$ da imagem gerada, qual imagem será obtida?",
+      "images": [
+        {
+          "src": "images/exams/2sem26/q46.png",
+          "alt": "Imagem estilizada da bola Trionda com o ponto central P: folha de bordo (Canadá) no quadrante superior esquerdo, estrelas e emblema FIFA no quadrante superior direito e penas/águia (México) na parte inferior."
+        }
+      ],
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": ""
+      },
+      "optionImages": {
+        "A": "images/exams/2sem26/q46-a.png",
+        "B": "images/exams/2sem26/q46-b.png",
+        "C": "images/exams/2sem26/q46-c.png",
+        "D": "images/exams/2sem26/q46-d.png",
+        "E": "images/exams/2sem26/q46-e.png"
+      },
+      "correctAnswer": "D",
+      "explanation": "Ao rotacionar a figura em **$90^\\circ$ no sentido horário** (mesmo sentido dos ponteiros do relógio: topo $\\to$ direita $\\to$ baixo $\\to$ esquerda), acompanhamos três elementos marcantes:\n\n1. **Folha de bordo (Canadá)**: sai do quadrante *superior esquerdo* e vai para o quadrante **superior direito**.\n2. **Estrelas + emblema “FIFA”**: saem do quadrante *superior direito* e vão para o quadrante **inferior direito**, mantendo a escrita legível sem espelhamento.\n3. **Desenho inferior (águia/penas do México)**: sai de *baixo* e vai para o lado **esquerdo**.\n\nComparando as alternativas:\n- **(A)** é a própria imagem sem rotação ($0^\\circ$).\n- **(B)** corresponde a uma rotação de $90^\\circ$ no sentido *anti-horário*.\n- **(C)** corresponde a uma rotação de $180^\\circ$.\n- **(D)** corresponde exatamente à rotação de **$90^\\circ$ no sentido horário**.\n- **(E)** sofreu *espelhamento* (observe a palavra “FIFA” invertida e a troca de posições entre folha e estrelas).\n\nPortanto, alternativa **(D)**.",
+      "tip": "Em questões de rotação de figuras complexas, escolha UM detalhe assimétrico (como a folha de bordo ou a palavra \"FIFA\") e gire só ele $90^\\circ$ no sentido do relógio!"
+    },
+    {
+      "id": "2sem26-q47",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 47,
+      "subject": "Raciocínio Lógico",
+      "topic": "Sequências Lógicas",
+      "subtopic": "Sequências Periódicas e Aritmética Modular",
+      "difficulty": "media",
+      "statement": "> O grito “OLÉ!”, que embala partidas de futebol, chegou às torcidas com Mané Garrincha em um amistoso entre Botafogo e River Plate no México, em 1958. Contudo sua consagração veio em 1985, com a música “Anderlecht Champion”!\n>\n> O refrão na versão original diz “ALLEZ, ALLEZ, **ALLEZ!**” (vamos lá, em francês).\n>\n> *<https://tinyurl.com/mr3zsefx> Acesso em: 21.03.2026. Adaptado.*\n\nConsiderando que o termo em negrito possa ser repetido sucessivamente, sem espaços e indefinidamente, então o símbolo que ocupa a posição de número 1985 nessa sequência é",
+      "options": {
+        "A": "A",
+        "B": "L",
+        "C": "E",
+        "D": "Z",
+        "E": "!"
+      },
+      "correctAnswer": "D",
+      "explanation": "O termo em negrito é **ALLEZ!**, que contém **$6$ símbolos** (incluindo o ponto de exclamação, também em negrito):\n\n| Posição no ciclo | 1 | 2 | 3 | 4 | 5 | 6 (ou resto 0) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Símbolo | A | L | L | E | Z | ! |\n\nComo o bloco se repete a cada $6$ posições, dividimos $1985$ por $6$:\n$$1985 = 6 \\times 330 + 5$$\n\nO resto da divisão é **$5$**, o que indica que a posição $1985$ é ocupada pelo **5º símbolo** do bloco, ou seja, a letra **Z** — alternativa **(D)**.",
+      "tip": "Em sequências periódicas, conte TODOS os símbolos do bloco repetido (incluindo pontuação em negrito como \"!\") e use o RESTO da divisão da posição pelo tamanho do ciclo."
+    },
+    {
+      "id": "2sem26-q48",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 48,
+      "subject": "Raciocínio Lógico",
+      "topic": "Lógica Verbal",
+      "subtopic": "Analogias Semânticas",
+      "difficulty": "facil",
+      "statement": "Se SURFE se relaciona com PRANCHA, então FUTEBOL se relaciona com",
+      "options": {
+        "A": "ÁREA.",
+        "B": "BOLA.",
+        "C": "CAMPO.",
+        "D": "DRIBLE.",
+        "E": "ESTÁDIO."
+      },
+      "correctAnswer": "B",
+      "explanation": "A relação de analogia estabelecida é **[modalidade esportiva] $\\leftrightarrow$ [principal objeto/implemento essencial para a prática do esporte]**: assim como o **surfe** utiliza a **prancha**, o **futebol** utiliza a **bola (B)**. As demais opções representam locais de prática (**área**, **campo**, **estádio**) ou uma jogada/ação técnica (**drible**).",
+      "tip": "Formule uma frase ligando o primeiro par (\"Para praticar SURFE usa-se PRANCHA\") e teste a mesma frase no segundo par (\"Para praticar FUTEBOL usa-se BOLA\")."
+    },
+    {
+      "id": "2sem26-q49",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 49,
+      "subject": "Raciocínio Lógico",
+      "topic": "Lógica de Regras e Dedução",
+      "subtopic": "Verificação de Restrições",
+      "difficulty": "media",
+      "statement": "> As regras do futebol de campo são as mesmas em todo o planeta. Entre elas, temos:\n>\n> 1. as duas equipes devem usar cores que as distingam uma da outra e da equipe de arbitragem;\n> 2. cada goleiro deve usar cores que os distingam dos outros jogadores e da equipe de arbitragem;\n> 3. se as camisetas dos dois goleiros forem da mesma cor e nenhum deles tiver outra camiseta, o árbitro permitirá que o jogo seja disputado.\n> 4. as camisas interiores (também conhecidas como segunda pele) devem ter uma única cor, que será a mesma que a cor principal da manga da camiseta; e\n> 5. os jogadores de uma mesma equipe devem usar calções interiores de mesma cor.\n>\n> *<https://tinyurl.com/4veyff7x> Acesso em: 21.03.2026. Adaptado.*\n\nConsidere que, em uma partida oficial entre um Time A e um Time B, percebe-se que\n\n- o Time A usa camiseta azul com mangas azuis;\n- o Time B usa camiseta verde com mangas brancas;\n- a arbitragem usa preto;\n- ambos os goleiros usam amarelo e não possuem outro uniforme;\n- um jogador do Time B usa camisa interior verde;\n- dois jogadores do Time A usam calções interiores, um usa azul e outro usa branco.\n\nCom base nas regras apresentadas, quantas infrações foram cometidas na situação descrita?",
+      "options": {
+        "A": "Nenhuma",
+        "B": "Uma",
+        "C": "Duas",
+        "D": "Três",
+        "E": "Quatro"
+      },
+      "correctAnswer": "C",
+      "explanation": "Verificamos cada uma das $5$ regras sistematicamente:\n\n- **Regra 1 (cores distintas entre times e arbitragem)**: Time A (azul), Time B (verde) e arbitragem (preto) são distintos $\\rightarrow$ **OK**.\n- **Regra 2 (goleiros com cor distinta dos jogadores e arbitragem)**: ambos usam amarelo, diferente de azul, verde e preto $\\rightarrow$ **OK**.\n- **Regra 3 (goleiros com a mesma cor sem outro uniforme)**: ambos usam amarelo e *não possuem outro uniforme*, situação explicitamente **permitida** pela regra 3 $\\rightarrow$ **OK**.\n- **Regra 4 (camisa interior = cor principal da manga)**: um jogador do Time B usa camisa interior **verde**, mas as mangas do Time B são **brancas** $\\rightarrow$ **1ª INFRAÇÃO**.\n- **Regra 5 (calções interiores da mesma cor na equipe)**: no Time A, um jogador usa calção interior **azul** e outro usa **branco** $\\rightarrow$ **2ª INFRAÇÃO**.\n\nTotal: **Duas** infrações — alternativa **(C)**.",
+      "tip": "Faça um checklist regra por regra (1 a 5): a pegadinha clássica aqui é achar que os dois goleiros de amarelo violam regra, quando a regra 3 autoriza expressamente!"
+    },
+    {
+      "id": "2sem26-q50",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 50,
+      "subject": "Raciocínio Lógico",
+      "topic": "Lógica Proposicional",
+      "subtopic": "Conectivos Lógicos e Tabela-Verdade",
+      "difficulty": "media",
+      "statement": "Andrea, Elias e Iara são torcedores de um mesmo time de futebol, mas, como são supersticiosos, seguem certas regras quando se trata de vestir a camisa de seu time para ir torcer:\n\n- Ou Elias ou Iara devem usar a camisa do time;\n- Andrea usa a camisa do time se, e somente se, Elias usar; e\n- Se Iara usar a camisa do time, então Andrea também usa.\n\nQuando os três forem torcer pelo seu time, de acordo com as regras expostas, conclui-se corretamente que",
+      "options": {
+        "A": "Iara nunca usa a camisa do time; Andrea e Elias sempre a usam.",
+        "B": "Elias nunca usa a camisa do time; Andrea e Iara sempre a usam.",
+        "C": "Andrea sempre usa a camisa do time; Elias e Iara nunca a usam.",
+        "D": "Iara sempre usa a camisa do time; Andrea e Elias nunca a usam.",
+        "E": "Elias sempre usa a camisa do time; Andrea e Iara nunca a usam."
+      },
+      "correctAnswer": "A",
+      "explanation": "Representando as proposições por $A$ (Andrea usa), $E$ (Elias usa) e $I$ (Iara usa), temos:\n\n1. $E \\veebar I$ (“Ou Elias ou Iara” = disjunção exclusiva: exatamente um dos dois usa).\n2. $A \\leftrightarrow E$ (Andrea e Elias têm sempre o mesmo valor lógico).\n3. $I \\rightarrow A$ (se Iara usar, Andrea obrigatoriamente usa).\n\nTestamos as duas únicas hipóteses permitidas pela regra (1):\n\n- **Hipótese 1**: Iara usa ($I = V$) e Elias não usa ($E = F$).\n  - Pela regra (3): $I = V \\implies A = V$.\n  - Pela regra (2): $E = F \\implies A = F$.\n  - **Contradição!** (Andrea não pode usar e não usar ao mesmo tempo.)\n\n- **Hipótese 2**: Elias usa ($E = V$) e Iara não usa ($I = F$).\n  - Pela regra (2): $E = V \\implies A = V$.\n  - Pela regra (3): $I = F$ e $A = V \\implies F \\rightarrow V$ é **verdadeira**!\n\nLogo, a única configuração válida é $I = F$, $A = V$ e $E = V$: **Iara nunca usa a camisa do time; Andrea e Elias sempre a usam (A)**.",
+      "tip": "Em questões com \"Ou P ou Q\" (ou exclusivo), teste os dois cenários possíveis ($P=V, Q=F$ e $P=F, Q=V$): um deles cairá em contradição imediata!"
+    },
+    {
+      "id": "2sem26-q51",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 51,
+      "subject": "Multidisciplinar",
+      "topic": "Cartografia e Língua Inglesa",
+      "subtopic": "Orientação Geográfica e Rosa dos Ventos",
+      "difficulty": "media",
+      "statement": "No mapa, estão indicados alguns dos estádios da Copa do Mundo de 2026.\n\nSabendo que, durante esse evento esportivo, o time do Brasil deve jogar contra\n\n- o Marrocos no dia 13 de junho, no MetLife Stadium;\n- o Haiti no dia 19 de junho, no Lincoln Financial Field; e\n- a Escócia no dia 24 de junho, no Hard Rock Stadium, em Miami.\n\nEntão, na ordem dos eventos descritos, os deslocamentos entre os estádios onde ocorrerão os jogos do time do Brasil devem se dar nos sentidos",
+      "images": [
+        {
+          "src": "images/exams/2sem26/q51.png",
+          "alt": "Mapa dos Estados Unidos e parte do Canadá indicando estádios da Copa do Mundo de 2026 (incluindo MetLife Stadium em New York, Lincoln Financial Field em Philadelphia e Hard Rock Stadium em Miami), acompanhado de uma Rosa dos Ventos e legenda em inglês dos pontos cardeais, colaterais e subcolaterais.",
+          "caption": "Mapa dos estádios da Copa do Mundo de 2026 e Rosa dos Ventos"
+        }
+      ],
+      "options": {
+        "A": "Norte e Norte-noroeste.",
+        "B": "Noroeste e Norte-nordeste.",
+        "C": "Sul e Sul-sudeste.",
+        "D": "Sul-sudeste e Leste-sudeste.",
+        "E": "Sudoeste e Sul-sudoeste."
+      },
+      "correctAnswer": "E",
+      "explanation": "Traçando a rota cronológica dos três jogos do Brasil no mapa e comparando a inclinação dos vetores com a Rosa dos Ventos fornecida:\n\n1. **1º deslocamento — MetLife Stadium (New York) $\\rightarrow$ Lincoln Financial Field (Philadelphia)**: Philadelphia situa-se a sul e a oeste de New York numa diagonal próxima de $45^\\circ$ para baixo e para a esquerda $\\rightarrow$ sentido **Sudoeste (SW — *Southwest*)**.\n2. **2º deslocamento — Lincoln Financial Field (Philadelphia) $\\rightarrow$ Hard Rock Stadium (Miami)**: Miami situa-se muito mais ao sul e ligeiramente a oeste de Philadelphia (vetor quase vertical para baixo, inclinado levemente para a esquerda) $\\rightarrow$ sentido **Sul-sudoeste (SSW — *South-southwest*)**.\n\nPortanto, os deslocamentos ocorrem nos sentidos **Sudoeste e Sul-sudoeste (E)**.",
+      "tip": "Coloque mentalmente o centro da Rosa dos Ventos no ponto de PARTIDA e observe para qual raio aponta o ponto de CHEGADA."
+    },
+    {
+      "id": "2sem26-q52",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 52,
+      "subject": "Português",
+      "topic": "Semântica e Vocabulário",
+      "subtopic": "Sinonímia Contextual",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-06",
+        "instruction": "Leia o texto para responder às questões de 52 a 54.",
+        "body": "Bola murcha, bola fora, com a bola toda, bola pra frente, trocar as bolas, comer bola... Expressões tão comuns do povo brasileiro que foram criadas espontaneamente para expressar significados que não constavam nos dicionários, o futebolês foi **pouco a pouco** se incorporando na nossa linguagem coloquial. “E nenhum outro grupo de linguagem conseguiu influenciar tanto nossa cultura quanto o futebol”, atesta o professor Ermínio Rodrigues, estudioso da língua portuguesa.\n\nA criatividade da torcida, dos técnicos, dos jogadores e dos narradores de futebol **extrapola** os limites da imaginação. Nada melhor do que a palavra frangueiro para mostrar que o goleiro tem um mau desempenho.\n\nA linguagem do futebol também recebeu um tempero da culinária. O termo cozinhar, por exemplo, cai como uma luva para mostrar que o time está retardando **deliberadamente** o jogo.\n\nÀs vezes, a palavra criada no meio futebolístico parece ter sido tirada da boca do povo. É o caso da expressão deu zebra, usada para qualificar um resultado imprevisto de um jogo, “**Provavelmente**, o técnico foi buscar inspiração no jogo do bicho que utiliza quase todos os animais, menos a zebra”, comenta Rodrigues.",
+        "source": "<https://tinyurl.com/yd52mb5x> Acesso em: 04.04.2026. Adaptado."
+      },
+      "statement": "Os termos destacados podem ser substituídos, correta e respectivamente, por",
+      "options": {
+        "A": "calmamente, limita-se a, propositalmente, decerto.",
+        "B": "brevemente, combate, de propósito, seguramente.",
+        "C": "paulatinamente, submete-se a, repentinamente, quiçá.",
+        "D": "tardiamente, excede, involuntariamente, seguramente.",
+        "E": "progressivamente, supera, intencionalmente, talvez."
+      },
+      "correctAnswer": "E",
+      "explanation": "Analisando o sentido contextual de cada termo em negrito no texto:\n\n1. **pouco a pouco** = gradualmente, paulatinamente, **progressivamente** (elimina A, B e D).\n2. **extrapola** (os limites) = ultrapassa, excede, **supera** (elimina A, B e C).\n3. **deliberadamente** = de caso pensado, propositalmente, **intencionalmente** (elimina C e D).\n4. **Provavelmente** = indica hipótese/possibilidade, **talvez** (enquanto *decerto* e *seguramente* expressam certeza absoluta, eliminando A, B e D).\n\nTodas as quatro equivalências se confirmam apenas na alternativa **(E)**.",
+      "tip": "Em questões de substituição múltipla, comece pelo termo que você domina melhor (\"deliberadamente\" = intencionalmente; \"provavelmente\" $\\neq$ certeza) para eliminar 3 ou 4 opções de imediato."
+    },
+    {
+      "id": "2sem26-q53",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 53,
+      "subject": "Português",
+      "topic": "Interpretação de Texto",
+      "subtopic": "Variação Linguística e Compreensão Textual",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-06",
+        "instruction": "Leia o texto para responder às questões de 52 a 54.",
+        "body": "Bola murcha, bola fora, com a bola toda, bola pra frente, trocar as bolas, comer bola... Expressões tão comuns do povo brasileiro que foram criadas espontaneamente para expressar significados que não constavam nos dicionários, o futebolês foi **pouco a pouco** se incorporando na nossa linguagem coloquial. “E nenhum outro grupo de linguagem conseguiu influenciar tanto nossa cultura quanto o futebol”, atesta o professor Ermínio Rodrigues, estudioso da língua portuguesa.\n\nA criatividade da torcida, dos técnicos, dos jogadores e dos narradores de futebol **extrapola** os limites da imaginação. Nada melhor do que a palavra frangueiro para mostrar que o goleiro tem um mau desempenho.\n\nA linguagem do futebol também recebeu um tempero da culinária. O termo cozinhar, por exemplo, cai como uma luva para mostrar que o time está retardando **deliberadamente** o jogo.\n\nÀs vezes, a palavra criada no meio futebolístico parece ter sido tirada da boca do povo. É o caso da expressão deu zebra, usada para qualificar um resultado imprevisto de um jogo, “**Provavelmente**, o técnico foi buscar inspiração no jogo do bicho que utiliza quase todos os animais, menos a zebra”, comenta Rodrigues.",
+        "source": "<https://tinyurl.com/yd52mb5x> Acesso em: 04.04.2026. Adaptado."
+      },
+      "statement": "De acordo com o texto, o “futebolês”",
+      "options": {
+        "A": "dialoga com diferentes áreas da sociedade e incorpora-se à linguagem cotidiana.",
+        "B": "influenciou a elite intelectual da sociedade mundial e, por isso, foi dicionarizado.",
+        "C": "representa um dialeto específico do mundo do futebol restrito a profissionais da área.",
+        "D": "limita-se a palavras e expressões que remetem a “bola”, principal símbolo do esporte.",
+        "E": "origina-se da linguagem culinária e do jogo do bicho, alcançando os campos de futebol."
+      },
+      "correctAnswer": "A",
+      "explanation": "O texto mostra que o “futebolês” incorporou-se à **linguagem coloquial** do povo brasileiro e estabelece trocas com diversas esferas culturais e sociais — como a **culinária** (*cozinhar*) e o **jogo do bicho** (*deu zebra*) — confirmando a alternativa **(A)**. Erros das demais: **(B)** o texto fala do povo brasileiro (não elite mundial) e diz que os sentidos *não* constavam nos dicionários; **(C)** não é restrito a profissionais; **(D)** o texto traz vários exemplos além de “bola” (*frangueiro*, *cozinhar*, *deu zebra*); **(E)** generaliza indevidamente que todo o futebolês teria se originado apenas da culinária e do jogo do bicho.",
+      "tip": "Fique atento a termos restritivos falsos nas alternativas (\"restrito a\", \"limita-se a\", \"origina-se apenas de\")."
+    },
+    {
+      "id": "2sem26-q54",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 54,
+      "subject": "Português",
+      "topic": "Semântica",
+      "subtopic": "Expressões Idiomáticas e Provérbios",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-06",
+        "instruction": "Leia o texto para responder às questões de 52 a 54.",
+        "body": "Bola murcha, bola fora, com a bola toda, bola pra frente, trocar as bolas, comer bola... Expressões tão comuns do povo brasileiro que foram criadas espontaneamente para expressar significados que não constavam nos dicionários, o futebolês foi **pouco a pouco** se incorporando na nossa linguagem coloquial. “E nenhum outro grupo de linguagem conseguiu influenciar tanto nossa cultura quanto o futebol”, atesta o professor Ermínio Rodrigues, estudioso da língua portuguesa.\n\nA criatividade da torcida, dos técnicos, dos jogadores e dos narradores de futebol **extrapola** os limites da imaginação. Nada melhor do que a palavra frangueiro para mostrar que o goleiro tem um mau desempenho.\n\nA linguagem do futebol também recebeu um tempero da culinária. O termo cozinhar, por exemplo, cai como uma luva para mostrar que o time está retardando **deliberadamente** o jogo.\n\nÀs vezes, a palavra criada no meio futebolístico parece ter sido tirada da boca do povo. É o caso da expressão deu zebra, usada para qualificar um resultado imprevisto de um jogo, “**Provavelmente**, o técnico foi buscar inspiração no jogo do bicho que utiliza quase todos os animais, menos a zebra”, comenta Rodrigues.",
+        "source": "<https://tinyurl.com/yd52mb5x> Acesso em: 04.04.2026. Adaptado."
+      },
+      "statement": "Assinale a alternativa cujo provérbio dialoga com o sentido da expressão “bola pra frente”.",
+      "options": {
+        "A": "A cavalo dado não se olham os dentes.",
+        "B": "Antes só do que mal acompanhado.",
+        "C": "Águas passadas não movem moinhos.",
+        "D": "Dai a César o que é de César.",
+        "E": "Quem semeia vento colhe tempestade."
+      },
+      "correctAnswer": "C",
+      "explanation": "A expressão **“bola pra frente”** significa superar um revés ou erro, deixar o passado para trás e seguir adiante. Esse sentido dialoga diretamente com o provérbio **“Águas passadas não movem moinhos” (C)**, que aconselha a não se prender ao que já passou e focar no presente/futuro. Sentidos dos demais provérbios: **(A)** gratidão/não criticar presentes; **(B)** cuidado ao escolher companhias; **(D)** justiça/reconhecimento de méritos; **(E)** consequência de más ações.",
+      "tip": "Para associar expressões idiomáticas a provérbios, traduza ambos para uma frase literal de sentido moral (\"seguir em frente sem remoer o passado\")."
+    },
+    {
+      "id": "2sem26-q55",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 55,
+      "subject": "Português",
+      "topic": "Linguagem Verbal e Não Verbal",
+      "subtopic": "Leitura Crítica de Charge",
+      "difficulty": "facil",
+      "statement": "Analise a charge.\n\nNa charge, o cartão apresentado é vermelho.\n\nSobre a linguagem verbal e não verbal utilizada na construção da charge, é correto afirmar que",
+      "images": [
+        {
+          "src": "images/exams/2sem26/q55.png",
+          "alt": "Charge mostrando a mão com unhas pintadas e apito de uma árbitra exibindo o cartão vermelho e apontando a expulsão para um jogador com a camisa \"MACHISMO MISOGINIA\", carregando um taco primitivo e com um saco cobrindo a cabeça.",
+          "caption": "<https://tinyurl.com/ue68hep2> Acesso em: 03.04.2026. Original colorido."
+        }
+      ],
+      "options": {
+        "A": "o cartão vermelho expressa a recusa em aceitar a reprodução de preconceitos sociais dentro do campo.",
+        "B": "a representação da mulher, embora em posição de poder, é marcada pela invisibilização de seu papel.",
+        "C": "a bola parada representa a necessidade de rever as regras do jogo para garantir igualdade entre homens e mulheres.",
+        "D": "o taco, segurado pelo jogador, ameniza a atitude preconceituosa do atleta ao associá-la a um traço comportamental primitivo.",
+        "E": "o saco, que cobre a identidade do agressor, assim como a ausência do rosto da árbitra, igualam vítima e criminoso na imagem."
+      },
+      "correctAnswer": "A",
+      "explanation": "Na linguagem do futebol, o **cartão vermelho** simboliza falta grave e **expulsão definitiva** do campo. Aplicado pela árbitra ao jogador identificado pelas palavras “MACHISMO / MISOGINIA”, ele expressa a **recusa categórica em tolerar preconceitos sociais no ambiente esportivo (A)**. Erros das demais: **(B)** a árbitra exerce plenamente sua autoridade (apito, gesto de expulsão, cartão em primeiro plano), sem invisibilização; **(C)** a bola parada indica a interrupção da partida pela punição, não revisão das regras do jogo; **(D)** o taco pré-histórico *critica* e ridiculariza o atraso do comportamento machista, não o ameniza; **(E)** o saco na cabeça satiriza o constrangimento/anonimato do agressor, sem jamais igualá-lo à árbitra.",
+      "tip": "Em charges críticas, elementos caricaturais (como o taco das cavernas) servem para ridicularizar e denunciar o problema — nunca para justificá-lo ou amenizá-lo."
+    },
+    {
+      "id": "2sem26-q56",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 56,
+      "subject": "Português",
+      "topic": "Literatura e Interpretação de Poema",
+      "subtopic": "Figuras de Linguagem e Construção de Imagens Poéticas",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "2sem26-ctx-07",
+        "instruction": "Leia o poema “O Anjo das Pernas Tortas”, de Vinicius de Moraes, para responder às questões 56 e 57.",
+        "title": "O Anjo das Pernas Tortas",
+        "body": "> A um passe de Didi, Garrincha avança\n>\n> Colado o couro aos pés, o olhar atento\n>\n> Dribla um, dribla dois, depois descansa\n>\n> Como a medir o lance do momento.\n\n> Vem-lhe o pressentimento; ele se lança\n>\n> Mais rápido que o próprio pensamento\n>\n> Dribla mais um, mais dois; a bola trança\n>\n> Feliz, entre seus pés — um pé de vento!\n\n> Num só transporte, a multidão contrita\n>\n> Em ato de morte se levanta e grita\n>\n> Seu uníssono canto de esperança.\n\n> Garrincha, o anjo, escuta e atende: — Goooool!\n>\n> É pura imagem: um G que chuta um o\n>\n> Dentro da meta, um l. É pura dança!",
+        "source": "<https://tinyurl.com/5xuymkxz> Acesso em: 04.04.2026."
+      },
+      "statement": "Após a leitura atenta do poema, é correto afirmar que",
+      "options": {
+        "A": "o termo “couro”, na primeira estrofe, representa a resistência do jogador durante a difícil partida.",
+        "B": "a expressão “um pé de vento”, na segunda estrofe, expressa a perda da bola pelo jogador rival.",
+        "C": "“a multidão contrita em ato de morte”, na terceira estrofe, constrói a imagem de tensão dos torcedores.",
+        "D": "“anjo” e “G” representam, na quarta estrofe, o jogador Garrincha e a bola jogada ao gol respectivamente.",
+        "E": "as expressões “pura imagem” e “pura dança”, na quarta estrofe, retratam o futebol como uma arte impopular."
+      },
+      "correctAnswer": "C",
+      "explanation": "Analisando cada verso de Vinicius de Moraes:\n\n- **(A) Incorreta**: “couro” é uma **metonímia** da *bola* (matéria pelo objeto: *“Colado o couro aos pés”*), não a resistência do jogador.\n- **(B) Incorreta**: “um pé de vento” é metáfora para a **velocidade e agilidade fulminante de Garrincha** driblando.\n- **(C) Correta**: *“a multidão contrita / Em ato de morte se levanta e grita”* retrata o silêncio apreensivo, a devoção e a **tensão máxima dos torcedores** no instante decisivo antes do gol.\n- **(D) Incorreta**: na genial imagem visual *“um G que chuta um o / Dentro da meta, um l”* (formando **G-o-l**), o **G** representa o próprio **Garrincha**, o **o** representa a **bola** e o **l** representa a **meta/trave** — logo “G” não é a bola!\n- **(E) Incorreta**: “pura imagem” e “pura dança” enaltecem a beleza estética do futebol como arte popular vibrante, nunca “impopular”.",
+      "tip": "Observe o recurso visual/concretista na última estrofe: G (Garrincha) + o (bola) + l (trave/meta) = Gol!"
+    },
+    {
+      "id": "2sem26-q57",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 57,
+      "subject": "Português",
+      "topic": "Morfossintaxe e Estilística",
+      "subtopic": "Emprego dos Tempos Verbais (Presente Narrativo)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-07",
+        "instruction": "Leia o poema “O Anjo das Pernas Tortas”, de Vinicius de Moraes, para responder às questões 56 e 57.",
+        "title": "O Anjo das Pernas Tortas",
+        "body": "> A um passe de Didi, Garrincha avança\n>\n> Colado o couro aos pés, o olhar atento\n>\n> Dribla um, dribla dois, depois descansa\n>\n> Como a medir o lance do momento.\n\n> Vem-lhe o pressentimento; ele se lança\n>\n> Mais rápido que o próprio pensamento\n>\n> Dribla mais um, mais dois; a bola trança\n>\n> Feliz, entre seus pés — um pé de vento!\n\n> Num só transporte, a multidão contrita\n>\n> Em ato de morte se levanta e grita\n>\n> Seu uníssono canto de esperança.\n\n> Garrincha, o anjo, escuta e atende: — Goooool!\n>\n> É pura imagem: um G que chuta um o\n>\n> Dentro da meta, um l. É pura dança!",
+        "source": "<https://tinyurl.com/5xuymkxz> Acesso em: 04.04.2026."
+      },
+      "statement": "Os verbos, no poema, estão conjugados",
+      "options": {
+        "A": "no presente contínuo para dar a sensação de ações que se desenrolam lentamente.",
+        "B": "no presente para aproximar as ações do leitor, semelhante a uma narração esportiva.",
+        "C": "no passado, para indicar que os feitos do jogador realizaram-se rapidamente no jogo.",
+        "D": "no passado distante, para marcar a importância histórica do jogador referido no texto.",
+        "E": "no presente atemporal, para expressar ações realizáveis a qualquer momento por todos."
+      },
+      "correctAnswer": "B",
+      "explanation": "Todos os verbos principais do poema — *avança, dribla, descansa, vem, lança, trança, levanta, grita, escuta, atende, chuta* — estão conjugados no **presente do indicativo** (eliminando C e D, que citam passado, e A, que cita “presente contínuo” e “lentamente”). Trata-se do **presente narrativo (ou histórico)**, recurso estilístico que atualiza a jogada de Garrincha diante dos olhos do leitor, conferindo ritmo, dinamismo e imediatez **semelhantes a uma narração esportiva ao vivo (B)**. Não se trata de presente atemporal/universal (“por todos” — E), pois descreve um lance específico e singular de Garrincha.",
+      "tip": "O presente do indicativo usado para relatar fatos marcantes cria efeito de simultaneidade e emoção — típico da narração esportiva!"
+    },
+    {
+      "id": "2sem26-q58",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 58,
+      "subject": "Português",
+      "topic": "Análise de Gêneros Jornalísticos",
+      "subtopic": "Estrutura de Manchetes e Foco Informacional",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-08",
+        "instruction": "Leia os textos para responder às questões 58 e 59.",
+        "body": "**Texto I**\n\n**DECLARAÇÕES MISÓGINAS DE ZAGUEIRO CONTRA ÁRBITRA MARCAM ELIMINAÇÃO DO BRAGANTINO**\n\n“Não adianta a gente jogar contra São Paulo, Palmeiras, Corinthians e eles colocarem uma mulher para apitar”, diz Gustavo Marques\n\n*Folha de São Paulo, 21 de fevereiro de 2026*\n\n---\n\n**Texto II**\n\n**JOGADOR DO BRAGANTINO PEGA 12 JOGOS DE SUSPENSÃO POR FALAS SEXISTAS CONTRA ARBITRAGEM**\n\nZagueiro Gustavo Marques é punido pelo Tribunal de Justiça Desportiva de São Paulo\n\n*Folha de São Paulo, 5 de março de 2026*"
+      },
+      "statement": "Ao se compararem os dois textos, conclui-se corretamente que",
+      "options": {
+        "A": "o texto II, ao colocar a expressão “por falas sexistas” no final da manchete, enfatiza a ação do jogador.",
+        "B": "a identificação do atleta, em I e II, ocorre na última posição da linha fina para disfarçar o agente das falas.",
+        "C": "o texto I destaca o preconceito cometido pelo jogador, enquanto o II destaca o jogador punido.",
+        "D": "o termo “misóginas”, em I, ameniza o crime que é, em II, caracterizado corretamente como “sexista”.",
+        "E": "o nome dos times, em I e II, serve ao propósito de contrapor a qualidade técnica dos jogadores às falhas da arbitragem."
+      },
+      "correctAnswer": "C",
+      "explanation": "Em manchetes jornalísticas, o elemento colocado na posição inicial (sujeito/tema em destaque) define o foco principal da notícia:\n\n- **Texto I**: inicia com *“**DECLARAÇÕES MISÓGINAS** DE ZAGUEIRO CONTRA ÁRBITRA...”*, destacando o **preconceito cometido**.\n- **Texto II**: inicia com *“**JOGADOR DO BRAGANTINO PEGA 12 JOGOS DE SUSPENSÃO**...”*, destacando o **jogador punido** e sua sanção.\n\nPortanto, a alternativa correta é **(C)**. Erros das demais: **(A)** o final da manchete dá menor destaque que a posição inicial; **(B)** no Texto II, *“Zagueiro Gustavo Marques”* abre a linha fina (não está na última posição), sem nenhum intuito de disfarçar; **(D)** *misógino* (ódio/desprezo às mulheres) não ameniza *sexista*; **(E)** os nomes dos times não contrapõem técnica a falhas de arbitragem.",
+      "tip": "Na análise de manchetes, compare sempre quem ocupa a posição inicial (sujeito em foco): mudar o sujeito muda o destaque editorial da notícia!"
+    },
+    {
+      "id": "2sem26-q59",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 59,
+      "subject": "Português",
+      "topic": "Reescrita e Paráfrase",
+      "subtopic": "Manutenção de Sentido e Relações Sintáticas",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "2sem26-ctx-08",
+        "instruction": "Leia os textos para responder às questões 58 e 59.",
+        "body": "**Texto I**\n\n**DECLARAÇÕES MISÓGINAS DE ZAGUEIRO CONTRA ÁRBITRA MARCAM ELIMINAÇÃO DO BRAGANTINO**\n\n“Não adianta a gente jogar contra São Paulo, Palmeiras, Corinthians e eles colocarem uma mulher para apitar”, diz Gustavo Marques\n\n*Folha de São Paulo, 21 de fevereiro de 2026*\n\n---\n\n**Texto II**\n\n**JOGADOR DO BRAGANTINO PEGA 12 JOGOS DE SUSPENSÃO POR FALAS SEXISTAS CONTRA ARBITRAGEM**\n\nZagueiro Gustavo Marques é punido pelo Tribunal de Justiça Desportiva de São Paulo\n\n*Folha de São Paulo, 5 de março de 2026*"
+      },
+      "statement": "Assinale a alternativa que apresenta a reescrita correta de uma das manchetes.",
+      "options": {
+        "A": "Eliminação do Bragantino é marcada por declarações misóginas da árbitra contra zagueiro.",
+        "B": "Devido a falas sexistas contra a arbitragem, jogador do Bragantino é suspenso por 12 jogos.",
+        "C": "Arbitragem suspende 12 jogos do Bragantino por falas sexistas de seu jogador.",
+        "D": "Árbitra elimina Bragantino por declarações de zagueiro contra a misoginia.",
+        "E": "Zagueiro elimina Bragantino por se declarar misógino para a arbitragem."
+      },
+      "correctAnswer": "B",
+      "explanation": "A reescrita da alternativa **(B)** — *“Devido a falas sexistas contra a arbitragem, jogador do Bragantino é suspenso por 12 jogos”* — preserva integralmente a relação de **causa** (*por falas sexistas* $\\to$ *Devido a falas sexistas*) e de **consequência/agente** presentes na manchete do Texto II (*“JOGADOR DO BRAGANTINO PEGA 12 JOGOS DE SUSPENSÃO POR FALAS SEXISTAS CONTRA ARBITRAGEM”*). Todas as outras distorcem gravemente os papéis sintáticos e o sentido: **(A)** inverte autor e vítima; **(C)** diz que a arbitragem suspendeu 12 jogos do clube (quem puniu o jogador foi o TJD-SP); **(D)** e **(E)** alteram completamente a causa da eliminação e o conteúdo das falas.",
+      "tip": "Ao reescrever uma manchete, cheque rigorosamente QUEM fez a ação (agente), QUEM sofreu a ação (paciente) e QUAL é a causa."
+    },
+    {
+      "id": "2sem26-q60",
+      "source": "oficial",
+      "examId": "2sem26",
+      "examLabel": "FATEC 2º Sem/2026",
+      "number": 60,
+      "subject": "Multidisciplinar",
+      "topic": "Fisiologia Humana e Geografia Física",
+      "subtopic": "Aclimatação à Altitude e Pressão Atmosférica",
+      "difficulty": "facil",
+      "statement": "O Mal da Montanha é causado pela subida rápida a grandes altitudes, onde a pressão atmosférica é menor e, por isso, menos oxigênio passa dos pulmões para o sangue. Essa redução de oxigênio no organismo pode levar ao surgimento de sintomas como dor de cabeça, tontura, náusea, cansaço e falta de ar. Esse é um problema que vários times enfrentam quando jogam em cidades que ficam em altas altitudes.\n\nImagine que, na final de um campeonato de futebol, o Always Ready, time da Bolívia, sai de El Alto para enfrentar o São Paulo FC, da cidade de São Paulo. A cidade de El Alto fica a 4150 metros de altitude em relação ao nível do mar, enquanto a cidade de São Paulo se localiza a 760 metros. Os dois se enfrentarão no Estádio Daniel Alcides Carrión, em Cerro de Pasco, no Peru, que fica a 4338 metros de altitude.\n\nDiante desse cenário, é correto afirmar que",
+      "options": {
+        "A": "o time do São Paulo não sentirá os efeitos do Mal da Montanha, pois está, originalmente, mais próximo ao nível do mar.",
+        "B": "o time do Always Ready sentirá menos os efeitos do Mal da Montanha se passar alguns dias, antes do jogo, na cidade de São Paulo.",
+        "C": "os times do São Paulo e do Always Ready sentirão os efeitos do Mal da Montanha igualmente por terem atletas de alto desempenho.",
+        "D": "o time do São Paulo tende a sentir mais os efeitos do Mal da Montanha devido à maior diferença de altitude entre sua cidade e o local do jogo.",
+        "E": "o time do Always Ready tende a sentir mais os efeitos do Mal da Montanha, pois seus jogadores estão aclimatados a regiões mais altas."
+      },
+      "correctAnswer": "D",
+      "explanation": "Calculando a elevação de altitude enfrentada por cada equipe até Cerro de Pasco ($4\\,338\\text{ m}$):\n\n- **Always Ready (El Alto, $4\\,150\\text{ m}$)**: sobe apenas $4\\,338 - 4\\,150 = 188\\text{ m}$; seus atletas já estão fisiologicamente **aclimatados** (com maior concentração de hemácias no sangue) à baixa pressão parcial de $\\text{O}_2$.\n- **São Paulo FC (São Paulo, $760\\text{ m}$)**: sofre uma subida brusca de $4\\,338 - 760 = 3\\,578\\text{ m}$, sem aclimatação prévia.\n\nLogo, o **São Paulo tende a sentir muito mais os efeitos do Mal da Montanha devido à maior diferença de altitude (D)**. *(Obs.: B erra porque passar dias em altitude baixa prejudicaria a aclimatação boliviana; A, C e E invertem o conceito fisiológico.)*",
+      "tip": "Quem vive em grandes altitudes já produz mais hemácias (via eritropoietina — tema da Q03 desta mesma prova!), sofrendo menos ao jogar acima de 4.000 m."
+    }
+  ],
+  "essay": {
+    "id": "2sem26-redacao",
+    "source": "oficial",
+    "examId": "2sem26",
+    "examLabel": "Vestibular 2º Sem/2026 (28/06/2026)",
+    "theme": "Qual deve ser o papel do futebol no enfrentamento dos preconceitos sociais?",
+    "genres": [
+      "Dissertativo-argumentativo",
+      "Narrativo"
+    ],
+    "texts": [
+      {
+        "label": "Texto I",
+        "image": "images/exams/2sem26/redacao-t1.png",
+        "imageAlt": "Charge intitulada \"RACISMO NO FUTEBOL...\", assinada por Gazo, retratando um jogador de futebol negro erguendo um cartão vermelho em direção a uma arquibancada lotada de torcedores encapuzados como membros da Ku Klux Klan.",
+        "source": "<https://tinyurl.com/2s492f36> Acesso em: 09.04.2026. Original colorido."
+      },
+      {
+        "label": "Texto II",
+        "body": "O racismo não é a única forma de preconceito no futebol. Ao longo de 2019, contabilizaram-se 133 casos de discriminação no futebol, incluindo as machistas, as LGBT-fóbicas e as xenófobas. Desses, 118 aconteceram no Brasil e 15 com atletas brasileiros no exterior. Apesar do alto número de denúncias dessa natureza, somente dez foram julgadas e punidas pela Justiça Desportiva. As penas ora incidiram sobre a equipe que abrigava os infratores, ora sobre a torcida e ora sobre ambos. Considerando os 45 casos julgados entre 2014 e 2019, apenas 60% resultaram em alguma sanção para o clube ou para o atleta.",
+        "source": "<https://tinyurl.com/2p9nrru8> Acesso em: 09.04.2026. Adaptado."
+      },
+      {
+        "label": "Texto III",
+        "body": "Entre 1981 e 1984, quando o Brasil ainda sofria com a restrição à liberdade de expressão nos últimos anos da ditadura militar, surgiu no futebol paulista um movimento de libertação, conhecido como Democracia Corinthiana.\n\nO nome era uma resposta irônica ao regime vigente e definiu com precisão a essência do movimento: dentro do clube vigorava uma democracia plena e radical. A gestão do time era conduzida de forma coletiva por um conselho que incluía os jogadores, subvertendo a pirâmide autoritária e a hierarquia tradicional do futebol.\n\nO jogador Sócrates, um dos líderes desse movimento, e seus companheiros tinham consciência de que o futebol poderia ser um palco para protestos, levando para os gramados bandeiras que iam muito além do esporte.",
+        "source": "<https://tinyurl.com/44xhm382> Acesso em: 09.04.2026. Adaptado."
+      }
+    ],
+    "instructions": [
+      "Narração – explore adequadamente os elementos desse gênero: fato(s), personagem(ns), tempo e lugar.",
+      "Dissertação – selecione, organize e relacione os argumentos, fatos e opiniões para sustentar suas ideias e pontos de vista.",
+      "Atribua um título para sua redação;",
+      "Não o redija em versos;",
+      "Organize-o em parágrafos;",
+      "Empregue apenas a norma culta da língua portuguesa;",
+      "Não copie os textos apresentados na coletânea e na prova;",
+      "Utilize apenas caneta de tinta azul ou preta para elaborar a versão definitiva; e",
+      "Faça um rascunho antes de passar para a Folha de Redação."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "Longe de ser um espaço neutro e isolado da realidade, o futebol deve atuar como agente ativo de transformação social, combinando punições exemplares contra a impunidade desportiva e ações pedagógicas permanentes de inclusão.",
+        "Por concentrar enorme visibilidade midiática e mobilização popular, o universo futebolístico tem a responsabilidade ética de romper com o silêncio institucional diante do racismo, do machismo, da LGBTfobia e da xenofobia, convertendo estádios em espaços democráticos.",
+        "O futebol brasileiro só cumprirá seu papel emancipador quando resgatar o engajamento cívico de sua história — como na Democracia Corinthiana — e alinhar clubes, federações, atletas e torcedores em uma agenda concreta de combate às discriminações."
+      ],
+      "arguments": [
+        "Superação da falsa neutralidade do esporte: os estádios reproduzem as mazelas estruturais da sociedade (racismo, machismo, LGBTfobia e xenofobia), logo a omissão de clubes e entidades esportivas legitima essas violências.",
+        "Combate à impunidade na Justiça Desportiva: sanções brandas ou a baixa taxa de punição efetiva transmitem a sensação de tolerância; é necessário aplicar perda de pontos, banimento de torcedores infratores e responsabilização criminal rigorosa.",
+        "Potencial educativo e midiático dos ídolos e clubes: por formar referências culturais para milhões de jovens, o futebol pode promover campanhas contínuas, formação antidiscriminatória nas categorias de base e ampliação da representatividade feminina e negra na arbitragem e na gestão.",
+        "Histórico de protagonismo político do esporte: experiências como a Democracia Corinthiana e o boicote internacional ao apartheid demonstram que o futebol possui legitimidade histórica para pautar direitos humanos e cidadania."
+      ],
+      "repertoire": [
+        "Democracia Corinthiana (1981–1984) e o legado de Sócrates, Casagrande e Wladimir — prova histórica de que o gramado pode ser palco de cidadania e enfrentamento político.",
+        "Nelson Mandela (Prêmio Nobel da Paz): “O esporte tem o poder de transformar o mundo; ele fala aos jovens em uma linguagem que eles compreendem”.",
+        "Constituição Federal de 1988 (Art. 3º, IV e Art. 5º, XLII): promoção do bem de todos sem preconceitos de origem, raça, sexo, cor ou idade, e tipificação do racismo como crime inafiançável e imprescritível.",
+        "Lei nº 14.532/2023 (Brasil): equipara a injúria racial ao crime de racismo e prevê agravante específica quando cometida em eventos esportivos ou culturais, com proibição de frequência a estádios.",
+        "Protocolo antirracista da FIFA (gesto dos braços cruzados em “X”) e a atuação contemporânea de atletas como Vinícius Júnior e Marta no enfrentamento ao racismo e à desigualdade de gênero no esporte."
+      ],
+      "pitfalls": [
+        "Focar exclusivamente no racismo e ignorar que o tema fala em “preconceitos sociais” no plural (incluindo machismo, LGBTfobia e xenofobia, destacados no Texto II).",
+        "Esquecer de atribuir um TÍTULO à redação — a FATEC exige título obrigatório nas orientações!",
+        "Copiar trechos da coletânea ou das próprias questões da prova (esta prova inteira tem temática de futebol, incluindo manchetes sobre machismo na Q58/Q59 e charge na Q55 — nunca copie!).",
+        "Misturar gênero narrativo e dissertativo-argumentativo: escolha um deles com clareza e mantenha a estrutura até o fim (a dissertação costuma ser a escolha mais segura para pontuar alto na argumentação)."
+      ],
+      "sampleTitle": "Cartão vermelho à intolerância: o futebol como agente de transformação social",
+      "sampleEssay": "Ao afirmar que o esporte possui o poder singular de unir pessoas e inspirar mudanças, Nelson Mandela evidenciou que práticas esportivas transcendem o mero entretenimento. No Brasil, onde o futebol ocupa lugar central na formação cultural e afetiva da população, os gramados e as arquibancadas frequentemente funcionam como espelho das desigualdades estruturais do país. Diante da persistência de episódios de racismo, machismo, LGBTfobia e xenofobia nos estádios, torna-se imperativo que o futebol abandone qualquer pretensão de neutralidade e assuma um papel ativo, educativo e punitivo no enfrentamento dos preconceitos sociais.\n\nEm primeiro plano, é preciso reconhecer que a omissão institucional e a brandura das punições alimentam a sensação de impunidade no ambiente esportivo. Embora a Constituição Federal de 1988 estabeleça como objetivo fundamental a construção de uma sociedade livre de discriminações e a legislação brasileira já preveja sanções mais severas para crimes de ódio em praças esportivas, muitas denúncias ainda resultam em multas irrisórias ou no arquivamento de processos na Justiça Desportiva. Quando clubes e federações tratam insultos racistas contra atletas ou ataques misóginos contra árbitras como meros “excessos de torcida”, naturalizam violências inaceitáveis e perpetuam a exclusão de grupos historicamente vulneráveis.\n\nPor outro lado, a própria história comprova que o futebol dispõe de enorme alcance simbólico para impulsionar avanços civilizatórios. Na década de 1980, a Democracia Corinthiana demonstrou que atletas conscientes de sua influência pública podem levar aos estádios pautas de liberdade e participação popular. Na contemporaneidade, o posicionamento firme de esportistas que denunciam ataques discriminatórios — aliado à ampliação da visibilidade do futebol feminino e de profissionais mulheres na arbitragem — evidencia que o esporte tem potencial pedagógico singular para formar novas gerações de torcedores pautados pelo respeito à diversidade.\n\nPortanto, o papel do futebol no combate aos preconceitos sociais deve combinar responsabilização rigorosa e transformação cultural contínua. Cabe às confederações e aos tribunais desportivos aplicar penalidades exemplares — como perda de pontos, interdição de estádios e identificação efetiva de infratores —, enquanto clubes, patrocinadores e veículos de comunicação devem promover ações educativas desde as categorias de base e assegurar representatividade em cargos de liderança. Somente assim o esporte mais popular do planeta deixará de reproduzir exclusões históricas para se consolidar como um verdadeiro espaço democrático de cidadania."
+    }
+  }
+}

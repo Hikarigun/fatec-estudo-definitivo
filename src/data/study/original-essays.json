@@ -1,0 +1,312 @@
+[
+  {
+    "id": "essay-inedita-01",
+    "source": "inedita",
+    "examLabel": "Proposta Inédita FATEC #1 — Tecnologia & Trabalho",
+    "theme": "Inteligência Artificial generativa, mercado de trabalho e requalificação profissional no Brasil",
+    "genres": ["Dissertativo-argumentativo", "Narrativo"],
+    "texts": [
+      {
+        "label": "Texto I",
+        "title": "A automação que chegou aos escritórios",
+        "body": "Diferentemente das ondas anteriores de automação industrial, que atingiram prioritariamente atividades manuais e repetitivas nas linhas de montagem, a Inteligência Artificial generativa passou a executar tarefas cognitivas complexas: redigir relatórios, sintetizar documentos jurídicos, gerar códigos de programação, traduzir idiomas e criar peças visuais em segundos. Especialistas em economia do trabalho ressaltam que, na maioria das ocupações, a tecnologia tende mais a reconfigurar funções do que a eliminá-las por completo — mas alertam que quem não tiver acesso à atualização contínua corre o risco real de exclusão ocupacional.",
+        "source": "Texto elaborado para fins didáticos com base em debates contemporâneos sobre o futuro do trabalho (OIT / Fórum Econômico Mundial)."
+      },
+      {
+        "label": "Texto II",
+        "title": "Desigualdade estrutural e o gargalo da qualificação",
+        "body": "No Brasil, a chegada acelerada das ferramentas de IA encontra um mercado de trabalho historicamente heterogêneo: ao lado de polos tecnológicos de excelência, milhões de trabalhadores atuam na informalidade ou em funções de baixa remuneração, com acesso restrito à formação técnica continuada. Pesquisas de instituições como o Fórum Econômico Mundial indicam que grande parte das competências exigidas pelas empresas até 2030 passará por transformação profunda, exigindo combinação entre letramento digital, pensamento crítico, capacidade analítica e competências socioemocionais. Sem políticas públicas robustas de requalificação profissional, a revolução da IA pode ampliar o abismo salarial em vez de impulsionar a produtividade coletiva.",
+        "source": "Síntese didática baseada em relatórios sobre qualificação profissional e transformação digital no Brasil."
+      },
+      {
+        "label": "Texto III",
+        "title": "Entre o entusiasmo produtivo e a responsabilidade ética",
+        "body": "Em debates sobre regulação e uso corporativo da Inteligência Artificial, cresce a preocupação não apenas com o ritmo da substituição de postos de trabalho, mas também com a precarização invisível por trás dos algoritmos — desde a intensificação de metas de produtividade até o uso de sistemas automatizados de seleção e vigilância de funcionários sujeitos a vieses discriminatórios. Assim, o desafio do século XXI não consiste em frear a inovação tecnológica, mas em construir governança democrática e redes de educação tecnológica que coloquem a IA a serviço da dignidade humana.",
+        "source": "Texto elaborado para fins didáticos inspirado em discussões da UNESCO sobre ética na Inteligência Artificial."
+      }
+    ],
+    "instructions": [
+      "Escolha UM dos gêneros textuais propostos: texto dissertativo-argumentativo (recomendado pela objetividade e clareza estrutural) OU texto narrativo, desenvolvendo integralmente o tema proposto.",
+      "ATRIBUA UM TÍTULO OBRIGATÓRIO à sua redação. Na banca FATEC, o título faz parte da estrutura avaliada e deve dialogar diretamente com o recorte do seu texto.",
+      "Redija seu texto em prosa, utilizando a norma-padrão da Língua Portuguesa, com extensão recomendada entre 22 e 28 linhas (limite máximo de 30 linhas na folha definitiva).",
+      "Os textos motivadores servem apenas para estimular sua reflexão: NÃO copie trechos literais deles, sob pena de desconto severo ou anulação.",
+      "Não assine nem insira qualquer marca de identificação na folha de redação. Lembre-se: obter nota zero na Redação elimina automaticamente o candidato do Vestibular FATEC."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "Embora a Inteligência Artificial generativa eleve a produtividade, sua adoção sem políticas públicas de requalificação profissional tende a agravar a desigualdade histórica do mercado de trabalho brasileiro.",
+        "O verdadeiro risco da Inteligência Artificial não reside na tecnologia em si, mas na lentidão do Estado, das instituições de ensino e das empresas em promover educação tecnológica continuada e regulação ética.",
+        "Transformar a revolução da IA em desenvolvimento inclusivo no Brasil exige articular ensino técnico-tecnológico acessível, valorização de competências humanas críticas e proteção contra a precarização algorítmica."
+      ],
+      "arguments": [
+        "Alusão histórica às Revoluções Industriais: toda grande ruptura tecnológica deslocou profissões antigas, mas apenas sociedades que investiram em educação universal e direitos trabalhistas conseguiram converter ganhos de produtividade em bem-estar coletivo.",
+        "Assimetria brasileira (informalidade e déficit educacional): trabalhadores de menor escolaridade e renda possuem menos tempo e recursos para se atualizar, correndo risco de exclusão dupla — tanto da tecnologia quanto de empregos qualificados.",
+        "Complementaridade humano-máquina: a IA processa padrões em escala, mas carece de discernimento ético, criatividade contextual e empatia, tornando urgente remodelar currículos para unir letramento digital e pensamento crítico.",
+        "Responsabilidade compartilhada e governança: empresas que lucram com automação devem coparticipar de programas de requalificação (reskilling e upskilling), acompanhados por regulação transparente que coíba vieses algorítmicos."
+      ],
+      "repertoire": [
+        "1ª à 4ª Revolução Industrial (História): movimento ludita na Inglaterra do século XVIII como exemplo de que o conflito histórico não é contra a máquina, mas pelas condições de trabalho e distribuição dos ganhos.",
+        "Constituição Federal de 1988 — Art. 6º (direito social ao trabalho e à educação) e Art. 205 (educação visando ao pleno desenvolvimento da pessoa e sua qualificação para o trabalho).",
+        "Paulo Freire (Pedagogia da Autonomia): crítica à educação meramente mecânica e defesa de uma formação crítica, indispensável em um mundo onde tarefas repetitivas são automatizadas.",
+        "Byung-Chul Han (Sociedade do Cansaço): alerta sobre a pressão por hiperdesempenho e esgotamento profissional quando ferramentas tecnológicas aceleram metas sem limites éticos.",
+        "ODS 4 (Educação de Qualidade) e ODS 8 (Trabalho Decente e Crescimento Econômico) da Agenda 2030 da ONU."
+      ],
+      "pitfalls": [
+        "Cair no maniqueísmo extremo: pintar a IA como 'vilã apocalíptica que destruirá todos os empregos' OU como 'solução mágica sem conflitos sociais'.",
+        "Falar apenas de Inteligência Artificial em geral (como ChatGPT na escola) e esquecer o recorte central: mercado de trabalho e requalificação profissional no Brasil.",
+        "Esquecer o TÍTULO obrigatório — erro clássico de candidatos treinados exclusivamente para o ENEM!",
+        "Usar soluções genéricas e vagas na conclusão ('o governo deveria criar cursos'), sem conectar ensino técnico/tecnológico (como FATECs/ETECs/Sistema S), empresas e proteção social."
+      ],
+      "sampleTitle": "Além do algoritmo: requalificação e trabalho na era da IA",
+      "sampleEssay": "Desde a Primeira Revolução Industrial, no século XVIII, a introdução de novas tecnologias redesenhou o mundo do trabalho e provocou intensas tensões sociais. No século XXI, contudo, a ascensão da Inteligência Artificial generativa inaugura um desafio inédito ao automatizar não apenas tarefas manuais, mas também atividades cognitivas complexas. Nesse cenário, embora a IA amplie a produtividade econômica, sua difusão acelerada no Brasil tende a aprofundar desigualdades ocupacionais caso não seja acompanhada por políticas robustas de requalificação profissional e por regulação ética das relações trabalhistas.\n\nEm primeiro plano, observa-se que o impacto da automação inteligente incide sobre um mercado brasileiro historicamente marcado pela informalidade e por assimetrias educacionais. A Constituição Federal de 1988, em seu artigo 205, assegura a educação como instrumento de qualificação para o trabalho; todavia, grande parcela dos trabalhadores adultos ainda enfrenta barreiras financeiras e de tempo para acessar a atualização digital contínua. Como consequência, enquanto uma minoria altamente escolarizada utiliza a IA como multiplicadora de desempenho, profissionais em funções rotineiras ficam vulneráveis ao desemprego estrutural ou à perda de renda.\n\nAdemais, a transformação produtiva exige superar um modelo de ensino voltado exclusivamente à memorização mecânica — exatamente o tipo de tarefa mais facilmente substituído por algoritmos. Como defendia o educador Paulo Freire, formar sujeitos autônomos demanda desenvolver o pensamento crítico e a capacidade de resolver problemas reais. Sob essa óptica, preparar o país para a Indústria 4.0 implica integrar letramento digital, ética tecnológica e competências socioemocionais, ao mesmo tempo em que se evita que empresas utilizem a automação apenas para intensificar metas ou precarizar vínculos laborais.\n\nPortanto, converter o avanço da Inteligência Artificial em prosperidade compartilhada no Brasil depende de uma ação coordenada entre Estado, setor produtivo e instituições de ensino. Urge expandir a rede pública de educação técnica e tecnológica, oferecendo cursos flexíveis de requalificação voltados especialmente a trabalhadores de baixa renda, além de estimular parcerias corporativas de treinamento interno e estabelecer diretrizes transparentes contra o viés algorítmico no trabalho. Assim, a inovação deixará de ser fator de exclusão para se consolidar como alavanca de cidadania e dignidade profissional."
+    }
+  },
+  {
+    "id": "essay-inedita-02",
+    "source": "inedita",
+    "examLabel": "Proposta Inédita FATEC #2 — Meio Ambiente & Cidades",
+    "theme": "Eventos climáticos extremos nas cidades brasileiras: prevenção, infraestrutura e responsabilidade coletiva",
+    "genres": ["Dissertativo-argumentativo", "Narrativo"],
+    "texts": [
+      {
+        "label": "Texto I",
+        "title": "O novo normal do clima nas metrópoles",
+        "body": "Enchentes históricas, deslizamentos de encostas, ondas de calor prolongadas, tempestades com ventos destrutivos e períodos severos de estiagem deixaram de ser anomalias raras no território brasileiro. Relatórios do Painel Intergovernamental sobre Mudanças Climáticas (IPCC) apontam que o aquecimento global de origem antrópica aumenta a frequência e a intensidade desses fenômenos. Nas áreas urbanas, onde vivem mais de 85% dos brasileiros, a combinação entre clima extremo e cidades altamente impermeabilizadas transforma chuvas intensas em tragédias previsíveis.",
+        "source": "Texto elaborado para fins didáticos com base em sínteses científicas do IPCC e dados demográficos do IBGE."
+      },
+      {
+        "label": "Texto II",
+        "title": "Quando a chuva não atinge a todos igualmente",
+        "body": "Urbanistas e geógrafos destacam o conceito de injustiça ambiental para explicar por que os impactos dos desastres climáticos recaem de modo desproporcional sobre a população mais vulnerável. A especulação imobiliária e o déficit habitacional empurraram milhões de famílias de baixa renda para várzeas de rios, fundos de vale e encostas íngremes, justamente as zonas com menor drenagem, menor cobertura arbórea e resposta emergencial mais lenta. Além de salvar vidas, estudos internacionais mostram que cada real investido em prevenção e adaptação urbana economiza vários reais em reconstrução pós-desastre.",
+        "source": "Texto elaborado para fins didáticos a partir de debates sobre planejamento urbano, defesa civil e adaptação climática."
+      },
+      {
+        "label": "Texto III",
+        "title": "Cidades-esponja e adaptação como política de Estado",
+        "body": "Diante das limitações de obras puramente cinzas — como a canalização de córregos e a expansão contínua do asfalto —, especialistas em engenharia sustentável defendem soluções baseadas na natureza, como parques lineares, jardins de chuva, pavimentos permeáveis, recuperação de matas ciliares e arborização massiva para mitigar ilhas de calor. Contudo, a eficácia dessas medidas depende também de sistemas integrados de alerta meteorológico, saneamento básico universal, fiscalização ambiental rigorosa e engajamento cotidiano da população no descarte correto de resíduos sólidos.",
+        "source": "Síntese didática sobre soluções baseadas na natureza e gestão de riscos urbanos."
+      }
+    ],
+    "instructions": [
+      "Escolha UM dos gêneros textuais propostos: texto dissertativo-argumentativo OU texto narrativo, abordando integralmente o tema em discussão.",
+      "ATRIBUA UM TÍTULO OBRIGATÓRIO à sua redação, coerente com o ponto de vista desenvolvido.",
+      "Escreva seu texto em prosa, respeitando a norma-padrão da Língua Portuguesa, entre 22 e 28 linhas (limite máximo de 30 linhas).",
+      "Evite copiar trechos dos textos motivadores: utilize-os como ponto de partida e mobilize seus próprios argumentos e repertórios.",
+      "Não insira assinatura, nome ou marca de identificação na folha definitiva. Redação zerada elimina o candidato do processo seletivo."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "Embora os eventos climáticos extremos sejam agravados pelo aquecimento global, sua conversão em tragédias urbanas no Brasil resulta sobretudo da negligência histórica com o planejamento urbano, a infraestrutura preventiva e a desigualdade socioespacial.",
+        "Enfrentar a emergência climática nas cidades brasileiras exige abandonar a lógica meramente reativa pós-desastre e adotar políticas permanentes de adaptação urbana, moradia digna e corresponsabilidade ambiental.",
+        "A vulnerabilidade das metrópoles brasileiras diante de chuvas intensas e ondas de calor escancara a injustiça ambiental e impõe a integração entre engenharia sustentável, governança pública e consciência cidadã."
+      ],
+      "arguments": [
+        "Urbanização acelerada e modelo cinza: o êxodo rural intenso entre 1950 e 1980 produziu cidades impermeabilizadas, com rios retificados/tamponados e escassa arborização, potencializando alagamentos e ilhas de calor.",
+        "Desigualdade socioespacial e injustiça ambiental: o déficit habitacional empurra populações periféricas para áreas de risco (encostas e várzeas), tornando o impacto climático profundamente desigual.",
+        "Cultura reativa versus prevenção: o poder público costuma mobilizar recursos emergenciais apenas após tragédias midiáticas, negligenciando planos diretores, sistemas de alerta da Defesa Civil e obras de drenagem permanente.",
+        "Responsabilidade coletiva: além do Estado e das empresas (redução de emissões e logística reversa), o descarte irregular de lixo agrava o entupimento de bueiros e córregos, exigindo educação ambiental efetiva."
+      ],
+      "repertoire": [
+        "Constituição Federal de 1988 — Art. 225 (direito ao meio ambiente ecologicamente equilibrado como dever do Poder Público e da coletividade) e Art. 6º (direito à moradia).",
+        "Ailton Krenak (Ideias para Adiar o Fim do Mundo): crítica à ilusão humana de estar desconectada da natureza e ao modelo urbano que sufoca rios e ecossistemas.",
+        "Milton Santos (A Urbanização Brasileira): análise da urbanização rápida e desigual no Brasil, que produziu a macrocefalia urbana e a segregação socioespacial.",
+        "Conceito de Cidades-Esponja (Kongjian Yu): desenho urbano que prioriza áreas permeáveis, parques alagáveis e soluções baseadas na natureza para absorver chuvas extremas.",
+        "ODS 11 (Cidades e Comunidades Sustentáveis) e ODS 13 (Ação contra a Mudança Global do Clima) da Agenda 2030 da ONU."
+      ],
+      "pitfalls": [
+        "Atribuir as tragédias urbanas apenas 'à fúria da natureza', ignorando o papel humano nas mudanças climáticas e na falta de infraestrutura/planejamento urbano.",
+        "Culpabilizar unicamente a população ('as pessoas jogam lixo na rua') ou apenas o governo, esquecendo o eixo da responsabilidade coletiva pedido no tema.",
+        "Fugir do foco urbano brasileiro e escrever apenas uma redação genérica sobre desmatamento da Amazônia sem conectar às cidades.",
+        "Esquecer o título obrigatório ou ultrapassar o limite de 30 linhas."
+      ],
+      "sampleTitle": "Cidades vulneráveis: da reação tardia à prevenção climática",
+      "sampleEssay": "Nos últimos anos, enchentes devastadoras, deslizamentos e ondas de calor recordes deixaram evidente que a crise climática não é mais uma projeção distante, mas uma realidade cotidiana nas cidades brasileiras. Embora a intensificação desses eventos extremos esteja ligada ao aquecimento global, a dimensão das perdas humanas e materiais no país decorre, sobretudo, de um modelo urbano impermeabilizado e desigual, somado à prevalência de políticas públicas reativas em detrimento da prevenção estrutural.\n\nSob essa óptica, cabe analisar como a formação histórica das metrópoles brasileiras produziu territórios altamente vulneráveis. Como demonstrou o geógrafo Milton Santos, a urbanização acelerada e desordenada do século XX concentrou milhões de habitantes sem infraestrutura equivalente de drenagem, saneamento e habitação. Ao sufocar córregos sob o asfalto e empurrar famílias de baixa renda para encostas e várzeas por força da especulação imobiliária, as cidades consolidaram um cenário de injustiça ambiental, no qual os grupos mais pobres sofrem primeiro e mais intensamente os rigores do clima.\n\nOutrossim, persiste no Brasil uma cultura de gestão baseada no socorro emergencial após o desastre, em vez do investimento contínuo em adaptação. O artigo 225 da Constituição Federal atribui tanto ao Poder Público quanto à coletividade o dever de preservar o equilíbrio ambiental; contudo, planos diretores frequentemente cedem a interesses imobiliários de curto prazo, enquanto o descarte irregular de resíduos sólidos agrava o colapso dos sistemas de drenagem. Como alerta o pensador indígena Ailton Krenak, insistir em tratar a natureza como obstáculo externo apenas aproxima a sociedade de colapsos recorrentes.\n\nDiante do exposto, enfrentar os eventos climáticos extremos exige integrar planejamento estatal, engenharia sustentável e engajamento cidadão. É imperativo que prefeituras, em parceria com governos estaduais e federal, invistam em infraestrutura de 'cidades-esponja' — com parques lineares, pavimentos permeáveis e arborização —, além de realocar com dignidade moradores de áreas de risco e fortalecer alertas da Defesa Civil. Paralelamente, empresas e cidadãos devem assumir sua corresponsabilidade na redução de emissões e no manejo adequado do lixo, convertendo a prevenção em verdadeiro pacto pela vida urbana."
+    }
+  },
+  {
+    "id": "essay-inedita-03",
+    "source": "inedita",
+    "examLabel": "Proposta Inédita FATEC #3 — Sociedade Digital & Saúde",
+    "theme": "Hiperconectividade, algoritmos de redes sociais e impactos na saúde mental dos jovens",
+    "genres": ["Dissertativo-argumentativo", "Narrativo"],
+    "texts": [
+      {
+        "label": "Texto I",
+        "title": "A economia da atenção no bolso dos adolescentes",
+        "body": "O Brasil figura consistentemente entre os países com maior tempo médio diário de permanência na internet e em redes sociais, especialmente entre adolescentes e jovens adultos. Projetadas sob a lógica da chamada 'economia da atenção', as plataformas digitais utilizam algoritmos de recomendação em tempo real, rolagem infinita e notificações intermitentes com o objetivo central de maximizar o engajamento e a receita publicitária — mantendo o usuário conectado mesmo às custas do sono, do estudo e da convivência presencial.",
+        "source": "Texto elaborado para fins didáticos com base em estudos sobre economia da atenção e comportamento digital no Brasil."
+      },
+      {
+        "label": "Texto II",
+        "title": "Comparação social, ansiedade e fadiga digital",
+        "body": "Profissionais de psicologia e psiquiatria observam uma correlação preocupante entre o uso excessivo e não mediado de redes sociais por jovens e o aumento de quadros de ansiedade, insônia, déficit de concentração, distorção da autoimagem e sintomas depressivos. A exposição constante a vidas editadas por filtros alimenta comparações irreais e o medo de ficar de fora (FOMO — Fear of Missing Out), enquanto episódios de cyberbullying e discursos de ódio amplificam o sofrimento psíquico em um ambiente onde a desconexão parece socialmente penalizada.",
+        "source": "Síntese didática inspirada em recomendações da Organização Mundial da Saúde (OMS) e da Sociedade Brasileira de Pediatria."
+      },
+      {
+        "label": "Texto III",
+        "title": "Proibir não basta: o papel da regulação e da educação midiática",
+        "body": "Em diversos países — incluindo iniciativas recentes no Brasil voltadas à restrição de celulares em salas de aula e à proteção de crianças e adolescentes em ambientes digitais —, cresce o consenso de que enfrentar o problema exige equilíbrio. A tecnologia traz benefícios indiscutíveis de acesso ao conhecimento, socialização e criatividade; porém, delegar integralmente às famílias e aos próprios jovens o combate a arquiteturas digitais altamente persuasivas mostra-se insuficiente sem transparência algorítmica, responsabilização das plataformas e educação digital crítica nas escolas.",
+        "source": "Texto elaborado para fins didáticos com base em debates públicos sobre regulação de plataformas e saúde digital juvenil."
+      }
+    ],
+    "instructions": [
+      "Escolha UM dos gêneros propostos: texto dissertativo-argumentativo OU texto narrativo, desenvolvendo plenamente o tema apresentado.",
+      "ATRIBUA UM TÍTULO OBRIGATÓRIO à sua redação, alinhado à perspectiva crítica do texto.",
+      "Redija em prosa, na norma-padrão da Língua Portuguesa, entre 22 e 28 linhas (máximo absoluto de 30 linhas).",
+      "Não copie fragmentos dos textos motivadores; utilize-os apenas como repertório inicial de reflexão.",
+      "Não coloque nome, assinatura ou símbolos identificadores na folha de redação. Nota zero na Redação elimina o candidato."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "O agravamento do adoecimento psíquico entre jovens brasileiros no ambiente digital não resulta apenas de escolhas individuais de uso, mas de uma arquitetura algorítmica voltada ao lucro da atenção aliada à carência de educação midiática e regulação eficaz.",
+        "Embora as redes sociais ampliem a conectividade juvenil, a hiperexposição mediada por algoritmos de engajamento compromete o desenvolvimento emocional e exige ação conjunta entre Estado, plataformas digitais, escolas e famílias.",
+        "Romper o ciclo entre hiperconectividade e ansiedade juvenil demanda substituir a responsabilização solitária do adolescente por transparência algorítmica, políticas de saúde mental e letramento digital crítico."
+      ],
+      "arguments": [
+        "Economia da atenção e design persuasivo: plataformas não são ferramentas neutras; mecanismos como rolagem infinita, curtidas variáveis e recomendação hiperpersonalizada exploram circuitos neurológicos de recompensa em cérebros ainda em formação.",
+        "Cultura da performance e comparação constante: a estetização artificial da vida nas redes fomenta insegurança corporal, sentimento de inadequação e esgotamento mental, fragilizando vínculos afetivos reais.",
+        "Impactos no cotidiano escolar e no sono: a privação de sono e a fragmentação da atenção prejudicam o rendimento acadêmico e a convivência presencial, tornando medidas escolares de uso consciente apenas o primeiro passo.",
+        "Insuficiência da autorregulação corporativa: grandes empresas de tecnologia resistem a limitar recursos viciantes para menores, reforçando a necessidade de marcos regulatórios inspirados no Estatuto da Criança e do Adolescente (ECA)."
+      ],
+      "repertoire": [
+        "Byung-Chul Han (Sociedade do Cansaço e No Enxame): análise do esgotamento gerado pela hiperconectividade, pela exposição constante e pela pressão por desempenho visível.",
+        "Zygmunt Bauman (Modernidade Líquida): fragilidade das relações humanas contemporâneas, frequentemente mediadas por validação superficial e instantânea.",
+        "Estatuto da Criança e do Adolescente (ECA — Lei 8.069/1990) e Art. 227 da Constituição Federal: princípio da proteção integral de crianças e adolescentes como dever da família, da sociedade e do Estado.",
+        "Shoshana Zuboff (A Era do Capitalismo de Vigilância): como plataformas transformam a experiência humana e o tempo de atenção em dados monetizáveis.",
+        "Documentário 'O Dilema das Redes' (2020): retrata de forma didática como ex-engenheiros do Vale do Silício denunciam o design persuasivo das redes sociais."
+      ],
+      "pitfalls": [
+        "Reduzir o problema a um discurso moralista ('os jovens de hoje são preguiçosos e viciados no celular'), ignorando o papel deliberado dos algoritmos e das big techs.",
+        "Defender a proibição total da internet para jovens — argumento irrealista e desconectado do mundo contemporâneo.",
+        "Falar apenas de saúde mental em geral sem conectar diretamente à hiperconectividade e aos algoritmos das redes sociais.",
+        "Deixar a redação sem título ou escrever parágrafos muito curtos/desequilibrados."
+      ],
+      "sampleTitle": "Capturados pela tela: algoritmos e saúde mental juvenil",
+      "sampleEssay": "Na contemporaneidade, o smartphone consolidou-se como extensão quase permanente da rotina de adolescentes e jovens adultos. Embora a conectividade amplie o acesso à informação e a novas formas de expressão, o uso excessivo das redes sociais tem sido associado ao crescimento alarmante de quadros de ansiedade, insônia e sofrimento psíquico nessa faixa etária. Tal cenário evidencia que o adoecimento mental juvenil não decorre de mera falta de autocontrole individual, mas da lógica lucrativa dos algoritmos de engajamento combinada à insuficiência de regulação e de educação midiática.\n\nEm primeiro lugar, é preciso reconhecer que as plataformas digitais operam sob a chamada economia da atenção. Como analisa a pesquisadora Shoshana Zuboff ao discutir o capitalismo de vigilância, o modelo de negócios das grandes empresas de tecnologia baseia-se em reter o usuário pelo maior tempo possível para extrair dados e ampliar receitas publicitárias. Recursos como rolagem infinita, notificações constantes e recomendações hiperpersonalizadas exploram vulnerabilidades emocionais de jovens ainda em formação neuropsicológica, convertendo o descanso e o lazer em exposição incessante.\n\nSoma-se a isso a cultura da comparação constante amplificada pelas redes. Em consonância com o filósofo Byung-Chul Han, a sociedade contemporânea impulsiona os indivíduos à autoexposição permanente e ao esgotamento por desempenho. Ao confrontar diariamente vidas editadas por filtros e métricas de aprovação instantânea, muitos adolescentes desenvolvem distorções de autoimagem, sentimento crônico de inadequação e distanciamento das relações presenciais — processo agravado quando a escola e a família não dispõem de preparo para mediar o uso saudável das telas.\n\nPortanto, proteger a saúde mental dos jovens frente à hiperconectividade exige corresponsabilidade entre Estado, plataformas digitais, instituições de ensino e famílias, em conformidade com o princípio da proteção integral previsto no Estatuto da Criança e do Adolescente. Cabe ao poder público regulamentar mecanismos persuasivos direcionados a menores e exigir transparência algorítmica das empresas, enquanto escolas e rede pública de saúde devem promover letramento digital crítico, uso equilibrado de dispositivos e ampliação do atendimento psicossocial. Somente assim a tecnologia voltará a servir ao florescimento humano, e não à captura silenciosa da mente juvenil."
+    }
+  },
+  {
+    "id": "essay-inedita-04",
+    "source": "inedita",
+    "examLabel": "Proposta Inédita FATEC #4 — Urbanismo & Cidadania",
+    "theme": "Mobilidade urbana, cidades inteligentes e desigualdade no acesso ao espaço público",
+    "genres": ["Dissertativo-argumentativo", "Narrativo"],
+    "texts": [
+      {
+        "label": "Texto I",
+        "title": "As horas perdidas no trajeto diário",
+        "body": "Nas grandes regiões metropolitanas brasileiras, trabalhadores residentes em bairros periféricos frequentemente gastam entre duas e quatro horas por dia em deslocamentos pendulares entre casa e trabalho, enfrentando ônibus lotados, integrações caras e vias congestionadas. Essa imobilidade não representa apenas perda de tempo produtivo: ela compromete o acesso à educação, ao lazer, à cultura, aos serviços de saúde e ao descanso familiar, funcionando como um mecanismo silencioso de reprodução da pobreza urbana.",
+        "source": "Texto elaborado para fins didáticos com base em estudos do IPEA sobre mobilidade e desigualdade urbana no Brasil."
+      },
+      {
+        "label": "Texto II",
+        "title": "A herança do rodoviarismo e a prioridade invertida",
+        "body": "Historicamente, o planejamento viário brasileiro priorizou o automóvel individual em detrimento do transporte coletivo de massa e dos modais ativos (caminhada e bicicleta). Mesmo quando a maioria das viagens diárias nas metrópoles é realizada a pé ou por transporte público, a maior fatia do espaço viário e dos investimentos permanece voltada a carros particulares — modelo que intensifica congestionamentos, acidentes de trânsito, ruído urbano e emissões de gases de efeito estufa.",
+        "source": "Síntese didática inspirada na Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012)."
+      },
+      {
+        "label": "Texto III",
+        "title": "O que torna uma cidade verdadeiramente inteligente?",
+        "body": "O conceito de 'cidades inteligentes' (smart cities) ganhou destaque global ao propor o uso de sensores, dados em tempo real, bilhetagem integrada, semáforos inteligentes e frotas elétricas para otimizar o fluxo urbano. Contudo, urbanistas alertam que a inovação tecnológica pode reforçar desigualdades se ficar restrita a bairros nobres e condomínios fechados. Uma cidade só é verdadeiramente inteligente quando emprega tecnologia e desenho urbano para democratizar o espaço público, aproximar moradia e emprego e garantir mobilidade segura, limpa e acessível a todos.",
+        "source": "Texto elaborado para fins didáticos sobre urbanismo sustentável, smart cities e direito à cidade."
+      }
+    ],
+    "instructions": [
+      "Produza um texto dissertativo-argumentativo OU narrativo abordando integralmente o tema proposto.",
+      "ATRIBUA UM TÍTULO OBRIGATÓRIO à sua redação, sintetizando de forma criativa e objetiva o seu posicionamento.",
+      "Redija em prosa, na norma-padrão da Língua Portuguesa, entre 22 e 28 linhas (limite máximo de 30 linhas).",
+      "Não copie trechos dos textos motivadores; demonstre autoria e articulação consistente entre argumentos.",
+      "Não se identifique na folha de redação. Lembre-se de que nota zero na Redação elimina automaticamente o candidato."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "No Brasil, a persistência de um modelo urbano centrado no automóvel transforma a mobilidade em privilégio de classe e limita o potencial das chamadas cidades inteligentes à reprodução da segregação socioespacial.",
+        "Construir cidades verdadeiramente inteligentes no país requer inverter a prioridade viária em favor do transporte coletivo e ativo, vinculando inovação tecnológica à democratização do direito à cidade.",
+        "A desigualdade no acesso ao espaço público brasileiro revela que soluções tecnológicas de mobilidade só promovem cidadania quando acompanhadas de descentralização de serviços, tarifas acessíveis e planejamento territorial inclusivo."
+      ],
+      "arguments": [
+        "Raiz histórica do rodoviarismo (Governo JK, anos 1950): a opção política pela indústria automobilística e por rodovias moldou cidades espraiadas e dependentes do carro individual, subinvestindo em metrôs, trens e corredores exclusivos.",
+        "Direito à cidade e segregação periférica: como empregos e equipamentos culturais concentram-se nas áreas centrais, a precariedade do transporte público restringe o exercício pleno da cidadania aos moradores das periferias.",
+        "Limites do tecnicismo vazio em Smart Cities: instalar aplicativos de monitoramento ou semáforos digitais em bairros nobres não resolve a mobilidade se faltam calçadas acessíveis, ciclovias conectadas e ônibus pontuais nas regiões periféricas.",
+        "Sustentabilidade e saúde pública: ampliar transporte coletivo eletrificado e modais ativos reduz emissões de CO₂, diminui doenças respiratórias e devolve ruas seguras ao convívio coletivo."
+      ],
+      "repertoire": [
+        "Constituição Federal de 1988 — Art. 6º (o transporte foi incluído expressamente como direito social pela Emenda Constitucional nº 90/2015).",
+        "Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012): determina legalmente a prioridade dos modos não motorizados e do transporte público coletivo sobre o transporte individual motorizado.",
+        "Henri Lefebvre ('O Direito à Cidade'): conceito filosófico e urbanístico segundo o qual todos os habitantes devem participar e usufruir equitativamente do espaço urbano.",
+        "Milton Santos ('A Cidade Incompleta / Cidadania Mutilada'): demonstra como a localização geográfica na cidade determina quais direitos reais o cidadão consegue acessar.",
+        "Governo Juscelino Kubitschek (1956–1961): alusão histórica à consolidação da matriz rodoviária e da cultura do automóvel no Brasil."
+      ],
+      "pitfalls": [
+        "Escrever apenas sobre 'engarrafamentos de carros' sem abordar a desigualdade socioespacial e o acesso ao espaço público.",
+        "Tratar 'cidade inteligente' como sinônimo de ficção científica (carros voadores) em vez de gestão baseada em dados, eficiência energética, inclusão e transporte público integrado.",
+        "Desconhecer que o transporte é direito social garantido na Constituição Federal (Art. 6º).",
+        "Esquecer o título obrigatório ou apresentar conclusão sem agentes e meios concretos."
+      ],
+      "sampleTitle": "Direito ao movimento: mobilidade e inteligência urbana inclusiva",
+      "sampleEssay": "Desde a consolidação do modelo rodoviário brasileiro na segunda metade do século XX, o desenho das grandes cidades nacionais estruturou-se em torno do automóvel particular. Hoje, contudo, o colapso do trânsito e a longa jornada diária imposta aos trabalhadores periféricos revelam uma contradição profunda: embora o transporte conste como direito social no artigo 6º da Constituição Federal, a mobilidade precária atua como barreira concreta ao acesso equitativo à cidade. Nesse contexto, tornar as metrópoles verdadeiramente inteligentes exige superar a prioridade do carro individual e alinhar inovação tecnológica à justiça socioespacial.\n\nEm primeira análise, verifica-se que a desigualdade na mobilidade espelha a segregação histórica do território urbano. Como apontou o pensador Henri Lefebvre ao formular o conceito de direito à cidade, o espaço público deveria ser patrimônio coletivo acessível a todos os habitantes; entretanto, a concentração de empregos, universidades e centros culturais nas regiões centrais obriga moradores de periferias a longos deslocamentos pendulares em coletivos superlotados. Assim, a falta de transporte eficiente rouba horas essenciais de estudo, descanso e lazer, perpetuando ciclos de exclusão social.\n\nAdemais, o discurso contemporâneo sobre cidades inteligentes corre o risco de reforçar privilégios quando reduz a inteligência urbana a vitrines tecnológicas desconectadas das urgências sociais. Sensores de tráfego, frotas elétricas e dados em tempo real representam avanços valiosos, mas só cumprem função cidadã se respeitarem a diretriz da Política Nacional de Mobilidade Urbana de priorizar pedestres, ciclistas e o transporte público de massa. Afinal, de pouco serve digitalizar o centro financeiro enquanto bairros periféricos carecem de calçadas seguras, corredores exclusivos e integração tarifária justa.\n\nLogo, democratizar a mobilidade e o espaço público no Brasil demanda reorientar investimentos e políticas urbanas com foco nas pessoas. Cabe aos municípios, com financiamento integrado da União e dos estados, expandir redes sobre trilhos, corredores de ônibus elétricos, ciclovias conectadas e sistemas inteligentes de monitoramento que otimizem rotas em áreas periféricas, além de incentivar a descentralização de empregos e serviços públicos por meio dos planos diretores. Dessa maneira, a cidade inteligente deixará de ser privilégio de poucos para se consolidar como espaço sustentável, eficiente e verdadeiramente coletivo."
+    }
+  },
+  {
+    "id": "essay-inedita-05",
+    "source": "inedita",
+    "examLabel": "Proposta Inédita FATEC #5 — Educação & Inclusão",
+    "theme": "Inclusão digital e educação tecnológica como instrumentos de redução das desigualdades sociais",
+    "genres": ["Dissertativo-argumentativo", "Narrativo"],
+    "texts": [
+      {
+        "label": "Texto I",
+        "title": "Estar conectado não significa estar incluído",
+        "body": "Levantamentos anuais sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros (como a pesquisa TIC Domicílios, do CGI.br) revelam que, embora a maioria da população já possua algum acesso à internet, a qualidade dessa conexão é profundamente desigual. Milhões de brasileiros de baixa renda navegam exclusivamente pelo celular, com pacotes de dados limitados e sem computador em casa — condição que dificulta estudar à distância, elaborar documentos complexos, buscar qualificação profissional ou utilizar plenamente serviços públicos digitais.",
+        "source": "Texto elaborado para fins didáticos com base em indicadores da pesquisa TIC Domicílios (Cetic.br / CGI.br)."
+      },
+      {
+        "label": "Texto II",
+        "title": "A nova fronteira do analfabetismo no século XXI",
+        "body": "Com a digitalização acelerada de bancos, programas sociais, agendamentos médicos, processos seletivos e oportunidades de emprego, não dominar ferramentas digitais equivale hoje a uma nova forma de exclusão cívica. Especialistas em educação enfatizam que inclusão digital vai muito além de distribuir aparelhos ou oferecer Wi-Fi: trata-se de garantir letramento digital, pensamento computacional, capacidade crítica para identificar desinformação e golpes virtuais, além de acesso à educação tecnológica de qualidade que permita ao cidadão deixar de ser mero consumidor passivo para tornar-se produtor de inovação.",
+        "source": "Texto elaborado para fins didáticos inspirado em diretrizes da BNCC Computação e debates sobre cidadania digital."
+      },
+      {
+        "label": "Texto III",
+        "title": "Educação tecnológica pública como motor de mobilidade social",
+        "body": "Experiências consolidadas no Brasil — como as escolas técnicas, os institutos federais e as faculdades públicas de tecnologia — demonstram o alto poder transformador da formação tecnológica gratuita e articulada às demandas reais da sociedade. Ao formar profissionais capazes de atuar em áreas estratégicas como desenvolvimento de software, ciência de dados, logística, energias renováveis e gestão, o ensino tecnológico amplia a empregabilidade juvenil, fortalece o desenvolvimento regional e oferece um caminho concreto de ascensão social para famílias historicamente excluídas do ensino superior.",
+        "source": "Texto elaborado para fins didáticos com base no papel histórico da educação profissional e tecnológica pública no Brasil."
+      }
+    ],
+    "instructions": [
+      "Escolha UM dos gêneros textuais propostos: texto dissertativo-argumentativo OU texto narrativo, desenvolvendo integralmente o tema proposto.",
+      "ATRIBUA UM TÍTULO OBRIGATÓRIO à sua redação, articulado à tese construída.",
+      "Escreva em prosa, na norma-padrão da Língua Portuguesa, entre 22 e 28 linhas (limite máximo de 30 linhas).",
+      "Os textos motivadores são apenas pontos de apoio: não copie trechos literais e desenvolva autoria argumentativa.",
+      "Não assine nem identifique a folha definitiva. Lembre-se: nota zero na Redação elimina o candidato do Vestibular FATEC."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "Na sociedade informacional contemporânea, a exclusão digital aprofunda desigualdades históricas de renda e cidadania, tornando a conectividade de qualidade e a educação tecnológica pública ferramentas indispensáveis de mobilidade social no Brasil.",
+        "Superar a desigualdade brasileira no século XXI exige ir além do acesso precário à internet via celular, promovendo inclusão digital plena e formação tecnológica crítica desde a educação básica até o ensino superior público.",
+        "Enquanto o acesso desigual à infraestrutura digital e ao letramento tecnológico restringir milhões de jovens ao papel de consumidores passivos, a tecnologia ampliará privilégios em vez de democratizar oportunidades."
+      ],
+      "arguments": [
+        "Conectividade precária ≠ inclusão digital: acessar internet apenas pelo celular com dados restritos impede a realização de cursos, programação, trabalho remoto qualificado e uso pleno de serviços digitais do Estado (como o Gov.br).",
+        "Exclusão digital como exclusão cidadã: serviços bancários, previdenciários, de saúde e vagas de emprego migraram para o ambiente online, deixando idosos, moradores rurais e famílias de baixa renda ainda mais vulneráveis, inclusive a golpes digitais.",
+        "Letramento tecnológico e protagonismo produtivo: a inclusão da computação e do pensamento crítico nas escolas públicas (BNCC Computação) capacita jovens a criar tecnologia, combater fake news e disputar carreiras mais bem remuneradas.",
+        "Papel estratégico do ensino técnico e tecnológico gratuito: instituições públicas como FATECs, ETECs e Institutos Federais provam que investimento em educação tecnológica gera retorno direto em empregabilidade, inovação local e redução da pobreza."
+      ],
+      "repertoire": [
+        "Constituição Federal de 1988 — Art. 3º (erradicar a pobreza e reduzir as desigualdades sociais e regionais) e Art. 205 (direito universal à educação).",
+        "Marco Civil da Internet (Lei nº 12.965/2014): reconhece expressamente o acesso à internet como essencial ao exercício da cidadania.",
+        "Milton Santos (Por uma Outra Globalização): critica a globalização perversa que concentra técnica e informação em poucos grupos, defendendo o uso solidário da tecnologia.",
+        "Paulo Freire: educação como prática de liberdade e emancipação, permitindo que o estudante compreenda e transforme sua realidade — incluindo a realidade digital.",
+        "BNCC Computação (Resolução CNE/CEB nº 1/2022) e ODS 4 / ODS 10 (Educação de Qualidade e Redução das Desigualdades) da Agenda 2030 da ONU."
+      ],
+      "pitfalls": [
+        "Confundir inclusão digital apenas com 'dar celulares ou Wi-Fi grátis', esquecendo a dimensão pedagógica da educação tecnológica e da formação docente.",
+        "Fazer um elogio genérico à 'importância da educação' sem conectar especificamente à tecnologia, ao mundo digital e à redução de desigualdades sociais.",
+        "Ignorar as disparidades regionais (Norte/Nordeste, zonas rurais e periferias urbanas) e geracionais (idosos) no acesso digital.",
+        "Esquecer o título obrigatório ou fugir da norma-padrão com marcas de oralidade."
+      ],
+      "sampleTitle": "Pontes digitais: tecnologia e educação contra a desigualdade",
+      "sampleEssay": "No século XXI, a capacidade de acessar, compreender e produzir tecnologia deixou de ser um diferencial restrito a especialistas para se tornar condição básica de cidadania e inserção profissional. Embora o Marco Civil da Internet reconheça o acesso à rede como essencial ao exercício dos direitos civis no Brasil, milhões de cidadãos ainda vivenciam uma inclusão digital precária e excludente. Diante disso, promover conectividade de qualidade aliada à educação tecnológica pública e crítica configura-se como estratégia decisiva para reduzir as desigualdades sociais históricas do país.\n\nEm primeiro plano, é fundamental distinguir o simples acesso ao celular da inclusão digital plena. Segundo a lógica analisada pelo geógrafo Milton Santos ao criticar a distribuição desigual da técnica no território, a tecnologia tende a reforçar abismos sociais quando chega de modo assimétrico à população. No Brasil, estudantes de baixa renda frequentemente dependem de planos móveis limitados e não possuem computadores em casa, o que restringe o aproveitamento escolar, dificulta o acesso a serviços públicos digitalizados e os mantém na posição de consumidores passivos — além de mais expostos à desinformação e a fraudes virtuais.\n\nEm contrapartida, quando democratizada por meio de políticas educacionais consistentes, a formação tecnológica atua como potente motor de mobilidade social. A incorporação do pensamento computacional e do letramento digital na educação básica, somada ao fortalecimento das escolas técnicas e faculdades públicas de tecnologia, capacita jovens oriundos de periferias e cidades do interior a disputar carreiras estratégicas de maior remuneração. Em sintonia com a pedagogia emancipadora de Paulo Freire, ensinar tecnologia de maneira crítica significa dotar o cidadão de ferramentas para interpretar o mundo e transformar sua própria realidade socioeconômica.\n\nPortanto, converter a revolução digital em instrumento de equidade exige superar o déficit de infraestrutura e priorizar o investimento contínuo em formação humana. Cabe ao poder público universalizar a banda larga de alta qualidade em escolas e comunidades periféricas ou rurais, equipar laboratórios de informática, investir na capacitação docente para a cultura digital e ampliar vagas no ensino técnico e tecnológico gratuito. Dessa forma, o Brasil construirá pontes sólidas entre inovação e justiça social, garantindo que o futuro tecnológico seja acessível a todos, e não privilégio de uma minoria."
+    }
+  }
+]

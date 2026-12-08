@@ -1,0 +1,1695 @@
+{
+  "id": "1sem26",
+  "title": "Vestibular FATEC 1º Sem/2026",
+  "shortTitle": "1SEM26",
+  "date": "14/12/2025",
+  "durationMinutes": 300,
+  "totalQuestions": 60,
+  "formatNote": "Novo formato vigente de 60 questões agrupadas por disciplina (8 Português, 8 Matemática, 5 das demais + 9 Multidisciplinares) + Redação.",
+  "questions": [
+    {
+      "id": "1sem26-q01",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 1,
+      "subject": "Biologia",
+      "topic": "Genética e Grupos Sanguíneos",
+      "subtopic": "Sistema ABO e compatibilidade transfusional",
+      "difficulty": "facil",
+      "statement": "Os grupos sanguíneos humanos são classificados, pelo sistema *ABO*, em 4 tipos: *A*, *B*, *AB* e *O*.\n\nNo quadro, estão apresentadas as substâncias existentes nas hemácias e no plasma de cada tipo sanguíneo.\n\n| Grupo sanguíneo | Aglutinogênio ou Antígeno (nas hemácias) | Aglutinina ou Anticorpo (no plasma) |\n| :---: | :---: | :---: |\n| **A** | A | anti-B |\n| **B** | B | anti-A |\n| **AB** | A e B | -- |\n| **O** | -- | anti-A e anti-B |\n\nConsiderando as informações sobre os tipos sanguíneos do sistema *ABO*, em um processo de transfusão de sangue, é correto afirmar que uma pessoa",
+      "options": {
+        "A": "do grupo sanguíneo *O* pode receber sangue de qualquer outro grupo sanguíneo.",
+        "B": "do grupo sanguíneo *AB* pode receber sangue apenas de pessoas do grupo sanguíneo *O*.",
+        "C": "do grupo sanguíneo *AB* pode doar sangue apenas para pessoas do grupo sanguíneo *AB*.",
+        "D": "do grupo sanguíneo *A* pode doar sangue para pessoas do grupo *B* e do grupo *AB*.",
+        "E": "do grupo sanguíneo *B* pode receber sangue de pessoas do grupo *O* e do grupo *AB*."
+      },
+      "correctAnswer": "C",
+      "explanation": "Em transfusões do sistema ABO, o receptor não pode possuir no plasma aglutininas (anticorpos) contra os aglutinogênios (antígenos) presentes nas hemácias do doador, sob risco de aglutinação.\n\n- **Alternativa (C) — Correta:** Pessoas do grupo **AB** têm antígenos **A e B** nas hemácias. Se doarem para A (que tem anti-B), B (que tem anti-A) ou O (que tem anti-A e anti-B), haverá reação antígeno-anticorpo. Logo, **AB só pode doar para AB**.\n- **Incorretas:** (A) O possui anti-A e anti-B, por isso só *recebe* de O (ele é *doador* universal, não receptor); (B) AB não tem anticorpos no plasma, logo é receptor universal (recebe de A, B, AB e O); (D) A não pode doar para B, pois B possui anti-A; (E) B não pode receber de AB, pois o anti-A de B atacaria o antígeno A das hemácias AB.",
+      "tip": "No sistema ABO, lembre da regra de ouro: O é doador universal (sem antígenos nas hemácias) e AB é receptor universal (sem anticorpos no plasma), mas AB só doa para AB."
+    },
+    {
+      "id": "1sem26-q02",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 2,
+      "subject": "Biologia",
+      "topic": "Fisiologia Vegetal e Bioenergética",
+      "subtopic": "Ponto de compensação fótico (PCF)",
+      "difficulty": "facil",
+      "statement": "O ponto de compensação fótico (PCF) de uma planta ocorre quando as taxas de fotossíntese e de respiração celular são iguais para a mesma intensidade luminosa, como representado no gráfico.\n\nNo PCF, todo o gás oxigênio liberado na fotossíntese é utilizado na respiração e todo gás carbônico produzido na respiração é utilizado na fotossíntese, não havendo, portanto, um excedente de matéria orgânica (açúcares) e do gás oxigênio. Para poder crescer, as plantas precisam receber a intensidade luminosa acima da intensidade luminosa do seu PCF pelo menos por algumas horas do dia. Isso deve acontecer a fim de que a taxa de fotossíntese exceda a taxa de respiração.\n\nConsiderando as informações do texto, se uma planta ficar com intensidade luminosa abaixo da intensidade luminosa do seu PCF por um período prolongado, ela deverá",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q02.png",
+          "alt": "Gráfico do Ponto de compensação fótico relacionando Taxa do processo (eixo vertical) e Intensidade luminosa (eixo horizontal), mostrando a reta constante da Respiração celular cruzando a curva ascendente da Fotossíntese no Ponto de compensação fótico.",
+          "caption": "Gráfico do Ponto de compensação fótico"
+        }
+      ],
+      "options": {
+        "A": "continuar viva, mas morrerá após um determinado tempo, porque irá consumir mais matéria orgânica do que produzirá e não terá reservas suficientes de energia para sobreviver.",
+        "B": "continuar viva, mas parará de crescer, porque produz menos matéria orgânica pela respiração celular do que a consumida pelo processo da fotossíntese.",
+        "C": "morrer rapidamente, porque perderá a capacidade de retirar do meio ambiente os nutrientes de que necessita para sobreviver.",
+        "D": "continuar viva e crescendo, porque retira do solo os nutrientes, a água e os sais minerais de que precisa para sobreviver.",
+        "E": "continuar viva e crescendo, porque produz mais matéria orgânica pela fotossíntese do que a consumida pela respiração."
+      },
+      "correctAnswer": "A",
+      "explanation": "Pelo gráfico, para qualquer intensidade luminosa **abaixo do PCF** (à esquerda do ponto de interseção), a linha horizontal da **respiração celular** está acima da reta da **fotossíntese**.\n\nIsso significa que a taxa de consumo de açúcares (respiração) supera a taxa de produção de matéria orgânica (fotossíntese). Enquanto tiver reservas energéticas (como amido), a planta permanece viva, mas em balanço energético negativo; por um período prolongado, essas reservas se esgotam e a planta morre — confirmando a alternativa **(A)**.\n\n- **Por que as outras falham:** (B) inverte os processos (a fotossíntese produz matéria orgânica e a respiração a consome); (C) a morte não é imediata nem causada por perda de absorção radicular; (D) água e sais minerais são inorgânicos e não substituem a matéria orgânica energética; (E) descreve a situação *acima* do PCF.",
+      "tip": "Em gráficos de PCF, compare qual linha está por cima: à esquerda do PCF, respiração > fotossíntese (gasta reservas); à direita, fotossíntese > respiração (cresce e estoca)."
+    },
+    {
+      "id": "1sem26-q03",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 3,
+      "subject": "Biologia",
+      "topic": "Genética",
+      "subtopic": "Heredogramas e herança autossômica recessiva",
+      "difficulty": "media",
+      "statement": "A análise do heredograma representado permite concluir corretamente que",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q03.png",
+          "alt": "Heredograma com legenda: círculo preenchido = mulher com anomalia; quadrado preenchido = homem com anomalia; círculo vazio = mulher normal; quadrado vazio = homem normal. Casal 1 (homem normal) e 2 (mulher normal) têm três filhos: 3 (mulher normal), 4 (mulher com anomalia) e 5 (homem normal). O homem 5 casado com 6 (mulher normal) tem filho 7 (homem com anomalia).",
+          "caption": "Heredograma e legenda"
+        }
+      ],
+      "options": {
+        "A": "o indivíduo 3 só pode ser homozigoto.",
+        "B": "os indivíduos 1 e 2 são heterozigotos.",
+        "C": "a anomalia é autossômica dominante.",
+        "D": "os indivíduos com a anomalia são obrigatoriamente heterozigotos.",
+        "E": "os indivíduos sem a anomalia são obrigatoriamente heterozigotos."
+      },
+      "correctAnswer": "B",
+      "explanation": "A regra clássica para interpretar heredogramas diz: **pais com fenótipo igual que geram um(a) filho(a) com fenótipo diferente indicam que o caráter diferente é recessivo e os pais são obrigatoriamente heterozigotos**.\n\n1. Os indivíduos **1** (normal) e **2** (normal) geram a filha **4** (com anomalia). Logo, a anomalia é **recessiva** ($aa$) e tanto **1** quanto **2** precisam carregar o alelo recessivo sem expressar a anomalia, sendo obrigatoriamente heterozigotos ($Aa$).\n2. Além disso, como a filha 4 é mulher afetada com pai 1 normal, descarta-se herança recessiva ligada ao X (pois o pai teria de ser afetado para doar $X^a$), confirmando que a herança é **autossômica recessiva**.\n3. O casal 5 × 6 (ambos normais) gerando o filho 7 (afetado) reforça o padrão ($Aa \\times Aa \\to aa$).\n\n- **Incorretas:** (A) o indivíduo 3 é normal e filho de $Aa \\times Aa$, podendo ser $AA$ ou $Aa$; (C) é autossômica recessiva; (D) afetados são obrigatoriamente homozigotos recessivos ($aa$); (E) indivíduos normais podem ser homozigotos dominantes ($AA$) ou heterozigotos ($Aa$).",
+      "tip": "Viu dois pais normais gerando um filho afetado no heredograma? Carimbo imediato: característica recessiva (aa) e ambos os pais heterozigotos (Aa)."
+    },
+    {
+      "id": "1sem26-q04",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 4,
+      "subject": "Biologia",
+      "topic": "Parasitologia e Saúde Pública",
+      "subtopic": "Verminoses e transmissão fecal-oral",
+      "difficulty": "facil",
+      "statement": "As verminoses são doenças causadas por parasitas que se instalam geralmente no intestino. Uma das formas mais comuns de transmissão de verminoses é a via fecal-oral, na qual os ovos de parasitas presentes nas fezes de um indivíduo infectado são transferidos para a boca de uma pessoa suscetível. Isso pode ocorrer por meio da ingestão de água ou de alimentos contaminados ou por contato direto com superfícies sujas e mãos não lavadas.\n\nUm tipo de verminose que é transmitida pela forma descrita no texto é",
+      "options": {
+        "A": "a esquistossomose.",
+        "B": "a leptospirose.",
+        "C": "a ascaridíase.",
+        "D": "a teníase.",
+        "E": "a filariose."
+      },
+      "correctAnswer": "C",
+      "explanation": "O enunciado descreve a transmissão **fecal-oral por ingestão de ovos** do helminto presentes em água, alimentos ou mãos contaminadas por fezes.\n\n- **(C) Ascaridíase — Correta:** Causada pelo nematódeo *Ascaris lumbricoides* (lombriga), cuja infecção ocorre exatamente pela ingestão de ovos embrionados eliminados nas fezes humanas.\n- **Por que as outras estão incorretas:**\n  - (A) **Esquistossomose:** transmitida pela penetração ativa de larvas (cercárias) na pele em águas contaminadas (com hospedeiro intermediário caramujo *Biomphalaria*).\n  - (B) **Leptospirose:** sequer é verminose — é doença bacteriana (*Leptospira*), transmitida pelo contato com água/lama contaminada pela urina de roedores.\n  - (D) **Teníase:** adquirida pela ingestão de carne bovina ou suína crua/malpassada contendo **cisticercos** (larvas), não ovos (a ingestão de ovos da *Taenia solium* causa cisticercose).\n  - (E) **Filariose (elefantíase):** transmitida pela picada do mosquito *Culex* infectado.",
+      "tip": "Diferencie verminoses pelo modo de contágio: ingestão de ovos = ascaridíase (e cisticercose); carne com cisticercos = teníase; penetração na pele = esquistossomose e ancilostomose."
+    },
+    {
+      "id": "1sem26-q05",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 5,
+      "subject": "Biologia",
+      "topic": "Zoologia",
+      "subtopic": "Artrópodes, répteis e animais peçonhentos",
+      "difficulty": "facil",
+      "statement": "O Brasil abriga uma ampla variedade de serpentes, abelhas do gênero *Apis*, aranhas, escorpiões e outros animais peçonhentos, cujas picadas, ferroadas ou mordidas podem resultar em graves consequências para a saúde humana.\n\nSobre os animais citados no texto, é correto afirmar que",
+      "options": {
+        "A": "atuam como parasitas nos seres humanos e nos animais domesticados, causando doenças, alergias e dor.",
+        "B": "possuem esqueleto externo quitinoso, rígido e resistente, o qual é trocado periodicamente para poderem crescer.",
+        "C": "os escorpiões, as aranhas e as abelhas são insetos importantes, pois atuam como consumidores primários nas cadeias alimentares.",
+        "D": "as serpentes possuem quelíceras inoculadoras de veneno na região bucal, a fim de paralisar a presa e iniciar o processo digestivo.",
+        "E": "o escorpião usa o ferrão, localizado na ponta de sua cauda, para injetar o veneno, provocando dor local e a necessidade de atendimento médico."
+      },
+      "correctAnswer": "E",
+      "explanation": "Vamos analisar cada afirmação comparando os grupos citados (serpentes = répteis vertebrados; abelhas = insetos; aranhas e escorpiões = aracnídeos):\n\n- **(E) Correta:** Escorpiões possuem no último segmento abdominal (télson), na ponta da cauda, um ferrão (aguilhão) ligado a glândulas de veneno, usado para inocular peçonha; o acidente escorpiônico causa dor intensa e demanda atendimento médico.\n- **(A) Incorreta:** Nenhum desses animais é parasita de humanos; são predadores (serpentes, aranhas, escorpiões) ou polinizadores herbívoros (abelhas).\n- **(B) Incorreta:** Exoesqueleto quitinoso com mudas (ecdises) é característica dos artrópodes, não das serpentes (que são répteis vertebrados com endoesqueleto ósseo).\n- **(C) Incorreta:** Escorpiões e aranhas são **aracnídeos** (não insetos) e são carnívoros (consumidores secundários ou superiores, não primários).\n- **(D) Incorreta:** **Quelíceras** inoculadoras de veneno são estruturas de aranhas; serpentes peçonhentas injetam veneno por meio de dentes/presas modificadas.",
+      "tip": "Em questões que misturam grupos animais, procure o \"intruso taxonômico\": serpentes são vertebrados (sem exoesqueleto nem quelíceras) e aranhas/escorpiões são aracnídeos (não insetos)."
+    },
+    {
+      "id": "1sem26-q06",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 6,
+      "subject": "Multidisciplinar",
+      "topic": "Biotecnologia e Engenharia Genética",
+      "subtopic": "Tecnologia do DNA recombinante e produção de insulina",
+      "difficulty": "facil",
+      "statement": "Um exemplo do emprego da biotecnologia em técnicas de engenharia genética é a produção de medicamentos como a insulina. O uso em larga escala de insulina sintética produzida a partir de bactérias, como a *Escherichia coli*, é um exemplo de como a tecnologia do DNA recombinante é aplicada para criar organismos geneticamente modificados, que se tornam “fábricas” de insulina, que é então colhida, purificada e usada no tratamento de seres humanos com diabetes.\n\nEntre as características da tecnologia citada no texto, se destaca",
+      "options": {
+        "A": "o enorme avanço científico na cura dos pacientes diabéticos por meio da produção de vacinas.",
+        "B": "a produção de proteínas humanas pela técnica do DNA recombinante, utilizando organismos pluricelulares, como as bactérias.",
+        "C": "a criação da insulina sintética idêntica à produzida pelo pâncreas no corpo humano para o tratamento de pacientes diabéticos.",
+        "D": "a produção de insulina sintética para pacientes diabéticos, aumentando o risco de infecções e reações imunológicas adversas.",
+        "E": "a inserção de genes humanos mutantes em animais, que passam a produzir proteínas humanas para serem utilizadas na cura de pacientes diabéticos."
+      },
+      "correctAnswer": "C",
+      "explanation": "Na técnica do **DNA recombinante**, o gene humano responsável pela síntese de insulina é inserido em um plasmídeo bacteriano (como da *Escherichia coli*). Como o código genético é universal, a bactéria transgênica passa a traduzir exatamente a mesma sequência de aminoácidos da insulina produzida pelo pâncreas humano.\n\n- **(C) Correta:** Produz insulina humana recombinante em larga escala, biologicamente idêntica à pancreática, destinada ao **tratamento** (controle glicêmico) do diabetes.\n- **Incorretas:** (A) insulina é um hormônio proteico para controle/tratamento, não vacina nem cura; (B) bactérias são **unicelulares** procariontes, não pluricelulares; (D) justamente por ser idêntica à humana, ela *reduz* drasticamente reações imunológicas adversas (em comparação à antiga insulina suína/bovina); (E) insere-se o gene humano normal (não mutante) em bactérias (não animais), visando tratamento.",
+      "tip": "Insulina recombinante é um clássico da FATEC: bactérias são unicelulares, o código genético é universal, a proteína resultante é idêntica à humana e trata (não cura) o diabetes."
+    },
+    {
+      "id": "1sem26-q07",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 7,
+      "subject": "Física",
+      "topic": "Eletrodinâmica",
+      "subtopic": "Potência elétrica, tensão e corrente nominal",
+      "difficulty": "facil",
+      "statement": "Analise a placa de identificação de dados técnicos colocada no produto denominado escova secadora rotativa da marca Physics:\n\nA partir das informações apresentadas na placa e desprezando as possíveis perdas de energia, é correto afirmar que",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q07.png",
+          "alt": "Placa de dados técnicos \"Physics – Escova Secadora Rotativa\" informando: 127 V ~, 1270 W, 60 Hz e tabela de níveis de temperatura: Frio ≈ 25 °C, Baixa ≈ 70 °C, Média ≈ 120 °C, Alta ≈ 150 °C.",
+          "caption": "Placa de identificação técnica do produto"
+        }
+      ],
+      "options": {
+        "A": "a corrente elétrica nominal de operação é de 10 A.",
+        "B": "127 V equivale à potência nominal útil de operação.",
+        "C": "1 270 W corresponde à ddp máxima aplicada à escova.",
+        "D": "60 Hz equivale à frequência de rotação da escova secadora.",
+        "E": "a temperatura ambiente para uso deve estar entre 25 ºC e 150 ºC."
+      },
+      "correctAnswer": "A",
+      "explanation": "Na placa técnica do aparelho, temos os valores nominais:\n- Tensão (ddp) nominal: $U = 127\\text{ V}$ (em corrente alternada, símbolo `~`);\n- Potência nominal: $P = 1\\,270\\text{ W}$;\n- Frequência da rede elétrica: $f = 60\\text{ Hz}$.\n\nUsando a relação fundamental da potência elétrica $P = U \\cdot i$:\n$$i = \\frac{P}{U} = \\frac{1\\,270\\text{ W}}{127\\text{ V}} = 10\\text{ A}$$\n\n- **(A) Correta:** A corrente elétrica nominal é de $10\\text{ A}$.\n- **Incorretas:** (B) $127\\text{ V}$ é tensão/ddp (não potência); (C) $1\\,270\\text{ W}$ é potência (não ddp); (D) $60\\text{ Hz}$ é a frequência da rede elétrica alternada (não a rotação mecânica da escova); (E) $25\\text{ °C}$ a $150\\text{ °C}$ são as faixas de temperatura do fluxo de ar emitido, e não da temperatura ambiente.",
+      "tip": "Em etiquetas de eletrodomésticos, memorize as unidades do SI: V = tensão (ddp), W = potência, Hz = frequência da rede elétrica, e use $P = U \\cdot i$ para achar a corrente em ampères (A)."
+    },
+    {
+      "id": "1sem26-q08",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 8,
+      "subject": "Física",
+      "topic": "Mecânica — Dinâmica",
+      "subtopic": "Força de atrito e hidroplanagem",
+      "difficulty": "facil",
+      "statement": "O sistema chamado *grooving* consiste na criação de ranhuras transversais em superfícies de concreto para aumentar a tração e facilitar a drenagem da água. Essa técnica é especialmente útil em rodovias e pistas de pouso e decolagem, pois reduz os riscos de derrapagem e de hidroplanagem.\n\nCom base nas informações do texto, é correto afirmar que",
+      "options": {
+        "A": "o *grooving* permite a ação de uma maior força de atrito entre o pneu e o piso.",
+        "B": "não há coeficiente de atrito estático ou dinâmico entre água e a borracha do pneu.",
+        "C": "as ranhuras permitem o acúmulo de água e, consequentemente, maior segurança.",
+        "D": "a hidroplanagem faz com que haja um aumento na força de atrito entre a água e o pneu.",
+        "E": "a drenagem da água provocada pelo *grooving* aumenta a chance de derrapagem do avião ao pousar."
+      },
+      "correctAnswer": "A",
+      "explanation": "A **hidroplanagem** (aquaplanagem) ocorre quando se forma uma película de água entre o pneu e o pavimento, reduzindo drasticamente o contato direto borracha–concreto e, portanto, diminuindo a força de atrito necessária para frenagem e direção.\n\n- **(A) Correta:** Ao escoar a água pelas ranhuras transversais e aumentar a aderência/tração, o *grooving* garante melhor contato entre pneu e piso, possibilitando uma **maior força de atrito**.\n- **Incorretas:** (B) existe atrito viscoso/baixo atrito entre água e borracha, embora muito menor que no piso seco; (C) as ranhuras *drenam* a água (evitam o acúmulo na superfície de contato); (D) a hidroplanagem *diminui* drasticamente a força de atrito; (E) a drenagem *reduz* (não aumenta) a chance de derrapagem.",
+      "tip": "Tração e frenagem segura de veículos dependem diretamente do atrito estático entre pneu e pista; drenar a água preserva esse atrito."
+    },
+    {
+      "id": "1sem26-q09",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 9,
+      "subject": "Física",
+      "topic": "Ondulatória e Óptica",
+      "subtopic": "Ondas eletromagnéticas e reflexão da luz",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-01",
+        "instruction": "Leia o texto para responder às questões 09 e 10.",
+        "body": "Código de barras lineares é formado por barras pretas e brancas paralelas. Para sua leitura, são utilizados “leitores ópticos”. Esses leitores utilizam um LED o qual emite feixes de luz, geralmente vermelha ou infravermelha, que, ao refletir, é captada por um fotodiodo e convertida em corrente elétrica. Essa corrente é amplificada e transformada em sinal digital (0 e 1) de acordo com as barras, que são decodificadas por um algoritmo no processador acoplado ao leitor óptico."
+      },
+      "statement": "Com base nessas informações, é correto afirmar que",
+      "options": {
+        "A": "as barras pretas refletem a luz recebida e as brancas a absorvem.",
+        "B": "a luz infravermelha é absorvida pelo ar antes de chegar às barras paralelas.",
+        "C": "o algoritmo do processador define a sequência em que as barras serão impressas.",
+        "D": "a corrente elétrica estabelecida pelo decodificador é provocada pelos sinais digitais 0 e 1.",
+        "E": "a energia captada pelos leitores ópticos origina-se de ondas eletromagnéticas transversais."
+      },
+      "correctAnswer": "E",
+      "explanation": "O texto explica que o leitor óptico emite feixes de luz vermelha ou infravermelha, que se refletem nas barras e são captados por um fotodiodo.\n\n- **(E) Correta:** Tanto a luz visível (vermelha) quanto a radiação infravermelha são **ondas eletromagnéticas**, e toda onda eletromagnética é **transversal** (os campos elétrico e magnético oscilam perpendicularmente à direção de propagação).\n- **Incorretas:**\n  - (A) Inverte o princípio óptico: superfícies **brancas** refletem a luz e **pretas** a absorvem.\n  - (B) Se o ar absorvesse toda a luz infravermelha antes de atingir o código, não haveria reflexão nem leitura.\n  - (C) O algoritmo *decodifica* (lê) as barras já impressas, não define a impressão.\n  - (D) Inverte a ordem causal do texto: primeiro o fotodiodo gera corrente elétrica, e *depois* essa corrente é amplificada e transformada nos sinais digitais 0 e 1.",
+      "tip": "Lembre-se: toda radiação eletromagnética (rádio, micro-ondas, infravermelho, luz visível, UV, raios X e gama) é onda transversal e se propaga no vácuo à velocidade $c$."
+    },
+    {
+      "id": "1sem26-q10",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 10,
+      "subject": "Física",
+      "topic": "Ondulatória",
+      "subtopic": "Equação fundamental da ondulatória e ordem de grandeza",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-01",
+        "instruction": "Leia o texto para responder às questões 09 e 10.",
+        "body": "Código de barras lineares é formado por barras pretas e brancas paralelas. Para sua leitura, são utilizados “leitores ópticos”. Esses leitores utilizam um LED o qual emite feixes de luz, geralmente vermelha ou infravermelha, que, ao refletir, é captada por um fotodiodo e convertida em corrente elétrica. Essa corrente é amplificada e transformada em sinal digital (0 e 1) de acordo com as barras, que são decodificadas por um algoritmo no processador acoplado ao leitor óptico."
+      },
+      "statement": "Suponha que, em uma leitura de código de barras, um leitor óptico emite um feixe de laser na faixa do espectro infravermelho. Considere que $c \\cong 3{,}0 \\times 10^8\\text{ m/s}$; e que $\\lambda \\cong 1\\,000\\text{ nm} = 1\\,000 \\times 10^{-9}\\text{ m}$.\n\nSendo $c = \\lambda \\cdot f$, podemos afirmar corretamente que a ordem de grandeza da frequência $f$, em Hz, é",
+      "options": {
+        "A": "$10^{16}$",
+        "B": "$10^{14}$",
+        "C": "$10^{12}$",
+        "D": "$10^{10}$",
+        "E": "$10^{8}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Primeiro, convertemos o comprimento de onda $\\lambda$ para notação científica em metros:\n$$\\lambda = 1\\,000 \\times 10^{-9}\\text{ m} = 10^3 \\times 10^{-9}\\text{ m} = 10^{-6}\\text{ m}$$\n\nAgora aplicamos a equação fundamental da ondulatória $c = \\lambda \\cdot f$:\n$$f = \\frac{c}{\\lambda} = \\frac{3{,}0 \\times 10^8\\text{ m/s}}{10^{-6}\\text{ m}} = 3{,}0 \\times 10^{8 - (-6)} = 3{,}0 \\times 10^{14}\\text{ Hz}$$\n\nPara determinar a **ordem de grandeza** de $a \\times 10^n$, comparamos a mantissa $a$ com $\\sqrt{10} \\approx 3{,}16$ (ou $5{,}5$ na convenção aritmética):\n- Como $3{,}0 < 3{,}16$, mantemos a potência de 10: **$10^{14}$**.\n\nPortanto, a alternativa correta é **(B)**.",
+      "tip": "Ao dividir potências de 10, subtraia os expoentes com atenção ao sinal: $10^8 / 10^{-6} = 10^{8 - (-6)} = 10^{14}$; e lembre que $3{,}0 < \\sqrt{10} \\approx 3{,}16$, mantendo o expoente."
+    },
+    {
+      "id": "1sem26-q11",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 11,
+      "subject": "Física",
+      "topic": "Mecânica — Cinemática",
+      "subtopic": "Lançamento oblíquo e trajetória parabólica",
+      "difficulty": "facil",
+      "statement": "Observe a imagem que tem circulado nas mídias sociais:\n\nSuponhamos que a bailarina esteja saltando no cabo de uma colher com a finalidade de jogar o cubo de açúcar, localizado na outra extremidade da colher, dentro da caneca, de forma certeira.\n\nNo momento exato em que a bailarina atingir completamente o cabo, o açúcar será lançado.\n\nNesse caso, desprezando a resistência do ar, é correto afirmar que",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q11.png",
+          "alt": "Ilustração com os dizeres \"vamos mergulhar em um novo dia!\" e \"bom dia!\": uma bailarina salta em direção ao cabo de uma colher apoiada como gangorra, que tem um cubo de açúcar na outra ponta pronto para ser arremessado para dentro de uma caneca fumegante.",
+          "caption": "<https://tinyurl.com/yfrddjc4> Acesso em: 21.08.2025. Original colorido."
+        }
+      ],
+      "options": {
+        "A": "a força horizontal de reação da bailarina sobre o cubo de açúcar será diferente de zero.",
+        "B": "o cubo de açúcar traçará uma trajetória horizontal e retilínea.",
+        "C": "a bailarina deixará de sofrer ação da força gravitacional.",
+        "D": "uma força vertical para baixo sobre o cubo de açúcar o impulsionará para cima.",
+        "E": "o cubo de açúcar atingirá a caneca descrevendo uma trajetória parabólica."
+      },
+      "correctAnswer": "E",
+      "explanation": "Ao saltar sobre o cabo da colher (que funciona como alavanca/gangorra), a extremidade oposta aplica um impulso para cima e inclinado no cubo de açúcar, configurando um **lançamento oblíquo**.\n\n- **(E) Correta:** Desprezando a resistência do ar, após deixar a colher o cubo de açúcar fica sujeito apenas à força peso (aceleração gravitacional vertical constante). A composição de movimento uniforme na horizontal com movimento uniformemente variado na vertical produz uma **trajetória parabólica**.\n- **Incorretas:** (A) não há contato direto entre a bailarina e o cubo (eles não formam par ação-reação entre si); (B) devido à gravidade, a trajetória não é horizontal nem retilínea; (C) a gravidade atua continuamente sobre todos os corpos próximos à Terra; (D) a colher exerce força para *cima* (não para baixo) sobre o cubo para impulsioná-lo.",
+      "tip": "Todo corpo lançado obliquamente no vácuo (sem resistência do ar) descreve uma parábola porque tem velocidade horizontal constante e aceleração vertical igual a $g$."
+    },
+    {
+      "id": "1sem26-q12",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 12,
+      "subject": "Multidisciplinar",
+      "topic": "Eletromagnetismo e Materiais",
+      "subtopic": "Ímãs permanentes de terras-raras e linhas de campo magnético",
+      "difficulty": "facil",
+      "statement": "O termo terras-raras se refere, na verdade, a um grupo de 17 elementos químicos. Desses elementos, destaca-se o Neodímio (Nd). Sua combinação de propriedades magnéticas e ópticas o torna muito importante para equipamentos eletrônicos e sistemas de defesa. Quando associado ao Ferro (Fe) e ao Boro (B), forma uma liga que se torna um poderoso ímã permanente.\n\nCom base nas informações do texto sobre esse ímã criado e feito da liga descrita, é correto afirmar que",
+      "options": {
+        "A": "a utilização do Neodímio é opcional na construção da liga magnética.",
+        "B": "é encontrado diretamente na Natureza e é o responsável pelo campo geomagnético.",
+        "C": "possui um monopolo magnético com orientação única definida apenas como N (norte) ou apenas como S (sul).",
+        "D": "gera um intenso campo magnético com linhas de campo orientadas do polo norte para o polo sul na região externa ao ímã.",
+        "E": "gera um fraco campo magnético interno com linhas de campo orientadas do polo leste para o oeste na região interna do ímã."
+      },
+      "correctAnswer": "D",
+      "explanation": "Os ímãs de neodímio-ferro-boro ($\\text{Nd}_2\\text{Fe}_{14}\\text{B}$) são os ímãs permanentes comerciais mais potentes conhecidos e obedecem a todas as leis fundamentais do magnetismo:\n\n- **(D) Correta:** Por convenção física, as linhas de indução (linhas de campo magnético) são sempre fechadas: **saem do polo norte e entram no polo sul na região externa ao ímã** (fechando-se de sul para norte em seu interior).\n- **Incorretas:**\n  - (A) O neodímio é componente essencial dessa liga descrita no texto.\n  - (B) A liga Nd–Fe–B é sintética/industrial; o campo geomagnético origina-se de correntes de convecção no núcleo externo líquido de ferro-níquel da Terra.\n  - (C) Viola o princípio da inseparabilidade dos polos magnéticos — não existem monopolos magnéticos isolados.\n  - (E) Os polos magnéticos de um ímã são Norte e Sul (jamais Leste e Oeste), e o campo interno é intenso.",
+      "tip": "Regra fixa de magnetismo: fora do ímã, as linhas vão do Norte para o Sul; dentro do ímã, do Sul para o Norte — e jamais existe monopolo magnético."
+    },
+    {
+      "id": "1sem26-q13",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 13,
+      "subject": "Geografia",
+      "topic": "Geopolítica Mundial",
+      "subtopic": "Guerra Fria — Plano Marshall e ordem bipolar",
+      "difficulty": "facil",
+      "statement": "A chamada Guerra Fria foi um período histórico marcado por um conflito político-ideológico, travado entre os Estados Unidos da América e a ex-União Soviética, entre 1947 e 1991. Esse período polarizou grande parte do mundo em dois grandes blocos, um alinhando-se ao capitalismo estadunidense e outro ao socialismo soviético.\n\nNesse período histórico, os Estados Unidos",
+      "options": {
+        "A": "lançaram o primeiro ser humano ao espaço, dando início, no contexto da Guerra Fria, à chamada Corrida Espacial.",
+        "B": "lançaram a primeira bomba atômica sobre o continente europeu, provocando a Corrida Armamentista entre as duas superpotências.",
+        "C": "lançaram um plano de assistência econômica para os países europeus devastados pela Segunda Guerra, denominado Plano Marshall.",
+        "D": "criaram o Pacto de Varsóvia, uma aliança militar dos países capitalistas, para fazer frente a OTAN (Organização do Tratado do Atlântico Norte), a aliança militar dos países socialistas.",
+        "E": "criaram o COMECON (Conselho de Ajuda Econômica Mútua) para oferecer respaldo técnico e científico para que os países da Europa Oriental, destruídos na Primeira Guerra, pudessem se reconstruir rapidamente."
+      },
+      "correctAnswer": "C",
+      "explanation": "Durante a ordem bipolar da Guerra Fria, os EUA consolidaram sua zona de influência na Europa Ocidental por meio de ajuda econômica e alianças militares:\n\n- **(C) Correta:** O **Plano Marshall** (1947) foi o programa estadunidense de empréstimos e investimentos destinado à reconstrução econômica da Europa Ocidental pós-Segunda Guerra Mundial, contendo também o avanço socialista.\n- **Incorretas:**\n  - (A) Quem lançou o primeiro satélite (*Sputnik*, 1957) e o primeiro ser humano ao espaço (Iuri Gagarin, 1961) foi a **URSS**.\n  - (B) As bombas atômicas de 1945 foram lançadas sobre Hiroshima e Nagasaki, no **Japão (Ásia)**, não na Europa.\n  - (D) Inverte os blocos: a **OTAN** foi liderada pelos EUA (capitalistas) e o **Pacto de Varsóvia** pela URSS (socialistas).\n  - (E) O **COMECON** foi criado pela **URSS** após a **Segunda** (não Primeira) Guerra Mundial.",
+      "tip": "Monte a dupla mental da Guerra Fria: EUA = Plano Marshall + OTAN; URSS = COMECON + Pacto de Varsóvia + Sputnik/Gagarin."
+    },
+    {
+      "id": "1sem26-q14",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 14,
+      "subject": "Geografia",
+      "topic": "Geografia Física — Geomorfologia",
+      "subtopic": "Intemperismo físico e químico por domínios climáticos",
+      "difficulty": "media",
+      "statement": "> O intemperismo é um conjunto de processos que desagregam e decompõem as rochas. O intemperismo físico ocorre basicamente por adaptações a variações de temperatura e de pressão. O intemperismo químico ocorre quando a água, em estado líquido, entra em contato com as rochas, promovendo reações químicas.\n>\n> *<https://tinyurl.com/mtpbx9zx> Acesso em: 28.08.2025. Adaptado.*\n\nCom base no texto, é correto afirmar que o intemperismo",
+      "options": {
+        "A": "físico predomina na floresta do Congo, na África.",
+        "B": "físico predomina na região do Sahel, no continente africano.",
+        "C": "químico predomina nas regiões polares da Terra.",
+        "D": "químico predomina no domínio da caatinga brasileira.",
+        "E": "químico predomina no deserto do Atacama, situado no norte do Chile."
+      },
+      "correctAnswer": "B",
+      "explanation": "Relacionando o tipo de intemperismo ao clima de cada região:\n- **Intemperismo físico (desagregação mecânica):** predomina em regiões **secas/áridas, semiáridas ou geladas**, onde há pouca água líquida e fortes variações térmicas.\n- **Intemperismo químico (decomposição por reações com água líquida):** predomina em regiões **quentes e úmidas** (equatoriais e tropicais chuvosas).\n\nAnalisando as alternativas:\n- **(B) Correta:** O **Sahel** é a faixa semiárida de transição ao sul do Deserto do Saara, na África, com escassez de chuvas e elevada amplitude térmica — cenário típico de predomínio do **intemperismo físico**.\n- **Incorretas:** (A) A Floresta do Congo tem clima equatorial quente e muito úmido → predomina intemperismo *químico*; (C) regiões polares têm água congelada (sólida) → predomina intemperismo *físico* (crioclastia); (D) Caatinga é semiárida → predomina *físico*; (E) Atacama é um dos desertos mais áridos do mundo → predomina *físico*.",
+      "tip": "Associação direta: muita água líquida + calor (Amazônia, Congo) = intemperismo químico; pouca água líquida ou frio extremo (Sahel, Caatinga, Atacama, Polos) = intemperismo físico."
+    },
+    {
+      "id": "1sem26-q15",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 15,
+      "subject": "Geografia",
+      "topic": "Climatologia",
+      "subtopic": "Tipos de precipitação (chuvas orográficas)",
+      "difficulty": "facil",
+      "statement": "> Quando o vapor d’água presente na atmosfera chega ao seu nível de saturação, ocorrem as chuvas.\n> As chuvas denominadas ___________ ocorrem quando o ar úmido é forçado a se elevar ao cruzar montanhas, formando densas nuvens que produzem precipitações (chuvas).\n>\n> *<https://tinyurl.com/yc636rfp> Acesso em: 12.09.2025. Adaptado.*\n\nAssinale a alternativa que completa corretamente a lacuna no texto.",
+      "options": {
+        "A": "ácidas",
+        "B": "saraivas",
+        "C": "frontais",
+        "D": "convectivas",
+        "E": "orográficas"
+      },
+      "correctAnswer": "E",
+      "explanation": "O prefixo grego *oro-* significa **montanha/relevo**.\n\n- **(E) Orográficas — Correta:** Também chamadas de chuvas de relevo, ocorrem quando uma massa de ar úmido encontra uma barreira montanhosa (como a Serra do Mar), é forçada a subir, resfria-se, condensa-se e precipita na encosta a barlavento.\n- **Incorretas:**\n  - (A) **Ácidas:** resultam da reação da água atmosférica com poluentes como óxidos de enxofre e nitrogênio.\n  - (B) **Saraivas:** precipitação de gelo (granizo).\n  - (C) **Frontais:** decorrem do encontro entre uma massa de ar quente e uma massa de ar fria.\n  - (D) **Convectivas:** originam-se da intensa evaporação e ascensão vertical de ar quente em dias quentes (típicas chuvas de verão).",
+      "tip": "Os 3 tipos clássicos de chuva: convectiva (calor/verão), frontal (encontro de massas fria e quente) e orográfica (barreira de montanha/relevo)."
+    },
+    {
+      "id": "1sem26-q16",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 16,
+      "subject": "Geografia",
+      "topic": "Geografia Urbana do Brasil",
+      "subtopic": "Segregação socioespacial e favelas/comunidades urbanas",
+      "difficulty": "facil",
+      "statement": "> De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), favelas e comunidades urbanas são territórios populares originados das diversas estratégias utilizadas pela população para atender, geralmente de forma autônoma e coletiva, às suas necessidades de moradia e usos associados.\n>\n> *<https://tinyurl.com/ywtkae6v> Acesso em: 28.08.2025. Adaptado.*\n\nA existência desses territórios populares no Brasil está vinculada à",
+      "options": {
+        "A": "incongruência das leis que versam sobre o planejamento urbano, pois não permitem a construção de moradias populares nas regiões metropolitanas.",
+        "B": "incoerência no modelo de ocupação territorial urbana, pois inibe a construção desse tipo de moradia em morros e fundos de vale.",
+        "C": "inexistência de residências desocupadas nas grandes cidades, gerando escassez de imóveis para a população de baixa renda.",
+        "D": "insistência do poder público em proibir a verticalização destinada à moradia nas regiões centrais das grandes cidades.",
+        "E": "insuficiência de políticas públicas e de investimentos privados dirigidos à garantia do direito à cidade."
+      },
+      "correctAnswer": "E",
+      "explanation": "A urbanização brasileira acelerada, concentrada e excludente gerou déficit habitacional estrutural e segregação socioespacial, levando a população de baixa renda a buscar soluções autônomas de moradia.\n\n- **(E) Correta:** A formação de favelas e comunidades urbanas decorre historicamente da **insuficiência de políticas públicas habitacionais e de investimentos voltados à garantia do direito à cidade** para a população de baixa renda.\n- **Incorretas:** (A) a legislação (como o Estatuto da Cidade e ZEIS) prevê e permite moradia popular nas regiões metropolitanas; (B) a ocupação informal frequentemente *ocorre* em morros e fundos de vale justamente pela exclusão das áreas valorizadas; (C) existem milhões de imóveis vazios/ociosos nas metrópoles (especulação imobiliária); (D) não há proibição geral à verticalização habitacional nos centros urbanos.",
+      "tip": "Em Geografia Urbana na FATEC, favelização e periferização estão sempre ligadas à desigualdade socioeconômica, especulação imobiliária e déficit de políticas públicas habitacionais."
+    },
+    {
+      "id": "1sem26-q17",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 17,
+      "subject": "Geografia",
+      "topic": "Demografia Brasileira",
+      "subtopic": "Transição demográfica e queda da taxa de fecundidade",
+      "difficulty": "facil",
+      "statement": "> A população brasileira era de 213,4 milhões de habitantes até primeiro de julho de 2025, segundo estimativa divulgada pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O número representa uma alta de 0,39% em relação ao ano passado.\n>\n> *<https://tinyurl.com/yc3yb3dv> Acesso em: 02.09.2025. Adaptado.*\n\nCom base no texto, é correto afirmar que a população brasileira está",
+      "options": {
+        "A": "crescendo rapidamente, pois a taxa de natalidade está em curva acelerada de crescimento.",
+        "B": "crescendo, porém, em ritmo cada vez mais lento, pois a taxa de fecundidade tem diminuído ao longo dos anos.",
+        "C": "crescendo mais do que o esperado, em função do aumento significativo da taxa de crescimento vegetativo.",
+        "D": "crescendo de maneira bastante lenta, pois a taxa de fertilidade está em ascensão contínua desde o censo de 2010.",
+        "E": "crescendo exponencialmente, já que a diminuição das taxas de mortalidade fez a taxa de natalidade aumentar significativamente."
+      },
+      "correctAnswer": "B",
+      "explanation": "Uma variação anual positiva de apenas **0,39%** confirma que o Brasil está em fase avançada da **transição demográfica**: a população ainda cresce em números absolutos, mas a taxas cada vez menores.\n\n- **(B) Correta:** O crescimento populacional desacelerou acentuadamente nas últimas décadas em decorrência da queda contínua da **taxa de fecundidade** (urbanização, acesso a métodos contraceptivos, maior escolarização e inserção feminina no mercado de trabalho).\n- **Incorretas:** (A), (C) e (E) afirmam incorretamente crescimento rápido, acima do esperado ou exponencial com aumento da natalidade; (D) contradiz o próprio argumento ao dizer que a taxa de fertilidade estaria \"em ascensão contínua\" (ela vem caindo).",
+      "tip": "Perfil demográfico atual do Brasil: a população ainda cresce, mas desacelerando rumo à estabilização, com queda na fecundidade e envelhecimento populacional."
+    },
+    {
+      "id": "1sem26-q18",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 18,
+      "subject": "Multidisciplinar",
+      "topic": "Meio Ambiente e Atualidades Científicas",
+      "subtopic": "Aquecimento global e negacionismo climático",
+      "difficulty": "facil",
+      "statement": "> Negacionismo climático é toda manifestação contrária ao fenômeno do aquecimento global provocado pelo aumento das emissões antrópicas. Para a Ciência, sim, há evidências incontestáveis de que a temperatura no planeta está aumentando e deve subir ainda mais, podendo chegar a níveis perigosos se nada for feito para impedir.\n>\n> *<https://tinyurl.com/mse5s6u9> Acesso em: 02.09.2025. Adaptado.*\n\nO negacionismo climático **desconsidera** evidências científicas comprovadas, como",
+      "options": {
+        "A": "a compreensão de que as ações humanas não acarretam o aquecimento global, cuja causa advém de processos exclusivamente naturais.",
+        "B": "o fato de que a temperatura média global tem aumentado, sendo que a última década foi a mais quente já registrada.",
+        "C": "a tese de que, em menos de cem anos, a Terra passará por uma nova Era do Gelo, que colocará fim aos processos de aquecimento global.",
+        "D": "o entendimento de que a humanidade e o meio ambiente se adaptam a quaisquer mudanças e que a ciência já possui soluções técnicas para resfriar a Terra.",
+        "E": "a certeza de que gases de efeito estufa não são os responsáveis pelo aquecimento global e que a produção desses gases vem diminuindo desde a década de 1990."
+      },
+      "correctAnswer": "B",
+      "explanation": "Atenção ao verbo destacado em negrito no comando: pergunta-se qual alternativa apresenta uma **evidência científica comprovada** que o negacionismo **desconsidera**.\n\n- **(B) Correta:** Registros meteorológicos globais (OMM, IPCC, NASA) comprovam que a temperatura média da Terra está em elevação e que a última década foi a mais quente desde o início das medições históricas — fato ignorado ou negado pelo negacionismo climático.\n- **Incorretas:** As alternativas (A), (C), (D) e (E) não são evidências científicas comprovadas; ao contrário, são justamente *discursos ou falácias negacionistas* sem respaldo no consenso científico (negam a origem antrópica, minimizam os riscos ou afirmam erroneamente queda das emissões desde 1990).",
+      "tip": "Leia com atenção verbos negativos ou em negrito como \"desconsidera\": aqui você deve procurar a afirmação CIENTIFICAMENTE VERDADEIRA (que é ignorada pelo negacionismo), e não um argumento negacionista."
+    },
+    {
+      "id": "1sem26-q19",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 19,
+      "subject": "Multidisciplinar",
+      "topic": "História da Ciência e Antiguidade Clássica",
+      "subtopic": "Período Helenístico e o cálculo de Eratóstenes",
+      "difficulty": "facil",
+      "statement": "O período helenístico, iniciado por Alexandre Magno, fundiu a cultura grega com as de outros povos, impulsionando avanços em diversas áreas. Um exemplo desses avanços é o trabalho de Eratóstenes na cidade de Alexandria, no Egito. Lá, além de dirigir a famosa biblioteca, ele calculou a circunferência da Terra utilizando conhecimentos de geometria básica. Ele observou a diferença dos ângulos das sombras em duas cidades distantes (Alexandria e Syene) em um determinado dia do ano e acrescentou, aos cálculos, a medida da distância entre elas.\n\nO cálculo de Eratóstenes",
+      "options": {
+        "A": "levou à descoberta de um novo continente, a América, séculos antes das Grandes Navegações.",
+        "B": "baseava-se em mitos e narrativas religiosas sobre a criação do mundo, comumente aceitos na época.",
+        "C": "foi encomendado pelo imperador romano Júlio César, para melhorar a qualidade dos mapas usados por suas legiões.",
+        "D": "provou que todo o conhecimento científico deveria ser produzido na Grécia, desvalorizando as contribuições de outras culturas.",
+        "E": "fortaleceu a teoria de que a Terra é geodésica, e não plana, um conceito que revolucionou a Geografia e a Astronomia."
+      },
+      "correctAnswer": "E",
+      "explanation": "No século III a.C., em Alexandria (centro científico do mundo helenístico), Eratóstenes comparou a incidência solar no solstício de verão em Syene (onde o Sol iluminava o fundo de um poço sem projetar sombra) com a sombra inclinada em cerca de $7{,}2^\\circ$ ($1/50$ de circunferência) em Alexandria, obtendo com grande precisão a circunferência terrestre.\n\n- **(E) Correta:** O experimento geométrico de Eratóstenes corroborou empiricamente a esfericidade/forma geodésica da Terra, fundando bases matemáticas para a Geografia e a Astronomia.\n- **Incorretas:** (A) não levou à descoberta da América; (B) fundamentou-se em observação empírica e geometria racional, não em mitos; (C) Eratóstenes viveu no século III a.C., muito antes de Júlio César (século I a.C., que sequer foi imperador); (D) o helenismo valorizou justamente a fusão da cultura grega com saberes orientais e egípcios.",
+      "tip": "O período helenístico é marcado pelo sincretismo cultural (grego + oriental) e por grandes centros científicos como Alexandria, onde Eratóstenes mediu a circunferência da Terra com geometria."
+    },
+    {
+      "id": "1sem26-q20",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 20,
+      "subject": "História",
+      "topic": "Revolução Industrial",
+      "subtopic": "Aperfeiçoamento da máquina a vapor por James Watt",
+      "difficulty": "facil",
+      "statement": "O primeiro motor a vapor foi patenteado por Thomas Savery, em 1698. Em 1712, Thomas Newcomen aperfeiçoou o projeto, criando uma bomba a vapor mais poderosa. Na década de 1760, James Watt projetou uma estrutura, chamada de condensador, que resfriava o vapor fora do cilindro principal do motor, evitando o constante aquecimento e resfriamento do cilindro e tornando o motor mais eficiente e econômico no uso do carvão, aumentando significativamente os possíveis usos para essa invenção-chave.\n\nAssinale a alternativa que explica corretamente as consequências do aperfeiçoamento tecnológico descrito.",
+      "options": {
+        "A": "A invenção de Watt popularizou a energia elétrica, que substituiu o carvão como a principal fonte de energia do século XVIII.",
+        "B": "A máquina de Watt era menos eficiente e potente que a de Newcomen, mas tinha custo de produção mais acessível.",
+        "C": "A criação de Watt foi a primeira máquina a vapor da história e não se baseou em conhecimentos ou máquinas preexistentes.",
+        "D": "A inovação de Watt, ao aumentar a eficiência energética, tornou a máquina a vapor economicamente viável e impulsionou a Revolução Industrial.",
+        "E": "A intenção de Watt, ao introduzir o condensador, era substituir o uso do carvão pelo da energia hidráulica, tornando o motor mais sustentável."
+      },
+      "correctAnswer": "D",
+      "explanation": "O texto mostra a evolução cumulativa da máquina a vapor (Savery → Newcomen → Watt) e destaca que o condensador separado de James Watt reduziu drasticamente o desperdício de calor e o consumo de carvão mineral.\n\n- **(D) Correta:** Com maior eficiência energética e menor gasto de combustível, a máquina a vapor deixou de ser restrita ao bombeamento de minas e passou a movimentar teares, fábricas, locomotivas e navios, impulsionando a **Primeira Revolução Industrial**.\n- **Incorretas:** (A) a eletricidade só se difundiu na *Segunda* Revolução Industrial (final do século XIX); (B) o texto afirma explicitamente que era *mais* eficiente; (C) o texto cita Savery (1698) e Newcomen (1712) como antecessores diretos; (E) a máquina continuava usando carvão (e permitiu justamente instalar fábricas longe de rios/rodas d’água).",
+      "tip": "1ª Revolução Industrial (séc. XVIII) = carvão mineral, ferro e máquina a vapor (James Watt); 2ª Revolução Industrial (séc. XIX) = eletricidade, petróleo e aço."
+    },
+    {
+      "id": "1sem26-q21",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 21,
+      "subject": "História",
+      "topic": "Idade Contemporânea",
+      "subtopic": "Belle Époque, modernização urbana e cultura de consumo",
+      "difficulty": "facil",
+      "statement": "O período conhecido como *Belle Époque* foi marcado por descobertas científicas e inovações tecnológicas que transformaram o cotidiano, a cultura e a percepção de mundo das pessoas. Novos inventos, como a lâmpada elétrica, o telefone, o gramofone e o automóvel, modernizaram as casas, aceleraram as comunicações e redefiniram os hábitos de consumo e de entretenimento de uma parcela da sociedade.\n\nEsses avanços tecnológicos",
+      "options": {
+        "A": "eliminaram os espetáculos públicos, pois as famílias se isolaram em suas casas, sem comunicação com o mundo exterior.",
+        "B": "aceleraram o ritmo de vida, modernizaram os lares das elites e criaram uma cultura urbana de consumo e entretenimento.",
+        "C": "provocaram uma volta ao passado, marcada pela rejeição das inovações e pela valorização dos estilos artísticos medievais.",
+        "D": "tornaram-se acessíveis a toda a população, eliminando as diferenças sociais e criando uma homogênea cultura de massas.",
+        "E": "foram dominados pela aristocracia rural, que controlava a produção de todas as novas tecnologias em suas propriedades no campo."
+      },
+      "correctAnswer": "B",
+      "explanation": "A *Belle Époque* (aproximadamente 1871–1914, período da Segunda Revolução Industrial antes da Primeira Guerra Mundial) caracterizou-se pelo otimismo tecnológico e pela transformação das grandes cidades.\n\n- **(B) Correta:** As inovações elétricas, de transporte e comunicação aceleraram o cotidiano urbano, modernizaram sobretudo os lares burgueses/elites (como sinaliza o texto ao falar em \"uma parcela da sociedade\") e fomentaram uma vibrante cultura urbana de cafés, teatros, cinemas e consumo.\n- **Incorretas:** (A) pelo contrário, espetáculos públicos (cinematógrafo, cabarés, exposições universais) multiplicaram-se; (C) foi um período voltado ao progresso, *Art Nouveau* e modernidade, não ao medievo; (D) o acesso era fortemente desigual, não atingindo toda a população nem eliminando diferenças sociais; (E) o protagonismo era da burguesia industrial e financeira urbana, não da aristocracia rural.",
+      "tip": "Cuidado com palavras totalizantes (\"toda a população\", \"eliminando diferenças\"): o enunciado diz \"de uma parcela da sociedade\", apontando diretamente para as elites urbanas da Belle Époque."
+    },
+    {
+      "id": "1sem26-q22",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 22,
+      "subject": "História",
+      "topic": "Guerra Fria",
+      "subtopic": "Guerras por procuração e tecnologia militar",
+      "difficulty": "facil",
+      "statement": "“Guerra Fria” é o nome dado a um período de rivalidade político-ideológica entre Estados Unidos (EUA) e União Soviética (URSS). Os dois países não se enfrentaram diretamente; a disputa entre eles se manifestou em conflitos regionais ou “guerras por procuração”, nas quais apoiavam lados opostos fornecendo armamentos, dinheiro e assessores militares.\n\nAssinale a alternativa que apresenta, corretamente, o papel da tecnologia nos conflitos citados.",
+      "options": {
+        "A": "As superpotências forneceram tecnologias e armamentos para seus aliados, utilizando os conflitos regionais para testar suas doutrinas e seus equipamentos militares.",
+        "B": "O uso de tecnologia foi irrelevante, já que a vitória nesses conflitos foi decidida pelo número de soldados enviados por EUA e URSS e pela motivação ideológica das tropas locais.",
+        "C": "A tecnologia militar utilizada era obsoleta e pouco eficaz, pois tanto EUA quanto URSS tinham medo de que armas modernas pudessem causar uma guerra nuclear total.",
+        "D": "Uma tecnologia utilizada foi a bomba atômica, lançada por ambos os lados em várias batalhas para forçar a rendição do inimigo.",
+        "E": "Os EUA e a URSS enviaram tropas próprias, com equipamentos avançados, para lutar diretamente um contra o outro no Vietnã e na Coreia."
+      },
+      "correctAnswer": "A",
+      "explanation": "Nas chamadas *guerras por procuração* (*proxy wars*) da Guerra Fria — como Coreia, Vietnã, Angola, Afeganistão e Oriente Médio —, EUA e URSS evitaram o confronto militar direto entre si (devido à destruição mútua assegurada), mas disputaram influência apoiando forças aliadas.\n\n- **(A) Correta:** As superpotências transferiram armamentos modernos (caças a jato, helicópteros, mísseis, radares, armas químicas) a seus aliados e usaram esses conflitos periféricos para testar equipamentos e doutrinas táticas em combate real.\n- **Incorretas:** (B) a tecnologia bélica foi central; (C) os armamentos convencionais empregados eram de ponta, não obsoletos; (D) nenhuma bomba atômica foi lançada em combate durante a Guerra Fria (apenas em 1945, no fim da Segunda Guerra); (E) o próprio enunciado afirma que EUA e URSS *não* se enfrentaram diretamente com tropas próprias uma contra a outra.",
+      "tip": "Na Guerra Fria, o \"equilíbrio do terror\" impediu guerras nucleares e combates diretos EUA × URSS, mas alimentou a corrida armamentista testada em conflitos regionais."
+    },
+    {
+      "id": "1sem26-q23",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 23,
+      "subject": "História",
+      "topic": "História do Brasil — Povos Indígenas",
+      "subtopic": "Técnicas agrícolas tradicionais (coivara)",
+      "difficulty": "facil",
+      "statement": "Quando os portugueses chegaram ao território que hoje é o Brasil, no século XVI, encontraram uma grande diversidade de povos indígenas, que desenvolveram tecnologias e técnicas de manejo da natureza originais. Uma dessas técnicas é a coivara, descrita no texto.\n\n> Primeiro, derruba-se um trecho de mato, não muito grande. Depois de deixar o mato derrubado secar por um tempo, coloca-se o fogo, que limpa a área e a cobre de cinzas. Em seguida, faz-se uma limpeza na roça, tirando galhos e restos de árvores que não queimaram. Com as primeiras chuvas, plantam-se numa mesma roça diferentes espécies, como milho, feijão, mandioca, batata, cará. Esse é um jeito de garantir a fertilidade do solo e evitar pragas. Depois é só manter a roça limpa. Ainda hoje, a coivara é uma técnica praticada em todo o território brasileiro. O impacto ambiental que esta técnica provoca é pequeno porque nunca se derruba uma área grande e, além disso, depois de alguns anos de uso, a roça é abandonada e a floresta volta a crescer.\n>\n> *<https://tinyurl.com/2brqskhm> Acesso em: 10.09.2025.*\n\nSegundo o texto, essa prática indígena",
+      "options": {
+        "A": "foi responsável pelo desmatamento de grandes áreas da Mata Atlântica já no século XVI, o que levou à extinção de espécies animais.",
+        "B": "é primitiva e insustentável, pois o uso do fogo causa desertificação e impede que a floresta se recupere após o abandono da roça.",
+        "C": "utiliza o fogo de forma controlada e permite a regeneração natural do solo, o que minimiza os impactos ambientais.",
+        "D": "foi copiada dos portugueses, que já praticavam a queimada em larga escala na Europa antes da chegada ao Brasil.",
+        "E": "tinha finalidade ritualística religiosa, sem objetivo de produção de alimentos ou manejo do solo."
+      },
+      "correctAnswer": "C",
+      "explanation": "A leitura atenta do texto descreve a coivara como um manejo agrícola tradicional de pequeno impacto ambiental.\n\n- **(C) Correta:** O texto destaca que se derruba apenas um trecho pequeno (\"não muito grande\"), usa-se o fogo de maneira controlada para limpeza e adubação por cinzas, pratica-se policultura (milho, feijão, mandioca, batata, cará) e, após alguns anos, abandona-se a roça em pousio para que a floresta e o solo se regenerem naturalmente.\n- **Incorretas:** (A) contradiz o texto (\"nunca se derruba uma área grande\", \"impacto ambiental... é pequeno\"); (B) afirma o oposto do texto (\"a floresta volta a crescer\"); (D) o texto afirma tratar-se de técnica indígena original já existente antes da chegada portuguesa; (E) sua finalidade explícita é a produção diversificada de alimentos e manejo do solo.",
+      "tip": "Em questões com o comando \"Segundo o texto\", cheque cada alternativa diretamente contra as frases do excerto: a correta parafraseia o texto sem extrapolar nem contradizer."
+    },
+    {
+      "id": "1sem26-q24",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 24,
+      "subject": "História",
+      "topic": "História do Brasil — Era Vargas",
+      "subtopic": "Industrialização por substituição de importações e estatais",
+      "difficulty": "facil",
+      "statement": "A Era Vargas foi um período marcado pela centralização política e por uma forte intervenção do Estado na economia. Vargas entendia que a industrialização e o desenvolvimento tecnológico eram fundamentais para garantir a soberania e a modernização do país. Seu governo criou empresas estatais e implementou medidas e políticas para impulsionar setores estratégicos, como mostra o quadro.\n\n| Área | Medida implementada |\n| :--- | :--- |\n| Siderurgia | Criação da Companhia Siderúrgica Nacional (CSN) |\n| Combustíveis | Criação do Conselho Nacional do Petróleo |\n| Ciência & Tecnologia | Criação do Conselho Nacional de Pesquisas (CNPq) |\n\nAo adotar tais medidas, Vargas pretendia",
+      "options": {
+        "A": "isolar o Brasil tecnologicamente do resto do mundo, proibindo a importação de qualquer máquina ou *know-how* estrangeiro.",
+        "B": "reduzir a presença do Estado na economia para incentivar a livre iniciativa e a concorrência entre pequenas empresas nacionais de tecnologia.",
+        "C": "focar exclusivamente no desenvolvimento da agricultura de exportação, modernizando as técnicas de cultivo do café para aumentar as vendas para o exterior.",
+        "D": "privatizar empresas estatais para atrair capital estrangeiro e permitir que o mercado internacional definisse os rumos do desenvolvimento tecnológico brasileiro.",
+        "E": "promover a substituição de importações e fortalecer a base industrial e tecnológica nacional, com o Estado atuando como planejador e investidor em áreas consideradas estratégicas."
+      },
+      "correctAnswer": "E",
+      "explanation": "O projeto econômico varguista (nacional-desenvolvimentismo) baseou-se no protagonismo estatal para construir a infraestrutura de indústria de base (aço, energia, pesquisa científica) que o capital privado nacional ainda não tinha escala para financiar sozinho.\n\n- **(E) Correta:** Ao criar a CSN (Volta Redonda), o Conselho Nacional do Petróleo (precursor da Petrobras) e o CNPq (1951, no segundo governo Vargas), o objetivo era **promover a substituição de importações e consolidar a base industrial e tecnológica nacional** com forte planejamento e investimento estatal.\n- **Incorretas:** (A) não proibiu tecnologia estrangeira — pelo contrário, obteve financiamento e tecnologia estadunidenses para erguer a CSN; (B) e (D) descrevem políticas liberais/privatizantes, o oposto do intervencionismo varguista; (C) Vargas buscou superar a dependência exclusiva do modelo agroexportador cafeeiro.",
+      "tip": "Era Vargas na economia = Nacional-desenvolvimentismo + Indústria de base estatal (CSN, Vale, CNP, Petrobras) + Substituição de importações."
+    },
+    {
+      "id": "1sem26-q25",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 25,
+      "subject": "Inglês",
+      "topic": "Interpretação de Quadrinhos e Vocabulário",
+      "subtopic": "Compreensão de humor visual e vocabulário científico (osmose)",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-02",
+        "instruction": "Leia o quadrinho para responder às questões 25 e 26.",
+        "body": "",
+        "source": "<https://tinyurl.com/45wd4hf5> Acesso em: 11.09.2025. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q25-26.png",
+            "alt": "Quadrinho em inglês com três pepinos à beira de uma piscina: um deles sai da piscina todo enrugado perguntando \"WHAT?\", enquanto um dos amigos comenta \"OH NO. THIS MUST BE ONE OF THOSE SALT-WATER POOLS\"."
+          }
+        ]
+      },
+      "statement": "Os pepinos acreditam que seu amigo, ao sair da piscina, está",
+      "options": {
+        "A": "cansado devido à alta temperatura da água.",
+        "B": "inchado devido ao ácido acético.",
+        "C": "desidratado devido à água salinizada.",
+        "D": "nauseado devido à água ionizada.",
+        "E": "fraco devido à água dessalinizada."
+      },
+      "correctAnswer": "C",
+      "explanation": "O humor do quadrinho combina leitura em inglês com um conceito clássico de biologia/química (osmose e preparo de picles):\n\n1. Os personagens são pepinos lisos (*cucumbers*). O amigo que sai da piscina aparece todo enrugado/murcho (como um picles em salmoura) e pergunta *\"WHAT?\"*.\n2. Um dos amigos comenta assustado: *\"OH NO. THIS MUST BE ONE OF THOSE **SALT-WATER POOLS**\"* (\"Oh não. Esta deve ser uma daquelas piscinas de **água salgada**\").\n3. Em contato com água salinizada (meio hipertônico), as células vegetais perdem água por osmose, deixando o pepino **desidratado** e enrugado.\n\nLogo, a alternativa correta é **(C)**.",
+      "tip": "Em tirinhas em inglês na FATEC, una sempre o texto do balão (\"salt-water pools\" = água salgada) aos detalhes visuais do desenho (o pepino saiu murcho/desidratado)."
+    },
+    {
+      "id": "1sem26-q26",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 26,
+      "subject": "Inglês",
+      "topic": "Gramática — Modal Verbs",
+      "subtopic": "Usos do verbo modal must (dedução lógica)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-02",
+        "instruction": "Leia o quadrinho para responder às questões 25 e 26.",
+        "body": "",
+        "source": "<https://tinyurl.com/45wd4hf5> Acesso em: 11.09.2025. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q25-26.png",
+            "alt": "Quadrinho em inglês com três pepinos à beira de uma piscina: um deles sai da piscina todo enrugado perguntando \"WHAT?\", enquanto um dos amigos comenta \"OH NO. THIS MUST BE ONE OF THOSE SALT-WATER POOLS\"."
+          }
+        ]
+      },
+      "statement": "A ocorrência do verbo *must* no quadrinho expressa",
+      "options": {
+        "A": "dedução.",
+        "B": "permissão.",
+        "C": "habilidade.",
+        "D": "obrigação.",
+        "E": "conselho."
+      },
+      "correctAnswer": "A",
+      "explanation": "O verbo modal ***must*** possui dois usos principais em inglês:\n1. **Obrigação/necessidade** (ex.: *You must wear a seatbelt* = Você deve/tem que usar cinto).\n2. **Dedução lógica / conclusão provável** baseada em evidências (ex.: *This must be one of those salt-water pools* = \"Esta **deve ser** uma daquelas piscinas de água salgada\").\n\nNo quadrinho, o pepino observa o estado enrugado do amigo ao sair da piscina e **deduz** que a água da piscina deve conter sal. Portanto, *must* expressa **dedução** — alternativa **(A)**.\n\n- **Incorretas:** (B) permissão seria *may/can*; (C) habilidade seria *can/be able to*; (D) obrigação não faz sentido no contexto (ninguém está impondo uma regra à piscina); (E) conselho seria *should/ought to*.",
+      "tip": "Pegadinha clássica da FATEC: *must* + *be* diante de uma evidência quase sempre indica **dedução lógica** (\"deve ser\"), e não obrigação!"
+    },
+    {
+      "id": "1sem26-q27",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 27,
+      "subject": "Inglês",
+      "topic": "Interpretação de Tirinhas e Vocabulário",
+      "subtopic": "Adjetivos em língua inglesa",
+      "difficulty": "facil",
+      "statement": "Leia a tirinha.\n\n> A: Could you please... B: I already helped you once, so now be an independent woman. / A: What a sweetheart / A: Yes, Sir…independent, very independent, creative, strong, and … fearless! C: Can I help…? A: Not now, Henry, I’m busy being a woman!\n\nDe acordo com a garota da tirinha, pressupõe-se que uma mulher é",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q27.png",
+          "alt": "Tirinha de três quadros mostrando uma garota tentando alcançar um pote em uma prateleira alta. No primeiro quadro um homem recusa ajudá-la dizendo para ela ser uma mulher independente. No segundo, ela pensa ironicamente \"What a sweetheart\". No terceiro, ela empilha objetos sobre uma cadeira giratória para alcançar o pote dizendo \"Yes, Sir... independent, very independent, creative, strong, and... fearless!\" e recusa a ajuda de Henry dizendo estar ocupada sendo mulher.",
+          "caption": "<https://tinyurl.com/4htnsnbb> Acesso em: 12.09.2025."
+        }
+      ],
+      "options": {
+        "A": "independente, sincera e dócil.",
+        "B": "criativa, independente e forte.",
+        "C": "sincera, audaciosa e frágil.",
+        "D": "audaciosa, teimosa e criativa.",
+        "E": "forte, dócil e teimosa."
+      },
+      "correctAnswer": "B",
+      "explanation": "No terceiro quadrinho, a garota lista explicitamente as qualidades associadas a \"ser uma mulher\":\n\n> *\"Yes, Sir… **independent**, very independent, **creative**, **strong**, and … **fearless**!\"*\n\nTraduzindo cada adjetivo:\n- *independent* = **independente**\n- *creative* = **criativa**\n- *strong* = **forte**\n- *fearless* = destemida / audaciosa (sem medo)\n\nA única alternativa que contém apenas atributos correspondentes à fala da personagem é **(B) criativa, independente e forte**.\n\n- **Incorretas:** (A) traz *sincera* e *dócil* (inexistentes); (C) traz *sincera* e *frágil* (oposto de *strong*); (D) e (E) trazem *teimosa* e *dócil* (não mencionados).",
+      "tip": "Em questões de vocabulário em inglês, traduza cada palavra da alternativa e elimine imediatamente qualquer opção que contenha um adjetivo ausente ou contrário ao texto."
+    },
+    {
+      "id": "1sem26-q28",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 28,
+      "subject": "Multidisciplinar",
+      "topic": "Inglês — Compreensão de Texto e Tecnologia",
+      "subtopic": "Urna eletrônica brasileira e vocabulário idiomático",
+      "difficulty": "facil",
+      "statement": "Leia o excerto de um Estudo de Caso trabalhado pela Universidade de Stanford.\n\n> *Brazil is an example of a country with a thriving electronic voting system. In 2000, it became the first country to have elections completely by an electronic voting system and has since remained at the forefront of the electronic voting movement.*\n>\n> *<https://tinyurl.com/3akwna7a> Acesso em: 12.09.2025.*\n\nSegundo o texto, a urna eletrônica brasileira representa um caso de",
+      "options": {
+        "A": "disputas demoradas em países emergentes.",
+        "B": "inovação em países subdesenvolvidos.",
+        "C": "atraso para um sistema democrático.",
+        "D": "vanguarda no cenário eleitoral.",
+        "E": "risco em eleições federais."
+      },
+      "correctAnswer": "D",
+      "explanation": "Traduzindo o excerto de Stanford:\n\n*\"O Brasil é um exemplo de país com um sistema de votação eletrônica próspero/bem-sucedido (**thriving**). Em 2000, tornou-se o primeiro país a realizar eleições completamente por meio de um sistema de voto eletrônico e, desde então, permaneceu **na vanguarda** (**at the forefront**) do movimento de votação eletrônica.\"*\n\n- **(D) Correta:** A expressão idiomática ***at the forefront*** significa literalmente \"na linha de frente\" / \"**na vanguarda**\", somada ao pioneirismo (*first country*) e ao adjetivo positivo *thriving*.\n- **Incorretas:** (A), (C) e (E) atribuem sentido negativo ausente no texto; (B) insere o rótulo \"países subdesenvolvidos\", que não aparece no excerto.",
+      "tip": "Guarde a expressão de alta recorrência em textos acadêmicos em inglês: *at the forefront of* = na vanguarda de / na liderança de."
+    },
+    {
+      "id": "1sem26-q29",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 29,
+      "subject": "Inglês",
+      "topic": "Conectivos e Interpretação de Canção",
+      "subtopic": "Expressão in fact e compreensão de versos",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-03",
+        "instruction": "Leia o texto para responder às questões 29 e 30.",
+        "title": "Rocket man (Elton John)",
+        "body": "*I miss the Earth so much, I miss my wife*\n*It’s lonely out in space*\n*On such a timeless flight*\n\n*(…)*\n\n*Mars ain’t the kind of place to raise your kids*\n*In fact, it’s cold as hell*\n*And there’s no one there to raise them if you did*",
+        "source": "<https://tinyurl.com/2b5acwut> Acesso em: 13.09.2025."
+      },
+      "statement": "Na última estrofe, a expressão *in fact* reforça que",
+      "options": {
+        "A": "Marte não pode ser nosso lar, portanto, não poderemos criar nossos filhos lá.",
+        "B": "Marte poderia, de fato, ser um substituto para o planeta Terra.",
+        "C": "Marte, no entanto, traz boas perspectivas para moradia.",
+        "D": "Marte, apesar de frio, será nossa alternativa de lar.",
+        "E": "Marte, na verdade, é frio demais para nos abrigar."
+      },
+      "correctAnswer": "E",
+      "explanation": "Observemos os versos da última estrofe:\n\n> *\"Mars ain’t the kind of place to raise your kids* (Marte não é o tipo de lugar para criar seus filhos)\n> ***In fact, it’s cold as hell*** (**Na verdade**, faz um frio extremo / é frio demais)\"\n\nA expressão ***in fact*** (\"na verdade\", \"de fato\") atua como marcador discursivo que **reforça/enfatiza** a hostilidade de Marte apontada no verso anterior, destacando que o planeta é extremamente frio (*cold as hell*).\n\n- **(E) Correta:** Traduz com fidelidade tanto *in fact* (\"na verdade\") quanto a ideia de *it’s cold as hell* (\"é frio demais para nos abrigar\").\n- **Incorretas:** (A) troca o valor de reforço por conclusão (*portanto*) e omite a ideia de frio presente no verso introduzido por *in fact*; (B), (C) e (D) contradizem diretamente a letra, sugerindo que Marte seria habitável.",
+      "tip": "*In fact* é um falso amigo parcial para quem acha que é só \"de fato\": muito frequentemente equivale a \"na verdade\" para enfatizar ou detalhar a frase anterior."
+    },
+    {
+      "id": "1sem26-q30",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 30,
+      "subject": "Inglês",
+      "topic": "Interpretação de Texto e Contexto Histórico",
+      "subtopic": "Vocabulário temático (exploração espacial)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-03",
+        "instruction": "Leia o texto para responder às questões 29 e 30.",
+        "title": "Rocket man (Elton John)",
+        "body": "*I miss the Earth so much, I miss my wife*\n*It’s lonely out in space*\n*On such a timeless flight*\n\n*(…)*\n\n*Mars ain’t the kind of place to raise your kids*\n*In fact, it’s cold as hell*\n*And there’s no one there to raise them if you did*",
+        "source": "<https://tinyurl.com/2b5acwut> Acesso em: 13.09.2025."
+      },
+      "statement": "A música de Elton John foi composta em 1972 e refere-se ao desenvolvimento da",
+      "options": {
+        "A": "clonagem de seres humanos.",
+        "B": "inteligência artificial.",
+        "C": "engenharia genética.",
+        "D": "exploração espacial.",
+        "E": "internet."
+      },
+      "correctAnswer": "D",
+      "explanation": "Pelas pistas lexicais da letra — *Rocket man* (homem-foguete / astronauta), *Earth* (Terra), *out in space* (lá fora no espaço), *flight* (voo) e *Mars* (Marte) —, somadas ao contexto histórico de 1972 (auge das missões Apollo da Corrida Espacial), a canção refere-se claramente ao desenvolvimento da **exploração espacial**.\n\nPortanto, a alternativa correta é **(D)**.",
+      "tip": "Use a estratégia de *skimming* em textos em inglês: agrupe palavras-chave do mesmo campo semântico (*rocket, Earth, space, flight, Mars*) para identificar o tema central em segundos."
+    },
+    {
+      "id": "1sem26-q31",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 31,
+      "subject": "Matemática",
+      "topic": "Análise Combinatória",
+      "subtopic": "Princípio Fundamental da Contagem",
+      "difficulty": "facil",
+      "statement": "Em 2018, o Brasil adotou um novo sistema de placas de veículos, o Mercosul, com o formato **LLL NL NN**, em que **L** representa uma letra do alfabeto romano (de 26 letras); e **N** representa um algarismo (de 0 a 9).\n\nAssinale a alternativa que indica corretamente quantas placas diferentes, seguindo o padrão Mercosul, podem ser formadas utilizando apenas as vogais do alfabeto romano.",
+      "options": {
+        "A": "125 000 placas",
+        "B": "200 000 placas",
+        "C": "456 976 placas",
+        "D": "625 000 placas",
+        "E": "676 000 placas"
+      },
+      "correctAnswer": "D",
+      "explanation": "No padrão Mercosul **LLL NL NN**, temos:\n- **4 posições para letras (L):** como só podemos utilizar as **vogais** (A, E, I, O, U), há **$5$ possibilidades** para cada posição de letra (com repetição permitida, já que não há restrição de serem distintas).\n- **3 posições para algarismos (N):** de 0 a 9, há **$10$ possibilidades** para cada posição de algarismo.\n\nAplicando o **Princípio Fundamental da Contagem (PFC)**:\n$$\\underbrace{5 \\times 5 \\times 5}_{\\text{LLL}} \\times \\underbrace{10}_{\\text{N}} \\times \\underbrace{5}_{\\text{L}} \\times \\underbrace{10 \\times 10}_{\\text{NN}} = 5^4 \\times 10^3$$\n$$5^4 \\times 10^3 = 625 \\times 1\\,000 = 625\\,000\\text{ placas}$$\n\n- **Pegadinha:** Quem esquece da 4ª letra (o L no meio de NL) calcula $5^3 \\times 10^3 = 125\\,000$ (alternativa A). Conferir cada posição do padrão garante a alternativa **(D)**.",
+      "tip": "Em problemas de placas ou senhas, desenhe os tracinhos das posições (`_ _ _  _ _  _ _`) antes de multiplicar para não esquecer nenhuma letra ou dígito."
+    },
+    {
+      "id": "1sem26-q32",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 32,
+      "subject": "Matemática",
+      "topic": "Geometria Plana",
+      "subtopic": "Comprimento da circunferência",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-04",
+        "instruction": "Leia o texto para responder às questões 32 e 33.",
+        "body": "Foi inaugurada, em dezembro de 2022, na zona Oeste da cidade de São Paulo, a maior roda-gigante da América Latina, que tem 80 metros de diâmetro.",
+        "source": "<https://tinyurl.com/36bcbr2x> Acesso em: 28.09.2025. Adaptado."
+      },
+      "statement": "O comprimento, em metros, de uma circunferência que possua diâmetro igual ao da roda gigante mencionada no texto é de",
+      "options": {
+        "A": "$80\\pi$.",
+        "B": "$160\\pi$.",
+        "C": "$320\\pi$.",
+        "D": "$3\\,200\\pi$.",
+        "E": "$6\\,400\\pi$."
+      },
+      "correctAnswer": "A",
+      "explanation": "O texto informa que o **diâmetro** da roda-gigante é $D = 80\\text{ m}$ (logo, o raio é $R = \\frac{D}{2} = 40\\text{ m}$).\n\nA fórmula do comprimento da circunferência é:\n$$C = 2\\pi R = \\pi D$$\n\nSubstituindo $D = 80\\text{ m}$ (ou $R = 40\\text{ m}$):\n$$C = 2 \\cdot \\pi \\cdot 40 = 80\\pi\\text{ metros}$$\n\n- **Pegadinha clássica:** Usar $80$ como se fosse o raio ($2 \\cdot \\pi \\cdot 80 = 160\\pi$, alternativa B) ou confundir com área ($\\pi R^2 = 1\\,600\\pi$). A alternativa correta é **(A)**.",
+      "tip": "Sempre verifique se o enunciado deu o **raio** ou o **diâmetro**! Quando der o diâmetro $D$, lembre diretamente de $C = \\pi \\cdot D$."
+    },
+    {
+      "id": "1sem26-q33",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 33,
+      "subject": "Matemática",
+      "topic": "Trigonometria — Funções Trigonométricas",
+      "subtopic": "Valor máximo e período da função cosseno",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-04",
+        "instruction": "Leia o texto para responder às questões 32 e 33.",
+        "body": "Foi inaugurada, em dezembro de 2022, na zona Oeste da cidade de São Paulo, a maior roda-gigante da América Latina, que tem 80 metros de diâmetro.",
+        "source": "<https://tinyurl.com/36bcbr2x> Acesso em: 28.09.2025. Adaptado."
+      },
+      "statement": "Suponha que, durante o passeio na roda gigante mencionada no texto, a altura de uma cabine possa ser modelada pela função:\n\n$$h(t) = 51 - 40\\cos\\left(\\frac{\\pi}{15}t\\right)$$\n\nem que $h(t)$ é a altura, em metros, da cabine em relação ao solo e $t$ é o tempo, em minutos, desde o início do passeio no ponto mais baixo da roda gigante ($t \\ge 0$).\n\nAssinale a alternativa que apresenta, respectivamente, a maior altura atingida pela cabine e o instante de tempo em que isso ocorre pela primeira vez.",
+      "options": {
+        "A": "91 metros e 30 minutos",
+        "B": "91 metros e 15 minutos",
+        "C": "51 metros e 30 minutos",
+        "D": "51 metros e 15 minutos",
+        "E": "11 metros e 30 minutos"
+      },
+      "correctAnswer": "B",
+      "explanation": "Queremos encontrar o **valor máximo** de $h(t) = 51 - 40\\cos\\left(\\frac{\\pi}{15}t\\right)$ e o menor $t \\ge 0$ em que ele ocorre.\n\n1. **Maior altura ($h_{\\max}$):**\n   Sabemos que o cosseno varia no intervalo $[-1, 1]$. Como o termo trigonométrico tem sinal **negativo** ($-40\\cos(\\dots)$), $h(t)$ atinge seu valor máximo quando $\\cos\\left(\\frac{\\pi}{15}t\\right)$ assume seu valor **mínimo**, ou seja, **$-1$**:\n   $$h_{\\max} = 51 - 40 \\cdot (-1) = 51 + 40 = 91\\text{ metros}$$\n   *(Note a coerência física: no início $t=0$, $\\cos 0 = 1 \\Rightarrow h(0) = 51 - 40 = 11\\text{ m}$; somando o diâmetro de $80\\text{ m}$ da roda-gigante, o topo está a $11 + 80 = 91\\text{ m}$!)*\n\n2. **Instante de tempo ($t$) da primeira ocorrência:**\n   Para $t \\ge 0$, o primeiro ângulo em que o cosseno vale $-1$ é $\\pi\\text{ rad}$:\n   $$\\frac{\\pi}{15}t = \\pi \\implies t = 15\\text{ minutos}$$\n   *(Uma volta completa tem período $T = \\frac{2\\pi}{\\pi/15} = 30\\text{ min}$, logo metade da volta — do ponto mais baixo até o topo — leva $15\\text{ min}$.)*\n\nPortanto, **91 metros e 15 minutos** — alternativa **(B)**.",
+      "tip": "Em funções $y = a - b\\cos(kx)$ com $b > 0$, o máximo acontece quando o cosseno vale $-1$ ($y_{\\max} = a + b$), o que ocorre na metade do período ($kx = \\pi$)."
+    },
+    {
+      "id": "1sem26-q34",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 34,
+      "subject": "Matemática",
+      "topic": "Logaritmos",
+      "subtopic": "Propriedades operatórias dos logaritmos aplicadas ao pH",
+      "difficulty": "facil",
+      "statement": "O pH de uma solução pode ser calculado por meio da expressão, $\\text{pH} = -\\log[\\text{H}^+]$, em que $[\\text{H}^+]$ é a concentração em $\\text{mol/L}$ de íons de hidrogênio.\n\nDessa forma, adotando $\\log 2 = 0{,}3$, uma solução que tenha $[\\text{H}^+] = 2 \\times 10^{-7}\\text{ mol/L}$ terá pH igual a",
+      "options": {
+        "A": "2,5.",
+        "B": "4,6.",
+        "C": "6,7.",
+        "D": "8,3.",
+        "E": "9,7."
+      },
+      "correctAnswer": "C",
+      "explanation": "Substituímos $[\\text{H}^+] = 2 \\times 10^{-7}$ na expressão do pH e aplicamos a propriedade do logaritmo do produto ($\\log(a \\cdot b) = \\log a + \\log b$) e da potência ($\\log 10^n = n$):\n\n$$\\text{pH} = -\\log(2 \\times 10^{-7})$$\n$$\\text{pH} = -(\\log 2 + \\log 10^{-7})$$\n$$\\text{pH} = -(0{,}3 + (-7))$$\n$$\\text{pH} = -(-6{,}7) = 6{,}7$$\n\nPortanto, a alternativa correta é **(C)**.",
+      "tip": "Atalho infalível para pH: se $[\\text{H}^+] = a \\times 10^{-n}$, então $\\text{pH} = n - \\log a$. Aqui: $7 - 0{,}3 = 6{,}7$!"
+    },
+    {
+      "id": "1sem26-q35",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 35,
+      "subject": "Matemática",
+      "topic": "Progressões",
+      "subtopic": "Progressão Aritmética (PA) — termo geral",
+      "difficulty": "facil",
+      "statement": "Um plano de expansão de um provedor de internet pretende instalar 50 km de cabos no primeiro ano. A partir de então, a cada ano, a meta é instalar 15 km a mais que no ano anterior.\n\nSupondo que esse padrão seja mantido, a quantidade de cabo instalada no décimo ano será de",
+      "options": {
+        "A": "125 km.",
+        "B": "155 km.",
+        "C": "185 km.",
+        "D": "215 km.",
+        "E": "245 km."
+      },
+      "correctAnswer": "C",
+      "explanation": "Como a meta aumenta sempre uma constante de $15\\text{ km}$ a cada ano, trata-se de uma **Progressão Aritmética (PA)** com:\n- Primeiro termo: $a_1 = 50\\text{ km}$\n- Razão: $r = 15\\text{ km}$\n- Termo desejado: $n = 10$ ($a_{10}$)\n\nAplicando a fórmula do termo geral $a_n = a_1 + (n - 1)\\cdot r$:\n$$a_{10} = 50 + (10 - 1) \\cdot 15$$\n$$a_{10} = 50 + 9 \\cdot 15 = 50 + 135 = 185\\text{ km}$$\n\n- **Pegadinha:** Multiplicar $10 \\times 15$ em vez de $9 \\times 15$ daria $200\\text{ km}$. O correto é **(C) 185 km**.",
+      "tip": "Na fórmula do termo geral da PA ($a_n = a_1 + (n-1)r$), lembre-se sempre de descontar 1 de $n$: do 1º ao 10º ano há 9 saltos de razão, não 10."
+    },
+    {
+      "id": "1sem26-q36",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 36,
+      "subject": "Matemática",
+      "topic": "Função Exponencial",
+      "subtopic": "Equação exponencial e crescimento populacional",
+      "difficulty": "facil",
+      "statement": "Suponha que um laboratório estime o crescimento de uma cultura bacteriana utilizando a fórmula $N(t) = 1\\,000 \\cdot 2^{\\frac{t}{g}}$, em que $N(t)$ é o número de bactérias no tempo $t$ (em minutos) e $g$ é o tempo de geração, ou seja, o tempo para a população bacteriana duplicar.\n\nEm determinado experimento, após 45 minutos, uma população de bactérias chegou a 8 000 bactérias.\n\nO tempo de geração, $g$, dessa cultura bacteriana é de",
+      "options": {
+        "A": "15 minutos.",
+        "B": "18 minutos.",
+        "C": "20 minutos.",
+        "D": "22 minutos.",
+        "E": "25 minutos."
+      },
+      "correctAnswer": "A",
+      "explanation": "Substituímos os dados do enunciado ($t = 45$ e $N(45) = 8\\,000$) na equação exponencial:\n\n$$8\\,000 = 1\\,000 \\cdot 2^{\\frac{45}{g}}$$\n\nDividindo ambos os lados por $1\\,000$:\n$$8 = 2^{\\frac{45}{g}}$$\n\nEscrevendo $8$ na base $2$ ($8 = 2^3$):\n$$2^3 = 2^{\\frac{45}{g}}$$\n\nIgualando os expoentes:\n$$\\frac{45}{g} = 3 \\implies g = \\frac{45}{3} = 15\\text{ minutos}$$\n\n*(Verificação intuitiva: de $1\\,000$ para $8\\,000$ há 3 duplicações: $1\\,000 \\to 2\\,000 \\to 4\\,000 \\to 8\\,000$; em $45\\text{ min}$, cada duplicação leva $45 / 3 = 15\\text{ min}$.)*\n\nPortanto, a alternativa correta é **(A)**.",
+      "tip": "Em equações exponenciais, isole a potência primeiro e reduza os dois lados à mesma base — ou conte quantas vezes a população dobrou!"
+    },
+    {
+      "id": "1sem26-q37",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 37,
+      "subject": "Matemática",
+      "topic": "Matrizes",
+      "subtopic": "Notação de elementos e multiplicação de matriz por escalar",
+      "difficulty": "facil",
+      "statement": "Ao tirar fotos ou gerar imagens em preto-e-branco, os computadores armazenam essas informações como uma matriz de números inteiros que vão de 0 a 255. No exemplo, um mosaico quadriculado é armazenado por um computador como a matriz $A$.\n\nEssa forma de armazenamento possibilita realizar alterações na imagem. Suponha que um aplicativo de edição de imagens ofereça um filtro de edição que multiplica cada número da matriz $A$ por $\\frac{1}{2}$, gerando uma nova imagem representada por uma matriz $S$.\n\nA respeito do número que ocupa a linha 2 e a coluna 3 da matriz $S$, é correto afirmar que ele é igual a",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q37.png",
+          "alt": "Diagrama mostrando um mosaico 3x3 em tons de cinza convertido em grade numérica e na matriz A 3x3 com linhas [50, 248, 126], [10, 30, 168] e [8, 84, 158].",
+          "caption": "Representação matricial do mosaico em escala de cinza"
+        }
+      ],
+      "options": {
+        "A": "15.",
+        "B": "25.",
+        "C": "42.",
+        "D": "79.",
+        "E": "84."
+      },
+      "correctAnswer": "E",
+      "explanation": "A matriz $A$ apresentada na figura é:\n$$A = \\begin{bmatrix} 50 & 248 & 126 \\\\ 10 & 30 & 168 \\\\ 8 & 84 & 158 \\end{bmatrix}$$\n\n1. Identificamos o elemento na **linha 2 e coluna 3** ($a_{23}$):\n   - Linha 2 (horizontal): $[10,\\; 30,\\; 168]$\n   - Coluna 3 (vertical): $[126,\\; 168,\\; 158]^T$\n   - Interseção: $a_{23} = 168$.\n\n2. Aplicamos o filtro que multiplica cada elemento por $\\frac{1}{2}$:\n   $$s_{23} = \\frac{1}{2} \\cdot a_{23} = \\frac{168}{2} = 84$$\n\n- **Pegadinha clássica:** Inverter linha com coluna (pegando $a_{32} = 84$) leva a $\\frac{84}{2} = 42$ (alternativa C). A alternativa correta é **(E)**.",
+      "tip": "Em matrizes ($a_{ij}$), conte sempre **Linhas na horizontal** (de cima para baixo) e **Colunas na vertical** (da esquerda para a direita): primeiro linha, depois coluna!"
+    },
+    {
+      "id": "1sem26-q38",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 38,
+      "subject": "Matemática",
+      "topic": "Trigonometria",
+      "subtopic": "Razões trigonométricas no triângulo retângulo",
+      "difficulty": "facil",
+      "statement": "Um drone parte de um ponto inicial A e percorre 20 km em uma trajetória retilínea formando um ângulo $\\theta$ com o solo, atingindo um ponto B, a uma altura $h$ em relação ao solo, conforme indicado na figura.\n\nAdotando $\\cos\\theta = 0{,}6$ e $\\text{sen}\\,\\theta = 0{,}8$, o valor de $h$ é, em quilômetros,",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q38.png",
+          "alt": "Triângulo retângulo representando a trajetória retilínea de 20 km de um drone partindo do ponto A no solo sob ângulo teta até o ponto B, a uma altura vertical h perpendicular ao solo."
+        }
+      ],
+      "options": {
+        "A": "10.",
+        "B": "12.",
+        "C": "15.",
+        "D": "16.",
+        "E": "20."
+      },
+      "correctAnswer": "D",
+      "explanation": "No triângulo retângulo formado pela trajetória do drone:\n- Hipotenusa $= 20\\text{ km}$\n- Altura $h$ é o **cateto oposto** ao ângulo $\\theta$.\n\nUsando a definição de seno ($\\text{sen}\\,\\theta = \\frac{\\text{cateto oposto}}{\\text{hipotenusa}}$):\n$$\\text{sen}\\,\\theta = \\frac{h}{20}$$\n$$0{,}8 = \\frac{h}{20} \\implies h = 20 \\times 0{,}8 = 16\\text{ km}$$\n\n- **Pegadinha:** Usar $\\cos\\theta = 0{,}6$ calcula o deslocamento horizontal ($20 \\times 0{,}6 = 12\\text{ km}$, alternativa B), e não a altura $h$. A resposta correta é **(D)**.",
+      "tip": "Mnemônico SOH-CAH-TOA: cateto **oposto** ao ângulo pede **Seno** ($\\text{sen}\\,\\theta = \\text{oposto}/\\text{hipotenusa}$); cateto **adjacente** pede Cosseno."
+    },
+    {
+      "id": "1sem26-q39",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 39,
+      "subject": "Multidisciplinar",
+      "topic": "Notação Científica e Inglês",
+      "subtopic": "Operações com potências de 10 e compreensão textual",
+      "difficulty": "media",
+      "statement": "> *Scientists long ago realized that we can’t find aliens by climbing into rockets and zipping off to other planetary systems. The enormous distances to the stars (even the nearest is 7 000 times farther than Pluto) means that we simply aren’t about to visit the aliens.*\n>\n> *And while some people think that the extraterrestrials may be able to come here, this is not a popular idea among most scientists.*\n>\n> *<https://tinyurl.com/mz993pa3> Acesso em: 27.09.2025. Adaptado.*\n\nA distância média de Plutão ao Sol é de aproximadamente $5{,}9 \\times 10^9\\text{ km}$, o que, de acordo com o texto, faz com que a estrela mais próxima do nosso Sistema Solar esteja a aproximadamente _____________ km. Isso justifica a ideia de os seres humanos encontrarem com extraterrestres ser ______________ entre a maior parte dos cientistas.\n\nAssinale a alternativa que contém os termos, em ordem, que completam corretamente as lacunas no texto.",
+      "options": {
+        "A": "$4{,}1 \\times 10^{10}$ — muito popular",
+        "B": "$4{,}1 \\times 10^{13}$ — muito popular",
+        "C": "$4{,}1 \\times 10^{9}$ — pouco popular",
+        "D": "$4{,}1 \\times 10^{10}$ — pouco popular",
+        "E": "$4{,}1 \\times 10^{13}$ — pouco popular"
+      },
+      "correctAnswer": "E",
+      "explanation": "A questão integra Matemática (notação científica) e interpretação de texto em Inglês:\n\n1. **Primeira lacuna (cálculo):**\n   O texto informa que até a estrela mais próxima está **$7\\,000$ vezes mais distante do que Plutão** (*\"even the nearest is 7 000 times farther than Pluto\"*):\n   $$d = 7\\,000 \\times (5{,}9 \\times 10^9\\text{ km})$$\n   $$d = (7 \\times 10^3) \\times (5{,}9 \\times 10^9) = (7 \\times 5{,}9) \\times 10^{3+9} = 41{,}3 \\times 10^{12}\\text{ km}$$\n   Ajustando para notação científica (mantissa entre 1 e 10):\n   $$41{,}3 \\times 10^{12} = 4{,}13 \\times 10^{13} \\approx 4{,}1 \\times 10^{13}\\text{ km}$$\n\n2. **Segunda lacuna (interpretação):**\n   O último parágrafo afirma *\"this is **not a popular idea** among most scientists\"* → ou seja, a ideia é **pouco popular** entre a maioria dos cientistas.\n\nPortanto, a alternativa correta é **(E)**.",
+      "tip": "Ao ajustar $41{,}3 \\times 10^{12}$ para notação científica, a vírgula anda 1 casa para a esquerda, então o expoente **aumenta** 1 unidade: $4{,}13 \\times 10^{13}$."
+    },
+    {
+      "id": "1sem26-q40",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 40,
+      "subject": "Química",
+      "topic": "Separação de Misturas",
+      "subtopic": "Separação magnética (imantação)",
+      "difficulty": "facil",
+      "statement": "> Um método de baixo custo desenvolvido por pesquisadores brasileiros para remover os micro e nanoplásticos da água utiliza nanopartículas magnéticas modificadas com polidopamina. Essas nanopartículas aderem firmemente aos fragmentos de plástico presentes na água. Isso permite que esse material indesejável seja removido da água com o auxílio de um ímã.\n>\n> *<https://tinyurl.com/4tcdfz94> Acesso em: 04.09.2025. Adaptado.*\n\nAssinale a alternativa que apresenta o nome correto do processo de separação de misturas utilizado para remover os micro e os nanoplásticos da água.",
+      "options": {
+        "A": "Filtração",
+        "B": "Catação",
+        "C": "Decantação",
+        "D": "Destilação simples",
+        "E": "Separação magnética"
+      },
+      "correctAnswer": "E",
+      "explanation": "O texto explica que nanopartículas magnéticas aderem aos micro e nanoplásticos e permitem removê-los da água **com o auxílio de um ímã**.\n\n- **(E) Separação magnética (ou imantação) — Correta:** Método físico baseado na atração de componentes com propriedades magnéticas por um ímã ou eletroímã.\n- **Incorretas:** (A) filtração retém sólidos por tamanho de partícula em meio poroso; (B) catação é separação manual/mecânica de sólidos grandes; (C) decantação baseia-se na diferença de densidade pela gravidade; (D) destilação simples separa misturas homogêneas por diferença de ponto de ebulição.",
+      "tip": "Palavra-chave \"com o auxílio de um ímã\" ou \"propriedades magnéticas\" = Separação magnética (imantação), sem margem de dúvida."
+    },
+    {
+      "id": "1sem26-q41",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 41,
+      "subject": "Química",
+      "topic": "Cálculos Químicos e Propriedades Periódicas",
+      "subtopic": "Eletronegatividade e composição percentual em massa",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-05",
+        "instruction": "Leia o texto para responder às questões 41 e 42.",
+        "body": "Os compostos perfluoralquilados e polifluoroalquilados (PFAS) são produzidos por meio da substituição dos átomos de hidrogênio da cadeia carbônica pelo elemento mais eletronegativo conhecido.\n\nConsidere as fórmulas estruturais de dois compostos orgânicos, dos quais apenas um deles pertence ao grupo dos PFAS.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q41-42.png",
+            "alt": "Duas fórmulas estruturais de ácidos carboxílicos de quatro carbonos: à esquerda, composto clorado e hidroxilado com átomos de Cl, OH e H ligados à cadeia carbônica; à direita, ácido perfluorobutanoico com sete átomos de flúor (F) ligados aos três primeiros carbonos e grupo terminal COOH."
+          }
+        ]
+      },
+      "statement": "Assinale a alternativa que contém o valor aproximado da porcentagem em massa de carbono do composto orgânico que pertence ao grupo dos PFAS.\n\nMassas molares em g/mol:\n$\\text{C} = 12$; $\\text{H} = 1$; $\\text{O} = 16$; $\\text{F} = 19$; $\\text{Cl} = 35{,}5$; $\\text{N} = 14$",
+      "options": {
+        "A": "11,5",
+        "B": "22,4",
+        "C": "34,9",
+        "D": "41,1",
+        "E": "56,3"
+      },
+      "correctAnswer": "B",
+      "explanation": "1. **Identificar qual das duas estruturas é um PFAS:**\n   O elemento mais eletronegativo conhecido na Tabela Periódica é o **flúor (F)** (além do próprio nome *per**fluor**alquilados*). Logo, o PFAS é o composto da **direita**: $\\text{CF}_3\\text{–CF}_2\\text{–CF}_2\\text{–COOH}$.\n\n2. **Fórmula molecular e massa molar do PFAS:**\n   Contando todos os átomos da estrutura da direita (sem esquecer o carbono e o hidrogênio do grupo $-\\text{COOH}$!):\n   - Carbonos (C): $3 + 1 = 4 \\implies 4 \\times 12 = 48\\text{ g/mol}$\n   - Flúor (F): $7 \\implies 7 \\times 19 = 133\\text{ g/mol}$\n   - Oxigênio (O): $2 \\implies 2 \\times 16 = 32\\text{ g/mol}$\n   - Hidrogênio (H): $1 \\implies 1 \\times 1 = 1\\text{ g/mol}$\n   - **Massa molar total ($M$):** $48 + 133 + 32 + 1 = 214\\text{ g/mol}$\n\n3. **Porcentagem em massa de carbono:**\n   $$\\%\\text{C} = \\frac{m_{\\text{C}}}{M_{\\text{total}}} \\times 100\\% = \\frac{48}{214} \\times 100\\% \\approx 22{,}43\\% \\approx 22{,}4\\%$$\n\nPortanto, a alternativa correta é **(B)**.",
+      "tip": "Ordem decrescente de eletronegatividade dos ametais (fila F-O-N-Cl-Br-I-S-C-P-H): o **Flúor (F)** é sempre o campeão. E nunca esqueça de contar o carbono do grupo $-\\text{COOH}$!"
+    },
+    {
+      "id": "1sem26-q42",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 42,
+      "subject": "Química",
+      "topic": "Cinética Química / Decaimento Exponencial",
+      "subtopic": "Tempo de meia-vida",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-05",
+        "instruction": "Leia o texto para responder às questões 41 e 42.",
+        "body": "Os compostos perfluoralquilados e polifluoroalquilados (PFAS) são produzidos por meio da substituição dos átomos de hidrogênio da cadeia carbônica pelo elemento mais eletronegativo conhecido.\n\nConsidere as fórmulas estruturais de dois compostos orgânicos, dos quais apenas um deles pertence ao grupo dos PFAS.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q41-42.png",
+            "alt": "Duas fórmulas estruturais de ácidos carboxílicos de quatro carbonos: à esquerda, composto clorado e hidroxilado com átomos de Cl, OH e H ligados à cadeia carbônica; à direita, ácido perfluorobutanoico com sete átomos de flúor (F) ligados aos três primeiros carbonos e grupo terminal COOH."
+          }
+        ]
+      },
+      "statement": "A estimativa da meia-vida ($t_{1/2}$) das PFAS é essencial para quantificar sua persistência, toxicidade e mecanismo de ação em humanos. Meia-vida é o intervalo de tempo necessário para a quantidade de um reagente diminuir a metade do seu valor. Suponha que um indivíduo ingeriu água contaminada com $200\\text{ mg}$ de PFOA (ácido perfluorooctanóico) e que, após $12\\text{ anos}$, foram encontrados $12{,}5\\text{ mg}$ de PFOA em seu organismo.\n\nConsiderando as informações apresentadas, assinale a alternativa que contém o tempo de meia-vida correto do PFOA.",
+      "options": {
+        "A": "1 ano",
+        "B": "2 anos",
+        "C": "3 anos",
+        "D": "4 anos",
+        "E": "5 anos"
+      },
+      "correctAnswer": "C",
+      "explanation": "Podemos determinar o número $x$ de meias-vidas dividindo a massa inicial sucessivamente por $2$ até chegar a $12{,}5\\text{ mg}$:\n\n$$200\\text{ mg} \\xrightarrow{1^{\\text{a}}} 100\\text{ mg} \\xrightarrow{2^{\\text{a}}} 50\\text{ mg} \\xrightarrow{3^{\\text{a}}} 25\\text{ mg} \\xrightarrow{4^{\\text{a}}} 12{,}5\\text{ mg}$$\n\n*(Ou pela fórmula $m = \\frac{m_0}{2^x} \\implies 2^x = \\frac{200}{12{,}5} = 16 = 2^4 \\implies x = 4$ meias-vidas.)*\n\nComo essas $4$ meias-vidas transcorreram em um tempo total de $12\\text{ anos}$:\n$$t_{1/2} = \\frac{12\\text{ anos}}{4} = 3\\text{ anos}$$\n\nPortanto, a alternativa correta é **(C)**.",
+      "tip": "Em problemas de meia-vida na FATEC, usar setinhas dividindo por 2 ($200 \\to 100 \\to 50 \\to 25 \\to 12{,}5$) é mais rápido e evita erros de conta; depois basta dividir o tempo total pelo número de setas."
+    },
+    {
+      "id": "1sem26-q43",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 43,
+      "subject": "Multidisciplinar",
+      "topic": "Ligações Químicas e Nutrição",
+      "subtopic": "Compostos iônicos (NaCl e KCl)",
+      "difficulty": "facil",
+      "statement": "Circulou um boato em mídias sociais de que o sal light é tóxico, pois contém cloreto de potássio. No entanto, o cloreto de potássio ($\\text{KCl}$), nas quantidades em que comumente é usado no sal light, não é considerado tóxico. Ele é um composto químico inorgânico muito semelhante ao cloreto de sódio ($\\text{NaCl}$), um dos componentes do sal de cozinha.\n\nAnalisando a fórmula do cloreto de sódio e do cloreto de potássio, pode-se afirmar corretamente que uma das semelhanças entre esses dois compostos ocorre",
+      "options": {
+        "A": "na classificação como macronutrientes, já que ambos são carboidratos.",
+        "B": "na classificação como macronutrientes, já que ambos são proteínas.",
+        "C": "na classificação como macronutrientes, já que ambos são lipídeos.",
+        "D": "na ligação química, já que ambos apresentam ligações iônicas.",
+        "E": "na ligação química, já que ambos apresentam ligações covalentes."
+      },
+      "correctAnswer": "D",
+      "explanation": "Tanto o sódio ($\\text{Na}$) quanto o potássio ($\\text{K}$) pertencem à família dos **metais alcalinos (Grupo 1)**, com forte tendência a perder 1 elétron formando cátions ($\\text{Na}^+$ e $\\text{K}^+$). Já o cloro ($\\text{Cl}$) é um **ametal halogênio (Grupo 17)**, que tende a receber 1 elétron formando o ânion cloreto ($\\text{Cl}^-$).\n\n- **(D) Correta:** A união entre metal e ametal ocorre por transferência de elétrons e atração eletrostática entre íons de cargas opostas — caracterizando **ligações iônicas** em ambos os sais.\n- **Incorretas:** (A), (B) e (C) confundem sais minerais inorgânicos (micronutrientes) com macronutrientes orgânicos (carboidratos, proteínas e lipídeos); (E) ligações covalentes ocorrem tipicamente entre ametais (compartilhamento de elétrons), não entre metal alcalino e halogênio.",
+      "tip": "Regra prática de ligações: Metal + Ametal = Ligação Iônica (sais como NaCl e KCl); Ametal + Ametal = Ligação Covalente."
+    },
+    {
+      "id": "1sem26-q44",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 44,
+      "subject": "Química",
+      "topic": "Química Orgânica",
+      "subtopic": "Funções orgânicas (álcool) e fórmula molecular de compostos aromáticos",
+      "difficulty": "media",
+      "statement": "Quando o poli(tereftalato de etileno), denominado PET, sofre degradação, são liberados ácido tereftálico e etano-1,2-diol, conforme a equação química representada.\n\nConsiderando as fórmulas estruturais apresentadas na equação química, assinale a alternativa que contém, respectivamente, o nome da função orgânica presente na molécula de etano-1,2-diol e a fórmula molecular correta do ácido tereftálico, respectivamente.",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q44.png",
+          "alt": "Equação química da hidrólise do PET: unidade repetitiva de poli(tereftalato de etileno) + 2n H2O produzindo n moléculas de ácido tereftálico (anel benzênico com dois grupos -COOH em posições opostas) + n moléculas de etano-1,2-diol (HO-CH2-CH2-OH).",
+          "caption": "Equação química de degradação do PET"
+        }
+      ],
+      "options": {
+        "A": "Álcool e $\\text{C}_2\\text{H}_6\\text{O}_2$",
+        "B": "Álcool e $\\text{C}_2\\text{H}_2\\text{O}_4$",
+        "C": "Álcool e $\\text{C}_8\\text{H}_6\\text{O}_4$",
+        "D": "Aldeído e $\\text{C}_8\\text{H}_6\\text{O}_4$",
+        "E": "Aldeído e $\\text{C}_2\\text{H}_2\\text{O}_4$"
+      },
+      "correctAnswer": "C",
+      "explanation": "1. **Função orgânica do etano-1,2-diol ($\\text{HO–CH}_2\\text{–CH}_2\\text{–OH}$):**\n   Apresenta grupos hidroxila ($-\\text{OH}$) ligados a átomos de carbono saturados (além da terminação IUPAC *-ol* / *-diol*), caracterizando a função **Álcool**.\n\n2. **Fórmula molecular do ácido tereftálico:**\n   Observando a estrutura na equação:\n   - **Anel benzênico:** possui **6 carbonos**. Como dois deles estão ligados aos grupos carboxila ($-\\text{COOH}$), os outros **4 carbonos** completam sua tetravalência com **4 átomos de hidrogênio** (por isso o anel tem fórmula $\\text{C}_6\\text{H}_4$).\n   - **Dois grupos carboxila ($2 \\times -\\text{COOH}$):** somam **2 carbonos**, **2 hidrogênios** e **4 oxigênios**.\n   - **Total:**\n     - Carbono: $6 + 2 = 8$\n     - Hidrogênio: $4 + 2 = 6$\n     - Oxigênio: $4$\n     - Fórmula molecular: **$\\text{C}_8\\text{H}_6\\text{O}_4$**.\n\n- **Pegadinhas:** (A) traz a fórmula do *etano-1,2-diol* ($\\text{C}_2\\text{H}_6\\text{O}_2$); (B) esquece de contar os 6 carbonos e 4 hidrogênios implícitos nos vértices do anel benzênico! A alternativa correta é **(C)**.",
+      "tip": "Em fórmulas de bastão/anel benzênico, lembre-se sempre de contar os 6 carbonos dos vértices do hexágono e completar cada carbono para 4 ligações com hidrogênios implícitos."
+    },
+    {
+      "id": "1sem26-q45",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 45,
+      "subject": "Química",
+      "topic": "Eletroquímica",
+      "subtopic": "Funcionamento da bateria de íons-lítio",
+      "difficulty": "media",
+      "statement": "A primeira bateria de íons-lítio comercial foi lançada em 1991, tendo o cobaltato de lítio ($\\text{Li}_z\\text{CoO}_2$) como material de cátodo e grafite litiada ($\\text{Li}_y\\text{C}$) como material de ânodo. A bateria de íons-lítio em funcionamento pode ser representada, de modo simplificado, pela figura em que X e T representam espécies dotadas de carga elétrica.\n\nAo conectar a bateria a um dispositivo, elétrons passam pelo circuito externo do polo negativo para o polo positivo da bateria e cátions fluem espontaneamente em direção ao cátodo.\n\nCom base no texto e na figura, é correto afirmar que as espécies X e T são, respectivamente,",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q45.png",
+          "alt": "Esquema de uma bateria de íons-lítio em descarga: à esquerda, polo negativo com Lâmina de Cu e Grafite-LiyC; à direita, polo positivo com Lâmina de Al e LizCoO2. No fio externo passando por uma lâmpada, setas indicam o fluxo da espécie T do polo negativo para o positivo. No interior, através do eletrólito (\"Eletrólito contendo X\"), uma seta indica o fluxo da espécie X da grafite para o LizCoO2.",
+          "caption": "<https://tinyurl.com/38rmdkt9> Acesso em: 20.09.2025. Adaptado."
+        }
+      ],
+      "options": {
+        "A": "elétrons e íons $\\text{Li}^+$.",
+        "B": "elétrons e íons $\\text{O}^{2-}$.",
+        "C": "elétrons e íons $\\text{Co}^{2+}$.",
+        "D": "íons $\\text{Li}^+$ e elétrons.",
+        "E": "íons $\\text{Co}^{2+}$ e elétrons."
+      },
+      "correctAnswer": "D",
+      "explanation": "Relacionando o texto diretamente com as setas da figura:\n\n1. **Espécie T (circuito externo):**\n   Na figura, as setas rotuladas **T** percorrem o fio metálico externo (passando pela lâmpada) do polo negativo (`-`) para o polo positivo (`+`). Conforme o texto, são os **elétrons** que passam pelo circuito externo nesse sentido.\n\n2. **Espécie X (meio interno / eletrólito):**\n   Na figura, a seta rotulada **X** atravessa o eletrólito interno da grafite litiada ($\\text{Li}_y\\text{C}$, ânodo) em direção ao cobaltato de lítio ($\\text{Li}_z\\text{CoO}_2$, cátodo). Como se trata de uma bateria de íons-lítio e o texto indica que *cátions fluem espontaneamente em direção ao cátodo*, **X** corresponde aos **íons $\\text{Li}^+$** (desintercalados da grafite).\n\n3. **Atenção à ordem pedida (\"X e T, respectivamente\"):**\n   - **X** = íons $\\text{Li}^+$\n   - **T** = elétrons\n\n- **Pegadinha clássica:** O texto menciona elétrons primeiro e cátions depois, induzindo o candidato apressado a marcar (A). Conferindo a ordem **X e T** na figura, a resposta correta é **(D)**.",
+      "tip": "Em eletroquímica: elétrons viajam sempre pelo **fio externo** (ânodo → cátodo) e íons viajam sempre pelo **eletrólito interno**. E atenção redobrada à palavra \"respectivamente\"!"
+    },
+    {
+      "id": "1sem26-q46",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 46,
+      "subject": "Raciocínio Lógico",
+      "topic": "Aritmética e Reconhecimento de Padrões",
+      "subtopic": "Contagem de ciclos temporais em sequências simbólicas",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-06",
+        "instruction": "Leia o texto para responder às questões de 46 a 48.",
+        "body": "Em 1967, pesquisadores descobriram que jubartes machos emitem complexos padrões sonoros durante o cortejo de fêmeas. Cada canção dura até meia hora e é entoada por um grupo inteiro de uma só vez. As gravações dos cantos foram lançadas em LP com o título *Songs of the Humpback Whale*, em 1970, e ajudaram a impulsionar o movimento conservacionista. Entenda no infográfico mais sobre essas músicas.",
+        "source": "<https://tinyurl.com/uj53au> Acesso em: 30.08.2025. Adaptado.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q46-48.png",
+            "alt": "Infográfico \"A Construção de uma Música\" explicando que unidades (formas geométricas) formam frases, frases formam temas e temas compõem a música. Apresenta os padrões de 12 unidades de cada um dos 4 temas: Tema 1 (quadrado, triângulo, círculo, barra dupla, repetido 3 vezes), Tema 2 (hexágono, barra dupla, barra dupla, losango, repetido 3 vezes), Tema 3 (quadrado, estrela, triângulo, estrela, repetido 3 vezes) e Tema 4 (estrela, losango, círculo, hexágono, repetido 3 vezes).",
+            "caption": "Infográfico: A construção de uma música das baleias-jubarte."
+          }
+        ]
+      },
+      "statement": "Suponha que uma canção, cuja duração máxima está indicada no texto, seja composta pelo encadeamento sequencial do Tema 2 e do Tema 3, nessa ordem. Considere a duração de cada unidade, em segundos, como:\n\nLogo, a quantidade de vezes que cada um dos temas se repetirá completamente nessa canção é",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q46.png",
+          "alt": "Tabela relacionando cada símbolo geométrico à sua duração em segundos: Hexágono = 6 s, Barra dupla = 4 s, Losango = 1 s, Círculo = 8 s, Estrela = 5 s, Quadrado = 3 s, Triângulo = 2 s.",
+          "caption": "Tabela de duração de cada unidade sonora"
+        }
+      ],
+      "options": {
+        "A": "20.",
+        "B": "40.",
+        "C": "60.",
+        "D": "90.",
+        "E": "120."
+      },
+      "correctAnswer": "A",
+      "explanation": "Vamos calcular a duração de cada tema a partir do infográfico e da tabela de tempos:\n\n1. **Duração do Tema 2:**\n   Pelo infográfico, o Tema 2 é composto por 3 repetições da frase `(Hexágono, Barra dupla, Barra dupla, Losango)`:\n   - 1 frase $= 6 + 4 + 4 + 1 = 15\\text{ s}$\n   - Tema 2 completo $= 3 \\times 15 = 45\\text{ s}$\n\n2. **Duração do Tema 3:**\n   Pelo infográfico, o Tema 3 é composto por 3 repetições da frase `(Quadrado, Estrela, Triângulo, Estrela)`:\n   - 1 frase $= 3 + 5 + 2 + 5 = 15\\text{ s}$\n   - Tema 3 completo $= 3 \\times 15 = 45\\text{ s}$\n\n3. **Duração de um par completo (Tema 2 + Tema 3):**\n   $$45\\text{ s} + 45\\text{ s} = 90\\text{ s}$$\n\n4. **Duração máxima da canção:**\n   O texto informa que *\"Cada canção dura até **meia hora**\"*:\n   $$30\\text{ minutos} = 30 \\times 60 = 1\\,800\\text{ segundos}$$\n\n5. **Número de repetições completas de cada tema:**\n   $$\\frac{1\\,800\\text{ s}}{90\\text{ s}} = 20\\text{ vezes}$$\n\n- **Pegadinha:** Quem divide $1\\,800$ por $45$ encontra $40$ (alternativa B), que é o total somado dos dois temas, e não quantas vezes *cada um* se repete! A alternativa correta é **(A)**.",
+      "tip": "Leia sempre o texto-base por inteiro: o dado crucial (\"meia hora\" = 1 800 s) estava escondido no parágrafo introdutório, fora do enunciado da Q46!"
+    },
+    {
+      "id": "1sem26-q47",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 47,
+      "subject": "Raciocínio Lógico",
+      "topic": "Organização Hierárquica e Leitura de Infográfico",
+      "subtopic": "Ordenação por níveis de complexidade",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-06",
+        "instruction": "Leia o texto para responder às questões de 46 a 48.",
+        "body": "Em 1967, pesquisadores descobriram que jubartes machos emitem complexos padrões sonoros durante o cortejo de fêmeas. Cada canção dura até meia hora e é entoada por um grupo inteiro de uma só vez. As gravações dos cantos foram lançadas em LP com o título *Songs of the Humpback Whale*, em 1970, e ajudaram a impulsionar o movimento conservacionista. Entenda no infográfico mais sobre essas músicas.",
+        "source": "<https://tinyurl.com/uj53au> Acesso em: 30.08.2025. Adaptado.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q46-48.png",
+            "alt": "Infográfico \"A Construção de uma Música\" explicando que unidades (formas geométricas) formam frases, frases formam temas e temas compõem a música. Apresenta os padrões de 12 unidades de cada um dos 4 temas: Tema 1 (quadrado, triângulo, círculo, barra dupla, repetido 3 vezes), Tema 2 (hexágono, barra dupla, barra dupla, losango, repetido 3 vezes), Tema 3 (quadrado, estrela, triângulo, estrela, repetido 3 vezes) e Tema 4 (estrela, losango, círculo, hexágono, repetido 3 vezes).",
+            "caption": "Infográfico: A construção de uma música das baleias-jubarte."
+          }
+        ]
+      },
+      "statement": "A construção de uma música é feita a partir blocos sonoros. Ao ordenarmos esses blocos, conforme sua complexidade, obtemos a sequência",
+      "options": {
+        "A": "Frase → Unidade → Tema → Música.",
+        "B": "Unidade → Tema → Música → Frase.",
+        "C": "Música → Tema → Frase → Unidade.",
+        "D": "Unidade → Frase → Tema → Música.",
+        "E": "Tema → Frase → Música → Unidade."
+      },
+      "correctAnswer": "D",
+      "explanation": "O texto do infográfico explica explicitamente a hierarquia de construção dos cantos das jubartes, do elemento mais simples ao mais complexo:\n\n1. **Unidade:** um som individual (bloco elementar).\n2. **Frase:** combinação de unidades.\n3. **Tema:** agrupamento de frases repetidas em padrão específico.\n4. **Música:** conjunto de temas encadeados.\n\nAssim, em ordem crescente de complexidade (como disposto visualmente de cima para baixo no infográfico), temos: **Unidade → Frase → Tema → Música**.\n\nPortanto, a alternativa correta é **(D)**.",
+      "tip": "Questões de hierarquia lógica costumam seguir a ordenação crescente (da parte menor para o todo maior), exatamente como estruturado no infográfico."
+    },
+    {
+      "id": "1sem26-q48",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 48,
+      "subject": "Raciocínio Lógico",
+      "topic": "Sequências Periódicas",
+      "subtopic": "Aritmética modular (resto da divisão)",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-06",
+        "instruction": "Leia o texto para responder às questões de 46 a 48.",
+        "body": "Em 1967, pesquisadores descobriram que jubartes machos emitem complexos padrões sonoros durante o cortejo de fêmeas. Cada canção dura até meia hora e é entoada por um grupo inteiro de uma só vez. As gravações dos cantos foram lançadas em LP com o título *Songs of the Humpback Whale*, em 1970, e ajudaram a impulsionar o movimento conservacionista. Entenda no infográfico mais sobre essas músicas.",
+        "source": "<https://tinyurl.com/uj53au> Acesso em: 30.08.2025. Adaptado.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q46-48.png",
+            "alt": "Infográfico \"A Construção de uma Música\" explicando que unidades (formas geométricas) formam frases, frases formam temas e temas compõem a música. Apresenta os padrões de 12 unidades de cada um dos 4 temas: Tema 1 (quadrado, triângulo, círculo, barra dupla, repetido 3 vezes), Tema 2 (hexágono, barra dupla, barra dupla, losango, repetido 3 vezes), Tema 3 (quadrado, estrela, triângulo, estrela, repetido 3 vezes) e Tema 4 (estrela, losango, círculo, hexágono, repetido 3 vezes).",
+            "caption": "Infográfico: A construção de uma música das baleias-jubarte."
+          }
+        ]
+      },
+      "statement": "Suponha que o Tema 4 repita-se indefinidamente. Desse modo, a unidade que ocupa, nessa sequência, a posição correspondente ao ano de lançamento do LP mencionado no texto deve ser",
+      "options": {
+        "A": "Círculo",
+        "B": "Hexágono",
+        "C": "Losango",
+        "D": "Estrela",
+        "E": "Quadrado"
+      },
+      "optionImages": {
+        "A": "images/exams/1sem26/q48-a.png",
+        "B": "images/exams/1sem26/q48-b.png",
+        "C": "images/exams/1sem26/q48-c.png",
+        "D": "images/exams/1sem26/q48-d.png",
+        "E": "images/exams/1sem26/q48-e.png"
+      },
+      "correctAnswer": "C",
+      "explanation": "1. **Identificar o período do Tema 4 no infográfico:**\n   A sequência do Tema 4 é composta por ciclos repetidos de **4 unidades**:\n   - Posição 1 (resto 1): **Estrela** (★)\n   - Posição 2 (resto 2): **Losango** (◆)\n   - Posição 3 (resto 3): **Círculo** (●)\n   - Posição 4 (resto 0): **Hexágono** (⬣)\n   *(Note que o bloco completo de 12 unidades é apenas 3 repetições idênticas desse mesmo ciclo de 4.)*\n\n2. **Identificar a posição pedida no texto:**\n   O texto informa que o LP *Songs of the Humpback Whale* foi lançado em **1970** (atenção para não confundir com 1967, ano da descoberta!).\n\n3. **Calcular o resto da divisão de 1970 pelo tamanho do ciclo (4):**\n   $$1970 = 4 \\times 492 + 2$$\n   Como o **resto é 2**, a unidade na 1970ª posição é a mesma da **2ª posição** do ciclo: o **Losango (◆)**.\n\n*(Mesmo dividindo por 12: $1970 = 12 \\times 164 + 2$, resto 2 → 2ª unidade = Losango.)*\n\nPortanto, a alternativa correta é **(C)**.",
+      "tip": "Em sequências periódicas na FATEC, divida a posição pedida pelo tamanho do ciclo e olhe para o **resto** (se o resto for 0, pega-se o último elemento do ciclo). E confira bem qual ano o texto pede!"
+    },
+    {
+      "id": "1sem26-q49",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 49,
+      "subject": "Raciocínio Lógico",
+      "topic": "Aritmética e Média",
+      "subtopic": "Distribuição equitativa e variação de estoques",
+      "difficulty": "facil",
+      "statement": "Quatro hospitais A, B, C e D têm em sua farmácia, respectivamente, 850, 530, 490 e 450 doses de um determinado antibiótico.\n\nDurante um surto de infecções resistentes, o hospital A precisará transferir doses aos outros três hospitais de modo que, ao final, todos tenham a mesma quantidade de doses. Considere que somente o hospital A realiza a transferência, que nenhum hospital receberá esse medicamento de fontes externas e que não há perdas durante esse processo.\n\nApós as transferências, é correto afirmar que existe um hospital que",
+      "options": {
+        "A": "ganhou 90 doses.",
+        "B": "perdeu 130 doses.",
+        "C": "ganhou 270 doses.",
+        "D": "perdeu 280 doses.",
+        "E": "ganhou 580 doses."
+      },
+      "correctAnswer": "A",
+      "explanation": "Como não há perdas nem entradas externas, o total de doses permanece constante e cada um dos 4 hospitais terminará com a **média aritmética** das doses:\n\n$$\\text{Total} = 850 + 530 + 490 + 450 = 2\\,320\\text{ doses}$$\n$$\\text{Média final por hospital} = \\frac{2\\,320}{4} = 580\\text{ doses}$$\n\nAgora calculamos o ganho ou a perda de cada hospital:\n- **Hospital A:** $580 - 850 = -270$ (perdeu 270 doses)\n- **Hospital B:** $580 - 530 = +50$ (ganhou 50 doses)\n- **Hospital C:** $580 - 490 = +90$ (**ganhou 90 doses**)\n- **Hospital D:** $580 - 450 = +130$ (ganhou 130 doses)\n\n*(Conferência: $50 + 90 + 130 = 270$ doses transferidas por A.)*\n\n- **(A) Correta:** O hospital C ganhou 90 doses.\n- **Incorretas:** (B) D *ganhou* 130, não perdeu; (C) A *perdeu* 270, não ganhou; (D) ninguém perdeu 280; (E) 580 é o estoque final, não o ganho.",
+      "tip": "Em problemas de igualar quantidades sem perdas, calcule primeiro a média final e liste os saldos (+ ou -) de todos os envolvidos para não trocar \"ganhou\" por \"perdeu\"."
+    },
+    {
+      "id": "1sem26-q50",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 50,
+      "subject": "Raciocínio Lógico",
+      "topic": "Lógica de Argumentação",
+      "subtopic": "Silogismo categórico e diagramas de conjuntos",
+      "difficulty": "facil",
+      "statement": "Considere as seguintes afirmações\n\n- Todas as filhas de Rose são pesquisadoras; e\n- Todas as filhas de Alfredo não são pesquisadoras.\n\nCom base nessas premissas, assinale a dedução lógica correta.",
+      "options": {
+        "A": "Nenhuma das filhas de Rose é pesquisadora.",
+        "B": "Existe uma pesquisadora que é filha de Alfredo.",
+        "C": "Nenhuma pesquisadora é filha de Rose.",
+        "D": "Existe uma filha de Rose que é filha de Alfredo.",
+        "E": "Nenhuma das filhas de Alfredo é filha de Rose."
+      },
+      "correctAnswer": "E",
+      "explanation": "Representando as premissas por conjuntos (Diagramas de Venn):\n- Seja $R$ o conjunto das filhas de Rose, $A$ o conjunto das filhas de Alfredo e $P$ o conjunto das pesquisadoras.\n- **Premissa 1 (\"Todas as filhas de Rose são pesquisadoras\"):** $R$ está totalmente contido em $P$ ($R \\subset P$).\n- **Premissa 2 (\"Todas as filhas de Alfredo não são pesquisadoras\"):** $A$ é totalmente disjunto de $P$ ($A \\cap P = \\emptyset$).\n\nComo $R$ está inteiramente **dentro** de $P$ e $A$ está inteiramente **fora** de $P$, é impossível existir qualquer elemento em comum entre $A$ e $R$ ($A \\cap R = \\emptyset$).\n\nLogo, **nenhuma das filhas de Alfredo é filha de Rose** — alternativa **(E)**.\n\n- **Incorretas:** (A) e (C) contradizem diretamente a Premissa 1; (B) contradiz a Premissa 2; (D) contradiz a disjunção entre $R$ e $A$.",
+      "tip": "Desenhe círculos (Diagramas de Venn) para proposições com \"Todo\" e \"Nenhum\": se $R$ está dentro de $P$ e $A$ está fora de $P$, então $A$ e $R$ nunca se tocam."
+    },
+    {
+      "id": "1sem26-q51",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 51,
+      "subject": "Multidisciplinar",
+      "topic": "Lógica Dedutiva e Conhecimentos Gerais",
+      "subtopic": "Associação lógica com Geografia (hemisférios e capitais)",
+      "difficulty": "media",
+      "statement": "> As histórias de Júlio Verne impactaram na criação de tecnologias que utilizamos hoje, pois inspiraram inventores como o estadunidense Simon Lake, o brasileiro Santos Dumont e o russo Konstantin Tsiolkovsky.\n>\n> *<https://tinyurl.com/489jpjss> Acesso em: 05.09.2025. Adaptado.*\n\nSobre os inventores mencionados, sabe-se que\n\nI. um deles projetou alguns dos primeiros submarinos e é natural de um país que está no Hemisfério Ocidental;\nII. somente um deles foi pioneiro da astronáutica e dos foguetes modernos, tendo nascido em um país, cujo nome da capital tem 6 letras;\nIII. o único nascido em um país do Hemisfério Sul não projetou alguns dos primeiros submarinos.\n\nFundamentado apenas nas informações apresentadas, marque a alternativa que associa corretamente o inventor com aquilo que realizou.",
+      "options": {
+        "A": "Lake foi um pioneiro da astronáutica e dos foguetes modernos.",
+        "B": "Lake projetou, construiu e pilotou aeronaves motorizadas.",
+        "C": "Dumont projetou alguns dos primeiros submarinos.",
+        "D": "Tsiolkovsky projetou alguns dos primeiros submarinos.",
+        "E": "Tsiolkovsky foi um pioneiro da astronáutica e dos foguetes modernos."
+      },
+      "correctAnswer": "E",
+      "explanation": "Vamos cruzar as informações geográficas de cada país com as pistas lógicas:\n\n| Inventor | País | Capital (nº de letras) | Hemisférios |\n| :--- | :--- | :--- | :--- |\n| Simon Lake | EUA | Washington (10) | Norte / Ocidental |\n| Santos Dumont | Brasil | Brasília (8) | Sul (maior parte) / Ocidental |\n| Konstantin Tsiolkovsky | Rússia | **Moscou (6)** | Norte / Oriental |\n\n- **Da Pista II:** A única capital com **6 letras** é **Moscou** (Rússia). Logo, o pioneiro da astronáutica e dos foguetes modernos é **Konstantin Tsiolkovsky**!\n- **Das Pistas I e III:** O projetista de submarinos nasceu no Hemisfério Ocidental (EUA ou Brasil), mas não no país do Hemisfério Sul (Brasil). Logo, **Simon Lake** projetou alguns dos primeiros submarinos — restando a Santos Dumont as aeronaves motorizadas.\n\nConferindo as opções, a única associação verdadeira é **(E) Tsiolkovsky foi um pioneiro da astronáutica e dos foguetes modernos**.",
+      "tip": "Em questões multidisciplinares de associação lógica, monte rapidamente uma tabela com os atributos de cada pessoa (país, capital, hemisfério) e comece pela pista mais restritiva (\"capital com 6 letras\")."
+    },
+    {
+      "id": "1sem26-q52",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 52,
+      "subject": "Português",
+      "topic": "Interpretação de Texto — Gêneros Híbridos",
+      "subtopic": "Analogia e crítica social em tirinhas (desinformação)",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-07",
+        "instruction": "Leia a tirinha para responder às questões 52 e 53.",
+        "body": "",
+        "source": "<https://tinyurl.com/59ts9bxu> Acesso em: 14.09.2025. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q52-53.png",
+            "alt": "Tirinha de quatro quadros. Quadro 1: \"PARA ACREDITAREM EM UMA MENTIRA, ELA TEM QUE ESTAR ENVOLTA DE VERDADES\", ilustrando um comprimido escrito MENTIRA envolto em massa escrita VERDADES. Quadro 2: \"É COMO DAR REMÉDIO PARA CÃES\", mostrando dois cachorros recebendo petiscos com remédio dentro. Quadro 3: \"ALGUNS CONSEGUEM IDENTIFICAR O CONTEÚDO SUSPEITO\", com um cão cuspindo o comprimido. Quadro 4: \"JÁ OUTROS...\", com o outro cão dizendo alarmado: \"VOCÊ SABIA QUE PULGAS ILLUMINATIS COLOCAM CHIPS EM NÓS QUANDO NOS MORDEM?\"."
+          }
+        ]
+      },
+      "statement": "Na tirinha, o autor se vale de uma comparação para",
+      "options": {
+        "A": "evidenciar a maneira correta de divulgar informações sobre cuidados com os animais.",
+        "B": "questionar a subjetividade dos conceitos de verdade e de mentira na sociedade atual.",
+        "C": "criticar a falta de discernimento dos indivíduos facilmente atraídos por brindes.",
+        "D": "esclarecer os métodos eficazes de comunicação entre os *pets* e seus tutores.",
+        "E": "explicar como ocorre o fenômeno da disseminação de informações falsas."
+      },
+      "correctAnswer": "E",
+      "explanation": "A tirinha constrói uma **analogia** entre a forma como mentiras (*fake news*) são embutidas em verdades para parecerem críveis e a estratégia de esconder um comprimido dentro de um petisco para dá-lo a cães.\n\n- **(E) Correta:** Enquanto alguns receptores identificam e rejeitam a parte suspeita (cão cuspindo o comprimido), outros engolem tudo sem senso crítico e passam a reproduzir teorias conspiratórias absurdas (*\"pulgas illuminatis colocam chips...\"*), explicando de forma bem-humorada **como ocorre a disseminação de informações falsas**.\n- **Incorretas:** (A) e (D) fazem leitura puramente literal dos cachorros, ignorando a metáfora central; (B) o texto não relativiza verdade e mentira (diferencia claramente o conteúdo suspeito); (C) não trata de brindes comerciais.",
+      "tip": "Em tirinhas e charges, nunca fique no plano literal da metáfora (aqui, os cães): pergunte sempre qual fenômeno humano/social o autor está comparando."
+    },
+    {
+      "id": "1sem26-q53",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 53,
+      "subject": "Português",
+      "topic": "Semântica e Intertextualidade",
+      "subtopic": "Provérbios e síntese de sentido",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-07",
+        "instruction": "Leia a tirinha para responder às questões 52 e 53.",
+        "body": "",
+        "source": "<https://tinyurl.com/59ts9bxu> Acesso em: 14.09.2025. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q52-53.png",
+            "alt": "Tirinha de quatro quadros. Quadro 1: \"PARA ACREDITAREM EM UMA MENTIRA, ELA TEM QUE ESTAR ENVOLTA DE VERDADES\", ilustrando um comprimido escrito MENTIRA envolto em massa escrita VERDADES. Quadro 2: \"É COMO DAR REMÉDIO PARA CÃES\", mostrando dois cachorros recebendo petiscos com remédio dentro. Quadro 3: \"ALGUNS CONSEGUEM IDENTIFICAR O CONTEÚDO SUSPEITO\", com um cão cuspindo o comprimido. Quadro 4: \"JÁ OUTROS...\", com o outro cão dizendo alarmado: \"VOCÊ SABIA QUE PULGAS ILLUMINATIS COLOCAM CHIPS EM NÓS QUANDO NOS MORDEM?\"."
+          }
+        ]
+      },
+      "statement": "Assinale o provérbio que expressa de forma concisa a ideia apresentada na tirinha.",
+      "options": {
+        "A": "Cara de mel, coração de fel.",
+        "B": "Quem não arrisca, não petisca.",
+        "C": "Casa de ferreiro, espeto de pau.",
+        "D": "Em boca fechada não entra mosca.",
+        "E": "De grão em grão, a galinha enche o papo."
+      },
+      "correctAnswer": "A",
+      "explanation": "A ideia central da tirinha é que uma mentira (algo amargo/nocivo, como o remédio) precisa ser disfarçada por fora com verdades (algo doce/agradável, como o petisco) para ser aceita.\n\n- **(A) “Cara de mel, coração de fel” — Correta:** Sintetiza exatamente a dualidade entre uma aparência externa doce/atraente (*mel* = verdades/petisco) que encobre um interior amargo/enganoso (*fel* = mentira/remédio).\n- **Incorretas:**\n  - (B) trata de correr riscos para alcançar ganhos;\n  - (C) trata de quem domina um ofício mas não aplica o recurso em casa;\n  - (D) recomenda prudência/silêncio para evitar problemas;\n  - (E) refere-se à paciência e ao acúmulo gradual.",
+      "tip": "Ao relacionar provérbios a textos, traduza o provérbio em sua ideia abstrata (\"aparência boa escondendo conteúdo ruim\") antes de escolher."
+    },
+    {
+      "id": "1sem26-q54",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 54,
+      "subject": "Português",
+      "topic": "Figuras de Linguagem",
+      "subtopic": "Ironia",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-08",
+        "instruction": "Leia o meme para responder às questões 54 e 55.",
+        "body": "",
+        "source": "<https://tinyurl.com/4h8xdakw> Acesso em: 14.09.2025. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q54-55.png",
+            "alt": "Meme contendo fotografia de uma árvore frondosa em um campo com um ícone de sinal de Wi-Fi ao lado. Texto superior: \"Imagine se árvores dessem Wi-Fi. Estaríamos plantando como loucos.\" Texto inferior: \"É uma pena que elas apenas dão o oxigênio que respiramos.\""
+          }
+        ]
+      },
+      "statement": "Na frase “É uma pena que elas apenas dão o oxigênio que respiramos.”, ocorre a figura de linguagem chamada",
+      "options": {
+        "A": "ironia.",
+        "B": "anáfora.",
+        "C": "eufemismo.",
+        "D": "catacrese.",
+        "E": "onomatopeia."
+      },
+      "correctAnswer": "A",
+      "explanation": "O meme contrasta a obsessão contemporânea por conexão à internet (*\"Imagine se árvores dessem Wi-Fi. Estaríamos plantando como loucos\"*) com o descaso ambiental, fechando com *\"É uma pena que elas **apenas** dão o oxigênio que respiramos\"*.\n\n- **(A) Ironia — Correta:** Consiste em afirmar algo sugerindo exatamente o oposto do sentido literal, com intenção crítica ou humorística. Evidentemente, produzir oxigênio não é algo \"pequeno\" (*apenas*) nem \"uma pena\", mas sim vital — muito mais essencial que Wi-Fi.\n- **Incorretas:** (B) **anáfora** é repetição de palavras no início de versos/frases; (C) **eufemismo** suaviza expressões desagradáveis; (D) **catacrese** é metáfora desgastada por falta de termo específico (ex.: \"pé da mesa\"); (E) **onomatopeia** imita sons/ruídos.",
+      "tip": "Sinal clássico de ironia: diminuir sarcasticamente algo obviamente gigantesco (\"apenas o oxigênio que respiramos\") para expor uma contradição comportamental."
+    },
+    {
+      "id": "1sem26-q55",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 55,
+      "subject": "Português",
+      "topic": "Gêneros Textuais e Funções da Linguagem",
+      "subtopic": "Finalidade comunicativa do gênero meme",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-08",
+        "instruction": "Leia o meme para responder às questões 54 e 55.",
+        "body": "",
+        "source": "<https://tinyurl.com/4h8xdakw> Acesso em: 14.09.2025. Original colorido.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q54-55.png",
+            "alt": "Meme contendo fotografia de uma árvore frondosa em um campo com um ícone de sinal de Wi-Fi ao lado. Texto superior: \"Imagine se árvores dessem Wi-Fi. Estaríamos plantando como loucos.\" Texto inferior: \"É uma pena que elas apenas dão o oxigênio que respiramos.\""
+          }
+        ]
+      },
+      "statement": "O *meme* apresentado, além de gerar humor, cumpre também a finalidade de",
+      "options": {
+        "A": "conscientizar as pessoas sobre tópicos importantes para a sociedade.",
+        "B": "convencer as pessoas a consumirem determinado produto.",
+        "C": "expor dados sobre um assunto para informar as pessoas.",
+        "D": "ensinar as pessoas a realizarem uma receita.",
+        "E": "narrar uma história de superação pessoal."
+      },
+      "correctAnswer": "A",
+      "explanation": "O gênero digital *meme* combina linguagem verbal e visual com humor/ironia para provocar reflexão rápida e compartilhável.\n\n- **(A) Correta:** Ao ridicularizar o fato de valorizarmos mais o Wi-Fi do que o oxigênio fornecido pelas árvores, o meme cumpre a função social de **conscientizar o leitor sobre a preservação ambiental** e a inversão de prioridades da sociedade conectada.\n- **Incorretas:** (B) descreve anúncio publicitário; (C) não apresenta dados estatísticos nem tem finalidade meramente informativa; (D) descreve texto injuntivo/receita; (E) não há narrativa pessoal.",
+      "tip": "Memes de crítica social na FATEC costumam unir duas funções: entretenimento/humor + reflexão crítica/conscientização sobre temas coletivos (meio ambiente, tecnologia, fake news)."
+    },
+    {
+      "id": "1sem26-q56",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 56,
+      "subject": "Português",
+      "topic": "Leitura de Textos Multimodais",
+      "subtopic": "Interpretação integrada de texto e infográfico",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-09",
+        "instruction": "Leia o texto e o infográfico para responder às questões 56 e 57.",
+        "body": "Na pesquisa *Noções sobre a Ciência*, de 2023, foi mensurado o nível de familiaridade dos entrevistados com noções elementares de Ciência. Os dados refletem a necessidade de se ampliarem políticas de disseminação de conhecimentos científicos, visando reforçar a educação científica da população.",
+        "source": "<https://tinyurl.com/3ra4ded4> Acesso em: 14.09.2025. Adaptado.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q56-57.png",
+            "alt": "Infográfico \"Resultado da pesquisa Noções sobre a Ciência para a afirmação ‘algumas vacinas podem causar autismo’\": gráfico de rosca com desenho de seringa ao centro indicando 14% Concordo em partes, 21% Concordo totalmente, 12% Discordo em partes, 36% Discordo totalmente, 0% NR (Não Responderam) e 17% NS (Não souberam)."
+          }
+        ]
+      },
+      "statement": "A partir do texto e do infográfico, afirma-se corretamente que",
+      "options": {
+        "A": "47% das pessoas discordam da afirmação de que as vacinas causam autismo.",
+        "B": "36% da população não acredita na eficácia desse método.",
+        "C": "a maioria dos indivíduos valem-se do senso comum para desacreditar as *fake news* sobre vacinas.",
+        "D": "o baixo letramento científico da população potencializa a circulação de *fake news*.",
+        "E": "21% da população desconhece os meios tradicionais de informação devido ao baixo índice de desinformação."
+      },
+      "correctAnswer": "D",
+      "explanation": "Analisando em conjunto os dados do infográfico sobre a afirmação falsa *\"algumas vacinas podem causar autismo\"* e o parágrafo introdutório:\n- Concordam totalmente (21%) + Concordam em partes (14%) $= 35\\%$.\n- Não souberam (NS) $= 17\\%$.\n- Somados, **$52\\%$ dos entrevistados** concordam em algum grau ou não souberam refutar uma *fake news* amplamente desmentida pela Ciência.\n- Discordam totalmente (36%) + Discordam em partes (12%) $= 48\\%$.\n\n- **(D) Correta:** O texto liga diretamente esses resultados à necessidade de reforçar a educação científica, confirmando que o **baixo letramento científico potencializa a aceitação e circulação de *fake news***.\n- **Incorretas:**\n  - (A) Erro de soma: $36\\% + 12\\% = 48\\%$ (não 47%).\n  - (B) $36\\%$ discordam totalmente da falsa ligação com autismo (não dizem descrer da eficácia das vacinas).\n  - (C) A maioria ($52\\%$) não desacreditou a afirmação falsa, além de não se atribuir isso ao senso comum.\n  - (E) $21\\%$ concordam totalmente com a afirmação; nada é dito sobre meios tradicionais nem \"baixo índice de desinformação\".",
+      "tip": "Em questões com gráfico de porcentagens, sempre faça as somas rapidamente no rascunho ($36 + 12 = 48\\%$, não $47\\%$) — a FATEC adora errar a conta por 1% nas alternativas distratoras!"
+    },
+    {
+      "id": "1sem26-q57",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 57,
+      "subject": "Português",
+      "topic": "Sintaxe do Período Composto",
+      "subtopic": "Reescrita de oração reduzida de gerúndio com valor de finalidade",
+      "difficulty": "media",
+      "sharedContext": {
+        "id": "1sem26-ctx-09",
+        "instruction": "Leia o texto e o infográfico para responder às questões 56 e 57.",
+        "body": "Na pesquisa *Noções sobre a Ciência*, de 2023, foi mensurado o nível de familiaridade dos entrevistados com noções elementares de Ciência. Os dados refletem a necessidade de se ampliarem políticas de disseminação de conhecimentos científicos, visando reforçar a educação científica da população.",
+        "source": "<https://tinyurl.com/3ra4ded4> Acesso em: 14.09.2025. Adaptado.",
+        "images": [
+          {
+            "src": "images/exams/1sem26/ctx-q56-57.png",
+            "alt": "Infográfico \"Resultado da pesquisa Noções sobre a Ciência para a afirmação ‘algumas vacinas podem causar autismo’\": gráfico de rosca com desenho de seringa ao centro indicando 14% Concordo em partes, 21% Concordo totalmente, 12% Discordo em partes, 36% Discordo totalmente, 0% NR (Não Responderam) e 17% NS (Não souberam)."
+          }
+        ]
+      },
+      "statement": "A passagem “visando reforçar a educação científica da população” pode ser substituída, sem prejuízo de sentido para o texto, por",
+      "options": {
+        "A": "porque a educação científica deve ser visada e reforçada pela população.",
+        "B": "a fim de que a educação científica da população seja reforçada.",
+        "C": "uma vez que a educação científica da população foi reforçada.",
+        "D": "com o intuito de a população reforçar a educação científica.",
+        "E": "enquanto se visa reforçar a educação científica da população."
+      },
+      "correctAnswer": "B",
+      "explanation": "No contexto original — *\"Os dados refletem a necessidade de se ampliarem políticas de disseminação de conhecimentos científicos, **visando reforçar a educação científica da população**\"* —, o verbo *visar* (ter por objetivo) no gerúndio introduz uma ideia de **finalidade**, cujo alvo (paciente) é \"a educação científica da população\" e cujo agente são as *políticas de disseminação*.\n\n- **(B) Correta:** A locução conjuntiva **a fim de que** expressa exatamente **finalidade**, e o uso da voz passiva (*\"seja reforçada\"*) preserva perfeitamente o papel sintático-semântico da educação científica da população como alvo das políticas.\n- **Incorretas:**\n  - (A) *porque* indica causa (não finalidade) e altera o agente (\"pela população\").\n  - (C) *uma vez que* indica causa e muda o tempo verbal para passado concluído (*foi reforçada*).\n  - (D) **Pegadinha sutil!** Apesar de *com o intuito de* indicar finalidade, a construção coloca **\"a população\" como sujeito agente** que reforça a educação científica, invertendo o sentido original (são as políticas públicas que reforçam a educação científica *da* população).\n  - (E) *enquanto* expressa temporalidade/simultaneidade, não finalidade.",
+      "tip": "Em questões de reescrita sem prejuízo de sentido, cheque DOIS critérios: (1) valor do conectivo (causa, finalidade, tempo) e (2) quem continua sendo o agente/alvo da ação!"
+    },
+    {
+      "id": "1sem26-q58",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 58,
+      "subject": "Multidisciplinar",
+      "topic": "Geografia do Brasil e Leitura de Gráficos",
+      "subtopic": "Distribuição regional de empregos tecnológicos e qualificação docente",
+      "difficulty": "media",
+      "statement": "Analise os gráficos apresentados.\n\nA partir da análise dos gráficos, conclui-se corretamente que, no Brasil,",
+      "images": [
+        {
+          "src": "images/exams/1sem26/q58-chart1.png",
+          "alt": "Gráfico de barras horizontais \"Distribuição pelo país – Vínculo empregatício nos setores intensivos em conhecimento* no total de empregos formais (em % – Unidades da Federação: 2023)\": São Paulo 44,2%; Minas Gerais 9,3%; Rio G. do Sul 8,5%; Paraná 7,7%; Santa Catarina 7,4%; Rio de Janeiro 4,9%; Amazonas 3,0%; Ceará 2,8%; Goiás 2,2%; Pernambuco 2,0%. Rodapé: *Correspondem aos setores de alta e média alta intensidade tecnológica propostos pela OCDE.",
+          "caption": "<https://tinyurl.com/3bhkpz8y> Acesso em: 14.09.2025. Original colorido."
+        },
+        {
+          "src": "images/exams/1sem26/q58-chart2.png",
+          "alt": "Gráfico de colunas \"Percentual de Docentes em Exercício – Com Pós-Graduação Stricto Sensu – Região Geográfica, Brasil, 2023\": Norte cerca de 79%, Nordeste cerca de 85%, Sudeste cerca de 87%, Sul cerca de 88% e Centro-Oeste cerca de 83%.",
+          "caption": "Fonte dos dados: <https://tinyurl.com/5tez5bfw> Acesso em: 14.09.2025."
+        }
+      ],
+      "options": {
+        "A": "a região Norte tem o maior percentual de professores com pós-graduação e ela também ocupa a liderança na geração de empregos nas áreas de tecnologia.",
+        "B": "a região Nordeste, apesar de apresentar percentual alto de professores com pós-graduação, não tem nenhum estado entre os dez com mais empregos no setor tecnológico.",
+        "C": "o baixo percentual de docentes com pós-graduação da região Centro-Oeste acarreta a alta participação dessa região na produção de empregos na área tecnológica.",
+        "D": "a região Sudeste apresenta um alto índice de docentes com pós-graduação e concentra também o maior número de empregos em áreas de alta tecnologia.",
+        "E": "a região Sul tem quatro de seus estados entre aqueles com maior número de empregos no setor de tecnologia, reflexo direto do investimento em educação superior."
+      },
+      "correctAnswer": "D",
+      "explanation": "Cruzando os dados dos dois gráficos com a divisão regional do Brasil:\n\n- **Gráfico 1 (Empregos em setores intensivos em conhecimento por UF):**\n  - **Sudeste:** São Paulo (44,2%) + Minas Gerais (9,3%) + Rio de Janeiro (4,9%) $= 58{,}4\\%$ (larga liderança nacional).\n  - **Sul:** Rio Grande do Sul (8,5%) + Paraná (7,7%) + Santa Catarina (7,4%) — os **3** estados da região.\n  - **Norte:** Amazonas (3,0%).\n  - **Nordeste:** Ceará (2,8%) e Pernambuco (2,0%) — **2** estados no Top 10.\n  - **Centro-Oeste:** Goiás (2,2%).\n- **Gráfico 2 (Docentes com pós-graduação *stricto sensu* por região):**\n  - Sul (~88%) > **Sudeste (~87%)** > Nordeste (~85%) > Centro-Oeste (~83%) > Norte (~79%).\n\nAnalisando as alternativas:\n- **(D) Correta:** O Sudeste tem o segundo maior índice de docentes com pós-graduação (~87%) e concentra amplamente o maior percentual de empregos em áreas de alta tecnologia (58,4% somando SP, MG e RJ).\n- **Incorretas:** (A) o Norte tem o *menor* percentual de docentes com pós (~79%) e não lidera empregos tecnológicos; (B) o Nordeste tem *dois* estados no Top 10 (Ceará e Pernambuco); (C) o Centro-Oeste tem *baixa* participação no gráfico 1 (apenas Goiás, 2,2%); (E) pegadinha geográfica — a Região Sul possui apenas **3** estados (PR, SC e RS), e não quatro!",
+      "tip": "Em questões multidisciplinares com gráficos brasileiros, confira sempre os estados que pertencem a cada região — a pegadinha da (E) (\"quatro estados do Sul\") derruba quem lê com pressa!"
+    },
+    {
+      "id": "1sem26-q59",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 59,
+      "subject": "Português",
+      "topic": "Tipologia Textual e Gêneros",
+      "subtopic": "Propósito comunicativo do texto expositivo",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-10",
+        "instruction": "Leia o texto para responder às questões 59 e 60.",
+        "body": "As startups do tipo *deep techs* são empresas inovadoras que objetivam fornecer soluções tecnológicas baseadas em conhecimentos científicos. Essas soluções buscam resolver problemas complexos e de alto impacto. Exemplos de *deep techs* podem ser encontrados nos segmentos de biotecnologia, em desenvolvimento de hardware e na adoção de inteligência artificial para resolver problemas complexos.",
+        "source": "<https://tinyurl.com/5d42brfe> Acesso em: 14.09.2025. Adaptado."
+      },
+      "statement": "O texto apresentado tem por objetivo",
+      "options": {
+        "A": "expor o conceito de um novo tipo de empresa.",
+        "B": "narrar a história de surgimento de uma empresa.",
+        "C": "defender a superioridade das empresas tecnológicas.",
+        "D": "descrever como funciona a comunicação entre as startups.",
+        "E": "angariar seguidores para um canal de tecnologia."
+      },
+      "correctAnswer": "A",
+      "explanation": "O parágrafo utiliza verbos de definição e exemplificação (*\"As startups do tipo deep techs **são** empresas inovadoras que objetivam...\"*, *\"Exemplos de deep techs podem ser encontrados...\"*), características típicas da sequência **expositiva/conceitual**.\n\n- **(A) Correta:** O propósito comunicativo é objetivo e informativo: **expor o conceito** (o que são, o que buscam e exemplos) desse modelo de empresa chamado *deep tech*.\n- **Incorretas:** (B) não há narrativa histórica ou sequência cronológica; (C) não há tese opinativa defendendo \"superioridade\"; (D) não menciona comunicação interna/entre startups; (E) não há apelo promocional ou convocação de seguidores.",
+      "tip": "Verbos definidores no presente do indicativo (\"X são...\", \"objetivam...\", \"Exemplos podem ser encontrados...\") sinalizam imediatamente texto expositivo cujo objetivo é conceituar/esclarecer."
+    },
+    {
+      "id": "1sem26-q60",
+      "source": "oficial",
+      "examId": "1sem26",
+      "examLabel": "FATEC 1º Sem/2026",
+      "number": 60,
+      "subject": "Português",
+      "topic": "Interpretação de Texto",
+      "subtopic": "Compreensão literal e paráfrase",
+      "difficulty": "facil",
+      "sharedContext": {
+        "id": "1sem26-ctx-10",
+        "instruction": "Leia o texto para responder às questões 59 e 60.",
+        "body": "As startups do tipo *deep techs* são empresas inovadoras que objetivam fornecer soluções tecnológicas baseadas em conhecimentos científicos. Essas soluções buscam resolver problemas complexos e de alto impacto. Exemplos de *deep techs* podem ser encontrados nos segmentos de biotecnologia, em desenvolvimento de hardware e na adoção de inteligência artificial para resolver problemas complexos.",
+        "source": "<https://tinyurl.com/5d42brfe> Acesso em: 14.09.2025. Adaptado."
+      },
+      "statement": "De acordo com o texto,",
+      "options": {
+        "A": "as *deep techs* buscam conectar empresas tradicionais a novos consumidores.",
+        "B": "as empresas chamadas *deep techs* usam tecnologia para solucionar problemas desafiadores.",
+        "C": "as soluções encontradas por empresas que usam inteligência artificial restringem-se a áreas irrelevantes à sociedade.",
+        "D": "o desenvolvimento de novos aplicativos e aparelhos eletrônicos é o principal foco tanto de startups quanto de *deep techs*.",
+        "E": "o baixo número de áreas de atuação das novas empresas de alta tecnologia limita o investimento no saber científico."
+      },
+      "correctAnswer": "B",
+      "explanation": "O texto afirma expressamente: *\"As startups do tipo deep techs são empresas inovadoras que objetivam fornecer **soluções tecnológicas** baseadas em conhecimentos científicos. Essas soluções buscam **resolver problemas complexos e de alto impacto**.\"*\n\n- **(B) Correta:** Parafraseia fielmente o trecho — \"problemas desafiadores\" corresponde diretamente a \"problemas complexos e de alto impacto\".\n- **Incorretas:** (A) informação inexistente no texto; (C) contradiz \"alto impacto\"; (D) não cita aplicativos nem afirma ser esse o principal foco; (E) o texto cita exemplos diversos (biotecnologia, hardware, IA) e não fala em limitação de investimentos.",
+      "tip": "A resposta correta de compreensão textual quase sempre substitui expressões do texto por sinônimos exatos (\"problemas complexos e de alto impacto\" = \"problemas desafiadores\")."
+    }
+  ],
+  "essay": {
+    "id": "1sem26-redacao",
+    "source": "oficial",
+    "examId": "1sem26",
+    "examLabel": "Vestibular 1º Sem/2026 (14/12/2025)",
+    "theme": "Como utilizar a tecnologia para combater a desinformação e disseminar o conhecimento científico?",
+    "genres": [
+      "Dissertativo-argumentativo",
+      "Narrativo"
+    ],
+    "texts": [
+      {
+        "label": "Texto I",
+        "title": "O inferno do cientista",
+        "image": "images/exams/1sem26/redacao-t1.png",
+        "imageAlt": "Charge intitulada \"O inferno do cientista\": em uma caverna infernal, um demônio segurando um tridente apresenta um homem de camisa e gravata a uma professora dizendo: \"Bem-vindo ao inferno dos cientistas, professora. Esse é o Tony. Ele leu algo na Internet sobre sua área de conhecimento e agora vai passar a eternidade dando aulas pra você sobre o assunto.\"",
+        "source": "<https://tinyurl.com/3xr7vf4b> Acesso em: 18.10.2024. Original colorido."
+      },
+      {
+        "label": "Texto II",
+        "body": "Um dado importante retirado da pesquisa Truth Quest da Organização para a Cooperação e Desenvolvimento Econômico (OCDE) é a relação com as redes. “No mundo inteiro, o número de pessoas que frequentemente ou às vezes obtém a informação [pelas redes sociais] é muito grande”, diz o diretor do Centro de Inteligência Artificial da USP. A média mundial da quantidade de informações obtidas por meio dessas mídias é de 50%. O Brasil tem a maior taxa; já os japoneses, por exemplo, consomem apenas 25% das informações por meio das redes sociais.\n\nE não só os brasileiros são os que mais consomem, mas também os que mais confiam nas informações das mídias sociais (no Brasil, mais de 20% confiam muito). O estudo também aponta uma relação entre acreditar nas mídias sociais e não saber discernir notícias falsas de verdadeiras. Na média, aqueles que mais acreditavam nelas tiveram os piores desempenhos em identificar as *fake news*, acertando 54% das vezes. Quando as pessoas acreditam parcialmente nas mídias, a acurácia sobe para 59%, e sobe ainda mais (para 62%) quando elas acreditam pouco ou nada.",
+        "source": "<https://tinyurl.com/uwhhjud8> Acesso em: 14.09.2025. Adaptado."
+      },
+      {
+        "label": "Texto III",
+        "body": "Para se contrapor a estes tempos de menosprezo ao conhecimento, é cada vez maior a motivação de muitos pesquisadores para usar as redes sociais como forma de divulgar seu trabalho e a ciência em geral, além de fazer uma ponte dela com a sociedade.\n\nPara combater a disseminação de notícias inverídicas que circulam nas redes, é necessário investir mais em educação e em meios de propagar conhecimentos.",
+        "source": "<https://tinyurl.com/4wdsv2uw> Acesso em: 14.09.2025. Adaptado."
+      }
+    ],
+    "instructions": [
+      "A partir da coletânea apresentada, elabore um texto narrativo ou um texto dissertativo-argumentativo explorando o seguinte tema: \"Como utilizar a tecnologia para combater a desinformação e disseminar o conhecimento científico?\"",
+      "Narração – explore adequadamente os elementos desse gênero: fato(s), personagem(ns), tempo e lugar.",
+      "Dissertação – selecione, organize e relacione os argumentos, fatos e opiniões para sustentar suas ideias e pontos de vista.",
+      "Atribua um título para sua redação.",
+      "Não o redija em versos.",
+      "Organize-o em parágrafos.",
+      "Empregue apenas a norma culta da língua portuguesa.",
+      "Não copie os textos apresentados na coletânea e na prova.",
+      "Utilize apenas caneta de tinta azul ou preta para elaborar a versão definitiva.",
+      "Faça um rascunho antes de passar para a Folha de Redação."
+    ],
+    "guidance": {
+      "thesisIdeas": [
+        "A tecnologia digital é uma ferramenta ambivalente: embora algoritmos voltados ao engajamento potencializem a desinformação, o uso estratégico de inteligência artificial de checagem, plataformas abertas de divulgação científica e letramento digital pode reverter esse cenário e democratizar a ciência.",
+        "No Brasil, onde a dependência informacional das redes sociais é elevada, combater notícias falsas exige transformar o próprio ambiente digital em espaço de mediação científica acessível, combinando regulação algorítmica transparente, ferramentas automatizadas de verificação e educação midiática.",
+        "Superar a desvalorização da ciência na era da pós-verdade demanda aproximar universidades e centros de pesquisa da linguagem digital contemporânea, utilizando formatos audiovisuais curtos, podcasts e repositórios públicos para ocupar o espaço hoje dominado por conteúdos enganosos."
+      ],
+      "arguments": [
+        "Uso da própria tecnologia para checagem e rastreabilidade: ferramentas de inteligência artificial treinadas para detectar conteúdos manipulados (deepfakes, contas automatizadas/bots), selos de verificação vinculados a periódicos científicos e sistemas de alertas contextuais antes do compartilhamento de links.",
+        "Divulgação científica em linguagem acessível nas plataformas digitais: pesquisadores e instituições públicas (universidades, Fiocruz, Instituto Butantan, CNPq) traduzindo evidências complexas para vídeos curtos, infográficos interativos e podcasts, reduzindo a distância entre a academia e o cidadão comum.",
+        "Educação midiática e letramento científico digital: integrar às escolas e plataformas digitais recursos gamificados que ensinem a checar fontes primárias, reconhecer vieses de confirmação e compreender o método científico como processo contínuo de revisão por pares.",
+        "Responsabilização e transparência algorítmica: reconfigurar mecanismos de recomendação para que deixem de premiar exclusivamente o sensacionalismo e o pânico moral, ampliando o alcance orgânico de fontes científicas confiáveis em temas de saúde pública e clima."
+      ],
+      "repertoire": [
+        "Carl Sagan — em *O Mundo Assombrado pelos Demônios*, alerta que uma sociedade dependente de ciência e tecnologia em que quase ninguém as compreende torna-se vulnerável à pseudociência e à manipulação.",
+        "Efeito Dunning-Kruger (psicologia cognitiva, 1999) — dialoga diretamente com a charge do Texto I (\"O inferno do cientista\"), explicando como pessoas com conhecimento superficial tendem a superestimar sua própria competência sobre temas complexos.",
+        "Byung-Chul Han — em *Infocracia*, analisa como a velocidade da comunicação digital e a economia da atenção enfraquecem a verificação racional dos fatos e favorecem a desinformação.",
+        "Experiência brasileira de divulgação científica digital durante a pandemia de Covid-19 (como iniciativas de cientistas, Observatório Covid-19 da Fiocruz e projetos como *Ciência Todo Dia* e *Nunca Vi 1 Cientista*), demonstrando na prática o potencial das redes para salvar vidas.",
+        "Relatório da OCDE (*Truth Quest*) e dados de percepção pública da Ciência (CGEE/MCTI), mostrando que a vulnerabilidade às *fake news* cresce quando há alta confiança acrítica nas redes sociais."
+      ],
+      "pitfalls": [
+        "Fugir do recorte propositivo \"Como utilizar a tecnologia\": limitar-se a reclamar das *fake news* ou demonizar as redes sociais sem apresentar caminhos concretos de uso positivo da tecnologia.",
+        "Tratar apenas um dos dois eixos do tema: é indispensável articular **combate à desinformação** E **disseminação do conhecimento científico**.",
+        "Esquecer o título obrigatório — na FATEC, o título é exigência expressa nas orientações e impacta diretamente a avaliação estrutural.",
+        "Copiar trechos ou dados literais dos Textos II e III ou de questões da própria prova (como a Q18 sobre negacionismo climático ou a Q56 sobre vacinas); use repertório próprio ou parafraseie de forma analítica.",
+        "Misturar gêneros (fazer uma dissertação com trechos narrativos soltos ou uma narração que vira sermão opinativo): escolha um único gênero e domine integralmente sua estrutura."
+      ],
+      "sampleTitle": "Algoritmos a serviço da razão: tecnologia contra a desinformação",
+      "sampleEssay": "Na obra *O Mundo Assombrado pelos Demônios*, o astrônomo Carl Sagan advertiu que uma civilização profundamente dependente da ciência, mas alheia ao modo como ela funciona, torna-se alvo fácil da pseudociência. Décadas depois, a profecia de Sagan ecoa no ambiente digital contemporâneo, no qual a velocidade das redes sociais frequentemente sobrepõe opiniões rasas ao rigor metodológico, alimentando o descrédito em relação a especialistas. Diante desse cenário, torna-se urgente compreender como direcionar os próprios recursos tecnológicos para frear a desinformação e ampliar o alcance do conhecimento científico na sociedade.\n\nEm primeiro lugar, o enfrentamento às notícias falsas exige o emprego estratégico de soluções computacionais voltadas à integridade informacional. Atualmente, algoritmos desenhados para maximizar o tempo de tela costumam priorizar conteúdos sensacionalistas e emocionalmente polarizadores, em detrimento de dados verificáveis. Reverter essa lógica pressupõe investir em sistemas de inteligência artificial dedicados à detecção de manipulações digitais, redes de contas automatizadas e boatos recorrentes, acoplados a alertas contextuais e selos de checagem ligados a instituições de pesquisa. Quando a infraestrutura tecnológica passa a indicar a procedência das fontes antes do compartilhamento, o ambiente virtual deixa de ser mero amplificador de ruído e passa a estimular o ceticismo saudável.\n\nParalelamente, a tecnologia oferece canais inéditos para traduzir a produção acadêmica em linguagem acessível e atraente ao grande público. Parte expressiva da vulnerabilidade às teorias conspiratórias decorre do distanciamento histórico entre laboratórios, universidades e o cotidiano da população, lacuna prontamente ocupada por comunicadores sem compromisso com evidências. Por meio de vídeos curtos, podcasts, infográficos interativos e repositórios digitais de acesso aberto, pesquisadores e centros públicos de ciência podem explicar descobertas de saúde, clima e inovação de forma clara e envolvente. Experiências recentes de divulgadores científicos brasileiros nas redes comprovaram que, quando bem mediada, a ciência conquista enorme engajamento e fortalece a confiança social.\n\nPortanto, combater a desinformação e democratizar o saber científico na era conectada não significa rejeitar a tecnologia, mas ressignificá-la com intencionalidade educativa e responsabilidade pública. Cabe às plataformas digitais, em parceria com universidades e agências de fomento, promover transparência algorítmica e ferramentas automatizadas de verificação, enquanto escolas e políticas públicas devem integrar recursos digitais interativos ao letramento midiático e científico desde a educação básica. Somente aliando inovação tecnológica, comunicação acessível e formação crítica será possível transformar a rede em uma ponte sólida entre a ciência e a cidadania."
+    }
+  }
+}

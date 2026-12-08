@@ -1,0 +1,153 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom crisp scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* KaTeX overflow safety on mobile */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+  margin: 0.65rem 0;
+}
+
+.katex {
+  font-size: 1.03em;
+}
+
+/* Exam prose table styling */
+.exam-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.85rem 0;
+  font-size: 0.9rem;
+}
+.exam-prose th,
+.exam-prose td {
+  border: 1px solid rgb(203 213 225);
+  padding: 0.45rem 0.7rem;
+  text-align: left;
+}
+.dark .exam-prose th,
+.dark .exam-prose td {
+  border-color: rgb(51 65 85);
+}
+.exam-prose th {
+  background-color: rgb(241 245 249);
+  font-weight: 600;
+}
+.dark .exam-prose th {
+  background-color: rgb(30 41 59);
+}
+.exam-prose blockquote {
+  border-left: 3px solid #b20000;
+  padding-left: 0.9rem;
+  margin: 0.75rem 0;
+  color: rgb(71 85 105);
+  font-style: italic;
+}
+.dark .exam-prose blockquote {
+  color: rgb(203 213 225);
+}
+.exam-prose ul {
+  list-style-type: disc;
+  padding-left: 1.35rem;
+  margin: 0.5rem 0;
+}
+.exam-prose ol {
+  list-style-type: decimal;
+  padding-left: 1.35rem;
+  margin: 0.5rem 0;
+}
+.exam-prose li {
+  margin: 0.25rem 0;
+}
+.exam-prose p {
+  margin: 0.5rem 0;
+  line-height: 1.68;
+}
+.exam-prose p:first-child {
+  margin-top: 0;
+}
+.exam-prose p:last-child {
+  margin-bottom: 0;
+}
+.exam-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: rgba(148, 163, 184, 0.16);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.3rem;
+}
+.exam-prose pre {
+  background: rgb(15 23 42);
+  color: rgb(241 245 249);
+  padding: 0.85rem 1rem;
+  border-radius: 0.65rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  font-size: 0.85rem;
+}
+.exam-prose pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Subtle paper texture for exam mode */
+.exam-image-frame {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid rgb(226 232 240);
+}
+.dark .exam-image-frame {
+  background: #f8fafc;
+  border-color: rgb(51 65 85);
+}
+
+/* Flashcard 3D flip */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}

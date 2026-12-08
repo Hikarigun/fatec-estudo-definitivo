@@ -1,0 +1,711 @@
+[
+  {
+    "id": "cs-mat",
+    "subject": "Matemática",
+    "title": "Matemática: Fórmulas Essenciais (Álgebra, Geometria e Estatística)",
+    "items": [
+      {
+        "label": "Fatores de Porcentagem",
+        "formula": "Aumento: $V_f = V_0 (1 + i)$ | Desconto: $V_f = V_0 (1 - i)$",
+        "whenToUse": "Variações sucessivas: multiplique os fatores (ex.: $+20\\%$ e $-20\\% \\to 1{,}2 \\times 0{,}8 = 0{,}96$)"
+      },
+      {
+        "label": "Juros Simples e Compostos",
+        "formula": "Simples: $M = C(1 + i \\cdot t)$ | Compostos: $M = C(1 + i)^t$",
+        "whenToUse": "Taxa $i$ (em decimal) e tempo $t$ devem estar sempre na mesma unidade"
+      },
+      {
+        "label": "Função Afim (1º Grau)",
+        "formula": "$f(x) = ax + b$, com $a = \\frac{y_2 - y_1}{x_2 - x_1}$ e raiz $x = -\\frac{b}{a}$",
+        "whenToUse": "Problemas com taxa fixa ($b$) + taxa constante por unidade ($a$)"
+      },
+      {
+        "label": "Função Quadrática e Vértice",
+        "formula": "$\\Delta = b^2 - 4ac$; $x_v = -\\frac{b}{2a}$; $y_v = -\\frac{\\Delta}{4a} = f(x_v)$",
+        "whenToUse": "Valor de máximo ($a < 0$) ou mínimo ($a > 0$): $x_v$ é a entrada ótima, $y_v$ é o lucro/área ótima"
+      },
+      {
+        "label": "Progressão Aritmética (PA)",
+        "formula": "$a_n = a_1 + (n - 1)r$ | $S_n = \\frac{(a_1 + a_n) \\cdot n}{2}$",
+        "whenToUse": "Sequências que somam ou subtraem uma razão constante $r$ a cada passo"
+      },
+      {
+        "label": "Progressão Geométrica (PG)",
+        "formula": "$a_n = a_1 \\cdot q^{n-1}$ | $S_n = \\frac{a_1(q^n - 1)}{q - 1}$ | $S_\\infty = \\frac{a_1}{1 - q}$ ($|q| < 1$)",
+        "whenToUse": "Crescimento/decaimento percentual constante ou multiplicação por razão $q$"
+      },
+      {
+        "label": "Áreas Planas Campeãs",
+        "formula": "Triângulo: $\\frac{bh}{2}$ | Equilátero: $\\frac{L^2\\sqrt{3}}{4}$ | Trapézio: $\\frac{(B+b)h}{2}$ | Losango: $\\frac{Dd}{2}$ | Círculo: $\\pi R^2$",
+        "whenToUse": "Plantas de terrenos, embalagens, ladrilhos e setores circulares ($\\frac{\\alpha}{360^\\circ}\\pi R^2$)"
+      },
+      {
+        "label": "Pitágoras e Trigonometria",
+        "formula": "$a^2 = b^2 + c^2$ | $\\sin\\theta = \\frac{\\text{CO}}{\\text{H}}$, $\\cos\\theta = \\frac{\\text{CA}}{\\text{H}}$, $\\tan\\theta = \\frac{\\text{CO}}{\\text{CA}}$",
+        "whenToUse": "Ternos rápidos: $(3,4,5)$, $(5,12,13)$, $(8,15,17)$; ângulos $30^\\circ, 45^\\circ, 60^\\circ$"
+      },
+      {
+        "label": "Volumes Espaciais e Litros",
+        "formula": "Prisma/Cilindro: $A_b h$ | Pirâmide/Cone: $\\frac{A_b h}{3}$ | Esfera: $\\frac{4}{3}\\pi R^3$",
+        "whenToUse": "Conversão obrigatória: $1\\text{ m}^3 = 1000\\text{ L}$, $1\\text{ dm}^3 = 1\\text{ L}$, $1\\text{ cm}^3 = 1\\text{ mL}$"
+      },
+      {
+        "label": "Semelhança e Escala (Área e Volume)",
+        "formula": "Linear: $k$ | Área: $k^2$ | Volume: $k^3$",
+        "whenToUse": "Quando medidas lineares de uma figura/sólido são ampliadas ou reduzidas proporcionalmente"
+      },
+      {
+        "label": "Análise Combinatória",
+        "formula": "$P_n = n!$ | $A_{n,p} = \\frac{n!}{(n-p)!}$ (ordem importa) | $C_{n,p} = \\frac{n!}{p!(n-p)!}$ (ordem NÃO importa)",
+        "whenToUse": "Senhas/pódios → PFC ou Arranjo; equipes/comissões/grupos → Combinação"
+      },
+      {
+        "label": "Probabilidade e Estatística",
+        "formula": "$P(A \\cup B) = P(A)+P(B)-P(A \\cap B)$ | $P(\\text{pelo menos 1}) = 1 - P(\\text{nenhum})$",
+        "whenToUse": "Na Mediana, SEMPRE ordene os dados antes; com $n$ par, faça a média dos 2 termos centrais"
+      }
+    ]
+  },
+  {
+    "id": "cs-log",
+    "subject": "Raciocínio Lógico",
+    "title": "Raciocínio Lógico: Conectivos, Equivalências e Negações",
+    "items": [
+      {
+        "label": "Tabela-Verdade Relâmpago",
+        "formula": "$\\land$: só V se `V e V` | $\\lor$: só F se `F ou F` | $\\to$: só F se `V → F` | $\\leftrightarrow$: V se iguais | $\\veebar$: V se diferentes",
+        "whenToUse": "Avaliar o valor lógico de qualquer proposição composta sem decorar 16 linhas"
+      },
+      {
+        "label": "Equivalência 1 da Condicional (Contrapositiva)",
+        "formula": "$p \\to q \\equiv \\neg q \\to \\neg p$",
+        "whenToUse": "Inverte a ordem e nega ambas as partes (\"Se estudo, passo\" ≡ \"Se não passo, não estudei\")"
+      },
+      {
+        "label": "Equivalência 2 da Condicional (NEYMAR)",
+        "formula": "$p \\to q \\equiv \\neg p \\lor q$",
+        "whenToUse": "Nega a 1ª, troca `se...então` por `OU`, mantém a 2ª (muito cobrada pela FAT!)"
+      },
+      {
+        "label": "Negação da Condicional (MANÉ)",
+        "formula": "$\\neg(p \\to q) \\equiv p \\land \\neg q$",
+        "whenToUse": "Mantém a 1ª, troca por `E`, nega a 2ª — negação de `se...então` NUNCA é outro `se...então`!"
+      },
+      {
+        "label": "Leis de De Morgan (Negação de E / OU)",
+        "formula": "$\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$ | $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$",
+        "whenToUse": "Negar frases compostas com `e` ou `ou`: nega as duas partes e inverte o conectivo"
+      },
+      {
+        "label": "Negação da Bicondicional",
+        "formula": "$\\neg(p \\leftrightarrow q) \\equiv p \\veebar q \\equiv (p \\land \\neg q) \\lor (\\neg p \\land q)$",
+        "whenToUse": "Negar \"se e somente se\" resulta em \"ou...ou exclusivo\" (ou negar apenas uma das pontas)"
+      },
+      {
+        "label": "Negação de Quantificadores",
+        "formula": "$\\neg(\\text{Todo A é B}) \\equiv \\text{Algum A não é B}$ | $\\neg(\\text{Nenhum A é B}) \\equiv \\text{Algum A é B}$",
+        "whenToUse": "Macete PEA + NÃO (Pelo menos um / Existe / Algum + não); Todo NUNCA vira Nenhum!"
+      },
+      {
+        "label": "Condição Suficiente vs. Necessária",
+        "formula": "$p \\to q \\iff p$ é **suficiente** para $q$, e $q$ é **necessária** para $p$",
+        "whenToUse": "Traduzir \"p somente se q\" ($p \\to q$), \"q, se p\" ($p \\to q$) e \"Todo P é Q\" ($p \\to q$)"
+      },
+      {
+        "label": "Inclusão-Exclusão (Diagramas de Venn)",
+        "formula": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$",
+        "whenToUse": "Problemas de pesquisas/conjuntos: preencha SEMPRE da interseção central para fora!"
+      },
+      {
+        "label": "Casa dos Pombos e Sequências Cíclicas",
+        "formula": "Certeza absoluta = $\\text{Pior Caso} + 1$ | Ciclo de tamanho $k$: divida $n$ por $k$ e olhe o **resto**",
+        "whenToUse": "Questões de \"mínimo para garantir\" ou \"qual a 2026ª letra/dia\" (resto $0$ = último do ciclo!)"
+      }
+    ]
+  },
+  {
+    "id": "cs-por",
+    "subject": "Português",
+    "title": "Português: Regras de Ouro de Gramática e Interpretação",
+    "items": [
+      {
+        "label": "Crase Proibida (Zerar Pegadinhas!)",
+        "formula": "NUNCA antes de: **verbo**, **masculino**, **pronome**, **artigo indefinido**, **palavras repetidas** e **`a` + plural**",
+        "whenToUse": "Teste rápido: troque a palavra feminina por uma masculina; se virar **`ao`**, tem crase!"
+      },
+      {
+        "label": "Crase Facultativa (ATÉ MARIA MINHA)",
+        "formula": "Depois de **`até`**, antes de **nome próprio feminino** e antes de **possessivo feminino singular**",
+        "whenToUse": "Ex.: *Entreguei a/à minha chefe*; *Fui até a/à sala* (no plural `às minhas`, vira obrigatória)"
+      },
+      {
+        "label": "Uso dos 4 Porquês",
+        "formula": "`por que` (pergunta / pelo qual) | `por quê` (fim de frase) | `porque` (pois/causa) | `o porquê` (motivo)",
+        "whenToUse": "Antes de ponto final/interrogação usa acento; acompanhado de `o/um` é junto com acento"
+      },
+      {
+        "label": "Haver vs. Existir e Partícula SE",
+        "formula": "**`Haver`** (= existir/tempo) → **sempre singular** (trava o auxiliar!) | **`SE` + VTD** concorda; **`SE` + preposição** → **singular**",
+        "whenToUse": "*Deve haver vagas* (correto) × *Devem existir vagas* (correto); *Precisa-se de técnicos* (singular!)"
+      },
+      {
+        "label": "Vírgula Blindada (Ordem Direta)",
+        "formula": "**NUNCA** separar por vírgula única: **Sujeito × Verbo** ou **Verbo × Complemento**",
+        "whenToUse": "Obrigatória para isolar aposto, vocativo, adjunto adverbial deslocado longo e oração adverbial anteposta"
+      },
+      {
+        "label": "Conjunções Pegadinha da FATEC",
+        "formula": "**Concessivas** (= embora): `conquanto`, `posto que`, `malgrado` | **Causais** (= porque): `porquanto`, `visto que`",
+        "whenToUse": "Questões de substituição de conectivos sem alteração de sentido; atenção ao `pois` posposto = portanto!"
+      },
+      {
+        "label": "Regência Verbal Campeã",
+        "formula": "`assistir a` (ver) | `visar a` (objetivar) | `preferir X a Y` | `implicar X` (sem `em`) | `chegar a`",
+        "whenToUse": "Identificar desvios de norma culta em frases reescritas e pronomes relativos com preposição (`ao qual`)"
+      },
+      {
+        "label": "Pronomes Relativos (`onde`, `cujo`, `que`)",
+        "formula": "`onde` = **SÓ lugar físico** | `cujo(a)` = **posse, SEM artigo depois** (`cuja a` = ERRO!)",
+        "whenToUse": "Para tempo, situação ou texto abstrato, substitua `onde` por `em que` ou `no(a) qual`"
+      },
+      {
+        "label": "Colocação Pronominal (Próclise)",
+        "formula": "Atraem pronome pra frente (**N-A-P-C**): **N**egação, **A**dvérbio, **P**ronome (rel/indef/interrog), **C**onjunção subordinativa",
+        "whenToUse": "Jamais iniciar frase com pronome oblíquo átono (*Me diga* → *Diga-me*)"
+      },
+      {
+        "label": "Coesão e Homônimos Clássicos",
+        "formula": "`esse/isso` (retoma — anáfora) vs. `este/isto` (anuncia — catáfora) | `há` (passado) vs. `a` (futuro/distância)",
+        "whenToUse": "Questões de referência textual e diferenciação `mal` (≠ bem) vs. `mau` (≠ bom); `a fim de` vs. `afim`"
+      }
+    ]
+  },
+  {
+    "id": "cs-red-conectivos",
+    "subject": "Português",
+    "title": "Redação FATEC: Conectivos Coringa e Estrutura Nota 100",
+    "items": [
+      {
+        "label": "Regras Inegociáveis da Banca FAT",
+        "formula": "**TÍTULO OBRIGATÓRIO** | **22 a 28 linhas** (limite 30) | **Norma-padrão** | **Zero cópia dos textos motivadores**",
+        "whenToUse": "Diferente do ENEM, esquecer o título na FATEC custa pontos! E zerar a Redação elimina do vestibular"
+      },
+      {
+        "label": "Fórmula da Nota Final FATEC",
+        "formula": "$\\text{NF} = \\frac{8 \\cdot \\text{NPC} + 2 \\cdot \\text{NRed}}{10}$",
+        "whenToUse": "A Redação vale 20% da nota final (0 a 100 pontos); reserve de 1h a 1h15 para planejar, rascunhar e passar a limpo"
+      },
+      {
+        "label": "Esqueleto 4 Parágrafos (Dissertativo)",
+        "formula": "**P1 (5–6 linhas):** Contextualização + Tese + 2 causas | **P2 (7–8):** Arg. 1 | **P3 (7–8):** Arg. 2 | **P4 (5–6):** Síntese + Caminhos",
+        "whenToUse": "A FATEC permite Dissertativo-argumentativo ou Narrativo — o Dissertativo é o caminho mais seguro e objetivo!"
+      },
+      {
+        "label": "Conectivos para Abrir o D1 (2º Parágrafo)",
+        "formula": "*Em primeiro plano,* | *Sob essa óptica, cabe analisar...* | *Diante desse cenário, verifica-se que...*",
+        "whenToUse": "Iniciar o primeiro parágrafo de desenvolvimento articulando-o à tese apresentada na introdução"
+      },
+      {
+        "label": "Conectivos para Abrir o D2 (3º Parágrafo)",
+        "formula": "**Soma:** *Ademais,* / *Outrossim,* / *Soma-se a isso...* | **Contraste:** *Por outro lado,* / *Entretanto,*",
+        "whenToUse": "Conectar o segundo argumento ao primeiro sem repetir \"além disso\" ou \"também\""
+      },
+      {
+        "label": "Conectivos de Causa e Consequência",
+        "formula": "**Causa:** *Visto que*, *uma vez que*, *em virtude de* | **Consequência:** *Dessa forma*, *por conseguinte*, *acarretando*",
+        "whenToUse": "Evitar períodos soltos dentro dos parágrafos, deixando nítida a relação lógica causa → efeito"
+      },
+      {
+        "label": "Conectivos de Concessão e Contraste",
+        "formula": "*Embora*, *ainda que*, *não obstante*, *todavia*, *contudo*, *em contrapartida*, *apesar de*",
+        "whenToUse": "Mostrar maturidade argumentativa ao reconhecer um avanço antes de apresentar o problema central"
+      },
+      {
+        "label": "Conectivos para Abrir a Conclusão (4º Parágrafo)",
+        "formula": "*Portanto,* | *Logo, fica evidente que...* | *Diante do exposto, urge que...* | *Em síntese,*",
+        "whenToUse": "Retomar a tese com outras palavras e apontar encaminhamentos realistas (Estado + sociedade/escola/empresas)"
+      },
+      {
+        "label": "Como Fazer um Título Nota 10",
+        "formula": "Curto (**3 a 7 palavras**), **sem ponto final**, sem verbo no imperativo, refletindo o recorte crítico da sua tese",
+        "whenToUse": "Escreva o título por ÚLTIMO, depois de pronto o rascunho! Ex.: *Algoritmos, trabalho e o desafio da requalificação*"
+      },
+      {
+        "label": "Checklist de Revisão Pré-Passar a Limpo",
+        "formula": "Título? | 4 parágrafos equilibrados? | Sem 1ª pessoa (`eu acho`)? | Crase/vírgulas checadas? | Margens respeitadas?",
+        "whenToUse": "Gaste 5 minutos revisando o rascunho antes de transcrever a caneta azul/preta na folha definitiva"
+      }
+    ]
+  },
+  {
+    "id": "cs-red-repertorios",
+    "subject": "Português",
+    "title": "Redação FATEC: Repertórios Socioculturais Coringa",
+    "items": [
+      {
+        "label": "Constituição Federal de 1988",
+        "formula": "**Art. 6º** (educação, saúde, trabalho, moradia, transporte) | **Art. 205** (educação) | **Art. 225** (meio ambiente equilibrado)",
+        "whenToUse": "Coringa universal para contrastar o direito garantido na lei com a lacuna da realidade brasileira"
+      },
+      {
+        "label": "Zygmunt Bauman — Modernidade Líquida",
+        "formula": "Relações frágeis, hiperconsumo, aceleração digital e **\"instituições zumbis\"** que não acompanham as mudanças",
+        "whenToUse": "Temas sobre redes sociais, saúde mental, mercado de trabalho precário, consumismo e individualismo"
+      },
+      {
+        "label": "Byung-Chul Han — Sociedade do Cansaço",
+        "formula": "Autoexploração por hiperdesempenho, esgotamento (*burnout*) e **\"enxame digital\"** hiperconectado",
+        "whenToUse": "Temas sobre saúde mental dos jovens, hiperconectividade, produtividade tóxica e trabalho por aplicativos"
+      },
+      {
+        "label": "Milton Santos — Cidadania Mutilada e Meio Técnico",
+        "formula": "A globalização e a tecnologia chegam de forma **desigual** no território, criando \"cidadãos incompletos\"",
+        "whenToUse": "Temas sobre mobilidade urbana, exclusão digital, desigualdade regional e cidades inteligentes"
+      },
+      {
+        "label": "Ailton Krenak — Ideias para Adiar o Fim do Mundo",
+        "formula": "Crítica à alienação da humanidade frente à natureza tratada apenas como mercadoria inesgotável",
+        "whenToUse": "Temas sobre crise climática, eventos extremos, sustentabilidade e responsabilidade ambiental coletiva"
+      },
+      {
+        "label": "Paulo Freire — Educação Libertadora",
+        "formula": "Educação crítica e emancipadora contra a \"educação bancária\" (mera memorização passiva)",
+        "whenToUse": "Temas sobre educação tecnológica, inclusão digital, formação profissional e pensamento crítico frente à IA"
+      },
+      {
+        "label": "Revoluções Industriais (1ª à 4ª — Indústria 4.0)",
+        "formula": "Alusão histórica: toda revolução tecnológica extinguiu ofícios antigos e exigiu **requalificação e proteção social**",
+        "whenToUse": "Temas sobre IA generativa, automação, futuro do emprego, inovação e educação profissionalizante"
+      },
+      {
+        "label": "Marco Civil da Internet (2014) e LGPD (2018)",
+        "formula": "Marcos legais brasileiros sobre neutralidade de rede, cidadania digital, privacidade e proteção de dados",
+        "whenToUse": "Temas sobre algoritmos, desinformação, segurança digital, ética em IA e direitos na internet"
+      },
+      {
+        "label": "Agenda 2030 da ONU (17 ODS)",
+        "formula": "ODS 4 (Educação), ODS 8 (Trabalho Decente), ODS 11 (Cidades Sustentáveis), ODS 13 (Ação Climática)",
+        "whenToUse": "Ancorar argumentos sobre políticas públicas modernas, sustentabilidade urbana e redução de desigualdades"
+      },
+      {
+        "label": "Cuidado de Ouro no Repertório FATEC",
+        "formula": "**Repertório produtivo** = citado + **conectado ao seu argumento** (jamais jogue uma frase famosa solta!)",
+        "whenToUse": "A banca FAT avalia profundidade real de análise: menos citações decoradas e mais articulação crítica!"
+      }
+    ]
+  },
+  {
+    "id": "cs-fis",
+    "subject": "Física",
+    "title": "Física: Fórmulas Essenciais (Mecânica, Elétrica, Termo e Ondas)",
+    "items": [
+      {
+        "label": "Velocidade Média e Conversão",
+        "formula": "$v_m = \\frac{\\Delta s}{\\Delta t}$ | $\\text{km/h} \\xrightarrow{\\div 3{,}6} \\text{m/s}$ | MU: $s = s_0 + vt$",
+        "whenToUse": "Metades de distância igual: $v_m = \\frac{2v_1 v_2}{v_1 + v_2}$ (média harmônica, nunca aritmética!)"
+      },
+      {
+        "label": "Equações do MUV",
+        "formula": "$v = v_0 + at$ | $s = s_0 + v_0 t + \\frac{at^2}{2}$ | Torricelli: $v^2 = v_0^2 + 2a\\Delta s$",
+        "whenToUse": "Gráfico $v \\times t$: **Área = $\\Delta s$** e **Inclinação = $a$**; sem tempo $t$, vá direto em Torricelli"
+      },
+      {
+        "label": "Dinâmica (Newton e Atrito)",
+        "formula": "$F_R = m \\cdot a$ | $P = m \\cdot g$ | $f_{\\text{at}} = \\mu \\cdot N$ | $F_{\\text{el}} = k \\cdot x$",
+        "whenToUse": "Plano inclinado: $P_x = P\\sin\\theta$ (desce), $P_y = P\\cos\\theta$ ($= N$); MRU tem $F_R = 0$"
+      },
+      {
+        "label": "Trabalho, Potência e Energia",
+        "formula": "$W = F d \\cos\\theta$ | $P = \\frac{W}{\\Delta t} = F \\cdot v$ | $E_c = \\frac{mv^2}{2}$ | $E_{pg} = mgh$",
+        "whenToUse": "Sem atrito: $E_{m,i} = E_{m,f}$ (queda livre: $v = \\sqrt{2gh}$); rendimento $\\eta = P_{\\text{útil}}/P_{\\text{total}}$"
+      },
+      {
+        "label": "Hidrostática (Stevin, Pascal e Empuxo)",
+        "formula": "$p = \\frac{F}{A}$ | $p = p_0 + \\rho g h$ | $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$ | $E = \\rho_{\\text{líq}} V_{\\text{sub}} g$",
+        "whenToUse": "Cada $10\\text{ m}$ de água soma $+1\\text{ atm}$; corpo flutuando em equilíbrio tem $E = P$"
+      },
+      {
+        "label": "Termometria e Gases Ideais",
+        "formula": "$\\frac{C}{5} = \\frac{F - 32}{9}$ | $K = C + 273$ | $\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}$ ($T$ em **Kelvin**!)",
+        "whenToUse": "Em variações ($\\Delta T$), use $\\frac{\\Delta C}{5} = \\frac{\\Delta F}{9}$ e $\\Delta K = \\Delta C$ (sem o 32 e sem o 273)"
+      },
+      {
+        "label": "Calorimetria e 1ª Lei Termodinâmica",
+        "formula": "Sensível: $Q = m c \\Delta T$ | Latente: $Q = m L$ | $\\Delta U = Q - W$",
+        "whenToUse": "Mudou temperatura → $mc\\Delta T$; mudou estado físico (fusão/ebulição) → $mL$; trocas: $\\sum Q = 0$"
+      },
+      {
+        "label": "Leis de Ohm e Corrente",
+        "formula": "$i = \\frac{\\Delta Q}{\\Delta t}$ | 1ª Lei: $U = R \\cdot i$ | 2ª Lei: $R = \\rho \\frac{L}{A}$",
+        "whenToUse": "Fio mais longo aumenta $R$; fio mais grosso (maior área $A$) reduz $R$"
+      },
+      {
+        "label": "Potência Elétrica e Conta de Luz (kWh)",
+        "formula": "$P = U i = R i^2 = \\frac{U^2}{R}$ | $E(\\text{kWh}) = P(\\text{kW}) \\cdot \\Delta t(\\text{h})$",
+        "whenToUse": "Campeã da FATEC! Converta Watts para kW ($\\div 1000$) e minutos para horas; chuveiro inverno = menor $R$"
+      },
+      {
+        "label": "Associação de Resistores",
+        "formula": "Série: $R_{\\text{eq}} = R_1 + R_2$ (mesmo $i$) | Paralelo: $R_{\\text{eq}} = \\frac{R_1 R_2}{R_1 + R_2}$ ou $\\frac{R}{n}$ (mesmo $U$)",
+        "whenToUse": "Instalações residenciais são sempre em paralelo para manter tensão constante ($127\\text{ V}$ ou $220\\text{ V}$)"
+      },
+      {
+        "label": "Ondulatória",
+        "formula": "$v = \\lambda \\cdot f$ | $T = \\frac{1}{f}$ | Luz no vácuo: $c = 3 \\times 10^8\\text{ m/s}$",
+        "whenToUse": "Na **refração**, mudam $v$ e $\\lambda$, mas a **frequência $f$ NUNCA muda**!"
+      },
+      {
+        "label": "Óptica (Snell e Defeitos da Visão)",
+        "formula": "$n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$ ($n = c/v$) | Miopia → **Divergente** | Hipermetropia → **Convergente**",
+        "whenToUse": "Maior índice de refração $n$ = menor velocidade da luz = raio mais próximo da reta normal"
+      }
+    ]
+  },
+  {
+    "id": "cs-qui",
+    "subject": "Química",
+    "title": "Química: Estequiometria, pH, Soluções, Pilhas e Orgânica",
+    "items": [
+      {
+        "label": "Relações do Mol e CNTP",
+        "formula": "$n = \\frac{m}{M}$ | $1\\text{ mol} = 6{,}02 \\times 10^{23}$ entidades $= 22{,}4\\text{ L}$ (gás nas CNTP)",
+        "whenToUse": "Sempre balanceie a equação química ANTES de montar a regra de três estequiométrica!"
+      },
+      {
+        "label": "Concentração e Diluição",
+        "formula": "$C = \\frac{m_1}{V}$ ($\\text{g/L}$) | $\\mathcal{M} = \\frac{n_1}{V} = \\frac{C}{M_1}$ ($\\text{mol/L}$) | Diluição: $C_1 V_1 = C_2 V_2$",
+        "whenToUse": "Na diluição, $V_2 = V_1 + V_{\\text{água}}$; atenção se a questão pede o volume final ou a água adicionada"
+      },
+      {
+        "label": "Escala de pH e pOH ($25^\\circ\\text{C}$)",
+        "formula": "$\\text{pH} = -\\log[\\text{H}^+]$ | $\\text{pH} + \\text{pOH} = 14$ | Ácido $< 7$ | Neutro $= 7$ | Básico $> 7$",
+        "whenToUse": "Cada 1 unidade a menos no pH = acidez **$10\\times$ maior** ($\\Delta\\text{pH} = 2 \\implies 100\\times$)"
+      },
+      {
+        "label": "Tabela Periódica e Eletronegatividade",
+        "formula": "Raio cresce $\\downarrow \\leftarrow$ | Eletronegatividade cresce $\\uparrow \\rightarrow$: **F > O > N > Cl > Br > I > S > C > P > H**",
+        "whenToUse": "Definir polaridade de ligações, tipo de ligação química e força de ácidos/bases"
+      },
+      {
+        "label": "Forças Intermoleculares e Ebulição",
+        "formula": "**Ligação de H** (H–F, H–O, H–N) $>$ **Dipolo-Dipolo** (polar) $>$ **Dipolo Induzido** (apolar)",
+        "whenToUse": "Explicar maior ponto de ebulição e solubilidade (\"semelhante dissolve semelhante\")"
+      },
+      {
+        "label": "Termoquímica (Entalpia)",
+        "formula": "$\\Delta H = H_{\\text{produtos}} - H_{\\text{reagentes}}$ | **Exo:** $\\Delta H < 0$ (libera) | **Endo:** $\\Delta H > 0$ (absorve)",
+        "whenToUse": "Combustões são sempre exotérmicas; Lei de Hess permite somar e inverter equações (invertendo sinal de $\\Delta H$)"
+      },
+      {
+        "label": "Cinética e Catalisador",
+        "formula": "Aceleram: $T \\uparrow$, $[\\text{reag}] \\uparrow$, superfície $\\uparrow$, **catalisador** ($E_a \\downarrow$, $\\Delta H$ **inalterado**!)",
+        "whenToUse": "Catalisador reduz energia de ativação sem ser consumido e sem deslocar o equilíbrio químico"
+      },
+      {
+        "label": "Equilíbrio Químico (Le Chatelier)",
+        "formula": "Pressão $\\uparrow$ → lado com **menor nº de mols de gás** | $T \\uparrow$ → sentido **endotérmico**",
+        "whenToUse": "Prever se a concentração de produtos aumenta ou diminui após perturbar uma reação reversível"
+      },
+      {
+        "label": "Eletroquímica (CR-AO)",
+        "formula": "**Â**nodo = **O**xida (perde $e^-$) | **C**átodo = **R**eduz (ganha $e^-$) | $\\Delta E^\\circ = E^\\circ_{\\text{maior}} - E^\\circ_{\\text{menor}}$",
+        "whenToUse": "Fluxo de elétrons sempre do Ânodo para o Cátodo; na pilha, Ânodo é polo $(-)$ e Cátodo é polo $(+)$"
+      },
+      {
+        "label": "Funções Orgânicas no Olho",
+        "formula": "Álcool ($-\\text{OH}$ sat.) | Fenol (anel$-\\text{OH}$) | Aldeído ($-\\text{CHO}$) | Cetona ($-\\text{CO}-$) | Ácido ($-\\text{COOH}$) | Éster ($-\\text{COO}-$)",
+        "whenToUse": "Amina ($-\\text{NH}_2$) vs. Amida ($-\\text{CONH}_2$); Carbono quiral (4 ligantes distintos) gera isomeria óptica"
+      },
+      {
+        "label": "Radioatividade e Meia-Vida",
+        "formula": "$m = \\frac{m_0}{2^n}$, com $n = \\frac{t}{t_{1/2}}$ | $\\alpha$: $_2^4\\text{He}$ | $\\beta$: $_{-1}^0 e$ | $\\gamma$: onda eletromagnética",
+        "whenToUse": "Datação por Carbono-14 e decaimento de rejeitos nucleares (divida a massa por 2 a cada meia-vida!)"
+      }
+    ]
+  },
+  {
+    "id": "cs-bio",
+    "subject": "Biologia",
+    "title": "Biologia: Citologia, Genética, Ecologia, Ciclos e Saúde",
+    "items": [
+      {
+        "label": "Procarionte vs. Eucarionte",
+        "formula": "**Procarionte:** sem carioteca, só ribossomos | **Vegetal:** parede de celulose + cloroplasto + vacúolo",
+        "whenToUse": "Mitocôndria e cloroplasto têm DNA próprio e ribossomos 70S (Teoria Endossimbiótica)"
+      },
+      {
+        "label": "Osmose e Transporte na Membrana",
+        "formula": "Osmose: **ÁGUA** vai do **hipotônico $\\to$ hipertônico** (sem ATP) | Bomba $\\text{Na}^+/\\text{K}^+$ = **Ativo (com ATP)**",
+        "whenToUse": "Célula animal em meio hipertônico murcha; em meio hipotônico incha e pode estourar (hemólise)"
+      },
+      {
+        "label": "Fotossíntese vs. Respiração Celular",
+        "formula": "Fotossíntese: $6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\to \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$ (o $\\text{O}_2$ vem da **água**!)",
+        "whenToUse": "Respiração aeróbia (Glicólise → Krebs → Cadeia Respiratória) gera muito mais ATP que a fermentação"
+      },
+      {
+        "label": "Mitose vs. Meiose",
+        "formula": "**Mitose:** $2n \\to 2n$ (2 idênticas, crescimento) | **Meiose:** $2n \\to n$ (4 diferentes, gametas, *crossing-over*)",
+        "whenToUse": "Variabilidade genética na reprodução sexuada vem da meiose (*crossing-over* + segregação independente) + fecundação"
+      },
+      {
+        "label": "Dogma Central e Pareamento",
+        "formula": "$\\text{DNA} \\xrightarrow{\\text{Transcrição}} \\text{RNAm} \\xrightarrow{\\text{Tradução}} \\text{Proteína}$ | DNA: `A-T / C-G` | RNA: `A-U / C-G`",
+        "whenToUse": "Cada 3 bases no RNAm = 1 códon = 1 aminoácido (ex.: 300 bases codificantes → 100 aminoácidos)"
+      },
+      {
+        "label": "Genética Mendeliana e ABO",
+        "formula": "$Aa \\times Aa \\to 3:1$ fenótipo ($1:2:1$ genótipo) | Doador univ.: **$\\text{O}^-$** | Receptor univ.: **$\\text{AB}^+$**",
+        "whenToUse": "Pais iguais com filho diferente: pais são obrigatoriamente heterozigotos ($Aa \\times Aa$) e filho é $aa$"
+      },
+      {
+        "label": "Fluxo de Energia vs. Bioacumulação",
+        "formula": "Subindo a cadeia: **Energia $\\downarrow$** (só ~10% passa) | **Tóxicos (Hg, DDT, microplásticos) $\\uparrow$**",
+        "whenToUse": "Pirâmide de energia NUNCA é invertida; predadores de topo sofrem maior magnificação trófica"
+      },
+      {
+        "label": "Ciclo do Nitrogênio e Eutrofização",
+        "formula": "*Rhizobium* (leguminosas): $\\text{N}_2 \\to \\text{NH}_3 \\to \\text{NO}_3^-$ | Eutrofização: $\\text{N/P} \\to \\text{algas} \\to \\text{bactérias zeram } \\text{O}_2$",
+        "whenToUse": "Rotação de culturas com soja/feijão repõe nitrogênio; na eutrofização, bactérias aeróbias asfixiam peixes"
+      },
+      {
+        "label": "Evolução (Darwin vs. Lamarck)",
+        "formula": "**Neodarwinismo:** Mutação aleatória + Recombinação + **Seleção Natural** (ambiente seleciona, não cria!)",
+        "whenToUse": "Bactérias resistentes a antibióticos ou insetos resistentes a veneno: resistência já existia por mutação!"
+      },
+      {
+        "label": "Imunologia e Doenças Campeãs",
+        "formula": "**Vacina:** antígeno, ativa, preventiva, gera memória | **Soro:** anticorpo pronto, passiva, imediata",
+        "whenToUse": "Dengue/Zika (vírus, *Aedes*), Malária (protozoário, *Anopheles*), Chagas (protozoário, barbeiro), Leptospirose (bactéria, rato)"
+      }
+    ]
+  },
+  {
+    "id": "cs-ing",
+    "subject": "Inglês",
+    "title": "Inglês: Falsos Cognatos, Conectivos e Armadilhas FATEC",
+    "items": [
+      {
+        "label": "Falsos Cognatos Nível 1",
+        "formula": "`actually` (na verdade) | `pretend` (fingir) | `push` (empurrar) | `parents` (pais) | `attend` (frequentar)",
+        "whenToUse": "Top 5 palavras que mais induzem tradução literal errada nas alternativas da FATEC"
+      },
+      {
+        "label": "Falsos Cognatos Nível 2",
+        "formula": "`realize` (perceber) | `eventually` (por fim) | `resume` (retomar) | `comprehensive` (abrangente) | `policy` (diretriz)",
+        "whenToUse": "Frequentes em textos sobre ciência, tecnologia, economia e políticas públicas"
+      },
+      {
+        "label": "Conectivos de Contraste",
+        "formula": "`however`, `nevertheless`, `yet`, `still` (porém/contudo) | `although`, `even though` (embora) | `despite` (apesar de)",
+        "whenToUse": "Mudam a direção do argumento do autor — leia com atenção total a frase logo após o conectivo!"
+      },
+      {
+        "label": "Conectivos de Conclusão e Adição",
+        "formula": "**Conclusão:** `therefore`, `thus`, `hence` (portanto) | **Adição:** `furthermore`, `moreover`, `besides` (além disso)",
+        "whenToUse": "Identificar a conclusão principal de um parágrafo ou questões de substituição de conectivo"
+      },
+      {
+        "label": "Conectivos de Causa e Condição",
+        "formula": "`due to`, `owing to` (devido a) | `since`, `as` (já que) | **`unless`** (= **se não / a menos que**)",
+        "whenToUse": "Pegadinha clássica: `since` no início de frase muitas vezes é CAUSA (\"já que\"), e não tempo (\"desde\")!"
+      },
+      {
+        "label": "Modal Verbs Decisivos",
+        "formula": "`must` (obrigação/dedução) | `mustn't` (**proibição**) vs. `don't have to` (**não precisa**) | `should` (conselho) | `may/might` (possibilidade)",
+        "whenToUse": "Verifique a força da afirmação do texto: `may` ≠ certeza absoluta!"
+      },
+      {
+        "label": "Referência Pronominal e Former/Latter",
+        "formula": "`it/its` (sing.) | `they/them/their` (pl.) | **`the former`** (o 1º citado) | **`the latter`** (o 2º/último citado)",
+        "whenToUse": "Questão quase certa na FATEC! Substitua o pronome pela opção candidata e teste se faz sentido"
+      },
+      {
+        "label": "Quantifiers e Negativos Ocultos",
+        "formula": "`a few / a little` (alguns / um pouco — **+**) vs. `few / little` (quase nenhum — **−**) | `hardly / barely / seldom` (quase nunca)",
+        "whenToUse": "Palavras como `hardly`, `barely`, `scarcely` e `few` dão valor **negativo** à frase sem usar `not`!"
+      },
+      {
+        "label": "Verbos e Expressões de Textos Técnicos",
+        "formula": "`carry out` (realizar) | `account for` (representar %) | `address` (enfrentar) | `likely` (provável) | `rather than` (em vez de)",
+        "whenToUse": "Leitura ágil de reportagens de tecnologia, gráficos e resumos científicos"
+      },
+      {
+        "label": "Prefixos e Sufixos Salva-Vidas",
+        "formula": "`un-/dis-/in-` (não) | `mis-` (mal/errado) | `over-` (excesso) | `-less` (**sem**) | `-ful` (**cheio de**)",
+        "whenToUse": "Decifrar palavras desconhecidas no contexto (ex.: `harmless` = inofensivo; `misleading` = enganoso)"
+      }
+    ]
+  },
+  {
+    "id": "cs-his",
+    "subject": "História",
+    "title": "História: Linha do Tempo e Conceitos-Chave (Brasil e Geral)",
+    "items": [
+      {
+        "label": "Antiguidade e Idade Média",
+        "formula": "**Atenas:** democracia direta e excludente | **Roma:** escravismo, Direito, Pão e Circo | **Feudalismo:** descentralização, servidão, teocentrismo",
+        "whenToUse": "Crise do séc. XIV (Peste Negra + renascimento comercial/urbano) prepara a Idade Moderna"
+      },
+      {
+        "label": "Idade Moderna e Iluminismo",
+        "formula": "**Mercantilismo** (metalismo, balança favorável, pacto colonial) | **Iluminismo:** Montesquieu (3 poderes), Locke, Voltaire, Rousseau | **1789:** Rev. Francesa",
+        "whenToUse": "As ideias iluministas inspiraram a Independência dos EUA (1776), a Rev. Francesa e as Conjurações no Brasil"
+      },
+      {
+        "label": "Revoluções Industriais",
+        "formula": "**1ª (séc. XVIII, ING):** carvão/vapor/têxtil | **2ª (séc. XIX):** petróleo/eletricidade/Taylor-Fordismo | **3ª:** TI/robótica | **4ª:** IA/IoT",
+        "whenToUse": "Relacionar avanços tecnológicos às mudanças no mundo do trabalho e no imperialismo"
+      },
+      {
+        "label": "Brasil Colônia (1500–1822)",
+        "formula": "**Plantation** (latifúndio, monocultura, escravidão, exportação) | **Mineira (1789):** elite | **Baiana (1798):** popular e abolicionista",
+        "whenToUse": "Vinda da Corte Portuguesa (1808) + Abertura dos Portos quebrou o Pacto Colonial e abriu caminho à Independência"
+      },
+      {
+        "label": "Império Brasileiro (1822–1889)",
+        "formula": "**1824:** Const. Outorgada (Poder Moderador) | **Regências (1831–40):** revoltas | **Abolição:** 1850 (Eusébio + Lei de Terras) → 1871 → 1885 → 1888",
+        "whenToUse": "Abolição sem reparação + Lei de Terras explicam raízes históricas da desigualdade social brasileira"
+      },
+      {
+        "label": "Primeira República (1889–1930)",
+        "formula": "**Café com Leite** (SP/MG) + **Coronelismo** + **Voto de Cabresto** (aberto!) + **Política dos Governadores**",
+        "whenToUse": "Revoltas sociais (Canudos, Contestado, Vacina, Chibata) e Semana de Arte Moderna (1922)"
+      },
+      {
+        "label": "Era Vargas (1930–1945)",
+        "formula": "Provisório (30–34: voto feminino 1932) → Constitucional (34–37) → **Estado Novo (37–45:** ditadura, DIP, **CLT 1943**, CSN)",
+        "whenToUse": "Combinação de autoritarismo/censura com legislação trabalhista urbana e industrialização de base"
+      },
+      {
+        "label": "Guerras Mundiais e Crise de 1929",
+        "formula": "**Imperialismo** (Berlim 1884–85) → **1ª Guerra (14–18)** → Versalhes (1919) → **Crise 1929** (*New Deal*) → **Nazifascismo** → **2ª Guerra (39–45)**",
+        "whenToUse": "2ª Guerra termina com Holocausto, bombas atômicas, criação da ONU (1945) e início da Guerra Fria"
+      },
+      {
+        "label": "Guerra Fria (1947–1991)",
+        "formula": "**EUA** (Plano Marshall, OTAN) × **URSS** (Pacto de Varsóvia) | Descolonização (Bandung 1955) | **1989:** Muro cai | **1991:** fim da URSS",
+        "whenToUse": "Contexto geopolítico que também influenciou os golpes militares na América Latina nos anos 1960–70"
+      },
+      {
+        "label": "Ditadura Militar e Nova República",
+        "formula": "**JK (56–61):** 50 anos em 5 / Brasília | **Ditadura (64–85):** AI-5 (1968), censura, Milagre Econômico | **1988:** Const. Cidadã | **1994:** Plano Real",
+        "whenToUse": "Contrastes entre crescimento do PIB com concentração de renda na Ditadura e a conquista democrática pós-1985"
+      }
+    ]
+  },
+  {
+    "id": "cs-geo",
+    "subject": "Geografia",
+    "title": "Geografia: Cartografia, Clima, Biomas, Demografia e Geopolítica",
+    "items": [
+      {
+        "label": "Escala Cartográfica",
+        "formula": "$E = \\frac{d}{D}$ | **$1\\text{ km} = 100.000\\text{ cm}$** (corte **5 zeros**!) | Grande = denom. pequeno = + detalhe",
+        "whenToUse": "Ex.: $1:200.000 \\implies 1\\text{ cm} = 2\\text{ km}$; escala pequena mostra grandes áreas com pouco detalhe"
+      },
+      {
+        "label": "Projeções Cartográficas",
+        "formula": "**Mercator:** conforme (preserva formas, distorce polos) | **Peters:** equivalente (preserva áreas, estica formas) | **Azimutal:** ONU",
+        "whenToUse": "Sempre que a questão comparar visão eurocêntrica × valorização territorial do Sul Global"
+      },
+      {
+        "label": "Fusos Horários e Brasil",
+        "formula": "$15^\\circ = 1\\text{ h}$ | **Leste ($+$) soma**, **Oeste ($-$) subtrai** | Brasil: **4 fusos** (UTC-2 a UTC-5; Brasília = **UTC-3**)",
+        "whenToUse": "Em viagens aéreas: calcule a diferença de fuso e **sempre SOME a duração do voo**!"
+      },
+      {
+        "label": "Relevo e Clima do Brasil",
+        "formula": "**Ross:** Planaltos (erosão), Depressões, Planícies (sedimentação) — sem dobramentos modernos! | **mEc** = Rios Voadores",
+        "whenToUse": "Sertão semiárido sofre barreira do Planalto da Borborema; Amazônia irriga o Centro-Sul pela massa mEc"
+      },
+      {
+        "label": "Os 6 Biomas e os 2 Hotspots",
+        "formula": "**Hotspots:** Cerrado (MATOPIBA) + Mata Atlântica (mais devastada) | **Caatinga:** 100% BR (desertificação) | Amazônia, Pampa, Pantanal",
+        "whenToUse": "Associar impactos específicos: arenização (Pampa), desertificação (Caatinga), arco do desmatamento (Amazônia)"
+      },
+      {
+        "label": "El Niño vs. La Niña e Clima Urbano",
+        "formula": "**El Niño:** seca no N/NE + chuvas no Sul | **La Niña:** chuvas no N/NE + seca no Sul | **Ilha de Calor** ≠ **Inversão Térmica**",
+        "whenToUse": "Inversão térmica é natural no inverno e agrava poluição urbana; Ilha de Calor vem de asfalto e pouca vegetação"
+      },
+      {
+        "label": "Demografia e Migrações",
+        "formula": "Fecundidade BR $< 2{,}1$ → **envelhecimento populacional** | **Pendular:** diária casa-trabalho | **Retorno:** volta ao NE",
+        "whenToUse": "Ler pirâmides etárias: base estreita = baixa natalidade; topo largo = alta expectativa de vida"
+      },
+      {
+        "label": "Urbanização e Conceitos Urbanos",
+        "formula": "**Conurbação** (fusão de cidades) | **Megacidade** ($>10$ mi hab.) | **Gentrificação** (expulsão por encarecimento)",
+        "whenToUse": "Urbanização brasileira foi rápida (1950–80), gerando macrocefalia urbana e segregação socioespacial"
+      },
+      {
+        "label": "Agropecuária, Indústria e Transportes",
+        "formula": "Agronegócio (exportação) vs. **Agric. Familiar** (alimentos internos) | Matriz de cargas BR: **~60–65% rodoviária** (cara/poluente)",
+        "whenToUse": "Desconcentração industrial pós-1970 (guerra fiscal/custos) + tecnopolos paulistas (Campinas, SJC, São Carlos)"
+      },
+      {
+        "label": "Blocos Econômicos e Geopolítica",
+        "formula": "Livre Comércio → **União Aduaneira (Mercosul — TEC)** → Mercado Comum → **União Econ./Monetária (UE — Euro)**",
+        "whenToUse": "Atualidades geopolíticas: BRICS+, disputa EUA × China por chips/IA e corrida por lítio e terras raras"
+      }
+    ]
+  },
+  {
+    "id": "cs-mul",
+    "subject": "Multidisciplinar",
+    "title": "Multidisciplinar: Sustentabilidade, Tecnologia, Cidadania e Dados",
+    "items": [
+      {
+        "label": "Peso Estratégico no Novo Formato FATEC",
+        "formula": "**9 questões** (maior bloco da prova de 60q!) — cruza leitura de gráficos, ciência, tecnologia, ambiente e sociedade",
+        "whenToUse": "Quase todas podem ser resolvidas combinando leitura atenta do enunciado + conceitos transversais!"
+      },
+      {
+        "label": "Matriz Elétrica vs. Energética (Brasil)",
+        "formula": "**Elétrica BR:** ~85–90% renovável (hidro + eólica + solar) | **Energética BR:** ~45–50% renovável (mundo ~15–20%)",
+        "whenToUse": "Atenção máxima se o gráfico/texto fala de energia TOTAL ou apenas de geração ELÉTRICA!"
+      },
+      {
+        "label": "Sustentabilidade, ESG e Economia Circular",
+        "formula": "Tripé: **Ambiental + Social + Econômico** | **ESG:** Ambiental, Social e Governança | **5 Rs:** Repensar, Recusar, Reduzir, Reutilizar, Reciclar",
+        "whenToUse": "Logística Reversa (PNRS) obriga retorno de eletroeletrônicos, pilhas, baterias e pneus ao fabricante"
+      },
+      {
+        "label": "Clima e Água Virtual",
+        "formula": "Efeito Estufa = natural; **Aquecimento Global** = antrópico (GEE: $\\text{CO}_2, \\text{CH}_4$) | Uso da água: **70% agro, 20% ind., 10% casa**",
+        "whenToUse": "Acordo de Paris ($1{,}5^\\circ\\text{C}$–$2^\\circ\\text{C}$); 1 Crédito de Carbono = 1 tonelada de $\\text{CO}_2$ evitada/capturada"
+      },
+      {
+        "label": "Indústria 4.0 e Hidrogênio Verde",
+        "formula": "**Indústria 4.0:** IA + IoT + Big Data + Cloud + Impressão 3D | **$\\text{H}_2$ Verde:** eletrólise da água com energia limpa",
+        "whenToUse": "Temas quentíssimos para a FATEC (escola tecnológica do Centro Paula Souza!)"
+      },
+      {
+        "label": "LGPD e Cibersegurança",
+        "formula": "**LGPD (Lei 13.709/2018):** consentimento + proteção a dados sensíveis (saúde, biometria, religião) | **Phishing** (isca) | **Ransomware** (resgate)",
+        "whenToUse": "Questões sobre privacidade, golpes digitais, autenticação 2FA e ética no uso de dados"
+      },
+      {
+        "label": "Ética em IA e Desinformação",
+        "formula": "**Viés algorítmico** (preconceito nos dados de treino) | **Bolhas de filtro** (polarização) | **Deepfakes** (mídia sintética)",
+        "whenToUse": "Lembre: algoritmos refletem escolhas humanas e bases de dados — não são neutros!"
+      },
+      {
+        "label": "Cidadania, SUS e Direitos",
+        "formula": "**Constituição de 1988** (Constituição Cidadã) | **SUS:** **U**niversalidade + **I**ntegralidade + **E**quidade",
+        "whenToUse": "Equidade significa dar mais suporte a quem mais precisa para reduzir desigualdades reais"
+      },
+      {
+        "label": "Mundo do Trabalho e Cidades Inteligentes",
+        "formula": "**Gig Economy / Uberização** (plataformas sem vínculo) | **Hard vs. Soft Skills** | **Mobilidade:** pedestre/bike → coletivo → carro",
+        "whenToUse": "Análise crítica dos impactos positivos e negativos das novas tecnologias sobre o emprego e as cidades"
+      },
+      {
+        "label": "Leitura Crítica de Gráficos (Regra T-E-L)",
+        "formula": "Cheque **T**ítulo, **E**ixos/Unidades e **L**egenda | **Valor absoluto ≠ Taxa (%)** | **Correlação ≠ Causalidade**",
+        "whenToUse": "Evita 90% das pegadinhas visuais (eixo $y$ truncado, escala em milhares vs. milhões, troca de séries)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "fc-por-01",
+    "subject": "Português",
+    "topic": "Crase",
+    "front": "Quais são os **principais casos proibidos** de crase que mais caem na FATEC?",
+    "back": "**Nunca ocorre crase** antes de:\n- **Verbos** (*começou a chover*);\n- **Palavras masculinas** (*andou a pé*, *vendeu a prazo*);\n- **Pronomes** em geral (*refiro-me a ela*, *a esta*, *a quem*);\n- **Artigo indefinido** (*chegou a uma conclusão*);\n- **Expressões com palavras repetidas** (*cara a cara*, *dia a dia*);\n- **`a` (singular) + palavra no plural** (*refiro-me a pessoas* — sem o `s`, sem crase!).",
+    "mnemonic": "Macete: \"Antes de verbo, masculino, pronome e plural solto (a + plural), a crase morre de susto!\""
+  },
+  {
+    "id": "fc-por-02",
+    "subject": "Português",
+    "topic": "Crase",
+    "front": "Em quais **3 casos** o uso da crase é **facultativo**?",
+    "back": "A crase é **facultativa** (pode usar `a` ou `à`) antes de:\n1. **Pronome possessivo feminino no singular**: *Refiro-me a/à minha irmã.*\n2. **Nome próprio feminino**: *Entreguei o livro a/à Maria.*\n3. **Depois da preposição `até`**: *Fui até a/à escola.*\n\n**Atenção:** se o possessivo feminino estiver no **plural** com artigo (*às minhas irmãs*), a crase torna-se **obrigatória**!",
+    "mnemonic": "Macete **ATÉ MARIA MINHA**: **ATÉ** (preposição) + **MARIA** (nome próprio feminino) + **MINHA** (possessivo feminino singular)."
+  },
+  {
+    "id": "fc-por-03",
+    "subject": "Português",
+    "topic": "Ortografia — Uso dos Porquês",
+    "front": "Qual é a diferença exata entre **`por que`**, **`por quê`**, **`porque`** e **`porquê`**?",
+    "back": "- **`por que`** (separado sem acento): início/meio de pergunta (*Por que você veio?*) ou substituível por **pelo qual / por qual motivo** (*A razão por que lutei*).\n- **`por quê`** (separado com acento): **antes de pausa/pontuação** (*Você não foi, por quê?*).\n- **`porque`** (junto sem acento): **explicação ou causa** (= *pois*, *já que*).\n- **`porquê`** (junto com acento): **substantivo** (= *o motivo*), sempre acompanhado de determinante (*o porquê*, *os porquês*).",
+    "mnemonic": "Pensa assim: **Final** pede chapéu (`por quê`); **Substantivo** vem junto e de chapéu (`o porquê`); **Resposta/Pois** é junto (`porque`)."
+  },
+  {
+    "id": "fc-por-04",
+    "subject": "Português",
+    "topic": "Concordância Verbal",
+    "front": "Como funciona a concordância dos verbos impessoais **`haver`** e **`fazer`**?",
+    "back": "- **`Haver`** no sentido de **existir, acontecer ou tempo decorrido** é **impessoal**: fica SEMPRE na **3ª pessoa do singular** (*Havia muitos candidatos*; *Faz/Há dois anos*).\n- **`Fazer`** indicando **tempo decorrido ou fenômeno climático** também fica no **singular** (*Faz três meses*; *Faz dias quentes*).\n- **Pegadinha FAT:** em locuções verbais, o verbo auxiliar **herda** a impessoalidade: *Deve haver soluções* (e NÃO *devem haver*!). Já com **`existir`**, o verbo é pessoal e concorda normalmente (*Devem existir soluções*).",
+    "mnemonic": "**HAVER** (= existir) é solteirão: não vai pro plural e segura o auxiliar no singular! **EXISTIR** é casado: concorda com o sujeito."
+  },
+  {
+    "id": "fc-por-05",
+    "subject": "Português",
+    "topic": "Concordância Verbal e Partícula SE",
+    "front": "Quando o verbo com **`se`** vai para o plural e quando fica obrigatoriamente no singular?",
+    "back": "- **VTD + `se` (Partícula Apassivadora)**: o termo vira sujeito paciente → verbo **concorda**! Teste: transforme em passiva analítica.\n  *Alugam-se casas* (= *Casas são alugadas*).\n- **VTI / VI / VL + `se` (Índice de Indeterminação do Sujeito)**: há preposição ou verbo sem objeto direto → verbo **SEMPRE na 3ª pessoa do singular**!\n  *Precisa-se de técnicos*; *Trata-se de casos graves*; *Vive-se bem aqui*.",
+    "mnemonic": "Tem **preposição** depois do `se` (`de`, `em`, `a`, `com`)? É **IIS** → verbo travado no **SINGULAR**!"
+  },
+  {
+    "id": "fc-por-06",
+    "subject": "Português",
+    "topic": "Concordância Nominal",
+    "front": "Como concordam as palavras **`anexo`**, **`bastante`**, **`meio`**, **`menos`** e **`alerta`**?",
+    "back": "- **`Anexo` / `obrigado` / `mesmo` / `próprio`**: **variam** conforme o substantivo (*Seguem anexas as planilhas*; *Ela disse: obrigada*). Obs.: `em anexo` é invariável.\n- **`Bastante`**: antes de substantivo = pronome (varia: *bastantes alunos* = muitos); antes de adjetivo/verbo = advérbio (invariável: *estão bastante cansados*).\n- **`Meio`**: metade = varia (*meia garrafa*); \"um pouco\" = advérbio invariável (*ela está meio nervosa*).\n- **`Menos`** e **`alerta`**: **SEMPRE invariáveis** (*menos pessoas*; *os guardas estão alerta* — nunca \"menas\"!).",
+    "mnemonic": "Troque `bastante` por **muito(s)**: se virar *muitos*, use *bastantes*! Troque `meio` por **um pouco**: se couber, não varia."
+  },
+  {
+    "id": "fc-por-07",
+    "subject": "Português",
+    "topic": "Regência Verbal",
+    "front": "Qual é a regência correta (norma culta) dos verbos **`assistir`**, **`visar`**, **`preferir`**, **`implicar`** e **`chegar`**?",
+    "back": "- **`Assistir`**: no sentido de **ver/presenciar** é VTI com `a` (*Assistimos ao filme*, *à palestra*); no sentido de **ajudar** é VTD (*O médico assistiu o paciente*).\n- **`Visar`**: no sentido de **ter como objetivo** é VTI com `a` (*Visa ao lucro*).\n- **`Preferir`**: exige `a` (NUNCA \"do que\" nem \"mais\"): *Prefiro estudar a dormir*.\n- **`Implicar`** (= acarretar): é VTD, **sem** `em` (*A decisão implica custos*).\n- **`Chegar` / `Ir`**: regem `a`, não `em` (*Chegamos à FATEC*).",
+    "mnemonic": "**Prefiro** X **a** Y (jamais \"prefiro mais X do que Y\" — pleonasmo + erro de regência!)."
+  },
+  {
+    "id": "fc-por-08",
+    "subject": "Português",
+    "topic": "Pontuação — Vírgula",
+    "front": "Qual é a **regra proibitiva máxima** da vírgula e os 3 casos obrigatórios mais cobrados?",
+    "back": "**Proibição absoluta:** NUNCA separe por vírgula única o **sujeito do verbo** nem o **verbo do seu complemento** (OD/OI) na ordem direta (S + V + C).\n\n**Obrigatória em:**\n1. **Aposto explicativo** e **vocativo** (*São Paulo, capital financeira, cresceu*);\n2. **Adjunto adverbial deslocado** de longa extensão (*No início do próximo semestre, as aulas começarão*);\n3. **Orações subordinadas adverbiais antepostas** à principal (*Embora chovesse, fomos à prova*).",
+    "mnemonic": "Ordem direta **S-V-C** é casamento blindado: não enfie uma vírgula no meio!"
+  },
+  {
+    "id": "fc-por-09",
+    "subject": "Português",
+    "topic": "Conjunções Coordenativas",
+    "front": "Diferencie **adversativas**, **conclusivas** e **explicativas**, destacando o duplo papel de **`pois`**.",
+    "back": "- **Adversativas** (oposição/contraste): *mas, porém, contudo, todavia, entretanto, no entanto*.\n- **Conclusivas** (consequência lógica): *logo, portanto, por isso, por conseguinte, assim, pois (posposto ao verbo)*.\n- **Explicativas** (justificativa): *porque, que, porquanto, pois (anteposto ao verbo)*.\n\n**Pegadinha do `pois`:**\n- *Estude, **pois** a prova é difícil.* (**antes do verbo** = explicativa)\n- *A prova é difícil; estude, **pois**.* (**depois do verbo, entre vírgulas** = conclusiva = *portanto*).",
+    "mnemonic": "`Pois` **antes** do verbo = ex**P**lica; `pois` **depois** do verbo (preso nas vírgulas) = **P**ortanto (conclui)."
+  },
+  {
+    "id": "fc-por-10",
+    "subject": "Português",
+    "topic": "Conjunções Subordinativas Adverbiais",
+    "front": "Quais são as principais **conjunções concessivas** e por que a FATEC adora confundi-las com as causais?",
+    "back": "**Concessivas** expressam uma **quebra de expectativa / ressalva** que NÃO impede a ação principal:\n- *embora, ainda que, mesmo que, conquanto, posto que, apesar de que, malgrado, se bem que*.\n- Ex.: ***Conquanto** houvesse poucos recursos, o projeto venceu.*\n\n**Pegadinha FAT:** **`conquanto`** e **`posto que`** são **concessivas** (= *embora*), e NÃO causais! Já **`porquanto`** e **`visto que`** são **causais/explicativas** (= *porque*).",
+    "mnemonic": "**CON**quanto = **CON**cessiva (= embora); **POR**quanto = **POR**que (causal/explicativa)."
+  },
+  {
+    "id": "fc-por-11",
+    "subject": "Português",
+    "topic": "Figuras de Linguagem",
+    "front": "Qual é a diferença entre **Metáfora**, **Metonímia**, **Antítese** e **Paradoxo**?",
+    "back": "- **Metáfora**: comparação implícita por **semelhança** (*O tempo é dinheiro*).\n- **Metonímia**: substituição por **proximidade/relação lógica** — autor pela obra (*li Machado de Assis*), marca pelo produto, parte pelo todo (*teto* = casa).\n- **Antítese**: aproximação de palavras/ideias **opostas** compatíveis (*Uns choram, outros riem*).\n- **Paradoxo (Oxímoro)**: contradição lógica **aparentemente impossível** na mesma ideia (*É ferida que dói e não se sente*; *silêncio ensurdecedor*).",
+    "mnemonic": "**Antítese** = polos opostos lado a lado; **Paradoxo** = curto-circuito lógico na mesma coisa!"
+  },
+  {
+    "id": "fc-por-12",
+    "subject": "Português",
+    "topic": "Vozes Verbais",
+    "front": "Como transpor corretamente uma frase da **Voz Ativa** para a **Voz Passiva Analítica**?",
+    "back": "1. O **Objeto Direto** da ativa vira **Sujeito Paciente** da passiva;\n2. O **Sujeito** da ativa vira **Agente da Passiva** (com `por`/`pelo`);\n3. O verbo vira **auxiliar `ser` (no MESMO tempo verbal do verbo original) + particípio**.\n\n**Exemplo:** *Os técnicos analisaram os dados.* (pretérito perfeito)\n→ *Os dados **foram analisados** pelos técnicos.*\n\n**Atenção:** verbos intransitivos ou sem objeto direto (ex.: *precisar de*) **não** admitem voz passiva!",
+    "mnemonic": "O verbo **`ser`** sempre rouba o **tempo verbal exato** do verbo principal da ativa!"
+  },
+  {
+    "id": "fc-por-13",
+    "subject": "Português",
+    "topic": "Pronomes Relativos",
+    "front": "Quais são as regras obrigatórias para o uso de **`onde`**, **`aonde`** e **`cujo`**?",
+    "back": "- **`Onde`**: refere-se **EXCLUSIVAMENTE a lugar físico** e pede verbo estático (*A cidade onde moro*). Jamais use `onde` para tempo, situação ou evento (use *em que* / *no qual*).\n- **`Aonde`**: indica **movimento/destino** com verbos que regem `a` (*A escola aonde vou*).\n- **`Cujo / cuja`**: indica **posse**, concorda em gênero/número com a coisa possuída e **NUNCA aceita artigo depois** (*O autor cuja obra li* — jamais \"cuja a obra\"!).",
+    "mnemonic": "**`Cujo`** odeia artigo na cola (*cujo o* = ERRO GRAVE!). **`Onde`** só mora em **lugar físico**!"
+  },
+  {
+    "id": "fc-por-14",
+    "subject": "Português",
+    "topic": "Colocação Pronominal",
+    "front": "Quais são as palavras que **atraem a próclise** (pronome antes do verbo) e a regra proibitiva de início de frase?",
+    "back": "**Próclise obrigatória** (pronome ANTES do verbo) com palavras atrativas (sem vírgula separando):\n- **Negativas**: *não, nunca, jamais, ninguém* (*Não me diga*);\n- **Advérbios**: *sempre, já, aqui, ontem* (*Sempre se esforça*);\n- **Pronomes relativos, indefinidos e interrogativos**: *que, quem, tudo, alguém* (*Tudo se resolve*);\n- **Conjunções subordinativas**: *embora, quando, se, porque* (*Embora se atrasasse*).\n\n**Regra de ouro:** na norma culta, **não se inicia frase com pronome oblíquo átono** (*Me ajude* → *Ajude-me*).",
+    "mnemonic": "Acrônimo **N-A-P-C**: **N**egação, **A**dvérbio, **P**ronome (rel/indef/interrog), **C**onjunção subordinativa puxam o pronome pra frente!"
+  },
+  {
+    "id": "fc-por-15",
+    "subject": "Português",
+    "topic": "Funções da Linguagem",
+    "front": "Associe cada uma das **6 Funções da Linguagem** de Jakobson ao seu elemento central da comunicação.",
+    "back": "1. **Referencial (Denotativa)** → **Contexto/Assunto**: objetiva, informativa (notícias, textos científicos).\n2. **Emotiva (Expressiva)** → **Emissor**: 1ª pessoa, sentimentos, subjetividade.\n3. **Conativa (Apelativa)** → **Receptor**: 2ª pessoa, imperativo, convencimento (propagandas).\n4. **Fática** → **Canal**: testa/mantém o contato (*Alô?*, *Entendeu?*).\n5. **Metalinguística** → **Código**: a linguagem explicando a própria linguagem (dicionário, gramática).\n6. **Poética** → **Mensagem**: foco na forma, ritmo, rimas, sonoridade.",
+    "mnemonic": "**Meta**linguística = código falando dele mesmo (filme sobre cinema, poema sobre poesia)."
+  },
+  {
+    "id": "fc-por-16",
+    "subject": "Português",
+    "topic": "Coesão Referencial e Homônimos",
+    "front": "Qual é a diferença textual entre **`este/isto`** vs. **`esse/isso`**, e entre **`há`** vs. **`a`** no tempo?",
+    "back": "- **Anáfora (`esse/essa/isso`)**: retoma algo **já mencionado** no texto.\n- **Catáfora (`este/esta/isto`)**: anuncia algo que **ainda será dito** (*Só desejo isto: aprovação*).\n- **`Há` (verbo haver)**: indica **tempo passado** (*Saiu há duas horas* = faz 2h).\n- **`A` (preposição)**: indica **tempo futuro** ou **distância** (*A prova será daqui a cinco dias*; *Moro a dois quilômetros*).\n- **Bônus:** `mal` ≠ `bem` (advérbio/substantivo); `mau` ≠ `bom` (adjetivo).",
+    "mnemonic": "**ESS**e = o que j**á** pa**ss**ou; **EST**e = o que **est**á por vir. **Mal** com **L** de **B**em (traço reto); **Mau** com **U** de **Bo**m (curva)."
+  },
+  {
+    "id": "fc-mat-01",
+    "subject": "Matemática",
+    "topic": "Porcentagem e Variações Sucessivas",
+    "front": "Como calcular **aumentos e descontos sucessivos** usando fatores multiplicativos?",
+    "back": "- Aumento de $i$: multiplicar por $(1 + i)$.\n- Desconto de $i$: multiplicar por $(1 - i)$.\n- Variações sucessivas: **multiplique os fatores!**\n\n**Exemplo clássico:** aumento de $20\\%$ seguido de desconto de $20\\%$:\n$$1{,}20 \\times 0{,}80 = 0{,}96 \\implies \\text{redução líquida de } 4\\%$$\n\n**Pegadinha FAT:** um aumento de $20\\%$ e desconto de $20\\%$ **NÃO voltam ao preço inicial**!",
+    "mnemonic": "Aumentou $x\\%$ e descontou $x\\%$? Sempre perde $\\frac{x^2}{100}\\%$! Ex.: $20\\% \\to \\frac{400}{100} = 4\\%$ de queda."
+  },
+  {
+    "id": "fc-mat-02",
+    "subject": "Matemática",
+    "topic": "Regra de Três Composta",
+    "front": "Qual é o método mais seguro e sem erro para resolver **Regra de Três Composta**?",
+    "back": "Separe as grandezas em **PROCESSO** (trabalhadores, máquinas, dias, horas/dia, eficiência) e **PRODUTO** (obra feita, peças produzidas, área, lucro):\n\n$$\\frac{\\text{Processo}_1}{\\text{Produto}_1} = \\frac{\\text{Processo}_2}{\\text{Produto}_2}$$\n\nMultiplique todas as grandezas do processo entre si e divida pelo produto final! Assim você nunca se confunde com setas invertidas.",
+    "mnemonic": "**Quem faz × tempo = o que foi feito** → $\\frac{\\text{Máquinas} \\cdot \\text{Dias} \\cdot \\text{Horas}}{\\text{Produção}} = \\text{constante}$."
+  },
+  {
+    "id": "fc-mat-03",
+    "subject": "Matemática",
+    "topic": "Função Afim (1º Grau)",
+    "front": "Na função afim $f(x) = ax + b$, o que representam $a$, $b$ e como calcular $a$ a partir de dois pontos?",
+    "back": "- **$a$ (coeficiente angular / taxa de variação)**: inclinação da reta. Dados dois pontos $(x_1, y_1)$ e $(x_2, y_2)$:\n  $$a = \\frac{\\Delta y}{\\Delta x} = \\frac{y_2 - y_1}{x_2 - x_1}$$\n  Se $a > 0$: crescente; se $a < 0$: decrescente.\n- **$b$ (coeficiente linear)**: valor inicial $f(0)$, onde a reta corta o **eixo $y$**.\n- **Raiz (zero da função)**: onde corta o eixo $x$, fazendo $ax + b = 0 \\implies x = -\\frac{b}{a}$.",
+    "mnemonic": "**$b$** = tarifa **b**ase (fixa, no $x=0$); **$a$** = taxa por unidade que faz a reta subir ou descer."
+  },
+  {
+    "id": "fc-mat-04",
+    "subject": "Matemática",
+    "topic": "Função Quadrática (2º Grau)",
+    "front": "Quais são as fórmulas de **Bhaskara**, **Soma e Produto** e **Vértice da Parábola** em $f(x) = ax^2 + bx + c$?",
+    "back": "- **Discriminante e Raízes:** $\\Delta = b^2 - 4ac$ e $x = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}$\n- **Soma e Produto das raízes:** $S = x_1 + x_2 = -\\frac{b}{a}$ e $P = x_1 \\cdot x_2 = \\frac{c}{a}$\n- **Vértice (Máximo se $a < 0$, Mínimo se $a > 0$):**\n  $$x_v = -\\frac{b}{2a} = \\frac{x_1 + x_2}{2}, \\qquad y_v = -\\frac{\\Delta}{4a} = f(x_v)$$\n\n**Dica FAT:** quase sempre é mais rápido achar $x_v$ e substituir em $f(x_v)$ do que calcular $-\\Delta/4a$!",
+    "mnemonic": "O $x_v$ é a **média exata das raízes**! E se a questão pedir \"qual o valor de $x$ que maximiza\", responda **$x_v$**; se pedir \"qual é o lucro máximo\", responda **$y_v$**!"
+  },
+  {
+    "id": "fc-mat-05",
+    "subject": "Matemática",
+    "topic": "Matemática Financeira",
+    "front": "Qual é a diferença de fórmulas entre **Juros Simples** e **Juros Compostos**?",
+    "back": "- **Juros Simples** (juros sempre sobre o capital inicial $C$ — crescimento linear):\n  $$J = C \\cdot i \\cdot t \\qquad \\text{e} \\qquad M = C(1 + i \\cdot t)$$\n- **Juros Compostos** (juros sobre juros — crescimento exponencial):\n  $$M = C \\cdot (1 + i)^t \\qquad \\text{e} \\qquad J = M - C$$\n\n**Atenção:** a taxa $i$ (em decimal!) e o tempo $t$ devem estar SEMPRE na **mesma unidade** (ex.: taxa ao mês e tempo em meses).",
+    "mnemonic": "**Simples** = $t$ multiplica ($1 + it$); **Compostos** = $t$ vai pro expoente $(1+i)^t$!"
+  },
+  {
+    "id": "fc-mat-06",
+    "subject": "Matemática",
+    "topic": "Progressão Aritmética (PA)",
+    "front": "Quais são as fórmulas do **termo geral** e da **soma dos $n$ primeiros termos** de uma PA?",
+    "back": "Na PA, cada termo soma uma razão constante $r = a_{n+1} - a_n$:\n- **Termo geral:** $a_n = a_1 + (n - 1) \\cdot r$ (ou em geral: $a_n = a_k + (n - k)r$)\n- **Soma dos $n$ termos:**\n  $$S_n = \\frac{(a_1 + a_n) \\cdot n}{2}$$\n- **Propriedade do termo médio:** em 3 termos consecutivos $(a, b, c)$, $b = \\frac{a + c}{2}$.",
+    "mnemonic": "Soma da PA = **(primeiro + último) × quantidade ÷ 2** — igual à área do trapézio!"
+  },
+  {
+    "id": "fc-mat-07",
+    "subject": "Matemática",
+    "topic": "Progressão Geométrica (PG)",
+    "front": "Quais são as fórmulas do **termo geral**, **soma finita** e **soma infinita** de uma PG?",
+    "back": "Na PG, cada termo multiplica uma razão constante $q = \\frac{a_{n+1}}{a_n}$:\n- **Termo geral:** $a_n = a_1 \\cdot q^{n - 1}$\n- **Soma finita ($q \\neq 1$):** $S_n = \\frac{a_1 (q^n - 1)}{q - 1}$\n- **Soma infinita (quando $|q| < 1$):**\n  $$S_\\infty = \\frac{a_1}{1 - q}$$\n- **Propriedade do termo médio:** em $(a, b, c)$, $b^2 = a \\cdot c$.",
+    "mnemonic": "PG infinita convergente: **$S_\\infty = \\frac{a_1}{1 - q}$** — \"a um dividido por um menos quê\"!"
+  },
+  {
+    "id": "fc-mat-08",
+    "subject": "Matemática",
+    "topic": "Geometria Plana — Áreas",
+    "front": "Liste as **6 fórmulas de área** mais cobradas na FATEC.",
+    "back": "1. **Triângulo qualquer:** $A = \\frac{b \\cdot h}{2}$ (ou $A = \\frac{1}{2} ab \\sin\\theta$)\n2. **Triângulo equilátero de lado $L$:** $A = \\frac{L^2 \\sqrt{3}}{4}$ e altura $h = \\frac{L\\sqrt{3}}{2}$\n3. **Trapézio:** $A = \\frac{(B + b) \\cdot h}{2}$\n4. **Losango:** $A = \\frac{D \\cdot d}{2}$\n5. **Círculo:** $A = \\pi R^2$ e **Comprimento da circunferência:** $C = 2\\pi R$.\n6. **Setor circular (ângulo $\\alpha$ em graus):** $A_{\\text{setor}} = \\frac{\\alpha}{360^\\circ} \\cdot \\pi R^2$",
+    "mnemonic": "Hexágono regular = **6 triângulos equiláteros** ($A = 6 \\cdot \\frac{L^2\\sqrt{3}}{4} = \\frac{3L^2\\sqrt{3}}{2}$)!"
+  },
+  {
+    "id": "fc-mat-09",
+    "subject": "Matemática",
+    "topic": "Triângulo Retângulo",
+    "front": "Quais são o **Teorema de Pitágoras**, os **ternos pitagóricos** mais usados e as **relações métricas**?",
+    "back": "- **Pitágoras:** $a^2 = b^2 + c^2$ ($a$ = hipotenusa).\n- **Ternos pitagóricos clássicos** (e seus múltiplos!):\n  $(3, 4, 5) \\to (6, 8, 10), (9, 12, 15)$;\n  $(5, 12, 13)$;\n  $(8, 15, 17)$;\n  $(7, 24, 25)$.\n- **Relações métricas** (altura $h$, projeções $m, n$):\n  $$h^2 = m \\cdot n, \\quad a \\cdot h = b \\cdot c, \\quad b^2 = a \\cdot m, \\quad c^2 = a \\cdot n$$\n- **Diagonal do quadrado:** $d = L\\sqrt{2}$.",
+    "mnemonic": "Viu catetos $6$ e $8$? É $2 \\times (3, 4, 5) \\implies$ hipotenusa $10$ sem fazer conta!"
+  },
+  {
+    "id": "fc-mat-10",
+    "subject": "Matemática",
+    "topic": "Trigonometria",
+    "front": "Quais são as razões trigonométricas no triângulo retângulo e a tabela dos **ângulos notáveis** ($30^\\circ, 45^\\circ, 60^\\circ$)?",
+    "back": "- $\\sin\\theta = \\frac{\\text{CO}}{\\text{H}}$, $\\cos\\theta = \\frac{\\text{CA}}{\\text{H}}$, $\\tan\\theta = \\frac{\\text{CO}}{\\text{CA}} = \\frac{\\sin\\theta}{\\cos\\theta}$\n- **Identidade fundamental:** $\\sin^2\\theta + \\cos^2\\theta = 1$\n\n| Razão | $30^\\circ$ | $45^\\circ$ | $60^\\circ$ |\n| :---: | :---: | :---: | :---: |\n| $\\sin$ | $\\frac{1}{2}$ | $\\frac{\\sqrt{2}}{2}$ | $\\frac{\\sqrt{3}}{2}$ |\n| $\\cos$ | $\\frac{\\sqrt{3}}{2}$ | $\\frac{\\sqrt{2}}{2}$ | $\\frac{1}{2}$ |\n| $\\tan$ | $\\frac{\\sqrt{3}}{3}$ | $1$ | $\\sqrt{3}$ |",
+    "mnemonic": "**SOH-CAH-TOA** e cantiga: \"1, 2, 3; 3, 2, 1; tudo sobre 2; raiz no 2 e no 3! Tangente é $\\frac{\\sqrt{3}}{3}, 1, \\sqrt{3}$!\""
+  },
+  {
+    "id": "fc-mat-11",
+    "subject": "Matemática",
+    "topic": "Geometria Espacial — Volumes",
+    "front": "Como resumir **todos os volumes** de sólidos espaciais em apenas 3 padrões?",
+    "back": "1. **Sólidos \"retos\" (mesma base em cima e embaixo — Prismas e Cilindros):**\n   $$V = A_b \\cdot h \\quad (\\text{Cilindro: } V = \\pi R^2 h; \\text{ Cubo: } V = a^3)$$\n2. **Sólidos \"com ponta\" (Pirâmides e Cones):** divide por 3!\n   $$V = \\frac{A_b \\cdot h}{3} \\quad (\\text{Cone: } V = \\frac{\\pi R^2 h}{3})$$\n3. **Esfera de raio $R$:**\n   $$V = \\frac{4}{3} \\pi R^3 \\qquad \\text{e} \\qquad A_{\\text{sup}} = 4\\pi R^2$$",
+    "mnemonic": "**Tem ponta? Divide por 3!** Cubo tem diagonal $D = a\\sqrt{3}$."
+  },
+  {
+    "id": "fc-mat-12",
+    "subject": "Matemática",
+    "topic": "Semelhança, Escala e Conversão de Unidades",
+    "front": "Se todas as dimensões de um sólido dobram ($k=2$), o que ocorre com a **área** e o **volume**? E como converter $\\text{m}^3, \\text{dm}^3, \\text{cm}^3$ em litros?",
+    "back": "Se a razão linear é $k$:\n- **Comprimentos / Perímetros** multiplicam por **$k$**;\n- **Áreas** multiplicam por **$k^2$** (se $k=2$, área $\\times 4$);\n- **Volumes** multiplicam por **$k^3$** (se $k=2$, volume $\\times 8$!).\n\n**Conversões de capacidade (campeãs na FATEC!):**\n$$1\\text{ m}^3 = 1000\\text{ L}, \\qquad 1\\text{ dm}^3 = 1\\text{ L}, \\qquad 1\\text{ cm}^3 = 1\\text{ mL}$$",
+    "mnemonic": "**$1\\text{ m}^3$ = caixa d'água de $1000\\text{ L}$**; **$1\\text{ cm}^3$ = seringa de $1\\text{ mL}$**! Dimensão linear $k \\to$ Área $k^2 \\to$ Volume $k^3$."
+  },
+  {
+    "id": "fc-mat-13",
+    "subject": "Matemática",
+    "topic": "Estatística Descritiva",
+    "front": "Qual é a diferença entre **Média**, **Mediana** e **Moda**, e qual a maior pegadinha ao calcular a Mediana?",
+    "back": "- **Média Aritmética ($\\bar{x}$):** soma de todos os valores dividida pela quantidade $n$. Na **ponderada**, multiplica cada valor pelo peso e divide pela soma dos pesos.\n- **Mediana (Md):** valor **central** da lista **PREVIAMENTE ORDENADA** (crescente ou decrescente)!\n  - Se $n$ é **ímpar**: é o termo exato do meio.\n  - Se $n$ é **par**: é a **média aritmética dos dois termos centrais**.\n- **Moda (Mo):** valor que aparece com **maior frequência**.\n\n**Pegadinha FAT:** calcular a mediana SEM ordenar os dados antes!",
+    "mnemonic": "**MeD**iana = **Me**io dos **D**ados ordenados; **Mo**da = o que está na **mo**da (mais repete)."
+  },
+  {
+    "id": "fc-mat-14",
+    "subject": "Matemática",
+    "topic": "Análise Combinatória",
+    "front": "Quando usar **Permutação**, **Arranjo** ou **Combinação**?",
+    "back": "Pergunte-se: **\"Se eu trocar a ordem dos elementos escolhidos, muda o resultado?\"**\n- **SIM (ordem importa)**:\n  - Usa todos os elementos → **Permutação**: $P_n = n!$ (com repetição: $P_n^{a,b} = \\frac{n!}{a!b!}$).\n  - Escolhe parte ($p$ de $n$, ex.: pódio, senhas) → **Arranjo**: $A_{n,p} = \\frac{n!}{(n-p)!}$ (ou resolva direto pelo PFC!).\n- **NÃO (ordem NÃO importa — ex.: comissão, dupla, equipe, aperto de mão)** → **Combinação**:\n  $$C_{n,p} = \\binom{n}{p} = \\frac{n!}{p!(n-p)!}$$",
+    "mnemonic": "**C**omissão = **C**ombinação (ordem não muda o grupo); **P**ódio / **S**enha = ordem importa (PFC / Arranjo)!"
+  },
+  {
+    "id": "fc-mat-15",
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "front": "Quais são as 4 fórmulas essenciais de **Probabilidade** para a FATEC?",
+    "back": "1. **Clássica:** $P(A) = \\frac{\\text{casos favoráveis}}{\\text{casos possíveis}}$ ($0 \\leq P(A) \\leq 1$)\n2. **Evento complementar (\"pelo menos um\"):**\n   $$P(\\text{pelo menos 1}) = 1 - P(\\text{nenhum})$$\n3. **União (\"A ou B\"):** $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$\n4. **Eventos independentes (\"A e B\"):** $P(A \\cap B) = P(A) \\cdot P(B)$\n5. **Condicional (\"sabendo que B ocorreu\"):** $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$ (reduza o espaço amostral para $B$!).",
+    "mnemonic": "Viu **\"pelo menos um\"**? Calcule **$1 - P(\\text{nenhum})$**! Em geral, **E** multiplica; **OU** soma (tirando a interseção)."
+  },
+  {
+    "id": "fc-mat-16",
+    "subject": "Matemática",
+    "topic": "Potenciação e Logaritmos",
+    "front": "Quais são a **definição** e as **3 propriedades operatórias** dos Logaritmos?",
+    "back": "- **Definição ($b > 0, b \\neq 1, a > 0$):**\n  $$\\log_b a = x \\iff b^x = a$$\n- **Propriedades:**\n  1. Produto → Soma: $\\log_b(M \\cdot N) = \\log_b M + \\log_b N$\n  2. Quociente → Subtração: $\\log_b\\left(\\frac{M}{N}\\right) = \\log_b M - \\log_b N$\n  3. Potência → Tombo: $\\log_b(M^k) = k \\cdot \\log_b M$\n- **Potências úteis:** $a^0 = 1$, $a^{-n} = \\frac{1}{a^n}$, $a^{m/n} = \\sqrt[n]{a^m}$.",
+    "mnemonic": "**Regra do rabinho/empurrão:** a base $b$ empurra o $x$ pra cima ($b^x = a$). E $\\log 1 = 0$, $\\log_b b = 1$!"
+  },
+  {
+    "id": "fc-log-01",
+    "subject": "Raciocínio Lógico",
+    "topic": "Tabela-Verdade dos Conectivos",
+    "front": "Qual é a **regra rápida** (caso decisivo) da tabela-verdade para cada um dos **5 conectivos lógicos**?",
+    "back": "| Conectivo | Símbolo | Regra de ouro |\n| :--- | :---: | :--- |\n| Conjunção (**e**) | $p \\land q$ | Só é **V** se **ambos forem V** |\n| Disjunção (**ou**) | $p \\lor q$ | Só é **F** se **ambos forem F** |\n| Disj. Exclusiva (**ou...ou**) | $p \\veebar q$ | **V** se valores forem **DIFERENTES** |\n| Condicional (**se...então**) | $p \\to q$ | Só é **F** quando **$V \\to F$** |\n| Bicondicional (**se e só se**) | $p \\leftrightarrow q$ | **V** se valores forem **IGUAIS** |",
+    "mnemonic": "**E** exigente (tudo V); **OU** bonzinho (basta um V); **Se...então** odeia **V**era **F**ischer ($V \\to F = F$); **Se e só se** gosta de **iguais**."
+  },
+  {
+    "id": "fc-log-02",
+    "subject": "Raciocínio Lógico",
+    "topic": "Condicional — Suficiente e Necessária",
+    "front": "Na proposição condicional $p \\to q$ (\"Se $p$, então $q$\"), qual é a **condição suficiente** e qual é a **condição necessária**?",
+    "back": "- **$p$ (antecedente)** é condição **SUFICIENTE** para $q$.\n- **$q$ (consequente)** é condição **NECESSÁRIA** para $p$.\n\n**Formas equivalentes de escrever $p \\to q$ em português:**\n- *Se $p$, então $q$.*\n- *$q$, se $p$.*\n- *$p$ implica $q$.*\n- *$p$ somente se $q$.* (Atenção: `somente se` aponta para o consequente!)\n- *Todo $P$ é $Q$.*",
+    "mnemonic": "**S**uficiente vem na **S**aída ($p$); **N**ecessária vem **N**o destino ($q$): $\\text{Suficiente} \\to \\text{Necessária}$."
+  },
+  {
+    "id": "fc-log-03",
+    "subject": "Raciocínio Lógico",
+    "topic": "Equivalências da Condicional",
+    "front": "Quais são as **duas equivalências lógicas** mais cobradas para a condicional $p \\to q$?",
+    "back": "1. **Contrapositiva (inverte e nega tudo):**\n   $$p \\to q \\equiv \\neg q \\to \\neg p$$\n   *Ex.: \"Se estudo, passo\" $\\equiv$ \"Se não passo, não estudei.\"*\n2. **Disjunção — Regra do NEYMAR (nega a 1ª, troca `→` por `OU`, mantém a 2ª):**\n   $$p \\to q \\equiv \\neg p \\lor q$$\n   *Ex.: \"Se estudo, passo\" $\\equiv$ \"Não estudo OU passo.\"*\n\n**Pegadinha FAT:** $p \\to q$ **NÃO** é equivalente a $q \\to p$ nem a $\\neg p \\to \\neg q$!",
+    "mnemonic": "**Equivalências do Se...então:** **Contrapositiva** (volta negando) e **NEYMAR** (**NE**ga a 1ª, **Y/OU**, **MA**ntém a 2ª)!"
+  },
+  {
+    "id": "fc-log-04",
+    "subject": "Raciocínio Lógico",
+    "topic": "Negação da Condicional",
+    "front": "Como negar corretamente uma proposição condicional $p \\to q$?",
+    "back": "Para negar \"Se $p$, então $q$\", mostramos o único caso em que ela é falsa ($V \\to F$):\n\n$$\\neg(p \\to q) \\equiv p \\land \\neg q$$\n\n**Exemplo:** Negação de *\"Se chover, então fico em casa\"*:\n→ ***\"Chove E não fico em casa.\"***\n\n**Pegadinha mortal da FATEC:** a negação de um \"Se...então\" **NUNCA** é outro \"Se...então\"! Ela vira um **E**!",
+    "mnemonic": "Regra do **MANÉ**: **MA**ntém a 1ª, troca por **E**, **NE**ga a 2ª!"
+  },
+  {
+    "id": "fc-log-05",
+    "subject": "Raciocínio Lógico",
+    "topic": "Leis de De Morgan",
+    "front": "Como negar conjunções (**E**) e disjunções (**OU**) pelas **Leis de De Morgan**?",
+    "back": "Nega ambas as proposições simples e **inverte o conectivo** ($\\land \\leftrightarrow \\lor$):\n\n1. **Negação do E:** $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$\n   *Ex.: Negar \"Estudo e trabalho\" $\\to$ \"Não estudo OU não trabalho.\"*\n2. **Negação do OU:** $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$\n   *Ex.: Negar \"Vou de carro ou de metrô\" $\\to$ \"Não vou de carro E não vou de metrô.\"*",
+    "mnemonic": "**De Morgan:** distribui o `NÃO` nas duas partes e **vira o conectivo de ponta-cabeça** ($\\land \\leftrightarrow \\lor$)!"
+  },
+  {
+    "id": "fc-log-06",
+    "subject": "Raciocínio Lógico",
+    "topic": "Negação de Quantificadores",
+    "front": "Como negar proposições com os quantificadores **TODO**, **NENHUM** e **ALGUM**?",
+    "back": "| Proposição Original | Negação Lógica Equivalente |\n| :--- | :--- |\n| **Todo** A é B | **Algum** A **não** é B *(ou \"Pelo menos um / Existe A que não é B\")* |\n| **Nenhum** A é B | **Algum** A é B *(ou \"Existe pelo menos um A que é B\")* |\n| **Algum** A é B | **Nenhum** A é B *(ou \"Todo A não é B\")* |\n| **Algum** A não é B | **Todo** A é B |\n\n**Pegadinha FAT:** a negação de *\"Todo político é honesto\"* **NÃO** é *\"Nenhum político é honesto\"*, e sim *\"Algum político não é honesto\"*!",
+    "mnemonic": "Para negar **TODO**, use **PEA + NÃO** (**P**elo menos um / **E**xiste / **A**lgum + **NÃO**)! **Todo** nunca vira **Nenhum**!"
+  },
+  {
+    "id": "fc-log-07",
+    "subject": "Raciocínio Lógico",
+    "topic": "Diagramas Lógicos (Silogismos)",
+    "front": "Como representar **\"Todo A é B\"**, **\"Nenhum A é B\"** e **\"Algum A é B\"** em diagramas, e qual é o erro clássico?",
+    "back": "- **Todo A é B:** círculo $A$ inteiramente **dentro** de $B$ ($A \\subseteq B$). Atenção: podem sobrar elementos de $B$ fora de $A$ (e $A$ pode até ser igual a $B$).\n- **Nenhum A é B:** círculos $A$ e $B$ **disjuntos** (sem interseção).\n- **Algum A é B:** existe pelo menos um elemento na **interseção** $A \\cap B$ (não impede que todo A seja B!).\n\n**Erro clássico:** de *\"Todo A é B\"*, concluir que *\"Todo B é A\"* — **FALSO!** Apenas conclui-se que *\"Quem não é B, não é A\"*.",
+    "mnemonic": "\"Todo cachorro é mamífero\" → **cachorro** dentro de **mamífero**. Nem todo mamífero é cachorro!"
+  },
+  {
+    "id": "fc-log-08",
+    "subject": "Raciocínio Lógico",
+    "topic": "Bicondicional",
+    "front": "Qual é a **equivalência** e qual é a **negação** da bicondicional $p \\leftrightarrow q$?",
+    "back": "- **Equivalência fundamental:** ida e volta simultâneas:\n  $$p \\leftrightarrow q \\equiv (p \\to q) \\land (q \\to p)$$\n- **Negação da bicondicional:** como $p \\leftrightarrow q$ é V para valores iguais, sua negação é V para valores **diferentes** — ou seja, a **disjunção exclusiva**:\n  $$\\neg(p \\leftrightarrow q) \\equiv p \\veebar q \\equiv (p \\land \\neg q) \\lor (\\neg p \\land q)$$\n  Também equivale a negar apenas **uma** das pontas: $(\\neg p \\leftrightarrow q)$ ou $(p \\leftrightarrow \\neg q)$.",
+    "mnemonic": "**Se e somente se** (`↔`) e **Ou...ou exclusivo** (`⊻`) são exatamente a **negação um do outro**!"
+  },
+  {
+    "id": "fc-log-09",
+    "subject": "Raciocínio Lógico",
+    "topic": "Tautologia, Contradição e Contingência",
+    "front": "Defina **Tautologia**, **Contradição** e **Contingência** na lógica proposicional.",
+    "back": "- **Tautologia:** proposição composta cuja última coluna da tabela-verdade é **SEMPRE VERDADEIRA** (ex.: $p \\lor \\neg p$, \"chove ou não chove\").\n- **Contradição:** proposição composta **SEMPRE FALSA** em todas as linhas (ex.: $p \\land \\neg p$, \"chove e não chove\").\n- **Contingência:** proposição que apresenta **pelo menos um V e um F** na tabela-verdade (depende dos valores de entrada).",
+    "mnemonic": "**T**autologia = **T**udo V; **C**ontradição = **C**ompletamente F; Contingência = mistura V e F."
+  },
+  {
+    "id": "fc-log-10",
+    "subject": "Raciocínio Lógico",
+    "topic": "Conjuntos e Diagramas de Venn",
+    "front": "Qual é a estratégia infalível para resolver problemas de **conjuntos com 2 ou 3 círculos** na FATEC?",
+    "back": "1. **Sempre comece preenchendo de dentro para fora**: coloque primeiro a **interseção central** ($A \\cap B \\cap C$).\n2. Depois preencha as interseções duplas **subtraindo a central**!\n3. Depois preencha os valores exclusivos de cada conjunto **subtraindo as interseções já colocadas**.\n4. Não esqueça quem está **fora dos círculos** (\"nenhum dos dois/três\")!\n\n**Fórmula para 2 conjuntos:**\n$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$",
+    "mnemonic": "Regra do **miolo primeiro**: preencha a interseção central e vá **subtraindo** rumo às bordas!"
+  },
+  {
+    "id": "fc-log-11",
+    "subject": "Raciocínio Lógico",
+    "topic": "Princípio da Casa dos Pombos",
+    "front": "Como resolver questões de **\"número mínimo para ter certeza absoluta\"** (Princípio da Casa dos Pombos / Azar Máximo)?",
+    "back": "Imagine o **PIOR CENÁRIO POSSÍVEL** (você tem o máximo de azar e evita o objetivo até o último instante) e depois **some $+1$**!\n\n**Exemplo clássico:** urna com 5 bolas azuis, 6 verdes e 4 vermelhas. Quantas retirar no escuro para **garantir 2 da mesma cor**?\n- Pior caso: tira 1 azul + 1 verde + 1 vermelha = 3 bolas (todas diferentes).\n- A próxima bola ($+1$) **obrigatoriamente** repete uma cor! Resposta: **$3 + 1 = 4$ bolas**.",
+    "mnemonic": "**Lei de Murphy (Azar Máximo) + 1!** Nunca conte com a sorte; esgote todas as falhas possíveis e adicione 1."
+  },
+  {
+    "id": "fc-log-12",
+    "subject": "Raciocínio Lógico",
+    "topic": "Argumentação Lógica e Falácias",
+    "front": "Quais são as duas deduções válidas da condicional (**Modus Ponens** e **Modus Tollens**) e as duas **falácias** clássicas?",
+    "back": "Dada a premissa verdadeira $p \\to q$:\n- **Válidas:**\n  - **Modus Ponens:** afirma $p \\implies$ conclui **$q$**.\n  - **Modus Tollens:** nega $q$ ($\\neg q$) $\\implies$ conclui **$\\neg p$**.\n- **Falácias (INVÁLIDAS!):**\n  - Afirmar $q$ **NÃO** garante $p$!\n  - Negar $p$ ($\\neg p$) **NÃO** garante $\\neg q$!\n\n*Ex.: \"Se chove, a rua molha.\" A rua está molhada ($q$) $\\nRightarrow$ choveu ($p$) — pode ser caminhão-pipa!*",
+    "mnemonic": "No $p \\to q$: **anda pra frente afirmando** ($p \\vdash q$) ou **volta pra trás negando** ($\\neg q \\vdash \\neg p$). O resto é cilada!"
+  },
+  {
+    "id": "fc-log-13",
+    "subject": "Raciocínio Lógico",
+    "topic": "Verdades e Mentiras",
+    "front": "Qual é o atalho mais rápido para resolver enigmas de **Verdades e Mentiras** (quem é o culpado / quem mente)?",
+    "back": "1. **Procure duas falas em contradição direta** (ex.: Ana diz *\"Foi Bruno\"*; Bruno diz *\"Não fui eu\"*). Obrigatoriamente **uma é V e a outra é F**!\n2. Se o enunciado diz que **apenas 1 fala a verdade** (ou apenas 1 mente), você imediatamente descobre o valor lógico de **todos os outros personagens** fora do par contraditório!\n3. Se não houver contradição explícita, **teste hipóteses** assumindo cada suspeito como culpado e conte quantas falas ficam V/F.",
+    "mnemonic": "**Contradição = 1 V + 1 F garantidos** dentro da dupla — mata o resto dos suspeitos na hora!"
+  },
+  {
+    "id": "fc-log-14",
+    "subject": "Raciocínio Lógico",
+    "topic": "Sequências e Ciclos Periódicos",
+    "front": "Como encontrar rapidamente o **2026º termo** de uma sequência periódica (letras, dias da semana ou símbolos)?",
+    "back": "1. Descubra o **tamanho do ciclo ($k$)** (quantos termos até repetir).\n2. Divida a posição pedida $n$ por $k$ e olhe **apenas para o RESTO $r$**:\n   - Se $r = 1$: 1º termo do ciclo;\n   - Se $r = 2$: 2º termo do ciclo;\n   - ...\n   - Se **$r = 0$** (divisão exata): **ÚLTIMO termo** do ciclo!\n\n**Exemplo:** palavra `FATEC` (ciclo $k=5$). 2026ª letra: $2026 \\div 5$ deixa resto $1 \\implies$ letra **`F`**.",
+    "mnemonic": "**Resto manda!** E se o resto for **zero**, não é erro: é o **último elemento** do ciclo!"
+  },
+  {
+    "id": "fc-log-15",
+    "subject": "Raciocínio Lógico",
+    "topic": "Associação Lógica e Ordenação",
+    "front": "Qual é a técnica ideal para resolver questões de **associação lógica** (pessoas × profissões × cidades) sem se perder?",
+    "back": "1. Monte uma **grade/matriz cruzada** (linhas = pessoas; colunas = atributos).\n2. Marque **`S` (Sim)** para certezas positivas e **`X` (Não)** para exclusões.\n3. **Regra de ouro:** sempre que marcar um **`S`**, preencha imediatamente com **`X`** o restante da mesma linha e da mesma coluna daquele grupo!\n4. Releia pistas indiretas (*\"quem mora em Santos não é médico\"*): se você já sabe quem é o médico, marque `X` em Santos para ele.",
+    "mnemonic": "Marcou um **`S`**? Passa o rodo com **`X`** na linha inteira e na coluna inteira!"
+  },
+  {
+    "id": "fc-log-16",
+    "subject": "Raciocínio Lógico",
+    "topic": "Equivalências e Leitura Lógica",
+    "front": "Qual é a diferença entre **`OU` inclusivo** e **`OU` exclusivo**, e como interpretar **\"não é verdade que nenhum...\"**?",
+    "back": "- **`OU` inclusivo ($p \\lor q$)**: aceita $p$, $q$ ou **ambos** (padrão da lógica quando o texto diz apenas \"ou\").\n- **`OU` exclusivo ($p \\veebar q$)**: exige **exatamente um** (usado em *\"ou... ou...\"* quando há mútua exclusão).\n- **Dupla negação com quantificador:** *\"Não é verdade que nenhum aluno estudou\"* = negação de *\"Nenhum aluno estudou\"* $\\equiv$ ***\"Pelo menos um aluno estudou\"*** (e NÃO \"todos estudaram\"!).",
+    "mnemonic": "**\"Não é verdade que nenhum\"** = **\"Pelo menos um\"** (cuidado para não pular direto pra \"todos\"!)."
+  },
+  {
+    "id": "fc-mul-01",
+    "subject": "Multidisciplinar",
+    "topic": "Matrizes Energética e Elétrica",
+    "front": "Qual é a diferença entre **Matriz Energética** e **Matriz Elétrica**, e qual o destaque do Brasil?",
+    "back": "- **Matriz Energética:** TODA energia usada no país (transportes, indústria, residências, eletricidade). No **mundo**, ~80% é não renovável (petróleo, carvão, gás); no **Brasil**, cerca de **45% a 50% é renovável** (biomassa da cana, hidráulica, eólica, solar).\n- **Matriz Elétrica:** energia usada apenas para gerar **eletricidade**. No **Brasil**, cerca de **85% a 90% é renovável**, liderada por **hidrelétricas**, com forte expansão de **eólica** (Nordeste) e **solar**.",
+    "mnemonic": "**Elétrica** = só tomada (~88% renovável no BR); **Energética** = tomada + combustíveis de carros/caminhões (~48% renovável no BR)."
+  },
+  {
+    "id": "fc-mul-02",
+    "subject": "Multidisciplinar",
+    "topic": "Sustentabilidade e ESG",
+    "front": "O que é **Desenvolvimento Sustentável**, o **Tripé da Sustentabilidade** e a sigla **ESG**?",
+    "back": "- **Desenvolvimento Sustentável** (Relatório Brundtland, 1987): suprir as necessidades da geração atual **sem comprometer** a capacidade das gerações futuras.\n- **Tripé da Sustentabilidade (Triple Bottom Line):** equilíbrio entre **Ambiental** (planeta), **Social** (pessoas) e **Econômico** (lucro viável).\n- **ESG (*Environmental, Social and Governance*):** critérios ambientais, sociais e de governança corporativa usados para avaliar a responsabilidade e o risco de empresas e investimentos.",
+    "mnemonic": "Tripé **3 Ps**: **P**lanet (Ambiental), **P**eople (Social), **P**rofit (Econômico). **ESG** adiciona **G**overnança (ética e transparência)."
+  },
+  {
+    "id": "fc-mul-03",
+    "subject": "Multidisciplinar",
+    "topic": "Economia Circular e Resíduos Sólidos",
+    "front": "Qual é a diferença entre **Economia Linear** e **Economia Circular**, e o que é **Logística Reversa**?",
+    "back": "- **Economia Linear:** modelo tradicional *extrair → produzir → consumir → descartar* (gera lixo e escassez).\n- **Economia Circular:** elimina o conceito de lixo ao manter materiais em uso pelo maior tempo possível (ecodesign, reutilização, reparo, remanufatura, reciclagem).\n- **Logística Reversa** (PNRS — Lei 12.305/2010): instrumento de responsabilidade compartilhada que obriga fabricantes/comerciantes a recolher produtos pós-consumo (pilhas, baterias, eletrônicos, pneus, embalagens de agrotóxicos) para destinação ambientalmente correta.",
+    "mnemonic": "Os **5 Rs**: **R**epensar, **R**ecusar, **R**eduzir, **R**eutilizar, **R**eciclar (reciclar é o ÚLTIMO passo, não o primeiro!)."
+  },
+  {
+    "id": "fc-mul-04",
+    "subject": "Multidisciplinar",
+    "topic": "Mudanças Climáticas",
+    "front": "Qual é a diferença entre **Efeito Estufa** e **Aquecimento Global**, e quais são os principais gases do efeito estufa (GEE)?",
+    "back": "- **Efeito Estufa:** fenômeno **NATURAL e essencial** à vida (mantém a temperatura média da Terra em ~15 °C; sem ele, seria ~-18 °C).\n- **Aquecimento Global:** **intensificação antrópica** do efeito estufa pelo excesso de GEE desde a Revolução Industrial.\n- **Principais GEE:** Dióxido de carbono ($\\text{CO}_2$ — queima de fósseis e desmatamento), Metano ($\\text{CH}_4$ — pecuária/aterros, maior potencial de aquecimento por molécula), Óxido nitroso ($\\text{N}_2\\text{O}$) e vapor d'água.\n- **Acordo de Paris (2015):** meta de conter o aquecimento bem abaixo de $2^\\circ\\text{C}$ (buscando $1{,}5^\\circ\\text{C}$).",
+    "mnemonic": "**Pegadinha FAT:** jamais diga que o \"efeito estufa é um problema ambiental\" — o problema é a **intensificação** dele! E o buraco na camada de ozônio (CFCs) é OUTRO fenômeno!"
+  },
+  {
+    "id": "fc-mul-05",
+    "subject": "Multidisciplinar",
+    "topic": "Recursos Hídricos e Água Virtual",
+    "front": "O que é **Pegada Hídrica / Água Virtual** e qual setor consome mais água doce no mundo e no Brasil?",
+    "back": "- **Água Virtual (Pegada Hídrica):** volume total de água doce usado **indiretamente** ao longo de toda a cadeia produtiva de um bem (ex.: ~15.000 L para 1 kg de carne bovina; ~2.500 L para uma camiseta de algodão).\n- **Consumo mundial e brasileiro de água doce:**\n  1. **Agropecuária (irrigação):** ~70%;\n  2. **Indústria:** ~20%;\n  3. **Uso doméstico/urbano:** ~10%.\n- Embora o Brasil detenha ~12% da água doce superficial do planeta, sua distribuição é **desigual** (~70–80% na Bacia Amazônica, onde há menor população).",
+    "mnemonic": "Regra **70-20-10**: **70%** campo, **20%** fábrica, **10%** casa!"
+  },
+  {
+    "id": "fc-mul-06",
+    "subject": "Multidisciplinar",
+    "topic": "Agenda 2030 e ODS da ONU",
+    "front": "O que são os **ODS** (Objetivos de Desenvolvimento Sustentável) da ONU?",
+    "back": "São **17 objetivos globais** (com 169 metas) estabelecidos pela ONU em 2015 na **Agenda 2030** para erradicar a pobreza, proteger o planeta e garantir paz e prosperidade.\n\n**Mais citados em provas FATEC:**\n- ODS 1 e 2: Erradicação da Pobreza e Fome Zero;\n- ODS 4: Educação de Qualidade;\n- ODS 6 e 7: Água Potável/Saneamento e Energia Limpa;\n- ODS 8 e 9: Trabalho Decente e Inovação/Infraestrutura;\n- ODS 11, 12 e 13: Cidades Sustentáveis, Consumo Responsável e Ação contra a Mudança do Clima.",
+    "mnemonic": "**Agenda 2030 = 17 ODS** integrando dimensão social, econômica e ambiental — cobrada frequentemente em gráficos e textos multidisciplinares!"
+  },
+  {
+    "id": "fc-mul-07",
+    "subject": "Multidisciplinar",
+    "topic": "Indústria 4.0",
+    "front": "Quais são os **pilares tecnológicos da Indústria 4.0** (4ª Revolução Industrial)?",
+    "back": "Fusão entre os mundos **físico, digital e biológico**, caracterizada por fábricas inteligentes e hiperconectadas:\n- **IoT (Internet das Coisas):** sensores e máquinas conectados trocando dados em tempo real;\n- **Big Data & Analytics:** análise massiva de dados para decisão preditiva;\n- **Inteligência Artificial e Machine Learning:** sistemas que aprendem padrões;\n- **Computação em Nuvem (*Cloud*):** processamento e armazenamento remotos;\n- **Manufatura Aditiva (Impressão 3D)**, **Robótica Autônoma** e **Gêmeos Digitais (*Digital Twins*)**.",
+    "mnemonic": "1ª = Vapor; 2ª = Eletricidade/Fordismo; 3ª = Eletrônica/TI; **4ª = IA + IoT + Big Data + Nuvem**!"
+  },
+  {
+    "id": "fc-mul-08",
+    "subject": "Multidisciplinar",
+    "topic": "LGPD e Privacidade Digital",
+    "front": "O que determina a **LGPD** (Lei 13.709/2018) e o que são **dados pessoais sensíveis**?",
+    "back": "- **LGPD (Lei Geral de Proteção de Dados):** regulamenta coleta, armazenamento, tratamento e compartilhamento de dados pessoais por empresas e órgãos públicos no Brasil, fiscalizada pela **ANPD**.\n- **Princípios-chave:** finalidade, adequação, necessidade, transparência, segurança e **consentimento** do titular (que tem direito a acesso, correção e exclusão).\n- **Dados Pessoais Sensíveis** (proteção reforçada contra discriminação): origem racial/étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, dado genético ou **biométrico**.",
+    "mnemonic": "Se o dado pode gerar **discriminação** (saúde, religião, política, raça, biometria) = **Dado Sensível**!"
+  },
+  {
+    "id": "fc-mul-09",
+    "subject": "Multidisciplinar",
+    "topic": "Segurança Cibernética",
+    "front": "Diferencie **Phishing**, **Ransomware**, **Engenharia Social** e **Autenticação em Dois Fatores (2FA)**.",
+    "back": "- **Engenharia Social:** manipulação psicológica para levar a vítima a revelar senhas ou dados.\n- **Phishing:** isca digital (e-mail, SMS, site falso) que imita bancos/órgãos oficiais para roubar credenciais.\n- **Ransomware:** malware que **criptografa** os arquivos da vítima e exige pagamento de **resgate** (*ransom*) para devolvê-los.\n- **2FA (Autenticação em Dois Fatores):** exige 2 provas independentes (ex.: senha + código temporário no celular) para proteger contas.",
+    "mnemonic": "**Phish**ing = pescar dados com isca falsa; **Ransom**ware = sequestro digital com resgate!"
+  },
+  {
+    "id": "fc-mul-10",
+    "subject": "Multidisciplinar",
+    "topic": "Ética em IA e Desinformação",
+    "front": "O que são **viés algorítmico**, **bolhas de filtro** e **deepfakes**?",
+    "back": "- **Viés Algorítmico:** quando um sistema de IA reproduz ou amplifica preconceitos históricos (raciais, de gênero, socioeconômicos) presentes nos **dados de treinamento**.\n- **Bolhas de Filtro / Câmaras de Eco:** algoritmos de recomendação exibem apenas conteúdos alinhados às crenças do usuário para maximizar engajamento, reforçando a polarização.\n- **Deepfakes:** áudios, imagens ou vídeos sintéticos hiper-realistas gerados por IA, capazes de impulsionar desinformação e golpes.",
+    "mnemonic": "Algoritmo NÃO é neutro: **dados enviesados → decisões enviesadas** (*garbage in, garbage out*)."
+  },
+  {
+    "id": "fc-mul-11",
+    "subject": "Multidisciplinar",
+    "topic": "Cidadania e Constituição de 1988",
+    "front": "Por que a **Constituição de 1988** é chamada de **Constituição Cidadã** e quais são os 3 princípios do **SUS**?",
+    "back": "- Promulgada após a redemocratização (1988), ampliou direitos civis, políticos (voto aos analfabetos e facultativo aos 16 anos) e sociais (educação, saúde, trabalho, moradia), além de criminalizar o racismo (inafiançável e imprescritível).\n- **Princípios doutrinários do SUS (Art. 196):**\n  1. **Universalidade:** saúde é direito de **todos**;\n  2. **Integralidade:** atendimento completo (prevenção até alta complexidade);\n  3. **Equidade:** tratar desigualmente os desiguais, priorizando quem mais precisa.",
+    "mnemonic": "SUS = **U-I-E** (**U**niversal, **I**ntegral, **E**quitativo). Equidade ≠ Igualdade cega!"
+  },
+  {
+    "id": "fc-mul-12",
+    "subject": "Multidisciplinar",
+    "topic": "Leitura Crítica de Dados e Gráficos",
+    "front": "Quais são as **3 pegadinhas clássicas** na interpretação de gráficos e tabelas na prova Multidisciplinar da FATEC?",
+    "back": "1. **Valor absoluto vs. Taxa/Percentual:** um país com mais casos absolutos pode ter **taxa por 100 mil habitantes** menor que outro menor.\n2. **Correlação ≠ Causalidade:** duas variáveis crescerem juntas no gráfico não prova que uma causou a outra.\n3. **Eixo truncado e unidades:** sempre cheque a legenda, a unidade (milhares, milhões, %, bilhões) e se o eixo $y$ começa no zero — um eixo cortado exagera visualmente a diferença!",
+    "mnemonic": "Antes de ler as alternativas de qualquer gráfico, cheque **T-E-L**: **T**ítulo, **E**ixos (unidades!) e **L**egenda!"
+  },
+  {
+    "id": "fc-mul-13",
+    "subject": "Multidisciplinar",
+    "topic": "Mundo do Trabalho Contemporâneo",
+    "front": "O que caracteriza a **Uberização (*Gig Economy*)** e qual a diferença entre **Hard Skills** e **Soft Skills**?",
+    "back": "- **Uberização / Economia de Plataformas:** intermediação digital de trabalho sob demanda, com flexibilidade de horários, porém frequentemente associada à **precarização**, ausência de vínculo CLT, jornadas extensas e gestão por algoritmos.\n- **Hard Skills:** competências técnicas mensuráveis (programação, inglês, Excel, cálculo).\n- **Soft Skills:** competências socioemocionais e comportamentais (comunicação, trabalho em equipe, empatia, pensamento crítico, adaptabilidade).",
+    "mnemonic": "**Hard** = ferramenta/técnica; **Soft** = relacionamento/comportamento. A FATEC valoriza ambos!"
+  },
+  {
+    "id": "fc-mul-14",
+    "subject": "Multidisciplinar",
+    "topic": "Cidades Inteligentes e Mobilidade",
+    "front": "O que define uma **Cidade Inteligente (*Smart City*)** e o conceito de **Mobilidade Urbana Sustentável**?",
+    "back": "- **Cidade Inteligente:** usa tecnologia, dados e inovação aliadas à participação cidadã para melhorar serviços públicos (energia, saneamento, segurança, transporte) com sustentabilidade e inclusão.\n- **Mobilidade Urbana Sustentável:** prioriza **pessoas** em vez de carros individuais, seguindo a pirâmide invertida: 1º pedestres e ciclistas (modais ativos), 2º transporte público coletivo de qualidade (metrô, BRT, ônibus elétricos), e só por último automóveis particulares.",
+    "mnemonic": "Smart City de verdade não é só ter Wi-Fi: é **tecnologia a serviço da qualidade de vida e da inclusão**!"
+  },
+  {
+    "id": "fc-mul-15",
+    "subject": "Multidisciplinar",
+    "topic": "Transição Energética",
+    "front": "O que é **Hidrogênio Verde** e como funcionam os **Créditos de Carbono**?",
+    "back": "- **Hidrogênio Verde ($\\text{H}_2\\text{V}$):** gás hidrogênio produzido pela **eletrólise da água** usando exclusivamente **energia renovável** (solar/eólica), sem emitir $\\text{CO}_2$. O Brasil tem enorme potencial competitivo por sua matriz limpa.\n- **Crédito de Carbono:** certificado equivalente a **1 tonelada de $\\text{CO}_2$ equivalente** que deixou de ser emitida ou foi removida da atmosfera (ex.: reflorestamento), podendo ser negociado no mercado para compensação climática.",
+    "mnemonic": "**1 Crédito de Carbono = 1 tonelada de $\\text{CO}_2$** evitada/capturada; **$\\text{H}_2$ Verde** = água + energia limpa!"
+  },
+  {
+    "id": "fc-mul-16",
+    "subject": "Multidisciplinar",
+    "topic": "Método Científico e Ciência",
+    "front": "Quais são as etapas fundamentais do **Método Científico** e para que serve o **grupo controle**?",
+    "back": "1. **Observação** e formulação de problema;\n2. **Hipótese** (explicação testável);\n3. **Experimentação controlada** e coleta de dados;\n4. **Análise dos resultados** e conclusão (confirma ou refuta a hipótese);\n5. **Revisão por pares** e reprodutibilidade.\n\n- **Grupo Controle:** grupo que **não recebe** a variável testada (ex.: recebe placebo em testes de remédios), servindo de **padrão de comparação** para provar se o efeito ocorreu realmente pelo tratamento.",
+    "mnemonic": "Sem **grupo controle**, não há comparação! E na ciência, **uma hipótese precisa ser testável e falseável**."
+  },
+  {
+    "id": "fc-ing-01",
+    "subject": "Inglês",
+    "topic": "Falsos Cognatos (Top 1)",
+    "front": "Qual é o significado REAL destes 6 falsos cognatos campeões na FATEC: **`actually`**, **`pretend`**, **`push`**, **`parents`**, **`intend`** e **`attend`**?",
+    "back": "- **`actually`** = **na verdade / de fato** *(atualmente = currently / nowadays)*;\n- **`pretend`** = **fingir** *(pretender = intend)*;\n- **`push`** = **empurrar** *(puxar = pull)*;\n- **`parents`** = **pais (pai e mãe)** *(parentes = relatives)*;\n- **`intend`** = **pretender / tencionar** *(entender = understand)*;\n- **`attend`** = **frequentar / comparecer a** *(atender = assist / answer)*.",
+    "mnemonic": "**PUSH** = em**PU**rrar; **PULL** = **PU**xar! E **`actually`** quase sempre cai em questão de interpretação!"
+  },
+  {
+    "id": "fc-ing-02",
+    "subject": "Inglês",
+    "topic": "Falsos Cognatos (Top 2)",
+    "front": "Traduza corretamente os falsos cognatos: **`realize`**, **`eventually`**, **`resume`**, **`data`**, **`policy`**, **`comprehensive`** e **`library`**.",
+    "back": "- **`realize`** = **perceber / dar-se conta** *(realizar = accomplish / carry out)*;\n- **`eventually`** = **finalmente / por fim / com o tempo** *(eventualmente = occasionally)*;\n- **`resume`** = **retomar / recomeçar** *(resumir = summarize)*;\n- **`data`** = **dados** *(data no calendário = date)*;\n- **`policy`** = **política (diretriz/norma)** ou apólice *(polícia = police)*;\n- **`comprehensive`** = **abrangente / completo** *(compreensivo = understanding)*;\n- **`library`** = **biblioteca** *(livraria = bookstore)*.",
+    "mnemonic": "**`Eventually`** = *no fim das contas* (vai acontecer!); **`comprehensive`** = *completo/amplo*!"
+  },
+  {
+    "id": "fc-ing-03",
+    "subject": "Inglês",
+    "topic": "Falsos Cognatos (Top 3)",
+    "front": "Qual a diferença entre **`sensible`** e **`sensitive`**, e o que significam **`support`**, **`argument`**, **`novel`**, **`tax`** e **`mayor`**?",
+    "back": "- **`sensible`** = **sensato / razoável** vs. **`sensitive`** = **sensível**;\n- **`support`** = **apoiar / sustentar** *(suportar/tolerar = stand / bear)*;\n- **`argument`** = **discussão / briga** (ou argumento lógico);\n- **`novel`** = **romance (livro)** *(novela de TV = soap opera)*;\n- **`tax`** = **imposto** *(taxa/tarifa = fee / rate)*;\n- **`mayor`** = **prefeito(a)** *(maior = bigger / major)*.",
+    "mnemonic": "**Sensible** tem **B** de **B**om senso; **Sensitive** = emotivo/sensível!"
+  },
+  {
+    "id": "fc-ing-04",
+    "subject": "Inglês",
+    "topic": "Conectivos de Contraste e Concessão",
+    "front": "Traduza os principais conectivos de **contraste/concessão** em inglês (campeões na FATEC!):",
+    "back": "- **`however` / `nevertheless` / `nonetheless` / `yet`**: **contudo / no entanto / porém**;\n- **`although` / `though` / `even though`**: **embora / ainda que** (+ sujeito e verbo);\n- **`despite` / `in spite of`**: **apesar de** (+ substantivo ou verbo com `-ing`);\n- **`whereas` / `while`**: **enquanto / ao passo que** (contraste entre duas situações);\n- **`still`**: **ainda assim** (no início de frase, seguido de vírgula!).",
+    "mnemonic": "Viu **`yet`** ou **`still`** no começo da frase? É **\"contudo / ainda assim\"** (contraste), não \"ainda\"!"
+  },
+  {
+    "id": "fc-ing-05",
+    "subject": "Inglês",
+    "topic": "Conectivos de Causa, Consequência e Adição",
+    "front": "Agrupe o sentido dos conectivos: **`therefore`**, **`thus`**, **`hence`**, **`furthermore`**, **`moreover`**, **`due to`**, **`since`** e **`so that`**.",
+    "back": "- **Conclusão / Consequência (= portanto / logo):** `therefore`, `thus`, `hence`, `consequently`, `as a result`.\n- **Adição (= além disso):** `furthermore`, `moreover`, `besides`, `in addition`.\n- **Causa (= porque / devido a):** `due to`, `owing to`, `because of` (+ substantivo); `since` e `as` (= já que/pois, quando não indicam tempo!).\n- **Finalidade (= para que / a fim de que):** `so that`, `in order to`.",
+    "mnemonic": "**There**fore / **Thu**s / **Hen**ce = **PORTANTO**! **Further**more / **More**over = **ALÉM DISSO** (tem \"more\" no nome!)."
+  },
+  {
+    "id": "fc-ing-06",
+    "subject": "Inglês",
+    "topic": "Modal Verbs",
+    "front": "Qual é o sentido exato dos **Modal Verbs** `must`, `mustn't`, `don't have to`, `should`, `may/might` e `can/could`?",
+    "back": "- **`must`**: **obrigação forte** ou **dedução lógica** (*It must be true* = deve ser verdade).\n- **`mustn't`**: **PROIBIÇÃO** (*não deve / é proibido*).\n- **`don't have to` / `needn't`**: **falta de obrigação** (*não precisa* — pegadinha clássica vs. `mustn't`!).\n- **`should` / `ought to`**: **conselho / recomendação** (*deveria*).\n- **`may` / `might`**: **possibilidade** (*pode ser que* — `might` mais incerta) ou permissão formal.\n- **`can` / `could`**: habilidade, possibilidade ou pedido.",
+    "mnemonic": "**`Mustn't`** = PROIBIDO; **`Don't have to`** = NÃO PRECISA (opcional)!"
+  },
+  {
+    "id": "fc-ing-07",
+    "subject": "Inglês",
+    "topic": "Tempos Verbais — Present Perfect",
+    "front": "Como interpretar o **Present Perfect** (`have/has + particípio`) em textos da FATEC?",
+    "back": "O Present Perfect **conecta o passado ao presente** (NUNCA traz data encerrada como *yesterday* ou *in 2010*):\n1. Ação que **começou no passado e continua** (*She has worked here since 2020* = trabalha desde 2020);\n2. Ação passada em **tempo indeterminado** com reflexo no presente (*AI has transformed jobs* = a IA tem transformado / transformou).\n\n**Marcadores típicos:** `since` (desde), `for` (há/por), `already` (já), `yet` (ainda/já), `just` (acabar de), `ever` (alguma vez), `recently`.",
+    "mnemonic": "**`Have/Has + V3`** = ponte Passado → Presente! Se aparecer `yesterday` ou `last year`, o tempo obrigatório é **Simple Past**."
+  },
+  {
+    "id": "fc-ing-08",
+    "subject": "Inglês",
+    "topic": "Voz Passiva em Inglês",
+    "front": "Como reconhecer e traduzir rapidamente a **Passive Voice** em artigos científicos da FATEC?",
+    "back": "Estrutura fixa: **verbo `to be` (em qualquer tempo) + Past Participle (V3)** (+ opcional `by` = por):\n- *is / are done* = é / são feito(s) (presente)\n- *was / were done* = foi / foram feito(s) (passado)\n- *has / have been done* = tem sido / foi feito\n- *will be done* / *can be done* = será feito / pode ser feito\n- *is being done* = está sendo feito\n\n**Dica FAT:** não confunda o sujeito passivo (quem SOFRE a ação) com o agente!",
+    "mnemonic": "Viu **`BE` + `V3`** (ex.: *were developed*, *has been shown*)? Alguém **sofreu** a ação!"
+  },
+  {
+    "id": "fc-ing-09",
+    "subject": "Inglês",
+    "topic": "Conditionals e Unless",
+    "front": "O que significa **`unless`** e como identificar os tipos de **If-Clauses (Conditionals)**?",
+    "back": "- **`unless`** = **`if ... not`** (**a menos que / salvo se**). *Ex.: Unless we act, temperatures will rise* (= Se não agirmos...).\n- **0 Conditional** (`If + Present, Present`): verdades gerais/científicas.\n- **1st Conditional** (`If + Present, will/can + V`): possibilidade real futura.\n- **2nd Conditional** (`If + Past, would/could + V`): hipótese irreal no presente (*If I had time, I would travel*).\n- **3rd Conditional** (`If + had + V3, would have + V3`): arrependimento/hipótese impossível no passado.",
+    "mnemonic": "**`Unless` = SE NÃO!** E `provided that` / `as long as` = **contanto que / desde que**."
+  },
+  {
+    "id": "fc-ing-10",
+    "subject": "Inglês",
+    "topic": "Referência Pronominal",
+    "front": "Como acertar 100% das questões da FATEC do tipo **\"The pronoun `they/its/which` refers to...\"** e o par **`the former` vs. `the latter`**?",
+    "back": "1. Leia a frase **inteira** anterior e verifique **número (singular/plural)** e **tipo (pessoa vs. coisa)**:\n   - `it / its` → coisa/animal/ideia no **singular**;\n   - `they / them / their` → pessoas ou coisas no **plural**;\n   - `who` → pessoas; `which` → coisas ou a oração anterior inteira; `whose` → posse (\"cujo\").\n2. **Substitua o pronome pela opção candidata** e veja se o sentido lógico permanece intacto!\n3. **`the former`** = **o primeiro** citado (anterior); **`the latter`** = **o segundo/último** citado.",
+    "mnemonic": "**Former** = **F**irst (primeiro); **Latter** = **L**ast (último)!"
+  },
+  {
+    "id": "fc-ing-11",
+    "subject": "Inglês",
+    "topic": "Formação de Palavras (Afixos)",
+    "front": "Como deduzir palavras desconhecidas pelos prefixos **`un-`, `mis-`, `over-`, `under-`** e sufixos **`-less`, `-ful`, `-ly`, `-ness`**?",
+    "back": "- **Prefixos:**\n  - `un- / in- / im- / dis-`: negação/oposto (*unfair*, *disagree*);\n  - `mis-`: errado/mal (*misunderstand* = entender mal, *mislead* = enganar);\n  - `over-`: em excesso (*overuse*, *overestimate*);\n  - `under-`: abaixo/insuficiente (*underestimate*, *underpaid*).\n- **Sufixos:**\n  - `-less`: **sem** (*harmless* = inofensivo, *homeless* = sem-teto);\n  - `-ful`: **cheio de** (*harmful* = prejudicial, *useful* = útil);\n  - `-ly`: advérbio (geralmente `-mente`); `-ness / -ment / -tion`: substantivo.",
+    "mnemonic": "**`-less`** = **menos/sem** (*wireless* = sem fio); **`-ful`** = **full/cheio** (*powerful* = poderoso)!"
+  },
+  {
+    "id": "fc-ing-12",
+    "subject": "Inglês",
+    "topic": "Estratégias de Leitura (Skimming e Scanning)",
+    "front": "Qual é o passo a passo ideal para resolver as **5 questões de Inglês** da FATEC com máxima velocidade e precisão?",
+    "back": "1. **Leia primeiro o título, subtítulo, fonte e as perguntas (em português!)** para saber exatamente o que procurar;\n2. **Skimming:** passagem rápida pelo 1º parágrafo e frases iniciais para captar o tema central;\n3. **Scanning:** busque palavras-chave (nomes próprios, datas, porcentagens, termos da pergunta) no parágrafo exato;\n4. **Desconfie de extremos** nas alternativas (*apenas, nunca, sempre, exclusivamente*) quando o texto usa termos moderados (*may, tend to, some, often*).",
+    "mnemonic": "**Pergunta primeiro, texto depois!** Você já lê o texto com radar ligado no que importa."
+  },
+  {
+    "id": "fc-ing-13",
+    "subject": "Inglês",
+    "topic": "Comparativos e Superlativos",
+    "front": "Quais são os comparativos/superlativos irregulares e a estrutura **`The more..., the more...`**?",
+    "back": "- **Irregulares obrigatórios:**\n  - `good → better → the best` (bom → melhor → o melhor);\n  - `bad → worse → the worst` (ruim → pior → o pior);\n  - `little → less → the least` (pouco → menos → o menos);\n  - `much/many → more → the most` (muito → mais → o mais);\n  - `far → farther/further → the farthest/furthest` (`further` também significa *adicional/mais profundo*!).\n- **Proporção dupla (`The + comp..., the + comp...`):** **Quanto mais..., mais...**\n  *Ex.: The faster you drive, the higher the risk.*",
+    "mnemonic": "**`Further`** em texto acadêmico quase sempre quer dizer **\"adicional / mais aprofundado\"** (*further research*)."
+  },
+  {
+    "id": "fc-ing-14",
+    "subject": "Inglês",
+    "topic": "Phrasal Verbs Essenciais",
+    "front": "O que significam os **8 Phrasal Verbs** mais recorrentes em textos jornalísticos e tecnológicos?",
+    "back": "- **`carry out`**: realizar / conduzir (um estudo/pesquisa);\n- **`find out`**: descobrir;\n- **`figure out`**: entender / decifrar / resolver;\n- **`give up`**: desistir;\n- **`put off`**: adiar (*= postpone*);\n- **`set up`**: montar / configurar / estabelecer;\n- **`turn down`**: recusar (uma oferta) ou abaixar volume;\n- **`come up with`**: bolar / propor / surgir com (uma ideia ou solução).",
+    "mnemonic": "**`Carry out a study`** = realizar uma pesquisa — aparece praticamente todo semestre!"
+  },
+  {
+    "id": "fc-ing-15",
+    "subject": "Inglês",
+    "topic": "Quantifiers",
+    "front": "Qual é a pegadinha de significado entre **`few` / `little`** vs. **`a few` / `a little`**?",
+    "back": "- **Contáveis (plural):** `many` (muitos), `few` / `a few`.\n- **Incontáveis (singular):** `much` (muito), `little` / `a little`.\n\n**Pegadinha de sentido (positivo vs. negativo!):**\n- **`a few` / `a little`** (COM o `a`): sentido **positivo** = **alguns / um pouco** (suficiente).\n- **`few` / `little`** (SEM o `a`): sentido **negativo** = **poucos / quase nenhum** (insuficiente!).\n  *Ex.: Few people know this* = **Quase ninguém** sabe disso!",
+    "mnemonic": "Tem o **`a`** na frente (`a few`, `a little`) = tem **a**lgo (positivo); sem o `a` (`few`, `little`) = **quase nada** (negativo)!"
+  },
+  {
+    "id": "fc-ing-16",
+    "subject": "Inglês",
+    "topic": "Vocabulário Polissêmico de Prova",
+    "front": "Qual é o sentido frequente em textos da FATEC para: **`issue`**, **`likely`**, **`account for`**, **`address`**, **`lack`** e **`rather`**?",
+    "back": "- **`issue`**: problema, questão ou edição (de revista);\n- **`likely`** (adjetivo): **provável** (*unlikely* = improvável — NÃO tem nada a ver com gostar!);\n- **`account for`**: **responder por / representar** (% em gráficos!) ou explicar;\n- **`address`** (verbo): **abordar / enfrentar / tratar de** (um problema);\n- **`lack`**: **falta / carência** (ou verbo *faltar*);\n- **`rather than`**: **em vez de**.",
+    "mnemonic": "Em gráficos em inglês, **`accounts for 30%`** = **\"representa 30%\"**! E **`be likely to`** = **\"ser provável que\"**!"
+  },
+  {
+    "id": "fc-fis-01",
+    "subject": "Física",
+    "topic": "Cinemática — MU e Velocidade Média",
+    "front": "Quais são a fórmula da **velocidade média**, a **equação horária do MU** e a conversão entre $\\text{km/h}$ e $\\text{m/s}$?",
+    "back": "- **Velocidade média:** $v_m = \\frac{\\Delta s}{\\Delta t}$\n- **Movimento Uniforme ($v = \\text{constante}$, $a = 0$):** $s = s_0 + v \\cdot t$\n- **Conversão:**\n  $$\\text{km/h} \\xrightarrow{\\div 3{,}6} \\text{m/s} \\qquad \\text{e} \\qquad \\text{m/s} \\xrightarrow{\\times 3{,}6} \\text{km/h}$$\n\n**Pegadinha FAT:** em trajetos com metades de **distância igual** e velocidades $v_1, v_2$, a velocidade média NÃO é $\\frac{v_1+v_2}{2}$, mas sim a **média harmônica**: $v_m = \\frac{2 v_1 v_2}{v_1 + v_2}$!",
+    "mnemonic": "**km/h → m/s** vai para unidade menor: **divide por $3{,}6$**! Ex.: $72\\text{ km/h} = 20\\text{ m/s}$; $108\\text{ km/h} = 30\\text{ m/s}$."
+  },
+  {
+    "id": "fc-fis-02",
+    "subject": "Física",
+    "topic": "Cinemática — MUV e Gráficos",
+    "front": "Quais são as **3 equações do MUV** e o que significam a **área** e a **inclinação** do gráfico $v \\times t$?",
+    "back": "- **Velocidade:** $v = v_0 + a \\cdot t$\n- **Posição (Sorvetão):** $s = s_0 + v_0 t + \\frac{1}{2} a t^2$\n- **Torricelli (SEM tempo $t$!):** $v^2 = v_0^2 + 2 a \\Delta s$\n- **Gráfico $v \\times t$:**\n  - **Área sob a curva** = deslocamento $\\Delta s$ (use área de retângulo, triângulo ou trapézio!);\n  - **Inclinação (coef. angular)** = aceleração $a$.",
+    "mnemonic": "**\"Vovô ateu\"** ($v = v_0 + at$), **\"Sorvetão\"** ($s = s_0 + v_0 t + \\frac{at^2}{2}$), e **Torricelli** salva quando o enunciado **não dá o tempo**!"
+  },
+  {
+    "id": "fc-fis-03",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "front": "Enuncie as **3 Leis de Newton** e aponte a maior pegadinha sobre a 3ª Lei!",
+    "back": "1. **1ª Lei (Inércia):** se $F_R = 0$, o corpo permanece em **repouso** ou em **MRU** (velocidade constante em módulo e direção!).\n2. **2ª Lei (Princípio Fundamental):** $\\vec{F}_R = m \\cdot \\vec{a}$ (unidade no SI: $1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$).\n3. **3ª Lei (Ação e Reação):** forças de mesmo módulo, mesma direção e sentidos opostos.\n\n**Pegadinha FAT:** ação e reação **NUNCA se anulam**, porque atuam em **CORPOS DIFERENTES**! (Ex.: Peso e Normal no mesmo bloco NÃO formam par ação-reação!)",
+    "mnemonic": "Ação e Reação = **corpos diferentes** (nunca se cancelam!). Equilíbrio dinâmico (MRU) também tem **$F_R = 0$**!"
+  },
+  {
+    "id": "fc-fis-04",
+    "subject": "Física",
+    "topic": "Forças e Atrito",
+    "front": "Quais são as fórmulas de **Peso**, **Força Elástica**, **Atrito** e decomposição no **Plano Inclinado**?",
+    "back": "- **Peso:** $P = m \\cdot g$ (massa em kg, $g \\approx 10\\text{ m/s}^2$).\n- **Força Elástica (Lei de Hooke):** $F_{\\text{el}} = k \\cdot x$.\n- **Força de Atrito:** $f_{\\text{at}} = \\mu \\cdot N$ (estático máximo $\\mu_e N \\geq$ cinético $\\mu_c N$).\n- **Plano Inclinado** (ângulo $\\theta$ com a horizontal):\n  $$P_x = P \\sin\\theta \\quad (\\text{desce o plano}) \\qquad \\text{e} \\qquad P_y = P \\cos\\theta \\quad (= N)$$",
+    "mnemonic": "No plano inclinado: **$P_x$ desce SEM atrito → SENo** ($P\\sin\\theta$); **$P_y$ COMprime o plano → COSseno** ($P\\cos\\theta$)!"
+  },
+  {
+    "id": "fc-fis-05",
+    "subject": "Física",
+    "topic": "Trabalho, Potência e Rendimento",
+    "front": "Quais são as fórmulas de **Trabalho**, **Potência Mecânica** e **Rendimento**?",
+    "back": "- **Trabalho de força constante:** $W = F \\cdot d \\cdot \\cos\\theta$ (em Joules, $\\text{J}$). Se força $\\perp$ deslocamento ($\\theta = 90^\\circ$), $W = 0$!\n- **Teorema Energia Cinética:** $W_{F_R} = \\Delta E_c$\n- **Potência:** $P = \\frac{W}{\\Delta t} = \\frac{\\Delta E}{\\Delta t}$ (em Watts: $1\\text{ W} = 1\\text{ J/s}$) e também $P = F \\cdot v$.\n- **Rendimento ($\\eta$):**\n  $$\\eta = \\frac{P_{\\text{útil}}}{P_{\\text{total}}} = \\frac{E_{\\text{útil}}}{E_{\\text{total}}} \\quad (0 \\leq \\eta \\leq 1)$$",
+    "mnemonic": "Potência = **energia por segundo** ($\\text{W} = \\text{J/s}$). E força perpendicular ao movimento **não realiza trabalho**!"
+  },
+  {
+    "id": "fc-fis-06",
+    "subject": "Física",
+    "topic": "Energia Mecânica",
+    "front": "Quais são as 3 expressões de **Energia Mecânica** e quando há **conservação**?",
+    "back": "- **Energia Cinética:** $E_c = \\frac{m v^2}{2}$\n- **Energia Potencial Gravitacional:** $E_{pg} = m g h$\n- **Energia Potencial Elástica:** $E_{pe} = \\frac{k x^2}{2}$\n- **Conservação ($E_{m,\\text{inicial}} = E_{m,\\text{final}}$):** válida quando **não há forças dissipativas** (atrito/resistência do ar). Se houver atrito: $E_{m,f} = E_{m,i} - |W_{\\text{at}}|$.\n\n**Dica FAT:** queda livre sem atrito de altura $h$: $mgh = \\frac{mv^2}{2} \\implies v = \\sqrt{2gh}$ (independe da massa!).",
+    "mnemonic": "Sem atrito, a velocidade ao chegar no chão depende **só da altura** ($v = \\sqrt{2gh}$), não importa se pesa 1 kg ou 100 kg!"
+  },
+  {
+    "id": "fc-fis-07",
+    "subject": "Física",
+    "topic": "Hidrostática",
+    "front": "Quais são as fórmulas essenciais de **Densidade**, **Pressão**, **Teorema de Stevin**, **Pascal** e **Empuxo**?",
+    "back": "- **Densidade:** $d = \\frac{m}{V}$ ($1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$).\n- **Pressão:** $p = \\frac{F}{A}$ ($1\\text{ Pa} = 1\\text{ N/m}^2$; $1\\text{ atm} \\approx 10^5\\text{ Pa}$).\n- **Stevin (pressão em líquidos):** $p = p_{\\text{atm}} + \\rho g h$ (a cada $10\\text{ m}$ de água, soma $+1\\text{ atm}$!).\n- **Pascal (prensa hidráulica):** $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.\n- **Empuxo (Arquimedes):** $E = \\rho_{\\text{líq}} \\cdot V_{\\text{sub}} \\cdot g$ (em equilíbrio flutuando: $E = P$).",
+    "mnemonic": "A cada **10 m de profundidade** na água, a pressão aumenta **+1 atm**! E o Empuxo usa a densidade do **líquido** e o volume **submerso**!"
+  },
+  {
+    "id": "fc-fis-08",
+    "subject": "Física",
+    "topic": "Termometria",
+    "front": "Como converter temperaturas e **variações** de temperatura entre **Celsius, Fahrenheit e Kelvin**?",
+    "back": "- **Temperatura fixa:**\n  $$\\frac{T_C}{5} = \\frac{T_F - 32}{9} \\qquad \\text{e} \\qquad T_K = T_C + 273$$\n- **Variação de temperatura ($\\Delta T$):**\n  $$\\Delta T_K = \\Delta T_C \\qquad \\text{e} \\qquad \\frac{\\Delta T_C}{5} = \\frac{\\Delta T_F}{9}$$\n\n**Pegadinha FAT:** se a temperatura variou $+10^\\circ\\text{C}$, em Fahrenheit variou $+18^\\circ\\text{F}$ (NÃO some 32 na variação!) e em Kelvin variou $+10\\text{ K}$!",
+    "mnemonic": "Na **variação** ($\\Delta T$), o **32 some** e o **273 some**! Só fica $\\frac{\\Delta C}{5} = \\frac{\\Delta F}{9}$ e $\\Delta K = \\Delta C$."
+  },
+  {
+    "id": "fc-fis-09",
+    "subject": "Física",
+    "topic": "Calorimetria e Propagação do Calor",
+    "front": "Diferencie **Calor Sensível** de **Calor Latente** e os **3 processos de transmissão de calor**.",
+    "back": "- **Calor Sensível (muda temperatura, mantém estado físico):** $Q = m \\cdot c \\cdot \\Delta T$\n- **Calor Latente (muda estado físico, mantém temperatura constante):** $Q = m \\cdot L$\n- **Trocas de calor (sistema isolado):** $\\sum Q = 0$ ($Q_{\\text{cedido}} + Q_{\\text{recebido}} = 0$).\n- **Propagação do calor:**\n  - **Condução:** molécula a molécula, principalmente em **sólidos** (metais);\n  - **Convecção:** correntes de **fluidos** (líquidos e gases — ar quente sobe, frio desce);\n  - **Irradiação:** ondas eletromagnéticas (infravermelho) — **única que ocorre no vácuo**!",
+    "mnemonic": "**Que Macete** ($Q = m c \\Delta T$) quando a temperatura sobe; **Que Mole** ($Q = m L$) quando derrete ou ferve!"
+  },
+  {
+    "id": "fc-fis-10",
+    "subject": "Física",
+    "topic": "Eletrodinâmica — Leis de Ohm",
+    "front": "Quais são as fórmulas da **corrente elétrica**, da **1ª Lei de Ohm** e da **2ª Lei de Ohm**?",
+    "back": "- **Corrente elétrica:** $i = \\frac{\\Delta Q}{\\Delta t}$ ($1\\text{ A} = 1\\text{ C/s}$).\n- **1ª Lei de Ohm:** $U = R \\cdot i$ ($U$ em Volts, $R$ em Ohms $\\Omega$, $i$ em Ampères).\n- **2ª Lei de Ohm (resistência de um fio condutor):**\n  $$R = \\rho \\cdot \\frac{L}{A}$$\n  - Fio mais **longo** ($L \\uparrow$) → **maior** resistência;\n  - Fio mais **grosso** (área $A \\uparrow$) → **menor** resistência!",
+    "mnemonic": "1ª Lei: **\"Quem vê ri\"** ($V = R \\cdot i$). 2ª Lei: fio **grosso** passa corrente fácil (menor $R$); fio **comprido** dificulta (maior $R$)."
+  },
+  {
+    "id": "fc-fis-11",
+    "subject": "Física",
+    "topic": "Potência Elétrica e Consumo (kWh)",
+    "front": "Quais são as **3 fórmulas de Potência Elétrica** e como calcular o **custo da conta de luz em kWh**?",
+    "back": "- **Potência Elétrica:**\n  $$P = U \\cdot i = R \\cdot i^2 = \\frac{U^2}{R}$$\n- **Energia elétrica consumida em kWh:**\n  $$E(\\text{kWh}) = P(\\text{kW}) \\cdot \\Delta t(\\text{h})$$\n  Lembre-se: **$1\\text{ kW} = 1000\\text{ W}$** (divida Watts por $1000$!) e passe minutos para horas ($30\\text{ min} = 0{,}5\\text{ h}$; $15\\text{ min} = 0{,}25\\text{ h}$).\n- **Chuveiro no modo INVERNO (mais quente):** precisa de **maior potência $P$** → com $U$ constante ($P = U^2/R$), exige **MENOR resistência $R$** (fio mais curto)!",
+    "mnemonic": "**P = U·i (\"Piu\")**! Chuveiro mais quente = **menor resistência $R$** (porque $P = U^2/R$ é inversamente proporcional a $R$!)."
+  },
+  {
+    "id": "fc-fis-12",
+    "subject": "Física",
+    "topic": "Associação de Resistores",
+    "front": "Compare **Associação em Série** e **Associação em Paralelo** de resistores.",
+    "back": "- **Série:**\n  - Mesma **corrente $i$** em todos; tensão $U$ se divide;\n  - $R_{\\text{eq}} = R_1 + R_2 + \\dots$ (sempre **maior** que qualquer resistor).\n  - Se uma lâmpada queima, o circuito abre e todas apagam.\n- **Paralelo** (usado nas tomadas de casa!):\n  - Mesma **tensão $U$** em todos; corrente $i$ se divide;\n  - $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$; para 2 resistores: $R_{\\text{eq}} = \\frac{R_1 R_2}{R_1 + R_2}$; para $n$ iguais: $R_{\\text{eq}} = \\frac{R}{n}$.\n  - $R_{\\text{eq}}$ é sempre **menor** que o menor resistor!",
+    "mnemonic": "Para 2 em paralelo: **\"Produto pela Soma\"** ($\\frac{R_1 R_2}{R_1 + R_2}$). Em casa tudo é **paralelo** (mesma voltagem e independente!)."
+  },
+  {
+    "id": "fc-fis-13",
+    "subject": "Física",
+    "topic": "Ondulatória",
+    "front": "Qual é a **Equação Fundamental da Ondulatória** e a ordem do **Espectro Eletromagnético**?",
+    "back": "- **Equação fundamental:** $v = \\lambda \\cdot f$ e $T = \\frac{1}{f}$ ($v$ em $\\text{m/s}$, $\\lambda$ em $\\text{m}$, $f$ em $\\text{Hz}$).\n- **Ondas Mecânicas** (som, corda): precisam de **meio material** (não se propagam no vácuo).\n- **Ondas Eletromagnéticas** (luz, rádio, Wi-Fi, raio X): propagam-se no **vácuo** a $c = 3 \\times 10^8\\text{ m/s}$.\n- **Espectro (menor $f$ → maior $f$ e energia):**\n  Rádio → Micro-ondas → Infravermelho → Luz Visível (Vermelho→Violeta) → Ultravioleta → Raios X → Raios Gama.",
+    "mnemonic": "**\"Vai lamber ferida\"** ($v = \\lambda \\cdot f$). Maior frequência = menor $\\lambda$ = maior energia (UV, Raios X e Gama são ionizantes!)."
+  },
+  {
+    "id": "fc-fis-14",
+    "subject": "Física",
+    "topic": "Fenômenos Ondulatórios",
+    "front": "O que muda e o que **NUNCA muda** na **Refração**? E o que é **Difração** e **Efeito Doppler**?",
+    "back": "- **Refração** (mudança de meio): mudam a **velocidade $v$** e o **comprimento de onda $\\lambda$**, mas a **FREQUÊNCIA $f$ NUNCA MUDA** (depende apenas da fonte!).\n- **Difração:** capacidade da onda de **contornar obstáculos** ou fendas (ex.: ouvir alguém atrás do muro).\n- **Interferência:** superposição de ondas (construtiva = soma; destrutiva = cancelamento de ruído).\n- **Efeito Doppler:** alteração na **frequência aparente** pelo movimento relativo fonte-observador (aproxima → som mais **agudo**, maior $f$; afasta → mais **grave**, menor $f$).",
+    "mnemonic": "Na **Refração**, a **frequência é fiel à fonte** (nunca muda!). Ambulância chegando = som agudo (comprime ondas)."
+  },
+  {
+    "id": "fc-fis-15",
+    "subject": "Física",
+    "topic": "Óptica Geométrica e Visão",
+    "front": "Quais lentes corrigem **Miopia** e **Hipermetropia**, e o que diz a **Lei de Snell**?",
+    "back": "- **Miopia** (dificuldade para ver de **longe**; imagem forma-se *antes* da retina): corrigida com **lente DIVERGENTE** (bordas grossas).\n- **Hipermetropia** (dificuldade para ver de **perto**; imagem forma-se *atrás* da retina): corrigida com **lente CONVERGENTE** (bordas finas).\n- **Lei de Snell (Refração):** $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$, sendo $n = \\frac{c}{v}$. Quanto maior $n$, menor a velocidade da luz e mais o raio se **aproxima da normal**.",
+    "mnemonic": "**Mi**opia = **Mi**ra de perto (lente **Di**vergente); **Hiper**metropia = enxerga longe (lente **Con**vergente)."
+  },
+  {
+    "id": "fc-fis-16",
+    "subject": "Física",
+    "topic": "Gases e Termodinâmica",
+    "front": "Quais são a **Equação dos Gases Ideais** e a **1ª Lei da Termodinâmica**?",
+    "back": "- **Clapeyron:** $P \\cdot V = n \\cdot R \\cdot T$\n- **Lei Geral dos Gases** (massa fixa): $\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}$ (**$T$ SEMPRE EM KELVIN!**)\n  - Isotérmica ($T$ cte): $P_1 V_1 = P_2 V_2$;\n  - Isobárica ($P$ cte): $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$;\n  - Isovolumétrica ($V$ cte): $\\frac{P_1}{T_1} = \\frac{P_2}{T_2}$.\n- **1ª Lei da Termodinâmica:** $\\Delta U = Q - W$ (em transformação isotérmica, $\\Delta U = 0 \\implies Q = W$; em adiabática, $Q = 0$).",
+    "mnemonic": "**\"Piviti povotó\"** ($\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}$) — se esquecer de converter $T$ para **Kelvin**, a questão inteira vai pro espaço!"
+  },
+  {
+    "id": "fc-qui-01",
+    "subject": "Química",
+    "topic": "Separação de Misturas",
+    "front": "Qual método de separação usar para cada tipo de mistura (**homogênea** vs. **heterogênea**)?",
+    "back": "- **Misturas Homogêneas (soluções):**\n  - Sólido + líquido (sal + água): **Destilação Simples** (recupera ambos) ou Evaporação;\n  - Líquidos miscíveis (água + álcool, petróleo): **Destilação Fracionada** (diferença de **ponto de ebulição**!).\n- **Misturas Heterogêneas:**\n  - Sólido + líquido: **Filtração** (tamanho) ou **Decantação / Centrifugação** (densidade);\n  - Líquidos imiscíveis (água + óleo): **Decantação com funil de bromo**;\n  - Sólido + sólido: **Catação**, **Peneiração**, **Separação Magnética**, **Dissolução Fracionada** ou **Levigação** (ouro na areia).",
+    "mnemonic": "**Petróleo** = **Destilação Fracionada** (pontos de ebulição diferentes); **Água + Óleo** = **Funil de Decantação** (densidades diferentes)!"
+  },
+  {
+    "id": "fc-qui-02",
+    "subject": "Química",
+    "topic": "Modelos Atômicos e Atomística",
+    "front": "Resuma a evolução dos **4 Modelos Atômicos** e a diferença entre **isótopos, isóbaros e isótonos**.",
+    "back": "- **Dalton (1808):** bola de bilhar (maciço, indivisível).\n- **Thomson (1897):** pudim de passas (descobriu o **elétron**, carga negativa incrustada).\n- **Rutherford (1911):** sistema planetário (**núcleo** pequeno/denso/positivo + eletrosfera vazia — experimento da folha de ouro).\n- **Bohr (1913):** órbitas **quantizadas** (saltos quânticos emitem luz/fótons — fogos de artifício!).\n\n**Semelhanças atômicas ($Z$ = prótons; $A = Z + N$):**\n- **Isóto**p**os:** mesmo $Z$ (**p**rótons); **Isób**a**ros:** mesmo **$A$** (massa); **Isóto**n**os:** mesmo **$N$** (nêutrons).",
+    "mnemonic": "Olhe a letra destacada: Isóto**P**os = **P**rótons; Isób**A**ros = massa **A**; Isóto**N**os = **N**êutrons!"
+  },
+  {
+    "id": "fc-qui-03",
+    "subject": "Química",
+    "topic": "Tabela Periódica",
+    "front": "Como variam o **Raio Atômico** e a **Eletronegatividade** na Tabela Periódica, e qual a fila dos mais eletronegativos?",
+    "back": "- **Raio Atômico:** cresce de **cima para baixo** (mais camadas) e da **direita para a esquerda** (menor carga nuclear efetiva) → $\\downarrow \\leftarrow$ (maior: Frâncio).\n- **Eletronegatividade** e **Energia de Ionização:** crescem no sentido **OPOSTO** → de **baixo para cima** e da **esquerda para a direita** $\\uparrow \\rightarrow$ (exceto gases nobres!).\n- **Fila de Eletronegatividade:**\n  $$\\text{F} > \\text{O} > \\text{N} > \\text{Cl} > \\text{Br} > \\text{I} > \\text{S} > \\text{C} > \\text{P} > \\text{H}$$",
+    "mnemonic": "Fila dos eletronegativos: **\"Fui Ontem No Clube, Briguei I Saí Correndo Para o Hospital\"** (F-O-N-Cl-Br-I-S-C-P-H)!"
+  },
+  {
+    "id": "fc-qui-04",
+    "subject": "Química",
+    "topic": "Ligações Químicas",
+    "front": "Compare as propriedades de compostos **Iônicos**, **Covalentes (Moleculares)** e **Metálicos**.",
+    "back": "- **Iônica** (metal + ametal, **transferência** de $e^-$ formando íons): sólidos à temp. ambiente, altos pontos de fusão/ebulição, conduzem eletricidade apenas **fundidos ou dissolvidos em água** (ex.: $\\text{NaCl}$).\n- **Covalente** (ametal + ametal ou H, **compartilhamento** de $e^-$): formam moléculas, menores PF/PE, geralmente não conduzem eletricidade (exceto ácidos ionizados em água).\n- **Metálica** (metais, **\"mar de elétrons livres\"**): brilho, maleabilidade, ductilidade e excelente condução térmica/elétrica no estado sólido.",
+    "mnemonic": "**Sal de cozinha ($\\text{NaCl}$)** sólido NÃO conduz corrente, mas **em água** ou **derretido** conduz (íons livres)!"
+  },
+  {
+    "id": "fc-qui-05",
+    "subject": "Química",
+    "topic": "Forças Intermoleculares e Solubilidade",
+    "front": "Ordene as **3 forças intermoleculares** por intensidade e explique a regra **\"semelhante dissolve semelhante\"**.",
+    "back": "Da mais **FORTE** para a mais **FRACA** (para massas molares parecidas):\n1. **Ligação de Hidrogênio (Ponte de H):** H ligado diretamente a **F, O ou N** (ex.: $\\text{H}_2\\text{O}$, $\\text{NH}_3$, etanol) → gera altos pontos de ebulição!\n2. **Dipolo Permanente (Dipolo-Dipolo):** moléculas **polares** sem H–FON (ex.: $\\text{HCl}$, acetona).\n3. **Dipolo Induzido (Forças de London):** moléculas **apolares** (ex.: $\\text{CH}_4$, $\\text{CO}_2$, $\\text{O}_2$, óleos).\n\n**Solubilidade:** polar dissolve polar (água + etanol); apolar dissolve apolar (gasolina + óleo).",
+    "mnemonic": "Ligação de Hidrogênio só rola com **H ligado ao FON** (F, O, N)! Quanto mais forte a interação, **maior o Ponto de Ebulição**!"
+  },
+  {
+    "id": "fc-qui-06",
+    "subject": "Química",
+    "topic": "Funções Inorgânicas",
+    "front": "Identifique rapidamente **Ácidos**, **Bases**, **Sais** e **Óxidos** + a reação de **Neutralização**.",
+    "back": "- **Ácidos (Arrhenius):** liberam $\\text{H}^+$ em água; começam com H (ex.: $\\text{HCl}, \\text{H}_2\\text{SO}_4, \\text{HNO}_3$).\n- **Bases:** liberam $\\text{OH}^-$ em água; metal + $\\text{OH}$ (ex.: $\\text{NaOH}, \\text{Ca(OH)}_2, \\text{Mg(OH)}_2$).\n- **Sais:** cátion $\\neq \\text{H}^+$ e ânion $\\neq \\text{OH}^-$ (ex.: $\\text{NaCl}, \\text{CaCO}_3, \\text{NaHCO}_3$).\n- **Óxidos:** compostos **binários** onde o oxigênio é o mais eletronegativo (**óxido ácido** = ametal + O, gera chuva ácida como $\\text{SO}_3$; **óxido básico** = metal + O, corrige acidez do solo como $\\text{CaO}$).\n- **Neutralização:** $\\text{Ácido} + \\text{Base} \\to \\text{Sal} + \\text{Água}$.",
+    "mnemonic": "Cal virgem ($\\text{CaO}$) e calcário ($\\text{CaCO}_3$) têm caráter **BÁSICO** — usados na **calagem** para diminuir a acidez do solo!"
+  },
+  {
+    "id": "fc-qui-07",
+    "subject": "Química",
+    "topic": "Escala de pH e pOH",
+    "front": "Como funcionam a **escala de pH** e a relação logarítmica entre $\\text{pH}$ e $[\\text{H}^+]$?",
+    "back": "A $25^\\circ\\text{C}$:\n$$\\text{pH} = -\\log[\\text{H}^+], \\qquad \\text{pOH} = -\\log[\\text{OH}^-], \\qquad \\text{pH} + \\text{pOH} = 14$$\n- **$\\text{pH} < 7$:** meio **Ácido** (maior $[\\text{H}^+]$);\n- **$\\text{pH} = 7$:** meio **Neutro**;\n- **$\\text{pH} > 7$:** meio **Básico / Alcalino**.\n\n**Pegadinha logarítmica FAT:** cada redução de **1 unidade** no pH significa acidez **$10\\times$ maior**! Logo, $\\text{pH } 3$ é **$100\\times$ mais ácido** ($10^2$) que $\\text{pH } 5$!",
+    "mnemonic": "Se $[\\text{H}^+] = 10^{-x}\\text{ mol/L}$, então **$\\text{pH} = x$**! Diferença de $\\Delta\\text{pH}$ unidades = fator **$10^{\\Delta\\text{pH}}$**!"
+  },
+  {
+    "id": "fc-qui-08",
+    "subject": "Química",
+    "topic": "Estequiometria e Mol",
+    "front": "Quais são as relações fundamentais do **Mol** e o roteiro de 4 passos da **Estequiometria**?",
+    "back": "- **$1\\text{ mol}$** = $6{,}02 \\times 10^{23}$ entidades = **Massa Molar ($M$ em g)** = **$22{,}4\\text{ L}$** de qualquer gás nas **CNTP** ($0^\\circ\\text{C}, 1\\text{ atm}$).\n- Número de mols: $n = \\frac{m}{M}$.\n- **Roteiro Estequiométrico:**\n  1. **Balanceie** a equação química (Lei de Lavoisier!);\n  2. Leia a proporção em **mols** (coeficientes);\n  3. Converta cada substância para a unidade pedida (massa, volume ou moléculas);\n  4. Resolva por regra de três (atente para **pureza**, **rendimento** e **reagente limitante**!).",
+    "mnemonic": "Esqueceu de **balancear a equação** antes da regra de três? 99% de chance de errar! Sempre cheque os coeficientes primeiro."
+  },
+  {
+    "id": "fc-qui-09",
+    "subject": "Química",
+    "topic": "Soluções, Concentração e Diluição",
+    "front": "Quais são as fórmulas de **Concentração Comum**, **Molaridade** e **Diluição**?",
+    "back": "- **Concentração Comum ($C$):** $C = \\frac{m_1}{V}$ (em $\\text{g/L}$).\n- **Molaridade ($\\mathcal{M}$):** $\\mathcal{M} = \\frac{n_1}{V} = \\frac{m_1}{M_1 \\cdot V}$ (em $\\text{mol/L}$), logo $C = \\mathcal{M} \\cdot M_1$.\n- **Título / Porcentagem em massa:** $\\tau = \\frac{m_1}{m_{\\text{solução}}}$.\n- **Diluição (adicionar solvente — massa/mols do soluto NÃO mudam!):**\n  $$C_1 \\cdot V_1 = C_2 \\cdot V_2 \\qquad \\text{ou} \\qquad \\mathcal{M}_1 \\cdot V_1 = \\mathcal{M}_2 \\cdot V_2$$\n  Lembre: $V_2 = V_1 + V_{\\text{água adicionada}}$!",
+    "mnemonic": "Na diluição, o **volume final $V_2$** já inclui o volume inicial $V_1$! Se pediu quanta água **adicionar**, calcule $V_2 - V_1$!"
+  },
+  {
+    "id": "fc-qui-10",
+    "subject": "Química",
+    "topic": "Termoquímica",
+    "front": "Diferencie **Reação Exotérmica** de **Reação Endotérmica** pelo sinal de $\\Delta H$ e pelo gráfico de entalpia.",
+    "back": "$$\\Delta H = H_{\\text{produtos}} - H_{\\text{reagentes}}$$\n- **Exotérmica ($\\Delta H < 0$):** **LIBERA calor** (aquece o ambiente; $H_p < H_r$; gráfico desce). Ex.: **combustão** de etanol/gasolina, respiração celular.\n- **Endotérmica ($\\Delta H > 0$):** **ABSORVE calor** (esfria o ambiente; $H_p > H_r$; gráfico sobe). Ex.: **fotossíntese**, fusão do gelo, cozimento.\n- **Lei de Hess:** $\\Delta H$ depende só dos estados inicial e final (pode somar, inverter ou multiplicar equações!).",
+    "mnemonic": "**EXO** = sai calor (como **EX**it), $\\Delta H$ negativo ($-$); **ENDO** = entra calor (como **IN**), $\\Delta H$ positivo ($+$)!"
+  },
+  {
+    "id": "fc-qui-11",
+    "subject": "Química",
+    "topic": "Cinética Química",
+    "front": "Quais fatores aceleram uma reação química e qual é o papel exato de um **catalisador**?",
+    "back": "Aumentam a velocidade das reações (mais colisões efetivas):\n1. **Maior temperatura** (mais energia cinética);\n2. **Maior superfície de contato** (comprimido efervescente triturado dissolve mais rápido!);\n3. **Maior concentração** dos reagentes (e maior pressão em gases);\n4. **Catalisador:** cria um caminho alternativo com **MENOR Energia de Ativação ($E_a$)**.\n\n**Pegadinha FAT:** o catalisador **NÃO é consumido**, **NÃO altera o $\\Delta H$** e **NÃO desloca o equilíbrio** (só faz chegar ao equilíbrio mais rápido)!",
+    "mnemonic": "Catalisador é um **atalho no morro**: abaixa o morro ($E_a$), mas o ponto de saída e chegada ($\\Delta H$) não mudam!"
+  },
+  {
+    "id": "fc-qui-12",
+    "subject": "Química",
+    "topic": "Equilíbrio Químico — Le Chatelier",
+    "front": "Como o **Princípio de Le Chatelier** prevê o deslocamento do equilíbrio químico?",
+    "back": "O sistema reage **contrariando** a perturbação imposta:\n- **Concentração:** adiciona reagente → desloca para a **direita** (produtos); retira reagente → volta para a esquerda.\n- **Pressão (só gases!):** **aumentar pressão** desloca para o lado de **MENOR volume gasoso** (menor soma de coeficientes gasosos).\n- **Temperatura:** **aumentar $T$** favorece o sentido **ENDOTÉRMICO**; **diminuir $T$** favorece o sentido **EXOTÉRMICO** (único fator que altera o valor da constante $K_c$!).",
+    "mnemonic": "**\"Aumentou calor? Vai pro ENDO!\"** **\"Apertou (pressão $\\uparrow$)? Vai pro lado mais magrinho (menor nº de mols de gás)!\"**"
+  },
+  {
+    "id": "fc-qui-13",
+    "subject": "Química",
+    "topic": "Eletroquímica — Pilhas e Eletrólise",
+    "front": "Qual é a regra fixa de **Ânodo e Cátodo** em Pilhas e Eletrólise, e como calcular a $\\text{ddp}$ ($\\Delta E^\\circ$) de uma pilha?",
+    "back": "Vale tanto para **Pilha** (espontânea, química → elétrica) quanto para **Eletrólise** (não espontânea, elétrica → química):\n- **ÂNODO:** sempre ocorre **OXIDAÇÃO** (perde $e^-$, aumenta NOX; na pilha é o polo **negativo** e sofre desgaste).\n- **CÁTODO:** sempre ocorre **REDUÇÃO** (ganha $e^-$, diminui NOX; na pilha é o polo **positivo** e ganha massa).\n- **Fluxo de elétrons:** sempre do **Ânodo $\\to$ Cátodo**.\n- **ddp da pilha:** $\\Delta E^\\circ = E^\\circ_{\\text{red (maior)}} - E^\\circ_{\\text{red (menor)}} > 0$.",
+    "mnemonic": "**CR-AO** (**C**átodo **R**eduz / **Â**nodo **O**xida — consoante com consoante, vogal com vogal!) e **CRAO** nunca muda!"
+  },
+  {
+    "id": "fc-qui-14",
+    "subject": "Química",
+    "topic": "Química Orgânica — Funções Oxigenadas",
+    "front": "Como distinguir visualmente as **7 principais Funções Orgânicas Oxigenadas**?",
+    "back": "- **Álcool:** $-\\text{OH}$ em carbono **saturado** (só ligações simples).\n- **Fenol:** $-\\text{OH}$ ligado diretamente a **anel aromático** (benzeno).\n- **Éter:** oxigênio entre dois carbonos ($\\text{R}-\\text{O}-\\text{R}'$).\n- **Aldeído:** carbonila ($\\text{C=O}$) na **ponta** da cadeia ($-\\text{CHO}$).\n- **Cetona:** carbonila ($\\text{C=O}$) no **meio** da cadeia (entre dois carbonos).\n- **Ácido Carboxílico:** carboxila na ponta ($-\\text{COOH}$).\n- **Éster:** $-\\text{COO}-\\text{R}'$ (presente em aromas de frutas, gorduras e biodiesel!).",
+    "mnemonic": "**Aldeído** = carbonila na **ponta**; **Cetona** = carbonila no **meio**; **Ácido** termina em `-OH`, **Éster** troca o H por carbono!"
+  },
+  {
+    "id": "fc-qui-15",
+    "subject": "Química",
+    "topic": "Química Orgânica — Nitrogenadas e Isomeria",
+    "front": "Qual é a diferença entre **Amina** e **Amida**, e quando uma molécula tem **Isomeria Óptica**?",
+    "back": "- **Amina:** nitrogênio ligado a carbonos sem $\\text{C=O}$ ao lado (ex.: $\\text{R}-\\text{NH}_2$, caráter básico).\n- **Amida:** nitrogênio ligado **diretamente a uma carbonila** ($\\text{R}-\\text{CONH}_2$, presente nas ligações peptídicas das proteínas!).\n- **Isomeria Geométrica (Cis-Trans):** exige dupla $\\text{C=C}$ (ou ciclo) com ligantes diferentes em cada carbono.\n- **Isomeria Óptica:** exige pelo menos um **carbono quiral (assimétrico)** — carbono com **4 ligantes diferentes**! Para $n$ carbonos quirais distintos: $2^n$ isômeros opticamente ativos.",
+    "mnemonic": "Ami**D**a tem **D**upla com oxigênio (`C=O`) colada no N; Ami**N**a não tem! Carbono quiral = **4 braços diferentes**."
+  },
+  {
+    "id": "fc-qui-16",
+    "subject": "Química",
+    "topic": "Química Ambiental e Radioatividade",
+    "front": "Quais gases causam a **Chuva Ácida**, o que é **Meia-Vida ($t_{1/2}$)** e o que produz a **Saponificação**?",
+    "back": "- **Chuva Ácida:** causada principalmente por **óxidos de enxofre ($\\text{SO}_2, \\text{SO}_3$)** e **óxidos de nitrogênio ($\\text{NO}_x$)** da queima de combustíveis fósseis, que reagem com água formando $\\text{H}_2\\text{SO}_4$ e $\\text{HNO}_3$ ($\\text{pH} < 5{,}6$).\n- **Meia-Vida ($t_{1/2}$):** tempo para a massa/atividade radioativa cair **pela metade**: $m = \\frac{m_0}{2^n}$, onde $n = \\frac{t}{t_{1/2}}$.\n- **Saponificação:** $\\text{Éster (óleo/gordura)} + \\text{Base forte (NaOH)} \\to \\text{Sabão (sal orgânico)} + \\text{Glicerol}$. O sabão tem parte **apolar** (pega gordura) e **polar** (pega água)!",
+    "mnemonic": "A chuva natural já é levemente ácida ($\\text{pH} \\approx 5{,}6$) por causa do $\\text{CO}_2$; **Chuva Ácida** de verdade vem de **$\\text{SO}_x$ e $\\text{NO}_x$**!"
+  },
+  {
+    "id": "fc-bio-01",
+    "subject": "Biologia",
+    "topic": "Citologia — Tipos Celulares",
+    "front": "Quais são as diferenças essenciais entre **Célula Procarionte**, **Eucarionte Animal** e **Eucarionte Vegetal**?",
+    "back": "- **Procarionte** (bactérias e arqueas): **SEM carioteca** (DNA disperso no nucleoide) e **SEM organelas membranosas** — possui apenas **ribossomos**, membrana e parede celular.\n- **Eucarionte Animal:** possui núcleo com carioteca, organelas membranosas, **centríolos** e **lisossomos**; **sem** parede celular nem cloroplastos.\n- **Eucarionte Vegetal:** possui **parede celular de celulose**, **cloroplastos** (fotossíntese) e grande **vacúolo central** (armazenamento/osmose).",
+    "mnemonic": "**Pro**carionte = **pro**ibida de ter carioteca e organelas membranosas — só tem ribossomo para fazer proteína!"
+  },
+  {
+    "id": "fc-bio-02",
+    "subject": "Biologia",
+    "topic": "Organelas Citoplasmáticas",
+    "front": "Qual é a função-chave de cada uma das **6 principais organelas** citoplasmáticas?",
+    "back": "1. **Ribossomo:** síntese de **proteínas** (presente em TODAS as células!).\n2. **Retículo Endoplasmático Rugoso (RER):** síntese e transporte de proteínas (tem ribossomos aderidos).\n3. **Retículo Endoplasmático Liso (REL):** síntese de **lipídios** e **desintoxicação** celular (fígado).\n4. **Complexo de Golgi:** modificação, **empacotamento e secreção** de proteínas; forma o lisossomo e o acrossomo.\n5. **Lisossomo:** **digestão intracelular** (enzimas hidrolíticas, autofagia).\n6. **Mitocôndria:** **respiração celular** (produção de ATP); possui **DNA próprio** (teoria endossimbiótica!).",
+    "mnemonic": "**Golgi** = Correios da célula (empacota e exporta); **Mitocôndria** = usina de energia com DNA próprio materno!"
+  },
+  {
+    "id": "fc-bio-03",
+    "subject": "Biologia",
+    "topic": "Transporte pela Membrana",
+    "front": "Como diferenciar **Difusão**, **Osmose** e **Transporte Ativo** (Bomba de $\\text{Na}^+/\\text{K}^+$)?",
+    "back": "- **Transporte Passivo** (SEM gasto de ATP, a favor do gradiente):\n  - **Difusão Simples:** soluto vai do meio mais concentrado ao menos concentrado (ex.: $\\text{O}_2, \\text{CO}_2$);\n  - **Difusão Facilitada:** com ajuda de proteínas carreadoras (ex.: glicose);\n  - **Osmose:** passagem de **ÁGUA** do meio **HIPOTÔNICO** (menos soluto) para o **HIPERTÔNICO** (mais soluto)!\n- **Transporte Ativo** (COM gasto de ATP, **contra** o gradiente): ex.: **Bomba de $\\text{Na}^+/\\text{K}^+$** (joga $3\\text{ Na}^+$ para fora e $2\\text{ K}^+$ para dentro).",
+    "mnemonic": "**\"A água sempre vai onde tem mais sal!\"** Por isso salada temperada murcha (perde água por osmose pro meio hipertônico)!"
+  },
+  {
+    "id": "fc-bio-04",
+    "subject": "Biologia",
+    "topic": "Bioenergética",
+    "front": "Compare as equações e etapas da **Fotossíntese** e da **Respiração Celular Aeróbia** (+ Fermentação).",
+    "back": "- **Fotossíntese** (cloroplastos): $6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\xrightarrow{\\text{luz}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$. O $\\text{O}_2$ liberado vem da **fotólise da ÁGUA**, não do $\\text{CO}_2$!\n- **Respiração Aeróbia:** $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O} + \\text{ATP}$:\n  1. **Glicólise** (citosol — anaeróbia);\n  2. **Ciclo de Krebs** (matriz mitocondrial);\n  3. **Cadeia Respiratória** (cristas mitocondriais — maior produção de ATP!).\n- **Fermentação** (anaeróbia, só 2 ATP): **alcoólica** (leveduras → etanol + $\\text{CO}_2$, pães/cerveja) e **lática** (iogurte e fadiga muscular).",
+    "mnemonic": "Pegadinha FAT: o oxigênio liberado na fotossíntese vem da **ÁGUA ($\\text{H}_2\\text{O}$)**! E plantas **também respiram** 24h por dia!"
+  },
+  {
+    "id": "fc-bio-05",
+    "subject": "Biologia",
+    "topic": "Divisão Celular",
+    "front": "Quais são as diferenças essenciais entre **Mitose** e **Meiose**?",
+    "back": "- **Mitose** (equacional, $2n \\to 2n$):\n  - Gera **2 células-filhas idênticas** à mãe;\n  - Função: crescimento, regeneração de tecidos e reprodução assexuada.\n- **Meiose** (reducional, $2n \\to n$):\n  - Gera **4 células-filhas haploides** ($n$) e geneticamente **diferentes**;\n  - Função: formação de **gametas** (animais) ou esporos (plantas);\n  - Gera **variabilidade genética** pelo ***crossing-over*** (permutação na Prófase I) e pela segregação independente dos cromossomos!",
+    "mnemonic": "Ordem das fases: **P-M-A-T** (**P**rófase, **M**etáfase, **A**náfase, **T**elófase — \"**P**rometo **M**ais **A**mor **T**odo dia\"!)."
+  },
+  {
+    "id": "fc-bio-06",
+    "subject": "Biologia",
+    "topic": "Biologia Molecular — DNA e RNA",
+    "front": "Compare **DNA e RNA** e descreva o **Dogma Central da Biologia Molecular**.",
+    "back": "- **DNA:** fita dupla, açúcar **desoxirribose**, bases **A–T** e **C–G**.\n- **RNA:** fita simples, açúcar **ribose**, bases **A–U** (uracila no lugar de timina!) e **C–G**.\n- **Dogma Central:**\n  $$\\text{DNA} \\xrightarrow{\\text{Transcrição}} \\text{RNAm} \\xrightarrow{\\text{Tradução (ribossomos)}} \\text{Proteína}$$\n- Cada **códon** (trinca de bases no RNAm) especifica 1 aminoácido; o código genético é **degenerado** (mais de um códon pode codificar o mesmo aminoácido) e praticamente **universal**.",
+    "mnemonic": "No DNA: **A**gnaldo **T**imóteo (**A-T**) e **G**al **C**osta (**G-C**). No RNA, o T sai de férias e entra o **U**!"
+  },
+  {
+    "id": "fc-bio-07",
+    "subject": "Biologia",
+    "topic": "Genética Mendeliana e Sistema ABO",
+    "front": "Qual a proporção clássica do cruzamento $Aa \\times Aa$ e como funciona a herança do **Sistema ABO** e **Fator Rh**?",
+    "back": "- **1ª Lei de Mendel ($Aa \\times Aa$):**\n  - Genotípica: $1\\text{ AA} : 2\\text{ Aa} : 1\\text{ aa}$;\n  - Fenotípica: **$3$ dominantes : $1$ recessivo** ($75\\% : 25\\%$).\n- **Sistema ABO (polialelia + codominância entre $I^A$ e $I^B$):**\n  - Tipo A ($I^A I^A$ ou $I^A i$), B ($I^B I^B$ ou $I^B i$), AB ($I^A I^B$), O ($ii$).\n  - **Doador universal:** **$\\text{O}^-$** (sem antígenos A, B ou Rh nas hemácias);\n  - **Receptor universal:** **$\\text{AB}^+$** (sem anticorpos anti-A, anti-B ou anti-Rh no plasma).",
+    "mnemonic": "Pais com fenótipo igual que têm filho diferente? Os pais são **heterozigotos ($Aa \\times Aa$)** e o filho diferente é **recessivo ($aa$)**!"
+  },
+  {
+    "id": "fc-bio-08",
+    "subject": "Biologia",
+    "topic": "Biotecnologia",
+    "front": "Diferencie **Transgênico**, **Clonagem**, **PCR** e **CRISPR-Cas9**.",
+    "back": "- **Transgênico (OGM):** organismo que recebeu um **gene de outra espécie** por engenharia genética (ex.: bactéria produzindo **insulina humana**; soja resistente a pragas).\n- **Clonagem:** produção de indivíduos geneticamente **idênticos** (ex.: ovelha Dolly — transferência nuclear).\n- **PCR (Reação em Cadeia da Polimerase):** técnica para **amplificar** (multiplicar milhões de vezes) um pequeno trecho de DNA — usada em exames diagnósticos e perícia.\n- **CRISPR-Cas9:** \"tesoura molecular\" de alta precisão para **editar** sequências específicas de DNA.",
+    "mnemonic": "**Trans**gênico = gene que **trans**ita de uma espécie para outra; **PCR** = \"xerox\" de DNA!"
+  },
+  {
+    "id": "fc-bio-09",
+    "subject": "Biologia",
+    "topic": "Ecologia — Fluxo de Energia e Bioacumulação",
+    "front": "Compare o **fluxo de energia** com a **magnificação trófica (bioacumulação)** ao longo da cadeia alimentar!",
+    "back": "- **Energia:** fluxo **unidirecional e decrescente** (a cada nível trófico, ~90% se perde como calor na respiração e só ~10% passa adiante). Por isso a pirâmide de energia **NUNCA é invertida**!\n- **Matéria:** é **cíclica** (reciclada pelos decompositores — fungos e bactérias).\n- **Magnificação Trófica (Bioacumulação):** substâncias tóxicas não biodegradáveis (mercúrio, DDT, microplásticos) **aumentam de concentração** do produtor até o **consumidor de topo** (ex.: grandes peixes predadores e humanos)!",
+    "mnemonic": "Subindo na cadeia alimentar: **Energia DIMINUI** ($\\downarrow$), mas **Veneno (mercúrio/DDT) AUMENTA** ($\\uparrow$)!"
+  },
+  {
+    "id": "fc-bio-10",
+    "subject": "Biologia",
+    "topic": "Relações Ecológicas",
+    "front": "Diferencie as relações ecológicas mais cobradas: **Mutualismo**, **Protocooperação**, **Comensalismo**, **Parasitismo** e **Amensalismo**.",
+    "back": "- **Mutualismo ($+/+$, obrigatório):** ambos se beneficiam e não vivem separados (ex.: líquens = algas + fungos; bactérias *Rhizobium* em leguminosas).\n- **Protocooperação ($+/+$, facultativo):** ambos ganham, mas podem viver separados (ex.: pássaro-palito e crocodilo; abelhas e flores).\n- **Comensalismo ($+/0$):** um ganha e o outro não é afetado (ex.: rêmora e tubarão; orquídeas/epífitas sobre árvores).\n- **Parasitismo ($+/-$):** parasita retira nutrientes do hospedeiro sem visar matá-lo logo (ex.: lombriga, carrapato).\n- **Amensalismo ($0/-$):** uma espécie libera substância que inibe outra (ex.: fungo *Penicillium* produzindo penicilina contra bactérias; maré vermelha).",
+    "mnemonic": "**Orquídea na árvore** NÃO é parasita! Ela só usa apoio para buscar luz = **epifitismo/inquilinismo ($+/0$)**!"
+  },
+  {
+    "id": "fc-bio-11",
+    "subject": "Biologia",
+    "topic": "Ciclo do Nitrogênio",
+    "front": "Por que as plantas não usam o $\\text{N}_2$ do ar diretamente e qual o papel das **bactérias fixadoras (*Rhizobium*)**?",
+    "back": "Embora o ar tenha ~78% de $\\text{N}_2$, plantas e animais não conseguem quebrar sua ligação tripla! Dependem das **bactérias do solo**:\n1. **Fixação:** bactérias (*Rhizobium* nas raízes de **leguminosas** — soja, feijão) transformam $\\text{N}_2 \\to \\text{NH}_3 / \\text{NH}_4^+$ (amônia);\n2. **Nitrificação:** bactérias transformam amônia $\\to$ nitrito ($\\text{NO}_2^-$) $\\to$ **nitrato ($\\text{NO}_3^-$)**, forma principal absorvida pelas plantas! (Usado na **rotação de culturas** e **adubação verde**);\n3. **Desnitrificação:** bactérias devolvem $\\text{N}_2$ à atmosfera.",
+    "mnemonic": "**Leguminosas (feijão/soja) + bactérias *Rhizobium*** = fertilizante natural de nitrogênio nas raízes!"
+  },
+  {
+    "id": "fc-bio-12",
+    "subject": "Biologia",
+    "topic": "Impactos Ambientais — Eutrofização",
+    "front": "Explique passo a passo o processo de **Eutrofização** em lagos e rios (campeão de cobrança!).",
+    "back": "1. Despejo excessivo de nutrientes (**nitrogênio e fósforo** de esgoto doméstico ou fertilizantes agrícolas) na água;\n2. Proliferação explosiva de **algas e cianobactérias** na superfície (\"floração\"), bloqueando a entrada de luz;\n3. Morte das plantas submersas e das próprias algas → aumento de matéria orgânica morta;\n4. Explosão de **bactérias decompositoras aeróbias**, que consomem quase todo o **$\\text{O}_2$ dissolvido**;\n5. **Asfixia e morte** de peixes e demais seres aeróbios!",
+    "mnemonic": "Pegadinha FAT: o que zera o $\\text{O}_2$ na eutrofização NÃO são as algas vivas, mas o boom de **bactérias decompositoras aeróbias**!"
+  },
+  {
+    "id": "fc-bio-13",
+    "subject": "Biologia",
+    "topic": "Evolução Biológica",
+    "front": "Diferencie **Lamarck**, **Darwin** e o **Neodarwinismo** no clássico exemplo das **bactérias resistentes a antibióticos**.",
+    "back": "- **Lamarck (ERRADO):** o antibiótico *criaria* a resistência por necessidade/uso e a bactéria a transmitiria aos filhos.\n- **Darwin (Seleção Natural):** já existia variabilidade na população; o antibiótico apenas **seleciona** as bactérias que já eram resistentes, que sobrevivem e se reproduzem.\n- **Neodarwinismo (Teoria Sintética):** uniu Darwin à Genética — explica a origem da variabilidade por **mutações aleatórias** e **recombinação gênica** (meiose), sobre as quais atua a **Seleção Natural**!",
+    "mnemonic": "O antibiótico **NÃO cria** resistência — ele apenas **SELECIONA** as bactérias mutantes que já eram resistentes!"
+  },
+  {
+    "id": "fc-bio-14",
+    "subject": "Biologia",
+    "topic": "Doenças Humanas — Agentes e Vetores",
+    "front": "Associe cada doença ao seu **agente causador** e **modo de transmissão / vetor**:",
+    "back": "| Doença | Agente | Transmissão / Vetor |\n| :--- | :--- | :--- |\n| **Dengue, Zika, Chikungunya, Febre Amarela** | Vírus | Mosquito *Aedes aegypti* |\n| **Malária** | Protozoário (*Plasmodium*) | Mosquito-prego (*Anopheles*) |\n| **Doença de Chagas** | Protozoário (*Trypanosoma*) | Fezes do percevejo **barbeiro** (ou açaí/caldo contaminado) |\n| **Esquistossomose** | Platelminto (*Schistosoma*) | Larvas na água (hospedeiro: **caramujo** *Biomphalaria*) |\n| **Leptospirose** | Bactéria (*Leptospira*) | Água de enchente com urina de **rato** |\n| **Tuberculose / Cólera** | Bactéria | Ar (tuberculose) / água contaminada (cólera) |",
+    "mnemonic": "**Antibióticos** só combatem **BACTÉRIAS** — jamais funcionam contra vírus (como gripe ou dengue)!"
+  },
+  {
+    "id": "fc-bio-15",
+    "subject": "Biologia",
+    "topic": "Imunologia — Vacina vs. Soro",
+    "front": "Qual é a diferença fundamental entre **Vacina** e **Soro** (ex.: soro antiofídico)?",
+    "back": "- **Vacina (Imunização Ativa Artificial):**\n  - Contém **antígenos** (patógeno atenuado/inativado ou RNAm);\n  - Estimula o corpo a produzir seus próprios anticorpos e **células de memória**;\n  - Ação lenta, **duradoura** e **PREVENTIVA**.\n- **Soro (Imunização Passiva Artificial):**\n  - Contém **anticorpos prontos** (produzidos em outro animal, como cavalo);\n  - Ação **imediata**, temporária, **sem memória imunológica** e **CURATIVA** (picada de cobra, escorpião, tétano agudo).",
+    "mnemonic": "**V**acina = pre**V**ine (antígeno → memória longa); **S**oro = **S**ocorre na hora (anticorpo pronto → efeito imediato)!"
+  },
+  {
+    "id": "fc-bio-16",
+    "subject": "Biologia",
+    "topic": "Fisiologia Humana",
+    "front": "Relembre 3 pontos campeões de Fisiologia: **Bile**, **Artérias vs. Veias** e **Insulina vs. Glucagon**.",
+    "back": "- **Bile** (produzida no **fígado**, armazenada na vesícula biliar): **NÃO contém enzimas digestivas**! Atua como detergente, **emulsificando gorduras** para facilitar a ação da lipase.\n- **Artérias vs. Veias:** **Artérias** sempre **SAEM** do coração (parede espessa, alta pressão); **Veias** sempre **CHEGAM** ao coração (possuem válvulas). Cuidado: artéria pulmonar leva sangue venoso!\n- **Pâncreas (glicemia):** **Insulina** **baixa** a glicose no sangue (coloca para dentro das células); **Glucagon** **aumenta** a glicose no sangue (quebra glicogênio no fígado).",
+    "mnemonic": "**A**rtéria = **A**fasta do coração; **V**eia = **V**olta pro coração! **In**sulina coloca glicose **in** (pra dentro da célula)."
+  },
+  {
+    "id": "fc-his-01",
+    "subject": "História",
+    "topic": "Antiguidade Clássica",
+    "front": "Quais eram as características (e os limites!) da **Democracia Ateniense** e do **Império Romano**?",
+    "back": "- **Democracia Ateniense (Grécia Antiga):** era **DIRETA** (cidadãos votavam pessoalmente na Ágora/Eclésia), porém **EXCLUDENTE** — apenas homens livres, maiores de idade e filhos de pai e mãe atenienses eram cidadãos (~10% da população; excluía **mulheres, estrangeiros/metecos e escravizados**).\n- **Roma Antiga:** herança do **Direito Romano**, expansão mediterrânea baseada no **escravismo**, **Política do Pão e Circo** (trigo e espetáculos para conter revoltas da plebe) e crise no séc. III–V (fim das conquistas, ruralização → origem do feudalismo).",
+    "mnemonic": "Democracia em Atenas: **Direta** (sem deputados), mas **excludente** (sem mulheres, estrangeiros ou escravos)!"
+  },
+  {
+    "id": "fc-his-02",
+    "subject": "História",
+    "topic": "Idade Média e Feudalismo",
+    "front": "Quais são os pilares do **Feudalismo** e o que provocou a **Crise do Século XIV**?",
+    "back": "- **Feudalismo:** poder político **descentralizado** (senhores feudais), relações de **suserania e vassalagem** (entre nobres), economia **agrária/autossuficiente**, trabalho **servil** (servos presos à terra pagando corveia, talha e banalidades), sociedade **estamental** (sem mobilidade) e hegemonia da Igreja Católica (**teocentrismo**).\n- **Crise do Séc. XIV:** renascimento comercial e urbano (burguesia), **Peste Negra** (dizimou ~1/3 da Europa), Guerra dos Cem Anos e revoltas camponesas (*Jacqueries*) → abriram caminho para as Monarquias Nacionais e a Idade Moderna.",
+    "mnemonic": "**Servo ≠ Escravo**: o servo não podia ser vendido, mas estava preso à terra e pagava impostos (**corveia** = trabalho gratuito, **talha** = parte da colheita)."
+  },
+  {
+    "id": "fc-his-03",
+    "subject": "História",
+    "topic": "Idade Moderna — Renascimento e Mercantilismo",
+    "front": "O que caracterizou o **Renascimento Cultural** e quais são os 4 pilares do **Mercantilismo**?",
+    "back": "- **Renascimento (séc. XIV–XVI):** surgido na Itália (mecenato burguês), marcado por **antropocentrismo**, **humanismo**, **racionalismo**, valorização da Antiguidade Clássica e ciência experimental (não era ateu, mas valorizava a razão humana!).\n- **Mercantilismo** (prática econômica do Absolutismo):\n  1. **Metalismo / Bulionismo** (acúmulo de ouro e prata);\n  2. **Balança Comercial Favorável** (exportar mais que importar);\n  3. **Protecionismo alfandegário** e intervenção estatal;\n  4. **Pacto Colonial / Exclusivo Metropolitano** (colônia só comercializa com a metrópole).",
+    "mnemonic": "**Mercantilismo** = Estado forte protegendo a economia e sugando a colônia pelo **Pacto Colonial**!"
+  },
+  {
+    "id": "fc-his-04",
+    "subject": "História",
+    "topic": "Iluminismo e Revolução Francesa",
+    "front": "Associe os **4 grandes pensadores iluministas** às suas ideias centrais e destaque o marco de **1789**.",
+    "back": "- **John Locke:** direitos naturais (vida, liberdade, propriedade) e liberalismo político;\n- **Montesquieu:** **Tripartição dos Poderes** (Executivo, Legislativo e Judiciário — freios e contrapesos);\n- **Voltaire:** liberdade de expressão, tolerância religiosa e crítica à Igreja/Absolutismo;\n- **Rousseau:** **Soberania Popular** (*Contrato Social* — \"vontade geral\") e crítica à desigualdade.\n\n- **Revolução Francesa (1789):** derrubou o Antigo Regime (privilégios feudais e Absolutismo) sob o lema *Liberdade, Igualdade, Fraternidade* e aprovou a **Declaração dos Direitos do Homem e do Cidadão**.",
+    "mnemonic": "**Mon**tesquieu = **3** poderes (3 sílabas: Mon-tes-quieu); **Vol**taire = **voz** livre; **Rou**sseau = **po**vo soberano!"
+  },
+  {
+    "id": "fc-his-05",
+    "subject": "História",
+    "topic": "Revoluções Industriais",
+    "front": "Compare a **1ª** e a **2ª Revolução Industrial** (fontes de energia, setores e organização do trabalho).",
+    "back": "- **1ª Rev. Industrial (Inglaterra, séc. XVIII):** **carvão mineral**, máquina a **vapor**, indústria **têxtil**, êxodo rural (cercamentos), jornadas exaustivas (14–16h), trabalho infantil e reação operária (**ludismo** = quebra de máquinas; **cartismo** = luta política).\n- **2ª Rev. Industrial (EUA, Alemanha, Japão, final séc. XIX):** **eletricidade e petróleo**, aço, química, automóveis, capitalismo financeiro/monopolista e novos modelos fabris: **Taylorismo** (controle de tempos/movimentos) e **Fordismo** (esteira/linha de montagem e produção em massa).",
+    "mnemonic": "1ª = **Carvão + Vapor + Têxtil** (Inglaterra); 2ª = **Petróleo + Eletricidade + Fordismo** (EUA/Europa)!"
+  },
+  {
+    "id": "fc-his-06",
+    "subject": "História",
+    "topic": "Brasil Colônia",
+    "front": "O que foi o sistema de **Plantation** no Brasil Colônia e qual a diferença entre **Inconfidência Mineira (1789)** e **Conjuração Baiana (1798)**?",
+    "back": "- **Plantation** (economia açucareira no Nordeste): **Latifúndio + Monocultura + Trabalho Escravizado + Exportação** (mercado externo).\n- **Inconfidência Mineira (1789):** caráter **elitista** (poetas, fazendeiros, padres — Tiradentes foi o único enforcado), motivada pela derrama; **NÃO** defendia abolição da escravidão de forma unânime.\n- **Conjuração Baiana / dos Alfaiates (1798):** caráter **popular** (artesãos, negros libertos, escravizados, soldados), influenciada pela Revolução Francesa e pelo Haiti — defendia **República, igualdade racial e ABOLIÇÃO da escravidão**!",
+    "mnemonic": "Mineira (1789) = **Elite** (sem abolição); Baiana (1798) = **Popular** (COM abolição da escravidão)!"
+  },
+  {
+    "id": "fc-his-07",
+    "subject": "História",
+    "topic": "Primeiro Reinado e Período Regencial",
+    "front": "Quais eram os pontos centrais da **Constituição de 1824** e por que o **Período Regencial (1831–1840)** foi marcado por rebeliões?",
+    "back": "- **Constituição de 1824 (outorgada por D. Pedro I):** criou o **4º Poder — Poder Moderador** (exclusivo do Imperador, acima dos outros três), voto **censitário** (por renda) e **Padroado** (Igreja subordinada ao Estado).\n- **Período Regencial (1831–1840):** vácuo de poder após a abdicação de D. Pedro I, forte miséria social e disputas entre centralização vs. autonomia provincial geraram rebeliões: **Cabanagem** (PA — popular), **Balaiada** (MA), **Sabinada** (BA), **Revolta dos Malês** (BA — escravizados muçulmanos) e **Farroupilha** (RS — elite charqueadora, durou 10 anos). Encerrado pelo **Golpe da Maioridade** (1840).",
+    "mnemonic": "1824 = **Outorgada** (imposta!) + **Poder Moderador** (o \"superpoder\" de D. Pedro I) + voto por renda (**censitário**)."
+  },
+  {
+    "id": "fc-his-08",
+    "subject": "História",
+    "topic": "Segundo Reinado (1840–1889)",
+    "front": "Qual foi a sequência das **4 Leis Abolicionistas** no Brasil e a transição do trabalho no café?",
+    "back": "A abolição foi **lenta, gradual e pressionada** por lutas abolicionistas, fugas/quilombos e pela Inglaterra:\n1. **1850 — Lei Eusébio de Queirós:** proibiu o **tráfico negreiro** atlântico (e no mesmo ano a **Lei de Terras** impediu pobres/ex-escravizados de obter terras gratuitamente, exigindo compra!);\n2. **1871 — Lei do Ventre Livre:** livres os filhos de escravizadas nascidos a partir daquela data;\n3. **1885 — Lei dos Sexagenários:** livres maiores de 60 anos (raríssimos chegavam a essa idade);\n4. **1888 — Lei Áurea:** abolição definitiva, **SEM indenização nem políticas de inclusão** aos libertos!\n\nNo **Oeste Paulista**, o café passou a usar **imigrantes europeus** (trabalho assalariado/colonato).",
+    "mnemonic": "**E-V-S-A** (1850 **E**usébio → 1871 **V**entre → 1885 **S**exagenários → 1888 **Á**urea). Lembre da **Lei de Terras (1850)** travando o acesso à terra!"
+  },
+  {
+    "id": "fc-his-09",
+    "subject": "História",
+    "topic": "Primeira República (1889–1930)",
+    "front": "Explique a engrenagem oligárquica da **República Velha**: **Café com Leite**, **Coronelismo** e **Voto de Cabresto**.",
+    "back": "- **Política do Café com Leite:** alternância no poder federal entre as oligarquias de **São Paulo** (café) e **Minas Gerais** (leite/café).\n- **Política dos Governadores** (Campos Sales): pacto de apoio mútuo entre o Presidente e os governadores estaduais.\n- **Coronelismo e Voto de Cabresto:** o voto era **aberto** (não secreto!), permitindo que \"coronéis\" locais controlassem eleitores por coerção ou favores.\n- **Revoltas do período:** Canudos (BA), Contestado (SC/PR), Revolta da Vacina (RJ, 1904 — reformas urbanas/sanitárias autoritárias), Revolta da Chibata (1910 — marinheiros negros contra castigos físicos) e Tenentismo (anos 1920).",
+    "mnemonic": "Voto **aberto** = **Voto de Cabresto**! A Primeira República cai com a **Crise de 1929** + **Revolução de 1930** (Vargas)."
+  },
+  {
+    "id": "fc-his-10",
+    "subject": "História",
+    "topic": "Era Vargas (1930–1945)",
+    "front": "Divida as **3 fases da Era Vargas** e destaque as principais realizações do **Estado Novo (1937–1945)**.",
+    "back": "1. **Governo Provisório (1930–1934):** centralização, interventores nos estados, Revolução Constitucionalista de 1932 (SP), criação do Ministério do Trabalho e **Código Eleitoral de 1932** (voto feminino e secreto!).\n2. **Governo Constitucional (1934–1937):** Constituição de 1934; polarização entre AIB (integralistas/fascistas) e ANL (esquerda).\n3. **Estado Novo (1937–1945):** **ditadura** após o falso Plano Cohen; Constituição \"Polaca\" (1937), **DIP** (propaganda e censura), **CLT (1943)** (direitos trabalhistas urbanos, mas sindicatos atrelados ao Estado = **peleguismo**), industrialização de base (**CSN** em Volta Redonda e **Vale do Rio Doce**).",
+    "mnemonic": "Vargas: **Provisório (30-34) → Constitucional (34-37) → Ditadura do Estado Novo (37-45)**! **CLT (1943)** nasceu dentro da ditadura!"
+  },
+  {
+    "id": "fc-his-11",
+    "subject": "História",
+    "topic": "Imperialismo e 1ª Guerra Mundial",
+    "front": "Quais foram as causas do **Imperialismo do séc. XIX** e como o **Tratado de Versalhes (1919)** alimentou a 2ª Guerra?",
+    "back": "- **Imperialismo (Neocolonialismo):** potências da 2ª Rev. Industrial partilharam a **África** (**Conferência de Berlim, 1884–85** — fronteiras artificiais ignorando etnias!) e a **Ásia** buscando matérias-primas, mercados consumidores e mão de obra barata, usando a desculpa racista da \"missão civilizadora\" (darwinismo social).\n- **1ª Guerra (1914–1918):** disputa imperialista + nacionalismos (Bálcãs) + sistema de alianças (Tríplice Entente vs. Tríplice Aliança).\n- **Tratado de Versalhes (1919):** impôs penas humilhantes à Alemanha (perda territorial, desmilitarização e indenizações pesadas), gerando crise econômica e **revanchismo** explorado por Hitler!",
+    "mnemonic": "**Conferência de Berlim (1884-85)** = partilha da África com régua na mão → raiz de vários conflitos étnicos atuais!"
+  },
+  {
+    "id": "fc-his-12",
+    "subject": "História",
+    "topic": "Crise de 1929 e Totalitarismo",
+    "front": "Qual foi a causa da **Crise de 1929**, como o **New Deal** reagiu e quais são as características do **Nazifascismo**?",
+    "back": "- **Crise de 1929 (Crash da Bolsa de NY):** crise de **superprodução** industrial/agrícola nos EUA diante de consumo insuficiente + especulação financeira (abalo no liberalismo clássico do *laissez-faire*).\n- **New Deal (Roosevelt, 1933):** **intervenção estatal** (ideias keynesianas): obras públicas para gerar empregos, controle bancário e seguridade social.\n- **Totalitarismo (Fascismo/Mussolini e Nazismo/Hitler):** partido único, culto ao líder, ultranacionalismo, militarismo, censura, anticomunismo e antiliberalismo. O **Nazismo** somou o **antissemitismo e o racismo biológico** (teoria ariana).",
+    "mnemonic": "Crise de 1929 = **excesso de produção + falta de compradores** → resposta dos EUA foi o **New Deal** (Estado intervindo!)."
+  },
+  {
+    "id": "fc-his-13",
+    "subject": "História",
+    "topic": "Segunda Guerra Mundial (1939–1945)",
+    "front": "Quais foram os blocos, as viradas decisivas e as grandes consequências da **2ª Guerra Mundial**?",
+    "back": "- **Blocos:** **Eixo** (Alemanha, Itália, Japão) vs. **Aliados** (Reino Unido, França, URSS, EUA — e o **Brasil**, que enviou a **FEB** à Itália em 1944!).\n- **Viradas:** Batalha de **Stalingrado** (derrota nazista na URSS), **Dia D** (desembarque na Normandia, 1944) e **bombas atômicas** em Hiroshima e Nagasaki (agosto de 1945).\n- **Consequências:** tragédia do **Holocausto** (~6 milhões de judeus e outras minorias assassinados), criação da **ONU (1945)** e Declaração Universal dos Direitos Humanos (1948), e início do **mundo bipolar** (Guerra Fria).",
+    "mnemonic": "O Brasil lutou contra o fascismo na Europa (**FEB**), o que tornou insustentável a ditadura do Estado Novo aqui (Vargas cai em 1945!)."
+  },
+  {
+    "id": "fc-his-14",
+    "subject": "História",
+    "topic": "Guerra Fria (1947–1991)",
+    "front": "Compare os blocos da **Guerra Fria** (EUA vs. URSS) e explique a **Descolonização Afro-Asiática**.",
+    "back": "- **Bloco Capitalista (EUA):** Doutrina Truman, **Plano Marshall** (reconstrução da Europa Ocidental) e **OTAN** (aliança militar).\n- **Bloco Socialista (URSS):** COMECON e **Pacto de Varsóvia** (aliança militar).\n- **Conflito indireto:** sem guerra nuclear direta, mas com guerras periféricas (Coreia, Vietnã, Afeganistão), Corrida Armamentista/Espacial, Crise dos Mísseis em Cuba (1962) e **Muro de Berlim** (1961–1989).\n- **Descolonização Afro-Asiática:** enfraquecimento europeu pós-2ª Guerra; **Conferência de Bandung (1955)** lançou o movimento dos **Não-Alinhados** (Terceiro Mundo).",
+    "mnemonic": "Fim da Guerra Fria = **Queda do Muro de Berlim (1989)** + **Dissolução da URSS (1991)** após *Glasnost* e *Perestroika*!"
+  },
+  {
+    "id": "fc-his-15",
+    "subject": "História",
+    "topic": "República Populista e Ditadura Militar",
+    "front": "Resuma o projeto **\"50 anos em 5\" de JK** e os marcos da **Ditadura Militar Brasileira (1964–1985)**.",
+    "back": "- **Governo JK (1956–1961):** **Plano de Metas** (desenvolvimentismo baseado no tripé: Estado + capital nacional + capital estrangeiro), indústria **automobilística**, rodoviarismo e construção de **Brasília (1960)** (aumentou inflação e dívida externa).\n- **Ditadura Militar (1964–1985):** iniciada com o golpe de 1964 contra João Goulart; bipartidarismo (**ARENA** governo × **MDB** oposição consentida); **AI-5 (1968)** (auge da repressão, fechamento do Congresso, censura, suspensão do *habeas corpus*); **\"Milagre Econômico\"** (1969–73: alto PIB, mas forte **concentração de renda** e dívida externa); abertura \"lenta, gradual e segura\", Lei da Anistia (1979) e campanha **Diretas Já (1984)**.",
+    "mnemonic": "**AI-5 (1968)** = \"golpe dentro do golpe\" (pior fase da censura e repressão!). **Milagre Econômico** = PIB cresceu, mas desigualdade disparou!"
+  },
+  {
+    "id": "fc-his-16",
+    "subject": "História",
+    "topic": "Nova República e Mundo Contemporâneo",
+    "front": "Quais foram os grandes marcos da **Nova República brasileira** (pós-1985)?",
+    "back": "- **1985:** Fim da Ditadura (Tancredo Neves eleito indiretamente; José Sarney assume).\n- **1988:** Promulgação da **Constituição Cidadã** (voto direto, universal, garantias individuais e sociais).\n- **1989:** 1ª eleição presidencial direta pós-64 (Fernando Collor — abertura comercial neoliberal, confisco da poupança e *impeachment* em 1992).\n- **1994 — Plano Real** (governo Itamar Franco / equipe de FHC): criou a URV e a moeda **Real**, estabilizando a economia e **encerrando décadas de hiperinflação**!\n- **Século XXI:** consolidação democrática, expansão de programas sociais, entrada do Brasil nos BRICS e desafios fiscais/ambientais.",
+    "mnemonic": "**1988 = Constituição Cidadã**; **1994 = Plano Real** (controlou a hiperinflação)!"
+  },
+  {
+    "id": "fc-geo-01",
+    "subject": "Geografia",
+    "topic": "Cartografia — Escalas",
+    "front": "Como calcular a **Escala Cartográfica** ($E = \\frac{d}{D}$) e qual é a diferença entre **escala grande** e **escala pequena**?",
+    "back": "$$E = \\frac{d\\text{ (mapa)}}{D\\text{ (realidade)}} \\quad \\text{(ambos na MESMA unidade!)}$$\n- **Atalho de ouro:** **$1\\text{ km} = 100.000\\text{ cm}$** → basta cortar **5 zeros** do denominador para converter $\\text{cm}$ em $\\text{km}$! Ex.: escala $1:500.000 \\implies 1\\text{ cm} = 5\\text{ km}$.\n- **Escala GRANDE** (ex.: $1:5.000$ — denominador **pequeno**): **MUITO detalhe**, área representada **menor** (planta de bairro).\n- **Escala PEQUENA** (ex.: $1:50.000.000$ — denominador **grande**): **POUCO detalhe**, área representada **enorme** (planisfério).",
+    "mnemonic": "**Corta 5 zeros** para passar o denominador da escala de cm para km! E lembre: escala é uma fração — $\\frac{1}{100}$ é **MAIOR** que $\\frac{1}{100000}$!"
+  },
+  {
+    "id": "fc-geo-02",
+    "subject": "Geografia",
+    "topic": "Projeções Cartográficas",
+    "front": "Compare as projeções de **Mercator**, **Peters** e **Azimutal (Plana)**!",
+    "back": "Toda projeção distorce algo (forma, área ou distância):\n- **Mercator (cilíndrica conforme):** preserva **formas e ângulos** (ótima para navegação), mas **exagera áreas próximas aos polos** (Groenlândia parece do tamanho da África!) — visão **eurocêntrica**.\n- **Peters (cilíndrica equivalente):** preserva as **proporções de ÁREA** (destaca o tamanho real dos países tropicais/Sul global), mas **alonga e distorce as formas**.\n- **Azimutal / Plana (equidistante):** centrada num ponto (ex.: Polo Norte na bandeira da **ONU**), preserva distâncias a partir do centro — usada em geopolítica e rotas aéreas.",
+    "mnemonic": "**Mercator** = **M**antém formas (navegação/Europa grande); **Peters** = **P**roporção de áreas (África real, formas esticadas)!"
+  },
+  {
+    "id": "fc-geo-03",
+    "subject": "Geografia",
+    "topic": "Coordenadas e Fusos Horários",
+    "front": "Como funcionam **Latitude**, **Longitude** e o cálculo de **Fusos Horários** (inclusive no Brasil)?",
+    "back": "- **Latitude ($0^\\circ$ a $90^\\circ$ N/S):** distância em relação ao **Equador** → influencia diretamente o **CLIMA** (quanto maior a latitude, mais frio).\n- **Longitude ($0^\\circ$ a $180^\\circ$ L/O):** distância em relação a **Greenwich** → define os **FUSOS HORÁRIOS** ($360^\\circ \\div 24\\text{ h} = \\mathbf{15^\\circ\\text{ por hora}}$).\n- **Regra dos Fusos:** andando para **LESTE (+)**, **soma** horas; andando para **OESTE (–)**, **subtrai** horas! E se o avião voa, **SEMPRE some o tempo de voo**!\n- **Brasil:** **4 fusos horários**, todos a Oeste de Greenwich (UTC-2 ilhas oceânicas; **UTC-3 Brasília/maioria**; UTC-4 AM/MT/MS/RO/RR; UTC-5 Acre e extremo oeste do AM).",
+    "mnemonic": "**L**este = **L**evanta o relógio ($+$); **O**este = **O**lha pra trás ($-$). Cada **$15^\\circ$ = 1 hora**!"
+  },
+  {
+    "id": "fc-geo-04",
+    "subject": "Geografia",
+    "topic": "Relevo Brasileiro",
+    "front": "Como Jurandyr Ross classifica o **Relevo Brasileiro** e por que o Brasil não tem grandes terremotos ou vulcões ativos?",
+    "back": "- **Classificação de Jurandyr Ross (3 formas):**\n  1. **Planaltos:** superfícies irregulares onde predomina a **erosão** (desgaste);\n  2. **Depressões:** áreas rebaixadas em relação ao entorno por erosão prolongada;\n  3. **Planícies:** áreas baixas e planas onde predomina a **sedimentação** (ex.: Pantanal, Amazônica, Litorânea).\n- **Estrutura Geológica antiga e estável:** localizada no **centro da Placa Sul-Americana** (longe das bordas convergentes!), formada por escudos cristalinos e bacias sedimentares — **NÃO possui dobramentos modernos** (como os Andes)!",
+    "mnemonic": "Planalto = **erosão**; Planície = **sedimentação**! Brasil no **meio** da placa = sem dobramentos modernos nem vulcanismo ativo."
+  },
+  {
+    "id": "fc-geo-05",
+    "subject": "Geografia",
+    "topic": "Climas do Brasil e Massas de Ar",
+    "front": "Quais são os **6 climas do Brasil**, por que o **Sertão Nordestino é semiárido** e o que são os **Rios Voadores**?",
+    "back": "- **6 Climas:** Equatorial (quente e chuvoso o ano todo), Tropical Típico (verão chuvoso, inverno seco — Centro-Oeste/Sudeste), Tropical de Altitude (áreas elevadas do Sudeste), Tropical Litorâneo/Úmido, **Semiárido** (chuvas escassas e irregulares no Sertão) e **Subtropical** (Sul — chuvas bem distribuídas e maior amplitude térmica).\n- **Seca no Sertão:** bloqueio de massas úmidas pelo **Planalto da Borborema** (chuvas orográficas no litoral) + dinâmica de alta pressão.\n- **Rios Voadores:** imensos fluxos de umidade gerados pela **evapotranspiração da Amazônia** (massa **mEc**) que são desviados pelos **Andes** e levam chuvas ao Centro-Oeste, Sudeste e Sul!",
+    "mnemonic": "**mEc** (Massa Equatorial Continental) é a única massa continental **ÚMIDA** do mundo, graças à floresta Amazônica (**Rios Voadores**)!"
+  },
+  {
+    "id": "fc-geo-06",
+    "subject": "Geografia",
+    "topic": "Biomas Brasileiros",
+    "front": "Associe os **6 Biomas Brasileiros** às suas marcas registradas e identifique os **2 Hotspots** mundiais no Brasil!",
+    "back": "1. **Amazônia:** maior floresta tropical, latifoliada, perene, solo pobre sustentado pela própria serapilheira.\n2. **Cerrado (HOTSPOT!):** savana brasileira, árvores de troncos retorcidos e raízes profundas (adaptadas ao fogo), \"berço das águas\", ameaçado pela fronteira agrícola (**MATOPIBA**).\n3. **Mata Atlântica (HOTSPOT!):** bioma **mais devastado** (~12–24% remanescente) pela urbanização costeira.\n4. **Caatinga:** **único bioma exclusivamente brasileiro**, vegetação **xerófila** (cactos, perde folhas na seca), risco de **desertificação**.\n5. **Pampa:** campos sulinos (RS), pecuária extensiva, risco de **arenização**.\n6. **Pantanal:** maior planície alagável do mundo (MT/MS).",
+    "mnemonic": "**2 Hotspots do Brasil = Cerrado + Mata Atlântica** (alta biodiversidade endêmica + alto grau de ameaça!). **Caatinga** = 100% brasileira!"
+  },
+  {
+    "id": "fc-geo-07",
+    "subject": "Geografia",
+    "topic": "Fenômenos Climáticos Urbanos e El Niño",
+    "front": "Diferencie **Ilha de Calor**, **Inversão Térmica** e os efeitos do **El Niño** vs. **La Niña** no Brasil.",
+    "back": "- **Ilha de Calor:** centros urbanos ficam vários graus mais quentes que áreas verdes periféricas (asfalto, concreto, verticalização, poucas árvores, emissão de calor).\n- **Inversão Térmica:** fenômeno **natural** (comum no inverno) em que uma camada de ar frio pesado fica presa perto do solo sob ar quente, impedindo a dispersão de **poluentes**.\n- **El Niño** (aquecimento anormal das águas do Pacífico Equatorial): no Brasil provoca **SECA severa no Norte/Nordeste** e **CHUVAS excessivas/enchentes no Sul** (e inverno mais quente no Sudeste).\n- **La Niña** (resfriamento do Pacífico): efeito oposto — **mais chuvas no Norte/Nordeste** e **estiagem no Sul**!",
+    "mnemonic": "**El Niño** = \"menino levado\" que **seca** o Norte/Nordeste e **alaga** o Sul! **La Niña** inverte tudo."
+  },
+  {
+    "id": "fc-geo-08",
+    "subject": "Geografia",
+    "topic": "Hidrografia Brasileira",
+    "front": "Quais são os destaques das bacias **Amazônica**, **do Paraná** e **do São Francisco**, e dos **Aquíferos** brasileiros?",
+    "back": "- **Bacia Amazônica:** maior volume de água do planeta; rios de planície ótimos para **navegação**, mas enorme potencial hidrelétrico nos afluentes de planalto (ex.: Belo Monte).\n- **Bacia do Paraná:** maior potencial hidrelétrico **instalado** do país (ex.: **Itaipu**), localizada na região mais industrializada e povoada (Centro-Sul).\n- **Bacia do São Francisco (\"Velho Chico\"):** nasce em MG e corta o Semiárido nordestino (rio perene, hidrelétricas de Paulo Afonso/Sobradinho, irrigação e projeto de **transposição**).\n- **Aquíferos (águas subterrâneas):** **Guarani** (Centro-Sul/Mercosul) e **Alter do Chão** (Amazônia — maior em volume de água!).",
+    "mnemonic": "**Amazônica** = maior volume; **Paraná** = mais usinas instaladas (Itaipu); **São Francisco** = rio da integração nacional!"
+  },
+  {
+    "id": "fc-geo-09",
+    "subject": "Geografia",
+    "topic": "Demografia e Transição Demográfica",
+    "front": "Em que fase da **Transição Demográfica** o Brasil se encontra hoje, e o que é **Bônus Demográfico**?",
+    "back": "- O Brasil já passou pela queda rápida da mortalidade e da natalidade (taxa de fecundidade **abaixo da reposição de $2{,}1$ filhos por mulher**, cerca de $1{,}6$–$1{,}7$!).\n- **Pirâmide Etária atual:** base estreitando (menos crianças) e topo alargando (**envelhecimento populacional** → maior pressão sobre Previdência e Saúde).\n- **Bônus (Janela) Demográfico:** período transitório em que a **população em idade ativa (PEA)** é proporcionalmente muito maior que a soma de crianças e idosos (baixa razão de dependência) — oportunidade única para crescer se houver investimento em educação e emprego!",
+    "mnemonic": "Pirâmide do Brasil deixou de ser \"triângulo\" (jovem) e está virando \"barril/pote\" (adulta e envelhecendo)!"
+  },
+  {
+    "id": "fc-geo-10",
+    "subject": "Geografia",
+    "topic": "Urbanização e Conceitos Urbanos",
+    "front": "Defina rapidamente **Conurbação**, **Megacidade**, **Megalópole**, **Macrocefalia Urbana** e **Gentrificação**.",
+    "back": "- **Conurbação:** junção física da mancha urbana de duas ou mais cidades vizinhas (ex.: São Paulo + ABC + Guarulhos).\n- **Megacidade:** aglomeração urbana com **mais de 10 milhões** de habitantes (critério quantitativo — ex.: São Paulo, Rio de Janeiro).\n- **Megalópole:** fusão/integração de duas ou mais regiões metropolitanas (ex.: eixo RJ–SP em formação; BosWash nos EUA).\n- **Macrocefalia Urbana:** crescimento urbano acelerado e desordenado sem infraestrutura adequada (favelização, trânsito, falta de saneamento).\n- **Gentrificação:** revitalização de um bairro popular que encarece aluguéis e **expulsa** moradores originais de baixa renda.",
+    "mnemonic": "**Megacidade** = critério de **número** (>10 mi); **Cidade Global** = critério de **poder econômico/serviços** (ex.: SP, NY, Londres, Tóquio)!"
+  },
+  {
+    "id": "fc-geo-11",
+    "subject": "Geografia",
+    "topic": "Migrações",
+    "front": "Diferencie **Êxodo Rural**, **Migração Pendular**, **Transumância**, **Migração de Retorno** e **Fuga de Cérebros**.",
+    "back": "- **Êxodo Rural:** saída definitiva do campo para a cidade (acelerado no Brasil entre 1950 e 1980 pela industrialização e mecanização agrícola).\n- **Migração Pendular:** deslocamento **diário** de ida e volta casa–trabalho/estudo (muito comum em cidades-dormitório de regiões metropolitanas).\n- **Sazonal / Transumância:** temporária conforme estações/colheitas (ex.: boias-frias).\n- **Migração de Retorno:** volta de migrantes às regiões de origem (especialmente rumo ao Nordeste nos últimos anos, com desconcentração industrial).\n- **Fuga de Cérebros (*Brain Drain*):** emigração de profissionais altamente qualificados e cientistas para países ricos.",
+    "mnemonic": "**Pendular** = vai e volta todo dia como um **pêndulo** de relógio!"
+  },
+  {
+    "id": "fc-geo-12",
+    "subject": "Geografia",
+    "topic": "Espaço Agrário Brasileiro",
+    "front": "Compare **Agronegócio** e **Agricultura Familiar** no Brasil, e explique o **MATOPIBA** e o **Arco do Desmatamento**.",
+    "back": "- **Agronegócio:** grandes propriedades mecanizadas, monocultura de *commodities* para **exportação** (soja, milho, carne, café, cana), alta tecnologia e peso na balança comercial.\n- **Agricultura Familiar:** pequenas propriedades (até 4 módulos fiscais), policultura, gera a maior parte dos empregos no campo e abastece grande parte dos **alimentos do mercado interno** (arroz, feijão, mandioca, hortaliças, leite).\n- **MATOPIBA:** fronteira agrícola do Cerrado entre **MA**ranhão, **TO**cantins, **PI**auí e **BA**hia.\n- **Arco do Desmatamento:** faixa sul/leste da Amazônia com forte avanço de desmatamento ilegal, grilagem, pecuária extensiva e soja.",
+    "mnemonic": "Brasil tem alta **concentração fundiária** (muitas terras nas mãos de poucos): agronegócio foca **exportação**; familiar foca **mesa brasileira**!"
+  },
+  {
+    "id": "fc-geo-13",
+    "subject": "Geografia",
+    "topic": "Industrialização Brasileira",
+    "front": "O que foi a **Substituição de Importações** e por que ocorreu a **Desconcentração Industrial** a partir dos anos 1970?",
+    "back": "- **Substituição de Importações (1930–1950, Vargas):** após a Crise de 1929 derrubar o café, o Brasil passou a produzir internamente bens antes importados, com forte atuação estatal na indústria de base (CSN, Petrobras).\n- **Desconcentração Industrial (pós-1970):** saída parcial de fábricas da Região Metropolitana de SP rumo ao interior paulista, Sul, Nordeste e Centro-Oeste em busca de: **terrenos e salários mais baratos, incentivos fiscais (guerra fiscal), menor congestionamento e menos sindicatos fortes**.\n- **Tecnopolos paulistas:** Campinas (Unicamp), São José dos Campos (ITA/Embraer) e São Carlos (USP/UFSCar).",
+    "mnemonic": "As **fábricas** se desconcentraram da capital SP, mas as **sedes financeiras e de gestão** permaneceram concentradas na metrópole!"
+  },
+  {
+    "id": "fc-geo-14",
+    "subject": "Geografia",
+    "topic": "Recursos Minerais e Transporte no Brasil",
+    "front": "Quais são as duas maiores províncias minerais de ferro do Brasil e qual o gargalo da **matriz de transportes brasileira**?",
+    "back": "- **Minério de Ferro:**\n  1. **Quadrilátero Ferrífero (MG):** tradicional, abastece siderúrgicas do Sudeste (teve tragédias de barragens de rejeitos em Mariana e Brumadinho);\n  2. **Serra dos Carajás (PA):** maior reserva de ferro de altíssima pureza do mundo, escoa pela ferrovia até o Porto de Itaqui (MA).\n- **Matriz de Transportes:** excessivamente dependente do **modal rodoviário (~60–65% das cargas)** — ideal para curtas distâncias, mas **caro e poluente** para um país continental! Falta expandir **ferrovias** e **hidrovias** (muito mais baratas para grandes volumes a longas distâncias).",
+    "mnemonic": "País continental (Brasil) dependente de **caminhão** = alto **\"Custo Brasil\"** e mais emissão de $\\text{CO}_2$!"
+  },
+  {
+    "id": "fc-geo-15",
+    "subject": "Geografia",
+    "topic": "Globalização e Blocos Econômicos",
+    "front": "Ordene os **4 níveis de integração de Blocos Econômicos** (e classifique o **Mercosul** e a **União Europeia**)!",
+    "back": "Do menos ao mais integrado:\n1. **Zona de Livre Comércio:** reduz/elimina tarifas internas entre membros (ex.: **USMCA** — antigo NAFTA);\n2. **União Aduaneira:** livre comércio interno + **TEC (Tarifa Externa Comum)** para países de fora (ex.: **Mercosul** — hoje união aduaneira imperfeita);\n3. **Mercado Comum:** acrescenta **livre circulação de pessoas, serviços e capitais**;\n4. **União Econômica e Monetária:** adiciona **moeda única** e Banco Central comum (ex.: **União Europeia / Zona do Euro**).\n\n**Nova DIT:** países emergentes também exportam manufaturados, enquanto países centrais lideram **tecnologia, patentes e finanças**.",
+    "mnemonic": "**Mercosul** = União Aduaneira (tem TEC, sem moeda única); **UE** = União Econômica e Monetária (Euro)!"
+  },
+  {
+    "id": "fc-geo-16",
+    "subject": "Geografia",
+    "topic": "Geopolítica Contemporânea",
+    "front": "O que representa a expansão dos **BRICS+**, a disputa **EUA × China** e os **minerais estratégicos (terras raras / lítio)**?",
+    "back": "- **BRICS+:** originalmente Brasil, Rússia, Índia, China e África do Sul — expandido recentemente (Egito, Etiópia, Irã, Emirados Árabes, Indonésia) buscando maior peso do **Sul Global** na governança internacional e alternativas comerciais.\n- **Disputa EUA × China:** guerra comercial e **tecnológica** centrada em **semicondutores (chips)**, Inteligência Artificial, redes 5G e cadeias de suprimentos (Taiwan é ponto estratégico vital em chips!).\n- **Minerais Estratégicos:** **lítio** (baterias — Triângulo do Lítio na América do Sul e Vale do Jequitinhonha/MG) e **terras raras** (essenciais para turbinas eólicas, celulares e chips; China domina o refino).",
+    "mnemonic": "Geopolítica do séc. XXI: quem domina **chips, energia limpa, dados e minerais críticos (lítio/terras raras)** domina a economia global!"
+  }
+]
